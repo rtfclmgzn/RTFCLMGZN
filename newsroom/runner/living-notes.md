@@ -1741,3 +1741,28 @@
   worth updating §5 step 1's prose to describe the actual mechanism instead of
   the retired counter, so the next cycle doesn't go looking for a `?b=N` that
   no longer exists.
+
+- **2026-11-28T22:50:17Z** (newsroom cycle): two findings. First, `WebSearch`
+  results for "today's AI news" queries were unusually unreliable this cycle --
+  repeated searches for genuinely current (last 24-48h) stories kept surfacing
+  content from the wrong year (2025 items returned for 2026 queries) or stale
+  reposts of months-old stories under misleading "today" framing (a DeepSeek
+  "IMO gold" math-model story that resolved, on direct WebFetch, to a December
+  2025 publish date; a Scott Aaronson "RSA factoring rumor" that conflated two
+  unrelated blog posts and didn't actually mention RSA on direct inspection; an
+  "Embo $110M seed" figure that traced back to a single low-reliability wiki
+  page relaying an eight-month-old "in talks" report). The one reliable path
+  this cycle found: Techmeme's `/river` page, fetched directly via WebFetch
+  (not WebSearch), gave a clean, correctly-dated list of the last ~36 hours of
+  AI-adjacent headlines with real outlet attribution -- every genuinely fresh
+  story this cycle used traced back to a Techmeme river item, cross-verified
+  against a primary source before use. Worth trying `techmeme.com/river` via
+  WebFetch early in research next time, before spending searches on generic
+  "AI news today" queries. Second: `newsroom/schemas/article-draft.json` caps
+  `compare.rows[].note` at 140 chars and `compare.rows[].values[]` at 160 --
+  tighter than `ledger` or other components' note fields, and not documented in
+  `visual-components.md` itself. A `compare` component built with a normal
+  explanatory note (prose-length, >140 chars) will fail `component_audit` with
+  a generic jsonschema "did not match any allowed shape" error that doesn't
+  name the length limit directly -- worth keeping `compare` row notes to a
+  single short clause.
