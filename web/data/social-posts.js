@@ -38416,5 +38416,179 @@ window.RTFC_SOCIAL_POSTS = [
         "post_url": null
       }
     ]
+  },
+  {
+    "article_id": "newsroom-match-act-chip-export-controls-dutch-rejection-asml",
+    "ts": "2026-11-28T22:47:00Z",
+    "export": {
+      "article_id": "newsroom-match-act-chip-export-controls-dutch-rejection-asml",
+      "url": "https://rtfclmgzn.com/article/match-act-chip-export-controls-dutch-rejection-asml",
+      "headline": "A Bill to Write Chip-Tool Export Controls Into Law Just Got Formally Rejected by the Ally It Targets Most",
+      "hook": "A bipartisan bill to lock chip-tool export controls into US law just got formally rejected by the Netherlands -- the government whose own company, ASML, it targets most.",
+      "key_facts": [
+        "The MATCH Act would give allies 150 days to match US chip-tool export rules or face them anyway.",
+        "The Dutch government rejected it Nov. 18, calling the bill's reach \"unacceptable between partners.\"",
+        "ASML's own finance chief warns tighter curbs would only speed China's push to build its own tools."
+      ],
+      "tone": "composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/match-act-chip-export-controls-dutch-rejection-asml.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A bipartisan bill would write chip-tool export controls into US law and give the Netherlands and Japan 150 days to match them -- or face them anyway. On Nov. 18 the Dutch government formally rejected it: \"unacceptable between partners.\"",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": ["#ASML", "#ExportControls", "#China"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "A bill in Congress would write chip-equipment export controls into permanent US law -- and the ally whose company it hits hardest just said no.\n\nThe MATCH Act gives the Netherlands and Japan 150 days to match new US restrictions on chipmaking tools. If they don't, the rules get imposed on their companies anyway.\n\nOn Nov. 18, the Dutch government formally rejected it, calling the reach into its own export licensing \"unacceptable between partners.\" ASML's own finance chief has separately warned that tighter curbs just push China to build its own tools faster.\n\nFull story at the link.",
+        "hashtags": ["#ASML", "#Nvidia", "#ExportControls", "#China", "#AI"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "The MATCH Act, a bipartisan bill introduced in April, would write US chip-tool export controls into permanent law and give the Netherlands and Japan 150 days to adopt matching restrictions -- or have Washington impose them on their own companies anyway. On Nov. 18, the Dutch government formally rejected the bill, calling its reach into Dutch export licensing \"unacceptable between partners.\" ASML's finance chief has warned separately that tighter restrictions would only accelerate China's push to build domestic alternatives to the tools it can no longer buy. The bill remains in committee; its sponsors are reportedly trying to attach it to this year's defense authorization bill instead of a standalone vote.",
+        "hashtags": ["#ASML", "#ExportControls"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "The Netherlands just formally rejected the US bill that would hit its own chip-tool giant ASML hardest. The MATCH Act's 150-day ally-matching deadline is exactly what Dutch officials call \"unacceptable between partners.\"",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Congress wants to write chip-tool export controls into permanent law. The Netherlands just formally said no to the part that reaches into its own export licensing -- the clearest allied pushback yet.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-embo-world-models-robotics-a16z-stealth-funding",
+    "ts": "2026-11-28T22:53:00Z",
+    "export": {
+      "article_id": "newsroom-embo-world-models-robotics-a16z-stealth-funding",
+      "url": "https://rtfclmgzn.com/article/embo-world-models-robotics-a16z-stealth-funding",
+      "headline": "A Stealth Robotics Startup Co-Founded by Two Ex-DeepMind Researchers Just Landed Andreessen Horowitz as Its Lead Investor",
+      "hook": "A robotics startup with no name on its office door just got Andreessen Horowitz to publicly lead its funding round -- without disclosing how much.",
+      "key_facts": [
+        "a16z announced Nov. 23 it is leading a round for Embo, a stealth robotics startup.",
+        "Co-founders Danijar Hafner and Wilson Yan both previously worked on 'world models' at Google DeepMind.",
+        "The round's size is undisclosed; a March report described unconfirmed talks above $100 million."
+      ],
+      "tone": "curious, hands-on",
+      "persona": "ash-lindqvist",
+      "section": "Robotics",
+      "primary_image": "assets/img/newsroom/embo-world-models-robotics-a16z-stealth-funding.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Embo has operated in stealth with no name on its office door for months. Andreessen Horowitz just said it's leading the round anyway -- without saying how much.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": ["#Robotics", "#AI"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "A robotics startup with no name on its office door just landed one of Silicon Valley's biggest venture firms as its lead investor.\n\nAndreessen Horowitz announced Nov. 23 it's leading a round for Embo, co-founded by Danijar Hafner and Wilson Yan -- both veterans of 'world model' research at Google DeepMind. The pitch: train AI on video so robots can rehearse an action, and recover from a mistake, before doing it for real.\n\nWhat a16z didn't disclose: how much. A March report described unconfirmed talks above $100 million -- still unconfirmed eight months later.\n\nFull story at the link.",
+        "hashtags": ["#Robotics", "#AI", "#WorldModels", "#a16z"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Andreessen Horowitz announced November 23 that it is leading a funding round for Embo, a San Francisco robotics startup that has operated in stealth, with no name on its office door, since at least September. Co-founders Danijar Hafner and Wilson Yan both previously worked on AI 'world model' research at Google DeepMind. The company trains models on internet video and robot demonstrations so that robots can rehearse an action inside a learned simulation before performing it in the real world. a16z's own announcement does not disclose the round's size or valuation; a March report had described unconfirmed talks for more than $100 million.",
+        "hashtags": ["#Robotics", "#AI"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Embo has no name on its office door. Andreessen Horowitz just announced it's leading the round anyway -- confirming the deal while leaving the size undisclosed.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "A stealth robotics startup co-founded by two ex-DeepMind researchers just got a16z to publicly confirm it's leading their round. How much? Still not disclosed.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-google-workspace-mcp-mandate-ai-agents-february-2027",
+    "ts": "2026-11-28T22:59:00Z",
+    "export": {
+      "article_id": "newsroom-google-workspace-mcp-mandate-ai-agents-february-2027",
+      "url": "https://rtfclmgzn.com/article/google-workspace-mcp-mandate-ai-agents-february-2027",
+      "headline": "Google Will Require AI Agents to Use Its Own MCP Servers Starting February 2027 -- or Get Capped at Free-Tier Limits",
+      "hook": "Starting Feb. 1, 2027, AI agents that skip Google's new MCP servers for Gmail, Drive and Calendar get capped at free-tier limits -- no matter what they're paying for.",
+      "key_facts": [
+        "Google made Workspace MCP servers and a new CLI generally available Nov. 24, 2026.",
+        "REST-calling agents get capped at free Standard Tier limits starting Feb. 1, 2027.",
+        "Google's Gmail MCP fallback endpoint still can't send, reply to, or forward a message."
+      ],
+      "tone": "technical, detail-obsessed",
+      "persona": "jin-park",
+      "section": "Compute",
+      "primary_image": "assets/img/newsroom/google-workspace-mcp-mandate-ai-agents-february-2027.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Starting Feb. 1, 2027, Google caps any AI agent still calling its Workspace REST APIs directly at free-tier limits -- no matter what plan it's on. The MCP path it must use instead has no free allowance after April.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": ["#Google", "#MCP", "#AIAgents"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Google just set a deadline for every AI agent that touches Gmail, Drive, or Calendar.\n\nStarting Feb. 1, 2027, agents must go through Google's own MCP servers instead of calling the REST APIs directly -- or get capped at free Standard Tier limits regardless of their plan. Billing on the new path starts April 1, with no free daily allowance at all.\n\nDevelopers are already finding gaps: Google's own Gmail MCP server can't send, reply to, or forward an email through its fallback endpoint. One Hacker News thread's verdict: \"The Gmail One Can't Send Email.\"\n\nFull story at the link.",
+        "hashtags": ["#Google", "#AIAgents", "#MCP", "#Developers", "#AI"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Google made its hosted Workspace MCP servers and a new command-line tool generally available on November 24, and starting February 1, 2027, AI agents will be required to use them instead of calling Gmail, Drive, and Calendar's REST APIs directly. Agents that keep using REST aren't blocked outright -- they're simply capped at free Standard Tier limits regardless of their plan. Paid Scaled Tier billing on the MCP path begins April 1, 2027, with no free daily allowance at all. Google cites more than 2.8 trillion monthly Workspace API calls as its reason for the change. Developers have already flagged gaps in the new system, including a Gmail MCP server whose fallback endpoint can't send, reply to, or forward a message.",
+        "hashtags": ["#Google", "#MCP", "#AIAgents"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Google's new rule for AI agents: use our MCP servers by Feb. 1, 2027, or get capped at free-tier limits no matter what you're paying for. The MCP path itself has no free allowance after April.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Google is requiring AI agents to use its own MCP servers for Gmail/Drive/Calendar starting Feb. 2027, capping REST-calling agents at free-tier limits regardless of plan. The new path's own Gmail server still can't send an email through its fallback endpoint.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];
