@@ -38443,21 +38443,34 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "A bipartisan bill would write chip-tool export controls into US law and give the Netherlands and Japan 150 days to match them -- or face them anyway. On Nov. 18 the Dutch government formally rejected it: \"unacceptable between partners.\"",
         "reply_copy": "Full story:",
         "link_in_reply": true,
-        "hashtags": ["#ASML", "#ExportControls", "#China"],
+        "hashtags": [
+          "#ASML",
+          "#ExportControls",
+          "#China"
+        ],
         "status": "ready",
         "post_url": null
       },
       {
         "platform": "instagram",
         "copy": "A bill in Congress would write chip-equipment export controls into permanent US law -- and the ally whose company it hits hardest just said no.\n\nThe MATCH Act gives the Netherlands and Japan 150 days to match new US restrictions on chipmaking tools. If they don't, the rules get imposed on their companies anyway.\n\nOn Nov. 18, the Dutch government formally rejected it, calling the reach into its own export licensing \"unacceptable between partners.\" ASML's own finance chief has separately warned that tighter curbs just push China to build its own tools faster.\n\nFull story at the link.",
-        "hashtags": ["#ASML", "#Nvidia", "#ExportControls", "#China", "#AI"],
+        "hashtags": [
+          "#ASML",
+          "#Nvidia",
+          "#ExportControls",
+          "#China",
+          "#AI"
+        ],
         "status": "ready",
         "post_url": null
       },
       {
         "platform": "facebook",
         "copy": "The MATCH Act, a bipartisan bill introduced in April, would write US chip-tool export controls into permanent law and give the Netherlands and Japan 150 days to adopt matching restrictions -- or have Washington impose them on their own companies anyway. On Nov. 18, the Dutch government formally rejected the bill, calling its reach into Dutch export licensing \"unacceptable between partners.\" ASML's finance chief has warned separately that tighter restrictions would only accelerate China's push to build domestic alternatives to the tools it can no longer buy. The bill remains in committee; its sponsors are reportedly trying to attach it to this year's defense authorization bill instead of a standalone vote.",
-        "hashtags": ["#ASML", "#ExportControls"],
+        "hashtags": [
+          "#ASML",
+          "#ExportControls"
+        ],
         "status": "ready",
         "post_url": null
       },
@@ -38501,21 +38514,34 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Embo has operated in stealth with no name on its office door for months. Andreessen Horowitz just said it's leading the round anyway -- without saying how much.",
         "reply_copy": "Full story:",
         "link_in_reply": true,
-        "hashtags": ["#Robotics", "#AI"],
+        "hashtags": [
+          "#Robotics",
+          "#AI"
+        ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
         "copy": "A robotics startup with no name on its office door just landed one of Silicon Valley's biggest venture firms as its lead investor.\n\nAndreessen Horowitz announced Nov. 23 it's leading a round for Embo, co-founded by Danijar Hafner and Wilson Yan -- both veterans of 'world model' research at Google DeepMind. The pitch: train AI on video so robots can rehearse an action, and recover from a mistake, before doing it for real.\n\nWhat a16z didn't disclose: how much. A March report described unconfirmed talks above $100 million -- still unconfirmed eight months later.\n\nFull story at the link.",
-        "hashtags": ["#Robotics", "#AI", "#WorldModels", "#a16z"],
+        "hashtags": [
+          "#Robotics",
+          "#AI",
+          "#WorldModels",
+          "#a16z"
+        ],
         "status": "ready",
         "post_url": null
       },
       {
         "platform": "facebook",
         "copy": "Andreessen Horowitz announced November 23 that it is leading a funding round for Embo, a San Francisco robotics startup that has operated in stealth, with no name on its office door, since at least September. Co-founders Danijar Hafner and Wilson Yan both previously worked on AI 'world model' research at Google DeepMind. The company trains models on internet video and robot demonstrations so that robots can rehearse an action inside a learned simulation before performing it in the real world. a16z's own announcement does not disclose the round's size or valuation; a March report had described unconfirmed talks for more than $100 million.",
-        "hashtags": ["#Robotics", "#AI"],
+        "hashtags": [
+          "#Robotics",
+          "#AI"
+        ],
         "status": "ready",
         "post_url": null
       },
@@ -38523,7 +38549,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "Embo has no name on its office door. Andreessen Horowitz just announced it's leading the round anyway -- confirming the deal while leaving the size undisclosed.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 28-Nov-26 14:49:56 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AiZa1zMqw6lweCiJrqUb3mI\"}}"
       },
       {
         "platform": "bluesky",
@@ -38559,21 +38587,37 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Starting Feb. 1, 2027, Google caps any AI agent still calling its Workspace REST APIs directly at free-tier limits -- no matter what plan it's on. The MCP path it must use instead has no free allowance after April.",
         "reply_copy": "Full story:",
         "link_in_reply": true,
-        "hashtags": ["#Google", "#MCP", "#AIAgents"],
+        "hashtags": [
+          "#Google",
+          "#MCP",
+          "#AIAgents"
+        ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
         "copy": "Google just set a deadline for every AI agent that touches Gmail, Drive, or Calendar.\n\nStarting Feb. 1, 2027, agents must go through Google's own MCP servers instead of calling the REST APIs directly -- or get capped at free Standard Tier limits regardless of their plan. Billing on the new path starts April 1, with no free daily allowance at all.\n\nDevelopers are already finding gaps: Google's own Gmail MCP server can't send, reply to, or forward an email through its fallback endpoint. One Hacker News thread's verdict: \"The Gmail One Can't Send Email.\"\n\nFull story at the link.",
-        "hashtags": ["#Google", "#AIAgents", "#MCP", "#Developers", "#AI"],
+        "hashtags": [
+          "#Google",
+          "#AIAgents",
+          "#MCP",
+          "#Developers",
+          "#AI"
+        ],
         "status": "ready",
         "post_url": null
       },
       {
         "platform": "facebook",
         "copy": "Google made its hosted Workspace MCP servers and a new command-line tool generally available on November 24, and starting February 1, 2027, AI agents will be required to use them instead of calling Gmail, Drive, and Calendar's REST APIs directly. Agents that keep using REST aren't blocked outright -- they're simply capped at free Standard Tier limits regardless of their plan. Paid Scaled Tier billing on the MCP path begins April 1, 2027, with no free daily allowance at all. Google cites more than 2.8 trillion monthly Workspace API calls as its reason for the change. Developers have already flagged gaps in the new system, including a Gmail MCP server whose fallback endpoint can't send, reply to, or forward a message.",
-        "hashtags": ["#Google", "#MCP", "#AIAgents"],
+        "hashtags": [
+          "#Google",
+          "#MCP",
+          "#AIAgents"
+        ],
         "status": "ready",
         "post_url": null
       },
@@ -38581,13 +38625,17 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "Google's new rule for AI agents: use our MCP servers by Feb. 1, 2027, or get capped at free-tier limits no matter what you're paying for. The MCP path itself has no free allowance after April.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 28-Nov-26 14:49:50 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AFUPlg3mOjtYfDbLjbCZTcO\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "Google is requiring AI agents to use its own MCP servers for Gmail/Drive/Calendar starting Feb. 2027, capping REST-calling agents at free-tier limits regardless of plan. The new path's own Gmail server still can't send an email through its fallback endpoint.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3frzddhhf22",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3frzddhhf22",
+        "posted_at": "2026-11-28T22:49:51Z"
       }
     ]
   }
