@@ -154,6 +154,18 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://rtfclmgzn.com/article/deepseek-v4-pro-concordia-safety-evaluation-self-replication-shutdown-resistance</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rtfclmgzn.com/article/ai-recursive-self-improvement-deepmind-anthropic-conflicting-safety-reports</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://rtfclmgzn.com/article/minimax-dragos-canary-tokens-data-access-zero-retention</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
