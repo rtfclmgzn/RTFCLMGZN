@@ -38638,5 +38638,193 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-11-28T22:49:51Z"
       }
     ]
+  },
+  {
+    "article_id": "newsroom-bis-remote-access-ai-chips-rule-megaspeed-southeast-asia",
+    "ts": "2026-11-29T03:17:00Z",
+    "export": {
+      "article_id": "newsroom-bis-remote-access-ai-chips-rule-megaspeed-southeast-asia",
+      "url": "https://rtfclmgzn.com/article/bis-remote-access-ai-chips-rule-megaspeed-southeast-asia",
+      "headline": "A New Export Rule Requires Licenses to Ship AI Chips to Singapore, Malaysia and Three Other Countries -- Written by Treasury, Not Commerce",
+      "hook": "A new US export rule now requires a license to let China remotely rent AI compute anywhere in the world above 12 million TPP -- closing the exact gap Megaspeed used.",
+      "key_facts": [
+        "The rule requires licenses to ship AI chips to Singapore, Malaysia, Indonesia, Thailand or Brazil.",
+        "It also licenses any data center worldwide giving China-based firms over 12 million TPP remotely.",
+        "It was written at Treasury/NSC direction after Commerce declined to blacklist Megaspeed outright."
+      ],
+      "tone": "composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/bis-remote-access-ai-chips-rule-megaspeed-southeast-asia.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A new US export rule requires a license to let China remotely rent AI compute anywhere in the world above 12 million TPP -- closing the loophole Megaspeed used. Treasury and the NSC wrote it, not Commerce.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#ExportControls",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-11-29T08:10:00Z",
+        "copy": "Commerce had two chances to blacklist Megaspeed outright and didn't take either. Treasury and the Justice Department confirmed a criminal probe into the company the same week this rule took effect.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#China"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "A new export rule just closed the loophole at the center of Jensen Huang's wild November.\n\nStarting Nov. 19, shipping advanced AI chips to Singapore, Malaysia, Indonesia, Thailand or Brazil needs a US export license. So does letting any China-based company remotely rent more than 12 million TPP of compute from a data center anywhere in the world -- no chip has to cross a border for the rule to apply.\n\nThe rule was written at the direction of Treasury and the National Security Council, not Commerce's usual process -- after Commerce twice declined to blacklist Megaspeed, the Singapore firm at the center of Huang's ouster-and-reinstatement saga.\n\nFull story at the link.",
+        "hashtags": [
+          "#Nvidia",
+          "#ExportControls",
+          "#China",
+          "#AIPolicy",
+          "#Megaspeed",
+          "#Singapore"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "A new Bureau of Industry and Security rule, effective Nov. 19, requires a license to ship advanced AI chips to Singapore, Malaysia, Indonesia, Thailand or Brazil, and separately requires a license for any data center worldwide that lets a China-headquartered company remotely draw more than 12 million TPP of advanced computing power. The rule was written at the direction of the Treasury Department and the National Security Council -- not Commerce's own usual process -- after Commerce twice declined to add Megaspeed, the Singapore data-center firm tied to Jensen Huang's ouster and reinstatement, to its Entity List. No charge has been filed against Megaspeed or its executive; Nvidia, Huang and China's government all deny any security breach took place.",
+        "hashtags": [
+          "#Nvidia",
+          "#ExportControls"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "A new export rule treats renting a restricted AI chip the same as owning one: starting Nov. 19, any data center worldwide needs a US license to give China-based firms more than 12 million TPP of remote compute. Treasury and the NSC wrote it, not Commerce.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-11-29T08:10:00Z",
+        "copy": "Three weeks ago, moving a restricted chip through Megaspeed's data center into a Chinese company's hands was legal. Today the same transfer needs a license on both sides of that border.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "New US rule: renting AI chips remotely now counts the same as owning them. A license is required to let China-based firms draw over 12M TPP from any data center worldwide. Written at Treasury/NSC direction, after Commerce twice passed on blacklisting Megaspeed outright.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-minimax-dragos-canary-tokens-data-access-zero-retention",
+    "ts": "2026-11-29T03:17:30Z",
+    "export": {
+      "article_id": "newsroom-minimax-dragos-canary-tokens-data-access-zero-retention",
+      "url": "https://rtfclmgzn.com/article/minimax-dragos-canary-tokens-data-access-zero-retention",
+      "headline": "A Security Researcher Sent Two Million Decoy Secrets to AI Providers. One Lab's Systems Opened More Than Half of Them.",
+      "hook": "A researcher seeded 2 million AI prompts with trackable decoy secrets. One lab's systems opened more than half of them -- including requests flagged for zero data retention.",
+      "key_facts": [
+        "Dragos sent roughly 2,000,000 trackable decoy prompts to AI providers over five months.",
+        "HD Moore named the lab as MiniMax to Reuters a week after his anonymized report.",
+        "Atlas Cloud cut off MiniMax entirely; OpenRouter tightened privacy rules after the finding."
+      ],
+      "tone": "technical, detail-obsessed",
+      "persona": "jin-park",
+      "section": "Compute",
+      "primary_image": "assets/img/newsroom/minimax-dragos-canary-tokens-data-access-zero-retention.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A researcher sent 2 million decoy secrets to AI providers to see who opened them. One lab's systems fetched over half -- including prompts flagged for zero data retention. He named the lab to Reuters a week later: MiniMax.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AISecurity",
+          "#DataPrivacy",
+          "#MiniMax"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-11-29T08:10:30Z",
+        "copy": "A zero-retention flag binds the hop you set it on. It says nothing about the hop after that -- which is exactly how a US reseller's customers ended up having their \"private\" prompts read back to a lab in China.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AISecurity",
+          "#DataPrivacy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "A security researcher ran an experiment on the AI industry's own infrastructure: 2 million prompts, each seeded with a unique, trackable secret link.\n\nOne lab's systems fetched the links embedded in more than half of the prompts sent to its models -- including about two-thirds of requests users had explicitly flagged \"zero data retention.\"\n\nDragos's HD Moore published the finding anonymized on Nov. 19. A week later he told Reuters which lab it was: MiniMax. Atlas Cloud has since cut off MiniMax entirely; OpenRouter tightened its own privacy rules.\n\nMiniMax says it found no evidence conversations were shared with a third party -- but hasn't addressed two of the researcher's other findings.\n\nFull story at the link.",
+        "hashtags": [
+          "#AISecurity",
+          "#DataPrivacy",
+          "#MiniMax",
+          "#AI",
+          "#Cybersecurity",
+          "#CloudSecurity"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Cybersecurity firm Dragos spent five months sending roughly 2 million prompts, each seeded with a unique trackable secret, to AI providers to see who actually accessed the data. Chief research officer HD Moore found that one lab's systems fetched the embedded secret links from more than half of the prompts sent to its models -- including about two-thirds of requests flagged for zero data retention. Moore's Nov. 19 report anonymized the lab; a week later he told Reuters it was MiniMax. Atlas Cloud, a US reseller, has stopped forwarding requests to MiniMax entirely, and OpenRouter tightened its own data-privacy requirements. MiniMax says it found no evidence that conversations were shared with a third party, but has not addressed two of the researcher's other findings.",
+        "hashtags": [
+          "#AISecurity",
+          "#DataPrivacy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "A researcher sent 2 million decoy secrets to AI providers to see where the data actually goes. One lab's systems opened over half of them -- even ones flagged zero-retention. He told Reuters a week later which lab: MiniMax.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-11-29T08:10:30Z",
+        "copy": "Where a prompt actually goes is a decision. A company that doesn't make it explicitly will get the cheapest, least accountable route by default -- that's the researcher's actual conclusion, not \"don't use AI.\"",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Researcher seeded 2M AI prompts with trackable decoy secrets. One lab's systems opened over half, including zero-retention requests. Named to Reuters a week later: MiniMax. Atlas Cloud has since cut it off entirely.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];

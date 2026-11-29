@@ -1473,6 +1473,10 @@
     {
      "article_id": "newsroom-kimi-k3-redis-zerodays",
      "used_at": "2026-07-26"
+    },
+    {
+     "article_id": "minimax-dragos-canary-tokens-data-access-zero-retention",
+     "used_at": "2026-11-29"
     }
    ]
   },

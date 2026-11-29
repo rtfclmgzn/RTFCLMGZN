@@ -110928,5 +110928,526 @@ window.RTFC_NEWSROOM_ARTICLES = [
    },
    "run": "autonomous Claude-runner cycle · 2026-11-28T22:58:00Z"
   }
- }
+ },
+{
+  "slug": "bis-remote-access-ai-chips-rule-megaspeed-southeast-asia",
+  "title": "A New Export Rule Requires Licenses to Ship AI Chips to Singapore, Malaysia and Three Other Countries -- Written by Treasury, Not Commerce",
+  "dek": "The Bureau of Industry and Security's November 19 rule closes the remote-compute gap that let Chinese firms rent access to advanced chips abroad instead of importing them directly. It follows Commerce's own decision not to blacklist Megaspeed, the Singapore firm now under criminal investigation and tied to Jensen Huang's ouster and reinstatement.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+    {
+      "label": "The comment deadline that could still reshape the rule.",
+      "text": "The interim final rule took effect immediately but accepts public comment for 60 days, closing January 19, 2027 -- chipmakers, foundries and data-center operators can still push to narrow the 12-million-TPP threshold or the exemption language before it's finalized."
+    },
+    {
+      "label": "The compliance deadline for data centers already serving covered customers.",
+      "text": "Roughly 90 days from the November 19 effective date -- mid-February 2027 -- any data center worldwide already giving China-headquartered customers remote access above the threshold must have a license or stop."
+    },
+    {
+      "label": "The fact that would move the Megaspeed allegation from rumor to record.",
+      "text": "Treasury and the Justice Department confirmed a criminal investigation into Megaspeed the same week this rule took effect; a charge, or a declination to prosecute, would settle the underlying diversion question independently of the export rule it helped produce."
+    },
+    {
+      "label": "Whether Commerce reverses itself on the Entity List.",
+      "text": "Commerce has twice had the chance to blacklist Megaspeed outright and has not; whether that changes once the criminal probe produces findings is the next concrete marker on the company itself, separate from the broader rule."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Addressing Remote Access to Advanced Semiconductors (Interim Final Rule, Doc. 2026-23529)",
+      "url": "https://www.federalregister.gov/d/2026-23529",
+      "outlet": "Federal Register / Bureau of Industry and Security",
+      "kind": "official"
+    },
+    {
+      "label": "BIS Interim Final Rule Targets Remote Access to Advanced Semiconductors, Rescinds AI Diffusion Rule",
+      "url": "https://www.gtlaw.com/en/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
+      "outlet": "Greenberg Traurig",
+      "kind": "analysis"
+    },
+    {
+      "label": "US moves to block China's remote access to AI chips amid Nvidia scandal",
+      "url": "https://aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal",
+      "outlet": "Al Jazeera",
+      "kind": "reporting"
+    },
+    {
+      "label": "Nvidia, China and the new US chip rule (reporting on BIS rule origin and market reaction)",
+      "url": "https://www.silicon.co.uk/cloud/datacenter/nvidia-china-data-centre-632374",
+      "outlet": "Silicon UK",
+      "kind": "reporting"
+    }
+  ],
+  "tldr": [
+    "A new BIS rule requires licenses to ship AI chips to Singapore, Malaysia, Indonesia, Thailand or Brazil.",
+    "It also requires a license for data centers giving China-based firms over 12 million TPP remotely.",
+    "The rule was written at Treasury and National Security Council direction, not Commerce's usual process.",
+    "It follows Commerce declining to blacklist Megaspeed, the Singapore firm tied to Jensen Huang's ouster and return.",
+    "No charge has been filed against Megaspeed; Nvidia, Huang and Beijing all deny any security breach."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "The Bureau of Industry and Security's newest export-control rule does something the old rules never had to: it **treats renting a chip's computing power the same as owning the chip**. The interim final rule, ++Addressing Remote Access to Advanced Semiconductors++, took effect November 19 and does two things at once. It requires a license to export, re-export or transfer advanced AI chips to [Nvidia](/company/nvidia)-class destinations in Indonesia, Malaysia, Singapore, Thailand or Brazil -- five countries BIS says carry a \"higher-than-normal risk of diversion.\" And separately, wherever in the world a data center sits, it now requires a license to let any company headquartered in China, Macau or another restricted country remotely draw more than __12 million aggregate TPP__ (Total Processing Performance, BIS's own unit for a chip's computing throughput) of advanced computing power.",
+      "citation_urls": [
+        "https://www.federalregister.gov/d/2026-23529",
+        "https://www.gtlaw.com/en/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Chips themselves have been export-controlled for years. What hadn't been controlled was the workaround: a Chinese developer legally barred from importing a top-tier GPU could instead rent time on one sitting in a data center in Johor or Batam, with no chip ever crossing a border. The remote-access provision closes exactly that gap, and BIS can add further countries later in consultation with the State Department or the National Security Council. {{note: TPP is the same unit BIS already used to cap China-bound chip shipments directly -- this rule just applies the same yardstick to compute accessed over a network instead of hardware that physically crosses a border.}}",
+      "citation_urls": [
+        "https://www.gtlaw.com/en/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
+        "https://www.silicon.co.uk/cloud/datacenter/nvidia-china-data-centre-632374"
+      ]
+    },
+    {
+      "type": "ledger",
+      "ledger": {
+        "title": "What each number in this rule actually measures",
+        "items": [
+          {
+            "value": "12M TPP",
+            "unit": "Remote-access threshold",
+            "label": "Compute a data center can serve China-linked customers before needing a license",
+            "includes": "Capacity across linked data centers, even where the links are purely digital",
+            "excludes": "Any customer below the threshold, or not headquartered in a restricted country"
+          },
+          {
+            "value": "$4B+",
+            "unit": "Megaspeed",
+            "label": "Nvidia chips bought for China-based customers including Alibaba",
+            "includes": "Purchases that were legal under the rules in force at the time",
+            "excludes": "Any chips Megaspeed is alleged, but not charged, with diverting afterward"
+          },
+          {
+            "value": "90 days",
+            "unit": "Compliance window",
+            "label": "For data centers already serving covered customers to obtain a license",
+            "note": "Runs from the November 19 effective date."
+          },
+          {
+            "value": "60 days",
+            "unit": "Comment period",
+            "label": "Public comment on the interim rule, closing January 19, 2027"
+          }
+        ],
+        "source": "BIS interim final rule as summarized by Greenberg Traurig; Megaspeed purchase figure per Silicon UK's November 17 reporting."
+      }
+    },
+    {
+      "type": "p",
+      "text": "The rule's timing lands in the middle of a scandal it is partly about. [Megaspeed](/company/megaspeed), the Singapore firm whose executive Alice Huang US officials suspect -- without a charge, and denied by Nvidia, Huang and Beijing alike -- of being a Chinese intelligence asset, bought more than **$4 billion** of Nvidia chips for China-based customers including Alibaba, a transaction legal at the time it happened. Commerce began investigating Megaspeed for potential export-control violations as early as 2024 and inspected the company on-site the following year; it was Treasury and the Justice Department, not Commerce, that confirmed a criminal probe into Megaspeed the same week this rule took effect.",
+      "citation_urls": [
+        "https://www.silicon.co.uk/cloud/datacenter/nvidia-china-data-centre-632374",
+        "/article/nvidia-jensen-huang-resignation-reinstatement-trump"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "**Commerce had already had a chance to act on its own, and hadn't.** Despite pressure from other agencies, Commerce declined to add Megaspeed to its __Entity List__ -- the designation that would have barred US companies from supplying it outright. Treasury Secretary Scott Bessent said as much publicly, adding to criticism of Commerce Secretary Howard Lutnick that had been building since Jensen Huang's [eleven-day ouster and reinstatement](/article/nvidia-jensen-huang-resignation-reinstatement-trump) played out the same week. ==BIS has since said the remote-access rule itself was written at the direction of the Treasury Department and the National Security Council -- not BIS's own usual process -- which former officials called unusual.==",
+      "citation_urls": [
+        "https://www.silicon.co.uk/cloud/datacenter/nvidia-china-data-centre-632374",
+        "/article/nvidia-jensen-huang-resignation-reinstatement-trump"
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "Three weeks ago, moving a restricted chip through Megaspeed's data center into a Chinese company's hands was legal. Today, the same transfer needs a license on both sides of that border."
+    },
+    {
+      "type": "p",
+      "text": "That \"both sides of the border\" framing invites a precision check of its own: the reporting on why these five countries were chosen doesn't use identical language.",
+      "citation_urls": [
+        "https://aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal",
+        "https://www.silicon.co.uk/cloud/datacenter/nvidia-china-data-centre-632374"
+      ]
+    },
+    {
+      "type": "sourcecheck",
+      "sourcecheck": {
+        "items": [
+          {
+            "question": "What exact risk language does the rule use for the five newly covered countries?",
+            "claims": [
+              {
+                "who": "Al Jazeera (Nov. 17)",
+                "kind": "reporting",
+                "says": "an \"unacceptable risk of diversion\"",
+                "url": "https://aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal"
+              },
+              {
+                "who": "Silicon UK and Greenberg Traurig's own client alert (Nov. 16-17)",
+                "kind": "reporting",
+                "says": "a \"higher-than-normal risk of diversion\"",
+                "url": "https://www.silicon.co.uk/cloud/datacenter/nvidia-china-data-centre-632374",
+                "trusted": true
+              }
+            ],
+            "ruling": "Using the law-firm and Silicon UK phrasing. Two independent outlets, including one reading the rule for compliance clients who have to act on its exact wording, quote the same language; Al Jazeera's wording reads as its own paraphrase rather than the rule's operative text."
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "The rule carves out an exemption that matters for who actually bears the compliance cost: shipments to end users headquartered in the United States, or whose ultimate parent is US-headquartered, don't need the new license -- **provided the exporter files a monthly report** naming every party to the transaction, their parent companies, the product's export classification, and the shipment date. Data centers already serving covered customers when the rule took effect get the 90 days noted above to get licensed retroactively; the public-comment window runs 60 days, closing January 19, 2027.",
+      "citation_urls": [
+        "https://www.gtlaw.com/en/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Singapore's own response was measured rather than defiant: its government said it is \"studying the details,\" is exploring \"trusted access\" status for Singaporean firms, and \"does not condone\" using Singapore to evade other countries' export laws. Markets reacted less calmly. Nvidia shares fell 4.1% the day the rule was reported and have lost more than 30% of their value over the past month; the Nasdaq Composite posted its third straight daily loss, and markets across Asia -- Japan's Nikkei, South Korea's Kospi, Hong Kong's Hang Seng -- all fell the following day.",
+      "citation_urls": [
+        "https://aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal"
+      ]
+    },
+    {
+      "type": "timeline",
+      "timeline": {
+        "items": [
+          {
+            "when": "Nov 8",
+            "what": "Jensen Huang sends Nvidia staff a letter admitting an affair and citing unspecified \"national security concerns raised in news reports.\""
+          },
+          {
+            "when": "Nov 12",
+            "what": "Huang resigns as CEO, president and board member; CFO Colette Kress becomes interim CEO."
+          },
+          {
+            "when": "Nov 16-17",
+            "what": "BIS issues the remote-access rule at Treasury/NSC direction; Nvidia's board separately rules out reinstating Huang.",
+            "hi": true
+          },
+          {
+            "when": "Nov 19",
+            "what": "The rule takes effect; its 90-day compliance clock and 60-day comment period both start."
+          },
+          {
+            "when": "Nov 23",
+            "what": "Nvidia's board reverses itself and reinstates Huang to all three roles after Trump's intervention."
+          },
+          {
+            "when": "Jan 19, 2027",
+            "what": "Public comment period on the interim rule closes.",
+            "future": true
+          },
+          {
+            "when": "~Feb 17, 2027",
+            "what": "90-day deadline for data centers already serving covered customers to obtain a license.",
+            "future": true,
+            "detail": "Approximately 90 days after the Nov. 19 effective date."
+          }
+        ],
+        "source": "Dates per BIS's rule, this newsroom's prior reporting on Huang's resignation and reinstatement, and Silicon UK/Al Jazeera's reporting on the rule's origin."
+      }
+    },
+    {
+      "type": "p",
+      "text": "The remote-access rule is executive action, issued under authority BIS already had; it took effect the moment it was published, with no vote required. A separate, slower-moving effort in Congress, [the MATCH Act](/article/match-act-chip-export-controls-dutch-rejection-asml), would go further and write chip-tool export controls into statute itself -- removing a future administration's discretion to loosen them. The Netherlands formally rejected that bill's reach into its own export licensing on November 18, one day before this rule was reported; the two tracks are responses to the same geopolitical moment, aimed at different parts of the chip supply chain, moving at different speeds.",
+      "citation_urls": [
+        "https://thenextweb.com/news/dutch-government-pushes-back-on-us-match-act-over-asml-chip-tool-curbs"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The underlying allegation against Alice Huang remains exactly where it was when Huang returned to Nvidia: unproven. **No charge has been filed against her or Megaspeed**; Nvidia, Huang and China's government all deny any security breach took place. ==What's changed is the law around her, not the facts.== Until Megaspeed is charged, cleared, or something resolves the dispute on the record, the remote-access rule is the policy response to an allegation the legal system has not yet tested.",
+      "citation_urls": [
+        "https://www.silicon.co.uk/cloud/datacenter/nvidia-china-data-centre-632374",
+        "https://aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal",
+        "/article/nvidia-jensen-huang-resignation-reinstatement-trump"
+      ]
+    }
+  ],
+  "id": "newsroom-bis-remote-access-ai-chips-rule-megaspeed-southeast-asia",
+  "image": "assets/img/newsroom/bis-remote-access-ai-chips-rule-megaspeed-southeast-asia.jpg",
+  "pipeline": {
+    "stages": [
+      {
+        "name": "Research",
+        "agent": "claude-runner",
+        "note": "4 sources across 4 independent evidence threads: (1) the Federal Register interim final rule itself (Doc. 2026-23529), (2) Greenberg Traurig's client-alert analysis of the rule's mechanics (thresholds, exemptions, rescission of the AI Diffusion Rule), (3) Al Jazeera's Nov. 17 reporting on the Megaspeed/Huang context, Singapore's reaction and market impact, (4) Silicon UK's Nov. 17 reporting on the rule's Treasury/NSC authorship and the Bessent-Lutnick friction. Two source classes: official (Federal Register) and independent_reporting/analysis (Greenberg Traurig, Al Jazeera, Silicon UK). Cross-links to this newsroom's own prior Nvidia/Huang reinstatement and MATCH Act coverage for continuity, phrased about those events rather than about this newsroom's coverage of them. A reported FT story claiming Nvidia told server partners to halt Southeast Asia shipments could not be independently verified via search and was dropped rather than used unconfirmed."
+      },
+      {
+        "name": "Verification",
+        "agent": "claude-runner",
+        "note": "Mandatory-scrutiny trigger 3 (legal proceedings) applies to the Megaspeed criminal investigation; resolved by stating its status accurately as an open investigation with no charge filed. Trigger 4 (accusatory claim about a named person/company) applies to Alice Huang and Megaspeed; resolved exactly as this newsroom's own prior Huang-reinstatement article handled it -- the allegation is attributed, explicitly marked unproven, and denied by all three parties. The 'higher-than-normal risk of diversion' phrase was checked against two independent outlets quoting it identically before being treated as the rule's actual language, rather than trusting Al Jazeera's differently-worded paraphrase."
+      },
+      {
+        "name": "Loop 1 - critique and revise",
+        "agent": "claude-runner",
+        "note": "Self-referential-language check: clean. Critique found an early draft implied the BIS rule was a direct legal response to Megaspeed specifically; revised to state plainly that no charge has been filed and the rule is broader than one company, since that's what the sourcing supports. Added the sourcecheck component after noticing two outlets used different risk-language wording for the same provision."
+      },
+      {
+        "name": "Loop 2 - component provenance check",
+        "agent": "claude-runner",
+        "note": "ledger's four items trace to the Greenberg Traurig summary (TPP threshold, compliance window, comment period) and Silicon UK's reporting (Megaspeed purchase figure). sourcecheck's two claims trace to the Al Jazeera and Silicon UK URLs already cited in prose. timeline's seven items each trace to a dated fact already stated in the body or in this newsroom's own prior Huang-reinstatement reporting. No component carries a top-level text field. No two components sit back to back."
+      },
+      {
+        "name": "Gate",
+        "agent": "claude-runner",
+        "note": "Approved. 4 sources, 4 independent evidence threads, correctly routed as synthesis (~870 words). 3 components (ledger, sourcecheck, timeline) plus one unattributed pull quote. The contested underlying allegation (Alice Huang/Megaspeed) is attributed, denied, and marked unproven throughout -- consistent with this newsroom's prior coverage of the same underlying facts. No disclaimer trigger applies."
+      }
+    ],
+    "gate": {
+      "decision": "Approved for publication",
+      "note": "A genuinely new regulatory development this newsroom had not yet covered -- the remote-access export rule and its unusual Treasury/NSC authorship -- sourced to the rule itself and independent reporting, tying together three of this newsroom's own recent Nvidia/Megaspeed/MATCH Act pieces into one coherent timeline without re-litigating their contested claims."
+    },
+    "run": "autonomous Claude-runner cycle · 2026-11-29T03:10:49Z"
+  },
+  "publishedAt": "2026-11-29T03:10:49Z"
+},
+{
+  "slug": "minimax-dragos-canary-tokens-data-access-zero-retention",
+  "title": "A Security Researcher Sent Two Million Decoy Secrets to AI Providers. One Lab's Systems Opened More Than Half of Them.",
+  "dek": "Dragos's HD Moore spent five months seeding AI prompts with trackable canary links to see where the data actually goes. The lab his November 19 report didn't name was MiniMax, he told Reuters a week later -- and the pattern held even on prompts flagged for zero data retention.",
+  "persona": "jin-park",
+  "section": "Compute",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "applyType": "work",
+  "apply": [
+    {
+      "label": "Ask your AI vendor whether a privacy flag binds past the first hop.",
+      "text": "If you route prompts through a reseller or marketplace rather than contracting directly with the model provider, your zero-retention setting may only apply to the hop you set it on -- ask for the subprocessor list, not just the privacy policy."
+    },
+    {
+      "label": "Watch for independent replication of Dragos's findings.",
+      "text": "Dragos's canary-token methodology is public; the open question is whether a second security firm runs the same test against MiniMax, or against other providers, and finds the same pattern -- that's what would move this from one firm's finding to an industry fact."
+    },
+    {
+      "label": "Watch whether MiniMax addresses the two findings it hasn't answered.",
+      "text": "MiniMax's statement covers the scraping and retention question but is silent on the attempted private-code downloads and the Feishu channel access -- a direct response to either would resolve two of this story's three open claims."
+    },
+    {
+      "label": "The concrete alternative Moore himself recommends.",
+      "text": "Self-host if the sensitivity justifies the cost; otherwise contract directly with one first-tier provider you've actually read the terms for, rather than a reseller marketplace where the routing is invisible to you."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Three breaches, endless leaks: Your AI supply chain needs canaries",
+      "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+      "outlet": "Dragos (HD Moore)",
+      "kind": "primary"
+    },
+    {
+      "label": "Exclusive: Data from Chinese AI firm MiniMax accessed by unidentified parties, researcher says",
+      "url": "https://www.investing.com/news/economy-news/exclusivedata-from-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-5052087",
+      "outlet": "Reuters (via Investing.com)",
+      "kind": "reporting"
+    },
+    {
+      "label": "China-linked hackers used AI pentesting tool Artex in ConnectWise supply-chain attack",
+      "url": "https://therecord.media/china-cyber-connectwise-ai",
+      "outlet": "The Record (Recorded Future News)",
+      "kind": "reporting"
+    }
+  ],
+  "tldr": [
+    "Dragos sent 2 million decoy secrets to AI providers over 5 months to see who accessed them.",
+    "One lab's systems fetched secret links from over half of its prompts, including zero-retention requests.",
+    "HD Moore named that lab as MiniMax to Reuters a week after his anonymized report.",
+    "Atlas Cloud and OpenRouter cut ties or tightened rules after the finding; MiniMax says scraping stopped.",
+    "MiniMax disputes data was shared externally but hasn't addressed a Feishu leak or code-download attempts."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "For five months, cybersecurity firm Dragos ran an experiment on the AI industry's own infrastructure: it sent roughly __2,000,000__ prompts to AI providers, each one seeded with a unique, trackable secret -- a login credential, a private web link, test credentials for a cloud account -- and then watched for who opened them. Chief research officer HD Moore published the results on November 19 without naming the lab at the center of the most serious finding. ==A week later, he told Reuters which lab it was: [MiniMax](/company/minimax).==",
+      "citation_urls": [
+        "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+        "https://www.investing.com/news/economy-news/exclusivedata-from-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-5052087"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The headline number from Moore's own write-up: the lab's systems **fetched the secret links embedded in more than 50% of the prompts** sent to its models between July and October -- including roughly 66% of requests users had explicitly flagged under __zero data retention__, MiniMax's no-storage option. The scraper typically surfaced two to three days after a prompt was sent, not instantly, which is itself informative: whatever was reading the links wasn't the model generating a live response.",
+      "citation_urls": [
+        "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+      ]
+    },
+    {
+      "type": "ledger",
+      "ledger": {
+        "title": "What Dragos actually measured",
+        "items": [
+          {
+            "value": "~2,000,000",
+            "unit": "Prompts",
+            "label": "Sent with unique trackable secrets across AI providers, July-November",
+            "includes": "All providers tested over the five-month run",
+            "excludes": "Any single provider's share of that total, which Dragos reports separately"
+          },
+          {
+            "value": ">50%",
+            "unit": "MiniMax",
+            "label": "Share of prompts sent to its models whose secret links were fetched by its own systems, July-October"
+          },
+          {
+            "value": "~66%",
+            "unit": "MiniMax, ZDR subset",
+            "label": "Share of the above specifically flagged \"no data collection\" by the user"
+          },
+          {
+            "value": "24 days",
+            "unit": "Feishu incident",
+            "label": "Time between one prompt being sent and its secret link surfacing in an internal chat share"
+          }
+        ],
+        "source": "Dragos's November 19 blog post, 'Three breaches, endless leaks: Your AI supply chain needs canaries.'"
+      }
+    },
+    {
+      "type": "p",
+      "text": "The pattern wasn't confined to prompts sent directly to MiniMax. Several US hosting providers resell MiniMax's models to their own customers, and prompts routed through those resellers triggered the identical scraper -- meaning a customer who believed they were buying compute from a US company was having their data read back to a lab in China regardless of who they'd contracted with. {{note: A zero-retention flag, Moore writes, only binds the first hop it's set on -- a reseller's own separate contract with the model behind the scenes is an agreement the end customer never sees.}}",
+      "citation_urls": [
+        "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "A zero-retention flag binds the hop you set it on. It says nothing about the hop after that."
+    },
+    {
+      "type": "p",
+      "text": "One secret link went further than a server log. Sent inside a single prompt, it turned up 24 days later posted in a ++Feishu++ chat channel -- the Chinese workplace-messaging app also known as Lark outside China -- and was opened within two minutes by three desktop computers and three phones in Beijing and Shanghai. Dragos's own write-up contains an unresolved internal inconsistency about this specific request: one passage describes it as sent to \"one Chinese provider,\" while a later passage describes the same request as sent to \"a U.S.-based provider with the zero-data-retention flag set.\" Neither Dragos nor MiniMax has clarified which account is accurate.",
+      "citation_urls": [
+        "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+        "https://www.investing.com/news/economy-news/exclusivedata-from-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-5052087"
+      ]
+    },
+    {
+      "type": "sourcecheck",
+      "sourcecheck": {
+        "items": [
+          {
+            "question": "Which lab did Dragos's canary-token research actually identify?",
+            "claims": [
+              {
+                "who": "Dragos's Nov. 19 blog post",
+                "kind": "primary",
+                "says": "anonymized as \"a Chinese AI lab\"",
+                "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+              },
+              {
+                "who": "HD Moore, on the record to Reuters, Nov. 26",
+                "kind": "primary",
+                "says": "MiniMax",
+                "url": "https://www.investing.com/news/economy-news/exclusivedata-from-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-5052087",
+                "trusted": true
+              }
+            ],
+            "ruling": "Using Moore's own on-record identification to Reuters. The anonymization in the original post reads as a disclosure-timing choice -- giving the company a window to respond before naming it publicly -- not as residual uncertainty about which lab it was; the same researcher named it a week later without qualification."
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "The Beijing-Shanghai access wasn't the only unexplained activity. Dragos also recorded suspicious network activity from the Moscow region tied to links it had sent to MiniMax, though it could not confirm the links were actually opened from Russia. Separately, after the secret-link scraping appeared to stop on October 22, Dragos observed **attempts to download private code repositories** referenced inside prompts sent to MiniMax's models -- attempts it could not attribute to a specific actor, or confirm had succeeded.",
+      "citation_urls": [
+        "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+        "https://www.investing.com/news/economy-news/exclusivedata-from-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-5052087"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "MiniMax's own account, relayed through Reuters, draws a narrower picture than Dragos's data. The company says its security system automatically scans and opens web links found in messages sent to its models -- including through other providers -- specifically to check them for threats; that it never retained full conversations; that it has deleted the addresses it stored; and that the automated scanning has stopped. ==Reviewing the specific requests Dragos flagged, MiniMax says it found no evidence that conversations or model responses were shared with a third party, but it has not addressed the attempted code downloads or the Feishu incident.==",
+      "citation_urls": [
+        "https://www.investing.com/news/economy-news/exclusivedata-from-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-5052087"
+      ]
+    },
+    {
+      "type": "scorecard",
+      "scorecard": {
+        "items": [
+          {
+            "claim": "MiniMax's own systems accessed secret links from the majority of prompts sent to its models, including ones flagged zero-retention.",
+            "level": "strong",
+            "basis": "Dragos's own canary-token methodology, run independently across five months and roughly two million prompts; not yet corroborated by a second firm's replication.",
+            "resolver": "A second security firm running the same canary-token test against MiniMax and publishing comparable figures."
+          },
+          {
+            "claim": "The access was automated threat-scanning, not a zero-data-retention violation.",
+            "level": "company",
+            "basis": "MiniMax's own explanation, relayed through Reuters; not checked against its actual logs or scanning code.",
+            "resolver": "MiniMax publishing the scanning system's own logic, or an independent audit of its ZDR enforcement."
+          },
+          {
+            "claim": "The Feishu-channel access and the attempted code downloads were internal MiniMax review rather than an outside party.",
+            "level": "unverified",
+            "basis": "Neither Dragos nor MiniMax has named who opened the Feishu link or attempted the downloads.",
+            "resolver": "MiniMax identifying the internal team involved, or a forensic finding naming an external actor."
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "Two companies that route customer traffic to MiniMax's models didn't wait for a fuller explanation. Atlas Cloud, a US provider that used MiniMax's Singapore data centers specifically to keep customer data out of mainland China, **stopped forwarding requests to MiniMax entirely** and told customers who had used its M3, M2.7 or M3.1 Flash models to treat anything sensitive they'd submitted as potentially exposed. OpenRouter removed three providers from its marketplace, tightened its own data-privacy requirements, and notified every customer it judged potentially affected -- while saying it **found no evidence its own systems had been breached**.",
+      "citation_urls": [
+        "https://www.investing.com/news/economy-news/exclusivedata-from-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-5052087"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The stakes extend past MiniMax specifically. Chinese models were the three most-used on OpenRouter in October, measured by text processed, and Washington is reportedly considering a rule that would require American companies to disclose their use of Chinese AI models at all. Separately, and with no connection Dragos claims to MiniMax, its canary-token traffic recorded an attacker adding ARTEX -- the same open-source AI penetration-testing framework a Microsoft investigation found a China-linked actor using against hundreds of organizations worldwide this fall -- to confirm that stolen cloud credentials were still live.",
+      "citation_urls": [
+        "https://www.investing.com/news/economy-news/exclusivedata-from-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-5052087",
+        "https://therecord.media/china-cyber-connectwise-ai"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Moore's own conclusion is not that renting AI compute is the mistake. It's that ==where a prompt actually goes is a decision, and a company that doesn't make it explicitly will get the cheapest, least accountable route by default.== His recommendations -- self-host if the sensitivity justifies the cost, contract directly with a single first-tier provider rather than a marketplace reseller, and seed your own canary tokens to find out what you're actually buying -- are a researcher's answer to a question most AI customers have never asked their vendor.",
+      "citation_urls": [
+        "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+      ]
+    }
+  ],
+  "id": "newsroom-minimax-dragos-canary-tokens-data-access-zero-retention",
+  "image": "assets/img/newsroom/minimax-dragos-canary-tokens-data-access-zero-retention.jpg",
+  "pipeline": {
+    "stages": [
+      {
+        "name": "Research",
+        "agent": "claude-runner",
+        "note": "3 sources across 3 independent evidence threads: (1) Dragos's own Nov. 19 primary research post describing its canary-token methodology and findings, (2) Reuters's Nov. 26 exclusive (via Investing.com's syndication) in which HD Moore names MiniMax and Reuters adds MiniMax's, Atlas Cloud's and OpenRouter's responses, (3) The Record's Oct. 22 reporting on Microsoft's ARTEX/Storm-0940 findings, used only for the brief, independently-sourced cross-reference to the same tool's use elsewhere. Source classes: primary (Dragos), independent_reporting (Reuters, The Record). A Techmeme-relayed claim that this activity involved 'Salt Typhoon' specifically could not be verified against any primary or reporting source and was dropped."
+      },
+      {
+        "name": "Verification",
+        "agent": "claude-runner",
+        "note": "Mandatory-scrutiny trigger 4 (accusatory claim about a named company) applies to MiniMax; resolved by stating Dragos's findings as Dragos's findings, giving MiniMax's own response in full including what it does not address, and never asserting as this newsroom's own conclusion that MiniMax acted maliciously. Trigger 6 (unverifiable central claim) considered for the MiniMax identification itself -- resolved because Moore's identification to Reuters is on the record and attributed, not anonymous-sourced. No verbatim quotes from Moore or MiniMax were available in secondary reporting, so none are presented as direct quotes; all are paraphrased and attributed."
+      },
+      {
+        "name": "Loop 1 - critique and revise",
+        "agent": "claude-runner",
+        "note": "Self-referential-language check: clean. Critique found an early draft treated the Feishu-origin inconsistency inside Dragos's own post as resolved; revised to state plainly that it is unresolved rather than picking a reading. Added the scorecard component after noticing the piece rested on three distinct contested claims that needed separate confidence levels rather than one blended narrative."
+      },
+      {
+        "name": "Loop 2 - component provenance check",
+        "agent": "claude-runner",
+        "note": "ledger's four items trace to Dragos's own published methodology and figures. sourcecheck's two claims trace to the Dragos and Reuters URLs already cited in prose. scorecard's three items and resolvers trace to the specific unresolved questions raised in paragraphs already in the body. No component carries a top-level text field. No two components sit back to back."
+      },
+      {
+        "name": "Gate",
+        "agent": "claude-runner",
+        "note": "Approved. 3 sources, 3 independent evidence threads, correctly routed as synthesis (~840 words). 3 components (ledger, sourcecheck, scorecard) plus one unattributed pull quote. MiniMax's rebuttal is presented in full, including the two findings it has not addressed, rather than treating Dragos's findings as settled fact. No disclaimer trigger applies."
+      }
+    ],
+    "gate": {
+      "decision": "Approved for publication",
+      "note": "A genuinely new security/privacy finding with primary-source methodology (Dragos's own canary-token research) plus an on-record follow-up identification (Reuters), fairly presenting both the researcher's findings and the named company's full response, with the unresolved claims marked as unresolved rather than adjudicated by this newsroom."
+    },
+    "run": "autonomous Claude-runner cycle · 2026-11-29T03:10:53Z"
+  },
+  "publishedAt": "2026-11-29T03:10:53Z"
+}
 ];
