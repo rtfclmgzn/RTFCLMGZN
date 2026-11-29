@@ -1766,3 +1766,42 @@
   a generic jsonschema "did not match any allowed shape" error that doesn't
   name the length limit directly -- worth keeping `compare` row notes to a
   single short clause.
+
+- **2026-11-29T03:16Z cycle** (newsroom cycle): found a serious, systemic
+  integrity problem in `web/data/buzz.js`'s existing content, carried in from
+  the breaking-scan refresh two commits earlier (`fcb6d7ac`, "refreshed Buzz
+  desk with 9 items"). Spot-checked all 9 cards by fetching each `url` and/or
+  independently searching the claim; 8 of 9 failed one or both checks:
+  `bz-001`/`bz-002`/`bz-005`/`bz-007` had dead (404/401) or templated-guess
+  URLs (`anthropic.com/news/claude-november-2026`,
+  `news.crunchbase.com/anthropic-ipo-november-2026`,
+  `ai.meta.com/releases/muse-ember`, `huggingface.co/Alibaba-NLP/Qwen4-Max`)
+  that read as a plausible slug pattern rather than a fetched real link; most
+  cards' `date` field was also wrong by 1-8 weeks against the real event date
+  once found (e.g. the Fable 5.2/Mythos 5.2 launch is real but happened Nov 9,
+  not Nov 28; the Trump AI accord is real but happened Sept 29, not Nov 23).
+  Two cards were worse than stale -- they appear to describe things that don't
+  exist: `bz-004` claimed Tencent open-sourced a "DFly2" decoder at
+  `github.com/tencent/dfly2` (404, and no independent trace of "DFly2"
+  anywhere); `bz-006` claimed Zhipu confirmed a December GLM-5.5 release
+  (no official announcement of GLM-5.5 exists at all, per multiple searches);
+  `bz-009` claimed a "MemT-1.0-Pro" model built with Nvidia -- the real
+  MemTensor release is MemT-1.0 with Nano/Flash variants, no "Pro" variant,
+  and no Nvidia partnership, just a CUDA runtime requirement. This is a direct
+  Law 4 / compliance-rulebook SSbuzz violation (NEVER fabricate; url must
+  resolve to the real post), and it predates this cycle -- this cycle did not
+  cause it, but Law 6 says fix what a check finds, and nothing mechanical
+  checks buzz.js URLs or dates today. Retired all 9 cards rather than patch
+  them in place, since every one that *was* real was also, once correctly
+  dated, already past the 7-day retention window -- an empty-but-honest feed
+  per OPERATING_LAW's own instruction. Replaced with one freshly-verified card
+  (Simon Willison's Nov 28 post). **Structural gap worth a dedicated fix**:
+  `site_guard.py` has no `check_buzz` family at all -- every other content
+  surface (articles, scoreboard, companies) gets a mechanical contract check,
+  and buzz.js, written by the cheapest/most frequent job (breaking-scan, every
+  2 hours, Haiku-tier per its own commit messages), gets none. A cheap
+  `check_buzz` that fetches each card's `url` with a short timeout and flags
+  non-2xx responses would have caught 4 of these 8 on its own, mechanically,
+  every run -- worth proposing to the owner directly rather than just logging
+  here, since it's exactly the shape of gap OPERATING_LAW Law 7 asks future
+  cycles to close with a check, not just a fix.

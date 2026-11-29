@@ -2157,6 +2157,34 @@ this order, and mark it done here.
    finding logged in `living-notes.md` this timestamp. Same two §3e/§3f next
    steps as every entry since 2026-08-30, still open.
 
+   PARTIAL, checked (2026-11-29T03:10Z cycle) -- re-checked before writing,
+   since this cycle's own two articles (the BIS interim final rule on remote
+   access to advanced AI chips, tying together this newsroom's own prior
+   Huang/Megaspeed/MATCH Act coverage into one timeline; and the MiniMax/
+   Dragos canary-token data-leak synthesis, presenting MiniMax's full rebuttal
+   alongside the researcher's findings) plus the full §4b/§4c/§4d passes were
+   already the required work; guide cadence read 1 day (a guide published
+   2026-11-28), so §3d needed no action. §3c backfill search re-ran
+   (`component_audit`) and found zero articles below their format's component
+   floor -- still empty. Both §3e/§3f blockers unchanged, re-confirmed by
+   reading the files directly: `ALLOWED_PREFIXES` in `verify_publish_surface.py`
+   still reads `("web/", "docs/operations/releases/",
+   "image-library/art/manifest.json")` (`functions/` and `newsroom/` both
+   absent). No new `primer-issue.js`-only candidate found this cycle; did not
+   force one. Separately, and unrelated to the Primer: this cycle found and
+   fixed a systemic fabrication/staleness problem across all 9 existing
+   `web/data/buzz.js` cards (wrong dates by 1-8 weeks, dead/templated-guess
+   URLs, and two cards -- a "Tencent DFly2" repo and a "MemT-1.0-Pro"/Nvidia
+   model -- that don't appear to exist at all), inherited from the prior
+   breaking-scan's Buzz refresh rather than caused by this cycle. Retired all
+   9 and replaced with one freshly-verified card. Full finding, and a proposed
+   `check_buzz` mechanical check, logged in `living-notes.md` this timestamp.
+   This entry and the §3f entry below are, again, being committed to a
+   `newsroom/` path outside `ALLOWED_PREFIXES` -- pushed as their own separate
+   `runbook:`-prefixed commit, after the article/data commit that already
+   cleared the full §5 gate sequence. Same two §3e/§3f next steps as every
+   entry since 2026-08-30, still open.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -2765,6 +2793,14 @@ above for full context, including this cycle's finding that §5 step 1's
 cache-buster instruction is itself stale. `find . -iname "issue-001.json"`
 still returns nothing. No item worked. Same two next steps as every entry
 since 2026-08-30, still open.
+
+**Status (2026-11-29T03:10Z cycle, re-check):** re-confirmed, unchanged,
+since this cycle's own two articles (the BIS remote-access chip export rule,
+and the MiniMax/Dragos canary-token data-leak synthesis) plus the full
+§4b/§4c/§4d passes and a Buzz-desk integrity fix (see the §3e entry above)
+were already the required work. `find . -iname "issue-001.json"` still
+returns nothing. No item worked. Same two next steps as every entry since
+2026-08-30, still open.
 
 ### Standing rule for every FUTURE issue (effective immediately)
 
