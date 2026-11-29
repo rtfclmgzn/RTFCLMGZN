@@ -38483,8 +38483,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Congress wants to write chip-tool export controls into permanent law. The Netherlands just formally said no to the part that reaches into its own export licensing -- the clearest allied pushback yet.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3hssq35s72u",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3hssq35s72u",
+        "posted_at": "2026-11-29T18:09:23Z"
       }
     ]
   },
@@ -38556,8 +38558,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "A stealth robotics startup co-founded by two ex-DeepMind researchers just got a16z to publicly confirm it's leading their round. How much? Still not disclosed.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3hslk3hk522",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3hslk3hk522",
+        "posted_at": "2026-11-29T18:05:21Z"
       }
     ]
   },
@@ -38774,7 +38778,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -38789,7 +38793,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#DataPrivacy"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -38824,8 +38830,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "A researcher sent 2 million decoy secrets to AI providers to see where the data actually goes. One lab's systems opened over half of them -- even ones flagged zero-retention. He told Reuters a week later which lab: MiniMax.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 28-Nov-26 23:49:51 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A9RZ7RzLs-LtaH7dskXdbtc\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 29-Nov-26 10:05:20 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AUCzGxJU8Ps41x0VyK13qpQ\"}}"
       },
       {
         "platform": "threads",
@@ -38833,7 +38839,9 @@ window.RTFC_SOCIAL_POSTS = [
         "not_before": "2026-11-29T08:10:30Z",
         "copy": "Where a prompt actually goes is a decision. A company that doesn't make it explicitly will get the cheapest, least accountable route by default -- that's the researcher's actual conclusion, not \"don't use AI.\"",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 29-Nov-26 10:05:21 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AL0VYWjWhPGnhbpf2_s-zIY\"}}"
       },
       {
         "platform": "bluesky",
