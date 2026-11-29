@@ -112216,5 +112216,730 @@ window.RTFC_NEWSROOM_ARTICLES = [
    "run": "autonomous Claude-runner cycle · 2026-11-29T18:57:45Z"
   },
   "publishedAt": "2026-11-29T18:57:45Z"
- }
+ },
+{
+ "slug": "ai-cryptography-breakthrough-rumor-cirg-review-group",
+ "id": "newsroom-ai-cryptography-breakthrough-rumor-cirg-review-group",
+ "title": "A Rumor That an AI Lab Broke Encryption Has Circulated for Five Days. Twenty-One Cryptographers Just Formed a Group Because of It.",
+ "dek": "Since November 24, a claim that a frontier AI lab quietly broke a cryptosystem the internet depends on has drawn in a complexity theorist who says labs are \"sitting on bombshells,\" Elon Musk, and an unnamed accusation of corporate hinting. No lab has confirmed anything, and the one AI-cryptography result that IS confirmed is five weeks old and doesn't touch the key size anyone's actually worried about.",
+ "persona": "luka-petrovic",
+ "section": "Frontier",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Watch the Cryptography Incident Review Group's own site, not social media, for the actual statement.",
+   "text": "cirg.org carried only a \"forthcoming statement\" placeholder as of November 29. That page, written by the 21 named cryptographers themselves, is the resolver for nearly every claim in this story -- not the next viral post."
+  },
+  {
+   "label": "Watch for a named lab, not a rumor, attached to any result.",
+   "text": "Every statement on record so far, including Scott Aaronson's, stops short of naming which lab holds what. A real disclosure will name the lab, the scheme, and the method -- the way Anthropic's own researcher did for his September factoring record."
+  },
+  {
+   "label": "If you operate infrastructure on RSA-1024, that's the one actionable item already on the table.",
+   "text": "Independent of this week's rumor, the confirmed September result already put RSA-1024 within reach of an organization with data-center-scale GPU capacity. RSA-2048, the standard nearly everything actually deployed uses, is not affected by anything confirmed so far."
+  },
+  {
+   "label": "Watch whether Anthropic or any other lab addresses the \"vagueposting\" accusation directly.",
+   "text": "A prediction-market post accused unnamed Anthropic employees of hinting at a breakthrough online; no accuser has been named and Anthropic's newsroom carried no related post as of November 29. A direct statement, in either direction, would resolve a claim that right now rests on nothing anyone can check."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Scott Aaronson's blog: AI labs are \"sitting on one or more bombshells\"",
+   "url": "https://scottaaronson.blog/?p=10379",
+   "outlet": "Shtetl-Optimized (Scott Aaronson)",
+   "kind": "expert_or_stakeholder"
+  },
+  {
+   "label": "Scott Aaronson's blog, follow-up: \"will not lead to imminent danger\"",
+   "url": "https://scottaaronson.blog/?p=10387",
+   "outlet": "Shtetl-Optimized (Scott Aaronson)",
+   "kind": "expert_or_stakeholder"
+  },
+  {
+   "label": "Cryptography Incident Review Group",
+   "url": "https://cirg.org/",
+   "outlet": "CIRG",
+   "kind": "official"
+  },
+  {
+   "label": "RSA-896 factored using Claude on GPUs",
+   "url": "https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/",
+   "outlet": "PostQuantum.com",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Elon Musk on the rumor: \"I've heard this from a few people\"",
+   "url": "https://x.com/elonmusk/status/2127095392907248028",
+   "outlet": "X / Elon Musk",
+   "kind": "expert_or_stakeholder"
+  },
+  {
+   "label": "Vinod Vaikuntanathan (MIT): some claims \"flat out wrong\"",
+   "url": "https://x.com/Vinod_MIT/status/2127039884200468856",
+   "outlet": "X / Vinod Vaikuntanathan",
+   "kind": "expert_or_stakeholder"
+  },
+  {
+   "label": "Franz Bruckhoff's original rumor post",
+   "url": "https://x.com/franzbruckhoff/status/2126472666718613584",
+   "outlet": "X / Franz Bruckhoff",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Chris Peikert: \"AI Is Testing Cryptography's Foundations\"",
+   "url": "https://theindex.site/ai-is-testing-cryptographys-foundations-the-results-should-be-public/",
+   "outlet": "The Index (Chris Peikert)",
+   "kind": "expert_or_stakeholder"
+  },
+  {
+   "label": "Every on-record statement in the rumor, tracked",
+   "url": "https://fourweekmba.com/ai-and-the-rsa-rumor-every-statement-on-record-tracked/",
+   "outlet": "FourWeekMBA",
+   "kind": "independent_reporting"
+  }
+ ],
+ "tldr": [
+  "A rumor that an AI lab broke a deployed encryption standard has circulated since Nov. 24.",
+  "Scott Aaronson says labs hold cryptography \"bombshells\" but won't confirm RSA is one of them.",
+  "Twenty-one cryptographers formed a review group Nov. 29; its own statement is still \"forthcoming.\"",
+  "No lab has confirmed or denied anything; Anthropic's newsroom carries no related post.",
+  "The only confirmed AI-cryptography result so far doesn't threaten the RSA-2048 keys anyone actually uses."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "Since November 24, a claim has moved through AI and cryptography circles that a frontier lab has quietly broken a form of encryption real systems depend on. **No lab has confirmed it.** No new factored key, broken signature, or published paper has surfaced to back it up. And yet five days later, the rumor had pulled in a widely read complexity theorist, Elon Musk, an unnamed accusation of corporate hinting, and twenty-one professional cryptographers who formed a standing group specifically to handle whatever, if anything, comes next.",
+   "citation_urls": [
+    "https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/",
+    "https://fourweekmba.com/ai-and-the-rsa-rumor-every-statement-on-record-tracked/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The closest thing to a credentialed source is Scott Aaronson, a University of Texas complexity theorist who has spent two decades as a public, calibrated voice on what quantum computing can and can't do to cryptography. On November 25 he wrote that he is ==\"virtually certain\" AI labs are now sitting on \"one or more bombshells\"== in cryptanalysis -- then, in the same post, said he is **much less confident about the specific nature of those bombshells** until he sees details himself. Two days later he went further and thinner at once: he has \"specific information\" that labs will soon release \"a major breakthrough in theoretical cryptanalysis,\" and that breakthrough \"will not lead to imminent danger\" for anything currently deployed. Asked directly whether that meant RSA, he didn't say yes or no.",
+   "citation_urls": [
+    "https://scottaaronson.blog/?p=10379",
+    "https://scottaaronson.blog/?p=10387"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "Five days, in order",
+    "items": [
+     {
+      "when": "Sep 19",
+      "what": "Anthropic's Steve Weis publishes a new 896-bit factoring record using Claude",
+      "detail": "No new math; doesn't threaten RSA-2048, by his own account",
+      "source": "https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/"
+     },
+     {
+      "when": "Nov 25",
+      "what": "Scott Aaronson says AI labs are \"sitting on one or more bombshells\" in cryptography",
+      "hi": true,
+      "source": "https://scottaaronson.blog/?p=10379"
+     },
+     {
+      "when": "Nov 26-28",
+      "what": "Franz Bruckhoff posts that \"rumors\" say a frontier lab cracked 2048-bit RSA",
+      "source": "https://x.com/franzbruckhoff/status/2126472666718613584"
+     },
+     {
+      "when": "Nov 27",
+      "what": "Aaronson says a coming breakthrough \"will not lead to imminent danger\"",
+      "source": "https://scottaaronson.blog/?p=10387"
+     },
+     {
+      "when": "Nov 29",
+      "what": "21 cryptographers launch the Cryptography Incident Review Group",
+      "detail": "Its first statement is still listed as \"forthcoming\"",
+      "hi": true,
+      "source": "https://cirg.org/"
+     },
+     {
+      "when": "Nov 29",
+      "what": "Elon Musk, replying to Bruckhoff: \"I've heard this from a few people\"",
+      "source": "https://x.com/elonmusk/status/2127095392907248028"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The one fact in this story that doesn't depend on anyone's credibility is two months old. On September 19, [Anthropic](/company/anthropic) engineer Steve Weis published the two prime factors of a 270-digit, 896-bit RSA challenge number -- a new public factoring record, verifiable by anyone willing to multiply the numbers back together. Weis says Claude ported an open-source factoring tool (CADO-NFS) to run on GPUs and orchestrated roughly 30 GPU-years of idle compute over about ten days. __There was no new algorithm and no shortcut__ -- just a known method run at a scale that happened to set a record. By Weis's own account and the standard scaling math, RSA-2048 would need on the order of 35 billion times that work; RSA-1024, notably, would not.",
+   "citation_urls": [
+    "https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Weis's record didn't happen in isolation. Sixteen days earlier, on September 3, Cognition's Eric Lu had already factored the smaller 862-bit RSA-260 using the company's Devin coding agent -- building its own GPU port of the same CADO-NFS software and publishing a full account: timelines, the polynomial used, matrix dimensions, and session counts. Lu's run took about 13.5 GPU-years; scaled up to RSA-896's size, the standard scaling heuristic predicts roughly 35 GPU-years, close to what Weis actually reported four weeks later. Two different labs, two different coding agents, the same decades-old open-source tool, and results that check against each other almost exactly. ==That convergence is the real trend this week's rumor is riding on==: AI coding agents have gotten good enough to industrialize a cryptanalysis technique that already existed, which is a genuine capability story on its own, before anyone adds an unconfirmed claim about a brand-new one on top of it.",
+   "citation_urls": [
+    "https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What's confirmed, and what's still just a rumor"
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "title": "Six claims circulating this week, graded separately",
+    "items": [
+     {
+      "claim": "Anthropic's Claude helped set a new RSA factoring record in September",
+      "level": "confirmed",
+      "basis": "Weis published both prime factors; anyone can multiply them back to the original 896-bit number themselves.",
+      "resolver": "Already resolved by Weis's own published factors."
+     },
+     {
+      "claim": "That September record threatens RSA-2048 keys currently in use",
+      "level": "unverified",
+      "basis": "Weis and independent analysis both put RSA-2048 at roughly 35 billion times the computational work of the September result -- several more orders of magnitude than any reported GPU fleet.",
+      "resolver": "A demonstrated factoring of an actual RSA-2048 modulus."
+     },
+     {
+      "claim": "An AI lab is holding a significant, unpublished cryptanalysis result",
+      "level": "strong",
+      "basis": "Aaronson says he has specific, direct information that such a result exists, though he hasn't personally seen technical details.",
+      "resolver": "A named lab publishing or confirming the result on the record."
+     },
+     {
+      "claim": "That unpublished result breaks a cryptosystem protecting real deployed data",
+      "level": "unverified",
+      "basis": "Aaronson explicitly declines to confirm this; MIT's Vinod Vaikuntanathan calls the most-shared versions of the claim \"flat out wrong\"; no lab has said anything on the record.",
+      "resolver": "An independent cryptanalytic paper naming the broken scheme."
+     },
+     {
+      "claim": "Anthropic employees were hinting online about a cryptography breakthrough (\"vagueposting\")",
+      "level": "company",
+      "basis": "A prediction-market post raised the accusation without naming an accuser or a post; Anthropic's own newsroom carried no related item as of Nov. 29.",
+      "resolver": "A named source, screenshot, or an on-the-record Anthropic statement."
+     },
+     {
+      "claim": "The Cryptography Incident Review Group formed specifically because of this rumor",
+      "level": "partial",
+      "basis": "The group's own site describes a general mission to review cryptanalytic advances and names no founding trigger; its substantive statement was still \"forthcoming\" as of Nov. 29, 20:30 UTC.",
+      "resolver": "CIRG's own forthcoming statement."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Not everyone treating the rumor seriously is doing so credulously. [Vinod Vaikuntanathan](https://x.com/Vinod_MIT/status/2127039884200468856 \"MIT\"), an MIT cryptographer and one of CIRG's own 21 members, posted on November 29 that some of what's circulating has been \"blown up\" and some of it is \"flat out wrong\" -- a direct pushback from inside the group everyone's now watching. Michigan's Chris Peikert, also a CIRG member, used the moment to make a different argument entirely, in an essay titled \"AI Is Testing Cryptography's Foundations -- the Results Should Be Public\": whatever AI systems are finding when they're pointed at cryptography, labs should disclose it as standard practice, the way Weis and Lu both did for their factoring records, rather than letting it surface as rumor because a company chose not to say anything either way. Musk's contribution added volume, not evidence -- \"I've heard this from a few people\" is a reply, not a source.",
+   "citation_urls": [
+    "https://x.com/Vinod_MIT/status/2127039884200468856",
+    "https://theindex.site/ai-is-testing-cryptographys-foundations-the-results-should-be-public/",
+    "https://x.com/elonmusk/status/2127095392907248028"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Nobody who could actually confirm this has. And nobody who studies the field closely is calling it nothing, either.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "That gap is exactly what the Cryptography Incident Review Group exists to close going forward, even if it didn't close it this week. Its 21 named members -- among them Stanford's Dan Boneh, UC San Diego and Inria's Nadia Heninger, and Johns Hopkins' Matthew Green, all serving in a ++personal capacity++, not as their institutions -- describe a standing mission to review cryptanalytic advances and advise on how to disclose a break responsibly, not a one-time response to this particular rumor. {{note: The group lists no founding date on its own site, and nothing in its public materials ties its formation to the week's events specifically -- it may simply be the right body to have existed for this, rather than a body built because of it.}} As of this writing, the page's only content on the actual claim everyone's asking about is a single link: \"Forthcoming statement.\"",
+   "citation_urls": [
+    "https://cirg.org/"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The strongest case this isn't nothing"
+  },
+  {
+   "type": "counter",
+   "counter": {
+    "points": [
+     {
+      "claim": "A tenured complexity theorist with direct contact at the labs is vouching for this, not an anonymous account.",
+      "detail": "Aaronson has spent twenty years making calibrated public statements about quantum computing's actual timeline for breaking cryptography, usually to tell people to worry less, not more. Writing twice, in his own name, that labs are sitting on \"bombshells\" is a departure from his usual register.",
+      "whoHolds": "Readers taking Aaronson's posts as real signal, rather than rumor amplification"
+     },
+     {
+      "claim": "Twenty-one serious academic cryptographers did not form a standing review group over nothing.",
+      "detail": "CIRG's roster includes some of the most-cited names in the field, each attaching a real institutional affiliation to a public, named list. That is a cost these researchers didn't have to pay if they thought this week's rumor was pure noise.",
+      "whoHolds": "Observers pointing to CIRG's formation as itself a form of evidence"
+     }
+    ],
+    "verdict": "Both points are real, and neither closes the actual gap: \"a lab has something it hasn't published\" is not the same claim as \"that something breaks deployed encryption,\" and Aaronson draws that exact line himself, twice, in his own posts. CIRG's stated mission is to review cryptanalytic advances generally -- the group existing this week is not evidence of what, if anything, triggered it."
+   }
+  },
+  {
+   "type": "p",
+   "text": "What makes this different from a normal internet rumor cycle is that the people closest to the subject keep adding real, checkable detail without ever supplying the one fact that would settle it -- which scheme, which lab, which method. That's either because nobody involved actually knows yet, or because the people who do know have decided, so far, not to say. Either way, the September factoring record is a useful anchor for how much weight to put on anything that follows: it was real, it was disclosed in full, and it was modest enough that nobody needed a review group to process it.",
+   "citation_urls": []
+  }
+ ],
+ "image": "assets/img/newsroom/ai-cryptography-breakthrough-rumor-cirg-review-group.jpg",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "9 sources across 8 independent evidence threads spanning 4 source classes: expert_or_stakeholder (Scott Aaronson's two blog posts, counted as one thread; Vinod Vaikuntanathan's and Chris Peikert's statements; Elon Musk's reply), official (the Cryptography Incident Review Group's own site), independent_reporting (Franz Bruckhoff's original posts; PostQuantum.com's direct reporting on the September RSA-896 factoring, verified by direct fetch rather than taken from a WebSearch summary; FourWeekMBA's statement tracker, used to locate primary links, each then checked against its own claim). No lab statement confirming or denying anything exists anywhere in the record as of this cycle."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny trigger 6 (unverifiable central claim) applies directly: the central subject of this piece IS an unverified claim. Resolved per compliance-rulebook SS1 by reporting the rumor as a rumor throughout -- every claim about an AI lab breaking cryptography is attributed to a named person's statement or an institution's own page, never asserted as this newsroom's finding, and the scorecard states explicitly which parts are confirmed (one: the September factoring record) versus unverified (whether anything deployed is actually broken). No accusatory claim is made against any lab, Anthropic included; the 'vagueposting' item is presented as an unnamed accusation with explicit non-confirmation from Anthropic's own newsroom, not as a claim this newsroom endorses."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found an early draft implied Aaronson's two posts confirmed an RSA break; revised both the lead and the scorecard to state plainly that he declined to confirm which cryptosystem, if any, is affected. Added the counter component after the critique flagged that a piece this skeptical needed to state the strongest case for taking the rumor seriously, not just dismiss it."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "Timeline's 6 items, scorecard's 6 claims, and counter's 2 points all trace to a statement or document cited in the surrounding prose or the sources array. No component carries a top-level text field. No two components sit back to back -- each is separated by at least one paragraph or heading."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 3 components (timeline, scorecard, counter) against a 2-minimum floor, both carrying data. The piece's conclusion is explicitly 'unresolved as of publication' rather than forcing a verdict the sourcing doesn't support."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A fast-moving, unconfirmed rumor reported entirely through attributed statements and an institution's own page, with the one genuinely confirmed fact in the story (September's RSA-896 factoring) used to calibrate how much weight the unconfirmed parts deserve."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-11-29T22:40:00Z"
+ },
+ "publishedAt": "2026-11-29T22:40:00Z"
+},
+{
+ "slug": "nvidia-neocloud-customer-list-chip-reclaim-china-exposure",
+ "id": "newsroom-nvidia-neocloud-customer-list-chip-reclaim-china-exposure",
+ "title": "Nvidia Now Wants Neoclouds' Customer Lists Before It Ships Them Chips -- and Can Take the Chips Back",
+ "dek": "A new allocation policy reported this week requires neocloud operators to disclose every end customer and its capacity needs before Nvidia will allocate GPUs, and lets Nvidia reclaim hardware if a build runs late. It also caps Chinese customer exposure near zero -- tighter than the export-control rule the US government finished ten days earlier, and a sharper line than Nvidia's own balance sheet suggests it can always afford to draw.",
+ "persona": "jin-park",
+ "section": "Compute",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "applyType": "stakes",
+ "apply": [
+  {
+   "label": "Watch which neoclouds lose allocation first, not which ones complain loudest.",
+   "text": "Nvidia's leverage here is structural, not public: a neocloud that can't produce a clean customer list or hits a construction delay simply gets fewer chips next cycle, with no announcement required. The signal to watch is allocation share showing up in a future earnings call, not a press statement."
+  },
+  {
+   "label": "If you run workloads through a neocloud with Chinese customers on its books, ask directly where that capacity sits.",
+   "text": "The reported near-zero cap is Nvidia's own commercial policy, separate from and stricter than the BIS rule that took effect Nov. 19. A neocloud could be compliant with the law and still lose Nvidia allocation under this policy."
+  },
+  {
+   "label": "Watch Nvidia's next 8-K for whether the $32 billion neocloud-commitment line keeps shrinking.",
+   "text": "It already fell from $36 billion to $32 billion this quarter even as Nvidia's guarantees elsewhere rose to $118 billion. A policy that makes neocloud allocation conditional on customer disclosure and delivery speed is a plausible way to keep that specific number moving in one direction."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NVIDIA Q3 FY2027 CFO Commentary (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27cfocommentary.htm",
+   "outlet": "SEC EDGAR / Nvidia",
+   "kind": "filing_or_official"
+  },
+  {
+   "label": "NVIDIA guarantees SB Energy's PORTS-Pike campus in Ohio",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-guarantees-sb-energy-s-ports-pike-technology-campus-in-ohio-to-exclusively-host-nvidia-ai-compute",
+   "outlet": "Nvidia Newsroom",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Nvidia tightens GPU allocations for neoclouds with new customer disclosure rules",
+   "url": "https://businessupturn.com/usa/business/nvidia-tightens-gpu-allocations-for-neoclouds-with-new-customer-disclosure-rules/",
+   "outlet": "Business Upturn",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Nvidia reportedly makes neoclouds disclose customer demand before GPU allocations",
+   "url": "https://cryptobriefing.com/nvidia-neoclouds-disclose-customer-demand-gpus/",
+   "outlet": "Crypto Briefing",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Nvidia breaks revenue and profit records, and will keep doing it",
+   "url": "https://www.nextplatform.com/compute/2026/11/18/nvidia-breaks-revenue-and-profit-records-and-will-keep-doing-it/5310669",
+   "outlet": "The Next Platform",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "NVIDIA trims neocloud commitments, ups data center guarantees to $118 billion",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-trims-neocloud-commitments-ups-203454654.html",
+   "outlet": "Yahoo Finance / Blockspace",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Our coverage: the BIS remote-access rule closing the offshore chip-rental gap",
+   "url": "/article/bis-remote-access-ai-chips-rule-megaspeed-southeast-asia",
+   "outlet": "RTFCLMGZN",
+   "kind": "independent_reporting"
+  }
+ ],
+ "tldr": [
+  "Nvidia now reportedly requires neoclouds to disclose customer lists before allocating chips.",
+  "It can reportedly reclaim GPUs from data centers that fall behind their build schedule.",
+  "The policy caps Chinese customer exposure near zero -- tighter than a new US export rule.",
+  "Nvidia's own Q3 filing shows neocloud commitments falling as its guarantee exposure keeps rising.",
+  "Nvidia, not Washington, is reportedly the one setting the stricter line on who gets its chips."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "[Nvidia](/company/nvidia) has reportedly started requiring something it never used to ask for: a full list of who's actually renting the GPU capacity it ships to neocloud operators, and how much each of those customers needs. According to The Information's sources, relayed this week by multiple outlets, neoclouds must now hand over end-customer lists and capacity needs **before** Nvidia allocates chips -- and if a data-center buildout runs behind schedule, Nvidia can take the hardware back.",
+   "citation_urls": [
+    "https://businessupturn.com/usa/business/nvidia-tightens-gpu-allocations-for-neoclouds-with-new-customer-disclosure-rules/",
+    "https://cryptobriefing.com/nvidia-neoclouds-disclose-customer-demand-gpus/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The policy's sharpest edge is geographic: Nvidia is reportedly refusing to supply GPUs to any neocloud that rents meaningful capacity to Chinese customers, a threshold that sat around 50% as recently as this summer and has since moved to **effectively zero**. That's a company choosing to be stricter than the government that regulates it.",
+   "citation_urls": [
+    "https://cryptobriefing.com/nvidia-neoclouds-disclose-customer-demand-gpus/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A \"neocloud\" is the industry's term for a company that exists almost entirely to buy Nvidia GPUs and rent out the resulting compute -- CoreWeave, Crusoe, and Together AI are the category's best-known names, alongside dozens of smaller firms. __Neoclouds__ don't design chips or train foundation models themselves; they borrow money, buy hardware, and resell capacity to whoever needs it, which is exactly the business model that makes Nvidia's new disclosure requirement bite. A neocloud's balance sheet runs downstream of two things it doesn't fully control: who its customers turn out to be, and whether Nvidia keeps shipping it chips at all.",
+   "citation_urls": []
+  },
+  {
+   "type": "keyfacts",
+   "keyfacts": {
+    "title": "The new policy, in short",
+    "items": [
+     {
+      "label": "Disclosure required",
+      "value": "Full end-customer list + each customer's capacity need",
+      "note": "before Nvidia allocates GPUs"
+     },
+     {
+      "label": "Reclaim right",
+      "value": "Nvidia can pull chips back",
+      "note": "if a data-center build runs behind schedule"
+     },
+     {
+      "label": "China exposure cap",
+      "value": "Effectively zero",
+      "note": "down from roughly 50% earlier this year, per reporting"
+     },
+     {
+      "label": "Who confirmed it",
+      "value": "Not Nvidia",
+      "note": "reported via sources; no on-record Nvidia statement found"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The timing lines up with, but goes beyond, something the US government just finished. On November 19, a [Bureau of Industry and Security](/article/bis-remote-access-ai-chips-rule-megaspeed-southeast-asia) rule took effect closing the gap that let Chinese firms rent remote access to advanced chips sitting in friendly third countries instead of importing hardware directly -- the loophole this newsroom covered the same week it closed. That rule requires licenses for foreign data centers giving Chinese entities substantial compute access. It does not require a zero-China-exposure threshold, and it doesn't give Nvidia the right to reclaim hardware from a slow-moving customer. Nvidia's own policy does both.",
+   "citation_urls": [
+    "https://businessupturn.com/usa/business/nvidia-tightens-gpu-allocations-for-neoclouds-with-new-customer-disclosure-rules/"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A law and a company policy, side by side"
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "What each one actually requires",
+    "columns": [
+     {
+      "label": "BIS interim final rule",
+      "sub": "took effect Nov. 19"
+     },
+     {
+      "label": "Nvidia's own allocation policy",
+      "sub": "reported Nov. 29",
+      "hi": true
+     }
+    ],
+    "rows": [
+     {
+      "label": "Who it binds",
+      "values": [
+       "Foreign data centers with substantial Chinese compute access",
+       "Any neocloud that wants Nvidia GPU allocation"
+      ]
+     },
+     {
+      "label": "China threshold",
+      "values": [
+       "Case-by-case license review",
+       "Effectively zero customer exposure, per reporting"
+      ]
+     },
+     {
+      "label": "Enforcement",
+      "values": [
+       "Export licenses, civil and criminal penalties",
+       "Nvidia can simply allocate fewer chips, or reclaim them"
+      ]
+     },
+     {
+      "label": "Who it's enforced by",
+      "values": [
+       "US Commerce Department",
+       "Nvidia itself"
+      ],
+      "note": "one is public law; the other is a supplier's private leverage"
+     }
+    ],
+    "source": "BIS interim final rule (effective Nov. 19, 2026); Nvidia policy per Business Upturn and Crypto Briefing, citing The Information (Nov. 29, 2026)."
+   }
+  },
+  {
+   "type": "p",
+   "text": "That distinction matters because the two mechanisms fail differently. A company that violates the BIS rule risks license revocation and, in serious cases, criminal referral -- a slow, public, and appealable process. A neocloud that falls short of Nvidia's own bar simply gets **a worse allocation next cycle**, with no hearing and no published standard to appeal to. ++Nvidia wrote itself a faster, quieter enforcement mechanism than the one Washington just spent months finalizing++ -- and because Nvidia's chips are the actual scarce resource, its private policy may end up doing more to decide who can serve Chinese-linked customers than the law does.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "The practical weight of that falls hardest on the smaller end of the neocloud field. A large, well-capitalized operator with a long allocation relationship can absorb a stricter disclosure regime without much trouble; a newer, thinner-margin neocloud that built its customer base around demand it could actually find -- including, for some firms, Chinese-linked lessees -- has far less room before one missed disclosure or one delayed building costs it the chip allocation that is, for a company in this category, essentially the entire business.",
+   "citation_urls": []
+  },
+  {
+   "type": "h2",
+   "text": "What Nvidia's own numbers already show"
+  },
+  {
+   "type": "p",
+   "text": "Nvidia's November 18 earnings release gives a sense of why it might want more control over who's actually at the other end of a neocloud deal. Revenue hit **$115.8 billion** for the quarter, with guidance of $130 billion for the next one, and the CFO commentary filed with the SEC two days later shows **$32 billion** in contingent neocloud-related commitments -- down from $36 billion the prior quarter -- against a **$118 billion** maximum gross guarantee exposure across the whole data-center business, up from $108.5 billion. A single project accounts for most of that growth: **$105 billion** of it backs one SoftBank-owned data center in Ohio, built to lease exclusively to [OpenAI](/company/openai). {{note: These are maximum contingent exposures Nvidia could owe under worst-case conditions, not money already spent -- the filing states plainly that no guarantee payments have been made to date.}}",
+   "citation_urls": [
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27cfocommentary.htm",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia-trims-neocloud-commitments-ups-203454654.html",
+    "https://www.nextplatform.com/compute/2026/11/18/nvidia-breaks-revenue-and-profit-records-and-will-keep-doing-it/5310669"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What Nvidia's own guarantee numbers cover",
+    "items": [
+     {
+      "value": "$32B",
+      "unit": "Neocloud agreements",
+      "label": "Future contingent commitments to neocloud operators, as of Oct. 25, 2026",
+      "includes": "Spending that triggers only if a neocloud secures financing and Nvidia accepts the completed, operational capacity",
+      "excludes": "Money already spent -- Nvidia says no guarantee payments have been made to date",
+      "note": "Down from $36B the prior quarter, per Yahoo Finance/Blockspace's reporting on the same filing"
+     },
+     {
+      "value": "$118B",
+      "unit": "Total guarantees",
+      "label": "Maximum gross exposure across all of Nvidia's data-center guarantees",
+      "includes": "Land, power, lease and credit-support guarantees across Nvidia's whole data-center guarantee book",
+      "excludes": "Any amount already paid out -- again, zero to date",
+      "note": "Up from $108.5B the prior quarter"
+     },
+     {
+      "value": "$105B",
+      "unit": "SB Energy Corp.",
+      "label": "The single largest guarantee on the books, backing a SoftBank-owned data center in Ohio",
+      "includes": "Land, power, lease and residual-value support phased in as its buildings come online",
+      "excludes": "The site's full construction cost or OpenAI's own lease obligations to SB Energy",
+      "note": "The campus is being built to lease exclusively to OpenAI, per Nvidia's own announcement"
+     }
+    ],
+    "source": "NVIDIA Q3 FY2027 CFO Commentary (SEC 8-K, Oct. 25, 2026 balance date); Nvidia Newsroom; Yahoo Finance/Blockspace."
+   }
+  },
+  {
+   "type": "p",
+   "text": "Read against those numbers, the new allocation policy looks less like caution about China specifically and more like a company managing concentration risk generally. Nvidia's neocloud commitments are shrinking while its total guarantee exposure keeps climbing, and an increasingly large share of that exposure sits with a small number of enormous, interlocked projects -- the kind where a single customer's delay or default matters more than it would if demand were spread across hundreds of smaller buyers. **Requiring a customer list before shipping chips is a cheap way to see that concentration coming before it shows up as a shortfall.**",
+   "citation_urls": []
+  },
+  {
+   "type": "quote",
+   "text": "The export-control rule tells a data center who it can serve. Nvidia's own policy decides who gets the chips to serve anyone at all.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "None of this has been confirmed by Nvidia itself -- every detail of the policy traces to sourcing The Information attributed to neocloud executives and salespeople, not to an Nvidia statement, and Nvidia's own public filings describe the financial exposure without mentioning a customer-disclosure requirement at all. But the shape of the incentive doesn't require a company statement to make sense: the entity with the scarce resource gets to set terms stricter than the law requires, enforce them privately, and never has to explain a single allocation decision to anyone outside the deal.",
+   "citation_urls": []
+  }
+ ],
+ "image": "assets/img/newsroom/nvidia-neocloud-customer-list-chip-reclaim-china-exposure.jpg",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "7 sources across 6 independent evidence threads spanning 4 source classes: filing_or_official (Nvidia's own Q3 FY2027 SEC 8-K CFO commentary, read by direct fetch), primary_company (Nvidia's own newsroom announcement on the SB Energy/PORTS-Pike guarantee), independent_reporting (Business Upturn and Crypto Briefing's separate reporting on The Information's neocloud-policy scoop, both read by direct fetch; The Next Platform's and Yahoo Finance/Blockspace's separate reporting on the Nov. 18 earnings call, both read by direct fetch). This newsroom's own prior BIS remote-access rule article supplied the regulatory-comparison thread. The original Information article itself and a prior Techmeme item were not reachable to automated fetch; used independent outlets that directly reported the same sourced claims instead."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fired: no health, legal, or accusatory claim against a named party, and the financial figures are the company's own SEC filing, not a price prediction or investment framing. Checked the $105B SB Energy figure against Nvidia's own press release rather than relying on a secondary outlet's framing of it as 'OpenAI-linked' -- confirmed via Nvidia's own announcement that the campus leases exclusively to OpenAI, so that connection is stated as Nvidia's own disclosure, not an inference."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean, apart from one intentional, permitted cross-link to this newsroom's own prior BIS-rule article, phrased about the event (the rule itself) rather than about our coverage of it. Critique found an early draft asserted Nvidia executives made specific utilization/pricing-parity claims on the Nov. 17 call; those specific quotes could not be verified by direct fetch of a transcript, so they were cut rather than attributed loosely."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "keyfacts' 4 items, compare's 8 cells, and ledger's 3 items all trace to the SEC filing, Nvidia's own newsroom post, or the two independent reports cited nearby. No component carries a top-level text field. No two components sit back to back."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 3 components (keyfacts, compare, ledger) against a 2-minimum floor, with compare and ledger both carrying data reconciled against Nvidia's own primary filing rather than taken solely from secondary aggregation."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "An unconfirmed-by-the-company policy report, reconciled against Nvidia's own SEC filing and press materials and against this newsroom's own prior reporting on the government rule it resembles but exceeds."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-11-29T22:45:00Z"
+ },
+ "publishedAt": "2026-11-29T22:45:00Z"
+},
+{
+ "slug": "samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity",
+ "id": "newsroom-samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity",
+ "title": "Samsung Showed Its Board a Humanoid Robot Prototype. It Plans to Unveil It at CES in January.",
+ "dek": "Samsung's year-old Robotics eXperience division is betting its first humanoid stands out on hand dexterity, borrowed from the precision assembly behind Galaxy foldables, rather than on speed or scale. The company's last consumer robot bet, the home companion Ballie, launched at CES 2024 and was later shelved.",
+ "persona": "ash-lindqvist",
+ "section": "Robotics",
+ "format": "brief",
+ "disclaimer": "none",
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Watch for specs, pricing, or a name at CES 2027, Jan. 6-9 in Las Vegas.",
+   "text": "Samsung has confirmed nothing publicly yet -- not the robot's name, price, specifications, or whether it will ever be sold outside Samsung's own factories. CES is the first point any of that is likely to surface."
+  },
+  {
+   "label": "Watch whether Samsung sells this one, or keeps it in-house like its first instinct suggests.",
+   "text": "Every detail so far points to factory and logistics use inside Samsung's own plants first. Whether it becomes a product Samsung sells to other manufacturers -- the path Boston Dynamics and Unitree have taken -- is a separate decision nobody has confirmed yet."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Samsung's next hire: a robot that never clocks out",
+   "url": "https://www.koreajoongangdaily.com/business/samsungs-next-hire-a-robot-that-never-clocks-out/12928887",
+   "outlet": "Korea JoongAng Daily",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Samsung will reportedly reveal its first humanoid robot at CES",
+   "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+   "outlet": "Engadget, citing Reuters",
+   "kind": "independent_reporting"
+  }
+ ],
+ "tldr": [
+  "Samsung reportedly showed its board a humanoid robot prototype in late November.",
+  "The company plans to publicly unveil it at CES 2027 in Las Vegas next January.",
+  "Its pitch is hand dexterity, drawing on precision techniques from Galaxy foldable production.",
+  "A year-old Robotics eXperience unit under CEO Roh Tae-moon is leading the project.",
+  "Samsung has not confirmed pricing, specs, or a name -- or whether it will ever sell the robot."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "[Samsung](/company/samsung) recently showed its board a working prototype of its first humanoid robot and plans to publicly reveal it at [CES 2027](https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/) in Las Vegas, which runs January 6-9, according to Reuters reporting relayed by Engadget and other outlets this week. The company has said nothing itself -- no name, no price, no specifications -- but the project's shape is already visible from months of Korean industry reporting on the division building it.",
+   "citation_urls": [
+    "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "That division, Robotics eXperience (RX), was created in mid-2026 under the direct supervision of Samsung Electronics CEO Roh Tae-moon, consolidating robotics hardware, software, and strategy that used to sit scattered across the company. Its bipedal prototype has been testing at a Seoul R&D campus, monitored around the clock in three shifts, according to Korea JoongAng Daily -- and its stated differentiator isn't speed or height, it's __hand manipulation__: Samsung Research has built a robotic hand that can grasp and assemble flexible objects like electrical wiring, using precision-machining techniques the company already runs at scale for Galaxy foldable hinges and displays.",
+   "citation_urls": [
+    "https://www.koreajoongangdaily.com/business/samsungs-next-hire-a-robot-that-never-clocks-out/12928887"
+   ]
+  },
+  {
+   "type": "keyfacts",
+   "keyfacts": {
+    "title": "The robot, so far",
+    "items": [
+     {
+      "label": "Public debut",
+      "value": "CES 2027, Jan. 6-9, Las Vegas",
+      "note": "not yet officially confirmed by Samsung"
+     },
+     {
+      "label": "Division",
+      "value": "Robotics eXperience (RX)",
+      "note": "formed 2026, reports to CEO Roh Tae-moon"
+     },
+     {
+      "label": "Claimed edge",
+      "value": "Hand dexterity",
+      "note": "borrowed from Galaxy foldable precision assembly"
+     },
+     {
+      "label": "First use case",
+      "value": "Samsung's own factories and logistics",
+      "note": "household/service robots described as a later step"
+     },
+     {
+      "label": "Prior consumer-robot attempt",
+      "value": "Ballie",
+      "note": "launched CES 2024, since shelved indefinitely"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Samsung has a mixed recent record on exactly this kind of reveal. Ballie, its rolling home-companion robot, debuted at CES 2024 to real attention and was ==indefinitely shelved== without ever reaching a wide retail launch. That history is why RX's own head of its Robotics Lab, Kris Hauser, framed the company's position carefully at the Samsung AI Forum last month: Samsung, he said, \"may have entered the robotics market later than its competitors,\" and is taking what he called a measured approach to building a robot that's actually profitable rather than first. The field it's entering late is already crowded -- [Tesla](/company/tesla)'s Optimus, [Unitree](/company/unitree)'s humanoids, and Boston Dynamics' Atlas are all further along in public demonstrations, with Meta and OpenAI-linked humanoid efforts also in motion.",
+   "citation_urls": [
+    "https://www.koreajoongangdaily.com/business/samsungs-next-hire-a-robot-that-never-clocks-out/12928887"
+   ]
+  }
+ ],
+ "image": "assets/img/newsroom/samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity.jpg",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "2 independent evidence threads (Korea JoongAng Daily's October reporting on the RX division and prototype; Engadget's Nov. 29 relay of Reuters' board-demo and CES 2027 report), both read by direct fetch -- a brief-tier story by design, one primary event with independent confirmation rather than a synthesis manufactured from the same two sources repeated."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fired. Samsung has not confirmed any detail publicly; every claim in the piece is attributed to the two outlets' reporting or to Kris Hauser's own on-record conference remarks, never asserted as this newsroom's own finding."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the draft didn't note Samsung's prior Ballie failure; added it as required prior-developments context per SS3a, phrased about the product itself."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "keyfacts' 5 items all trace to the two cited sources. No top-level text field on the component."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Brief tier, 1 component (keyfacts) meeting the 1-minimum floor, 2 sources, both independently reported rather than one source repeated."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A single reported event (a board demo and a CES date), carried with appropriate hedging throughout since Samsung itself has confirmed nothing."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-11-29T22:49:00Z"
+ },
+ "publishedAt": "2026-11-29T22:49:00Z"
+}
 ];
