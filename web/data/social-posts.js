@@ -38671,7 +38671,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIPolicy"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -38708,14 +38710,18 @@ window.RTFC_SOCIAL_POSTS = [
           "#Nvidia",
           "#ExportControls"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122136921459396947",
+        "remote_id": "1238977099292018_122136921459396947",
+        "posted_at": "2026-11-29T07:53:49Z"
       },
       {
         "platform": "threads",
         "copy": "A new export rule treats renting a restricted AI chip the same as owning one: starting Nov. 19, any data center worldwide needs a US license to give China-based firms more than 12 million TPP of remote compute. Treasury and the NSC wrote it, not Commerce.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 28-Nov-26 23:53:54 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AS8CmjKold-giEFcxgwsOn2\"}}"
       },
       {
         "platform": "threads",
@@ -38728,8 +38734,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "New US rule: renting AI chips remotely now counts the same as owning them. A license is required to let China-based firms draw over 12M TPP from any data center worldwide. Written at Treasury/NSC direction, after Commerce twice passed on blacklisting Megaspeed outright.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3gqg7kxvc25",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3gqg7kxvc25",
+        "posted_at": "2026-11-29T07:53:55Z"
       }
     ]
   },
@@ -38765,7 +38773,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#MiniMax"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -38792,8 +38802,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#Cybersecurity",
           "#CloudSecurity"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DgUVNVHjaMk/",
+        "remote_id": "17908119261352232",
+        "posted_at": "2026-11-29T07:49:36Z"
       },
       {
         "platform": "facebook",
@@ -38802,14 +38814,18 @@ window.RTFC_SOCIAL_POSTS = [
           "#AISecurity",
           "#DataPrivacy"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122136921117396947",
+        "remote_id": "1238977099292018_122136921117396947",
+        "posted_at": "2026-11-29T07:49:46Z"
       },
       {
         "platform": "threads",
         "copy": "A researcher sent 2 million decoy secrets to AI providers to see where the data actually goes. One lab's systems opened over half of them -- even ones flagged zero-retention. He told Reuters a week later which lab: MiniMax.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 28-Nov-26 23:49:51 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A9RZ7RzLs-LtaH7dskXdbtc\"}}"
       },
       {
         "platform": "threads",
@@ -38822,8 +38838,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Researcher seeded 2M AI prompts with trackable decoy secrets. One lab's systems opened over half, including zero-retention requests. Named to Reuters a week later: MiniMax. Atlas Cloud has since cut it off entirely.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3gq6xlvo32s",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3gq6xlvo32s",
+        "posted_at": "2026-11-29T07:49:53Z"
       }
     ]
   }
