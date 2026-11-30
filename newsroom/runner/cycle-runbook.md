@@ -2207,6 +2207,16 @@ this order, and mark it done here.
    article/data commit that already cleared the full §5 gate sequence.
    Same two §3e/§3f next steps as every entry since 2026-08-30, still open.
 
+   PARTIAL, checked (2026-11-30T23:21Z cycle) -- re-checked before writing,
+   since this cycle's own three articles (Anthropic's quantum lattice-crypto
+   result resolving the Nov. 24 rumor; Anthropic's 6-week pretraining delay
+   vs. OpenAI's superintelligence-control proposal; Apple's 24-publisher
+   Siri AI deal) plus the full §4b/§4c/§4d passes were already the required
+   work; guide cadence read 2 days (a guide published 2026-11-28), so §3d
+   needed no action. §3c backfill search re-ran and found zero articles
+   below their format's component floor -- still empty. No new
+   `primer-issue.js`-only candidate found this cycle; did not force one.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -2830,6 +2840,16 @@ full §4b/§4c/§4d passes were already the required work. `find . -iname
 "issue-001.json"` still returns nothing, and `which wrangler` returns
 nothing on this runner. No item worked. Same two next steps as every entry
 since 2026-08-30, still open.
+
+**Status (2026-11-30T23:21Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own three articles (see the §3e entry above) plus the
+full §4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES`
+in `verify_publish_surface.py` still reads `("web/",
+"docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
+still returns nothing, and `which wrangler` returns nothing on this runner.
+No item worked. Same two next steps as every entry since 2026-08-30, still
+open.
 
 ### Standing rule for every FUTURE issue (effective immediately)
 

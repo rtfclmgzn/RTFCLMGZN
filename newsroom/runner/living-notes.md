@@ -1821,3 +1821,27 @@
   even though the equivalent `which wrangler` ran fine -- a future cycle
   checking the same blocker should skip the broad `env | grep` and rely on
   `which wrangler` alone, or expect to lose the turn to a denial.
+
+- **2026-11-30T23:21Z cycle** (newsroom cycle): two component-shape gotchas
+  that `site_guard.py`/`component_audit.py` caught on first draft, worth
+  saving a future cycle the same round-trip. First, the `quote` body block is
+  NOT a nested component like the thirteen in `visual-components.md` --
+  despite looking similar, it takes a top-level `"text"` field directly
+  (`{"type":"quote","text":"“...” — attribution","citation_urls":[...]}`),
+  the same shape as `p`/`h2`. Writing it as `{"type":"quote","quote":{"text":...,
+  "attribution":...}}` (the pattern every real component uses) passes
+  `component_audit.py` silently -- quote isn't in its `COMPONENTS` set -- but
+  fails `site_guard.py`'s `article-body` check with "type=quote has no text",
+  caught only on the second guard run. Second, `component_audit.py`'s
+  provenance check (`_numbers`/`SKIP_KEYS` in `newsroom/quality/
+  component_audit.py`) exempts numbers inside `note`, `label`, `detail`,
+  `verdict`, `who`, `says`, `when`, `unit`, and `source` from having to
+  appear in the article's prose -- but NOT inside `value`, `includes`,
+  `excludes`, or `values` (compare rows). A `ledger` item's `includes` field
+  mentioning a specific date range, or its `value` field holding a bare
+  figure, must have every digit sequence it contains echoed as an actual
+  digit (not spelled out) somewhere in title/dek/tldr/p/h2 text, or the audit
+  fails with "states 'N', which appears nowhere in the article text" --
+  spelling the number as a word in prose (house style's "spell out one-nine"
+  rule) does not satisfy this, since the check is a literal digit-string
+  search, not number parsing.
