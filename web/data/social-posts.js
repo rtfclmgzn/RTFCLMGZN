@@ -39418,7 +39418,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#OpenAI"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -39462,7 +39464,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "Anthropic wants Congress to pass a 60-90 day AI self-improvement speed limit. Its own voluntary version is 14 days. Same day, OpenAI proposed capping superintelligence with no number attached. Neither is law yet.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 30-Nov-26 15:38:51 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AInwKMT531SPOAI1O65Z4wr\"}}"
       },
       {
         "platform": "threads",
@@ -39516,7 +39520,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -39560,7 +39566,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "Apple signed 24 news publishers to feed Siri AI, with source-attribution links promised in every answer. Still undisclosed: how much anyone actually gets paid -- same gap as every comparable AI-publisher deal so far.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 30-Nov-26 15:38:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AkOmaXvziMivQF_M3s9xCKf\"}}"
       },
       {
         "platform": "threads",
@@ -39578,8 +39586,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI",
           "#Journalism"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3kvomjzcq25",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3kvomjzcq25",
+        "posted_at": "2026-11-30T23:38:46Z"
       }
     ]
   }
