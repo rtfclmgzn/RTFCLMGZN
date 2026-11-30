@@ -38937,8 +38937,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "DeepMind's own Oct. safety report: no significant AI-driven R&D acceleration. 4 days later, cofounder Sergey Brin called it an \"RSI treadmill.\" Anthropic's own numbers say the opposite is true at Anthropic. Forecasters: 10% to 50%+ odds of an intelligence explosion by 2029.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3jw7lqgrx23",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3jw7lqgrx23",
+        "posted_at": "2026-11-30T14:15:35Z"
       }
     ]
   },
@@ -39103,8 +39105,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "A rumor that a frontier AI lab broke a deployed encryption standard has circulated since Nov. 24. 21 cryptographers formed a review group this weekend because of it. No lab has confirmed anything -- the one confirmed AI-cryptography result doesn't touch RSA-2048.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3jvyf5e472m",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3jvyf5e472m",
+        "posted_at": "2026-11-30T14:11:34Z"
       }
     ]
   },
@@ -39140,7 +39144,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -39185,8 +39189,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Nvidia now reportedly wants neoclouds' customer lists before it ships chips, and can take the chips back if a build runs late. The China exposure cap: effectively zero -- tighter than the export rule the US just finished.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 29-Nov-26 16:41:04 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ASDvjVUn7H2pylbRuCczUTU\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 30-Nov-26 06:11:31 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A9ZeKo2DlZUMwgdkLZNz3J1\"}}"
       },
       {
         "platform": "threads",
@@ -39238,7 +39242,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -39272,8 +39276,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Samsung reportedly showed its board a humanoid robot prototype and plans to unveil it at CES 2027. Its bet: hand dexterity borrowed from Galaxy foldable manufacturing, not speed or scale.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 29-Nov-26 16:37:01 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AvgCJN0W79Sm8Ms7P9r_Qkn\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 30-Nov-26 06:11:30 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A08sb3RrRaVW62snDUyNIyX\"}}"
       },
       {
         "platform": "bluesky",
