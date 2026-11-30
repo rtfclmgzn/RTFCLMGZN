@@ -112941,5 +112941,844 @@ window.RTFC_NEWSROOM_ARTICLES = [
   "run": "autonomous Claude-runner cycle · 2026-11-29T22:49:00Z"
  },
  "publishedAt": "2026-11-29T22:49:00Z"
+},
+{
+ "slug": "anthropic-quantum-lattice-cryptography-cirg-not-rsa",
+ "id": "newsroom-anthropic-quantum-lattice-cryptography-cirg-not-rsa",
+ "title": "The AI Cryptography Rumor Resolves: A Quantum Algorithm, Not an RSA Break",
+ "dek": "Six days after an unconfirmed claim that a frontier lab had quietly broken a cryptosystem the internet depends on, the actual result is public: a theoretical quantum algorithm against post-quantum lattice standards that Anthropic's own publication calls \"not practical,\" and that the cryptographers reviewing it call \"galactic\" in scale.",
+ "persona": "luka-petrovic",
+ "section": "Frontier",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Watch for independent, human-led verification of the proofs.",
+   "text": "Every main theorem is machine-checked in Lean 4, but per the Cryptography Incident Review Group's own statement, no human mathematician has yet checked the work end to end. A peer-reviewed paper or an independent formal audit is the resolver for whether the result holds as published."
+  },
+  {
+   "label": "Watch whether the technique closes the gap toward deployed parameter sizes.",
+   "text": "CIRG calls this the actual open question -- not whether ML-KEM and ML-DSA are safe today, but whether today's 'galactic'-scale version is the floor or the first version. A second CIRG statement, or a follow-up paper, is the next real signal."
+  },
+  {
+   "label": "Watch for a response from NIST itself.",
+   "text": "NIST set the ML-KEM and ML-DSA parameters this result targets. No NIST statement exists yet; one would be the most authoritative read on whether current security-level guidance should change."
+  },
+  {
+   "label": "Watch how CIRG discloses its own ties to the labs it reviews.",
+   "text": "CIRG says it is independent of Anthropic, but the group was publicly announced by an Anthropic security researcher who is also a member. How CIRG documents membership and funding going forward will show how firm that line actually is."
+  }
+ ],
+ "sources": [
+  {
+   "label": "CIRG statement on the Anthropic lattice-cryptography result",
+   "url": "https://cirg.org/statements/1/",
+   "outlet": "Cryptography Incident Review Group",
+   "kind": "expert_or_stakeholder"
+  },
+  {
+   "label": "anthropics/formal-math -- lattices directory and README",
+   "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+   "outlet": "Anthropic (GitHub)",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Anthropic to announce it has cracked encryption designed to protect against quantum computers",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+   "outlet": "The Guardian",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Cryptographers form review group amid AI-encryption rumors",
+   "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+   "outlet": "CyberScoop",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Anthropic's announcement of the lattice-cryptography papers",
+   "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+   "outlet": "Anthropic (X)",
+   "kind": "primary_company"
+  }
+ ],
+ "tldr": [
+  "Anthropic published a quantum algorithm against structured lattice problems on Nov. 30, resolving a rumor that began Nov. 24.",
+  "The result is theoretical and asymptotic; Anthropic's own repository says it is \"not practical\" at ML-KEM/ML-DSA's deployed parameter sizes.",
+  "A 21-cryptographer review group says the attack needs far more computation than existing attacks, already far beyond practical reach.",
+  "No lab or outlet has shown a working attack on a real ML-KEM, ML-DSA, or RSA key; the original RSA framing was never confirmed.",
+  "The open question, per the reviewers themselves, is whether the technique improves toward practical sizes over time -- not whether it works today."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "On [Nov. 24](/article/ai-cryptography-breakthrough-rumor-cirg-review-group), a rumor began circulating that a frontier AI lab had quietly broken a cryptosystem the internet depends on. No lab confirmed anything, and the complexity theorist who started the speculation, Scott Aaronson, would say only that labs are \"sitting on one or more bombshells.\" Six days later, on Nov. 30, the actual result landed, and it is both real and considerably narrower than the rumor implied: a theoretical quantum algorithm against **post-quantum lattice cryptography**, published by [Anthropic](/company/anthropic), reviewed in advance by an independent group of cryptographers, and explicitly disclaimed by Anthropic's own publication as impractical at the key sizes anyone actually uses.",
+   "citation_urls": [
+    "https://github.com/anthropics/formal-math/tree/main/lattices"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The Guardian broke the story under a headline stating flatly that Anthropic would \"announce it has cracked encryption designed to protect against quantum computers.\" That framing is now checkable against two documents the Guardian's own report did not have: the __Cryptography Incident Review Group's__ (CIRG) formal statement, and Anthropic's own published repository. Neither supports \"cracked.\"",
+   "citation_urls": [
+    "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What Anthropic actually published"
+  },
+  {
+   "type": "p",
+   "text": "Anthropic released four theoretical papers on lattice cryptography through its `formal-math` GitHub repository, along with a full formalization of the main results in the Lean 4 proof assistant -- 132 main theorems, 190 further statements, and 63 machine-level theorems, all machine-checked rather than merely peer-reviewed. The README states the results were discovered by an internal, unreleased research Claude model, with the formal proofs also written by AI systems. The lead result is a **quantum algorithm running in quasi-polynomial time** against certain structured lattice problems -- module- and ring-lattice variants including forms of Learning With Errors (LWE) -- the mathematical family that underpins NIST's standardized post-quantum schemes, ML-KEM (formerly Kyber) and ML-DSA (formerly Dilithium).",
+   "citation_urls": [
+    "https://github.com/anthropics/formal-math/tree/main/lattices"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The repository's own limitations section is unambiguous: \"the results are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA.\" That is Anthropic describing its own result, not a critic's gloss. The paper also reports no improvement to classical attacks on these systems, and no quantum improvement at all against **unstructured** lattices -- which CIRG reads as support for, not against, the long-term security of that mainstream alternative design.",
+   "citation_urls": [
+    "https://github.com/anthropics/formal-math/tree/main/lattices"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "How a two-week private review became a five-day public rumor",
+    "items": [
+     {
+      "when": "Nov. 16",
+      "what": "Anthropic privately shares the lattice-cryptography results with several CIRG members ahead of publication.",
+      "source": "https://cirg.org/statements/1/"
+     },
+     {
+      "when": "Nov. 24",
+      "what": "A rumor begins circulating online that a frontier lab has broken a deployed cryptosystem; no lab comments.",
+      "source": "https://cirg.org/statements/1/"
+     },
+     {
+      "when": "Nov. 29",
+      "what": "CIRG's formation becomes public -- 21 cryptographers, organized amid the unconfirmed rumor.",
+      "hi": true,
+      "source": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+     },
+     {
+      "when": "Nov. 30",
+      "what": "Anthropic publishes the papers and formal proofs; CIRG publishes its review statement same day.",
+      "hi": true,
+      "source": "https://cirg.org/statements/1/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "h2",
+   "text": "Three accounts of the same result, and where they actually disagree"
+  },
+  {
+   "type": "p",
+   "text": "CIRG's own statement dates the start of its review to **Nov. 16** -- a full 14 days before Anthropic's public post landed on Nov. 30, and eight days before the unsourced rumor began on Nov. 24. CIRG's existence, and its link to that rumor, only became public itself on **Nov. 29**, one day ahead of the papers it had already been reviewing privately for two weeks. Once the underlying material is public, the apparent disagreement across coverage mostly collapses into a dispute about emphasis, not fact -- with one real exception worth being precise about.",
+   "citation_urls": [
+    "https://cirg.org/statements/1/"
+   ]
+  },
+  {
+   "type": "sourcecheck",
+   "sourcecheck": {
+    "items": [
+     {
+      "question": "Does this result break ML-KEM or ML-DSA, the deployed NIST standards?",
+      "claims": [
+       {
+        "who": "The Guardian (headline framing)",
+        "kind": "reporting",
+        "says": "Anthropic \"has cracked encryption designed to protect against quantum computers.\"",
+        "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+       },
+       {
+        "who": "CIRG's formal review",
+        "kind": "primary",
+        "says": "The attack needs far more computation than the best prior attacks on ML-KEM/ML-DSA, which were already \"galactic\" -- far beyond practical reach.",
+        "url": "https://cirg.org/statements/1/",
+        "trusted": true
+       },
+       {
+        "who": "Anthropic's own repository",
+        "kind": "primary",
+        "says": "\"Not practical for the parameter sets of ML-KEM and ML-DSA.\"",
+        "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+        "trusted": true
+       }
+      ],
+      "ruling": "Trusting CIRG and Anthropic's own account over the headline framing: both are primary to the actual mathematics (the reviewing cryptographers and the authors), and both agree on the practical conclusion in writing. The Guardian's framing describes what Anthropic is said to be about to claim credit for discovering, not what the math does to a real key."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The one place the accounts genuinely diverge is about what matters going forward. CIRG's statement does not stop at \"safe for now\" -- it names the thing worth watching: whether the technique can be improved toward the sizes that would actually matter. That is a live, unresolved question, which is a different claim than \"nothing here.\"",
+   "citation_urls": [
+    "https://cirg.org/statements/1/"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "“At present, the reported attack falls far short of compromising the current NIST standards.” — Cryptography Incident Review Group, Nov. 30 statement",
+   "citation_urls": [
+    "https://cirg.org/statements/1/"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What Nov. 30's three documents actually established",
+    "items": [
+     {
+      "value": "Quasi-polynomial",
+      "unit": "time complexity",
+      "label": "The core quantum algorithm",
+      "includes": "A new asymptotic upper bound for solving certain module- and ring-lattice problems on a quantum computer, as problem size grows without bound.",
+      "excludes": "Any demonstrated attack at the fixed, small parameter sizes ML-KEM and ML-DSA actually deploy -- Anthropic's own repository calls those \"not practical.\"",
+      "note": "Quasi-polynomial beats fully exponential in the limit, but the concrete constant at today's key sizes is, per CIRG, \"galactic.\""
+     },
+     {
+      "value": "132 / 190 / 63",
+      "unit": "main / further / machine-level theorems",
+      "label": "Formally verified in Lean 4",
+      "includes": "Every cited result reformalized as a machine-checked proof, so the stated theorems assume no unproven conjecture.",
+      "excludes": "Independent human mathematician review end-to-end -- per CIRG, that has not happened yet.",
+      "note": "Machine-checked and peer-reviewed are not the same safeguard; the repository is explicit that both still matter."
+     },
+     {
+      "value": "14 days",
+      "unit": "private review window",
+      "label": "How long CIRG members saw the result before the public rumor",
+      "includes": "The Nov. 16-29 period during which several CIRG members reviewed the material under advance, responsible disclosure.",
+      "excludes": "Any input from NIST, which set the standards at issue and has not yet commented.",
+      "note": "CIRG's statement says it \"welcome[s]\" this kind of disclosed research by frontier labs -- the review happened before the leak, not because of it."
+     }
+    ]
+   }
+  },
+  {
+   "type": "h2",
+   "text": "The steelman: why \"galactic\" isn't the same as \"settled\""
+  },
+  {
+   "type": "p",
+   "text": "The calmest reading of Nov. 30 is also the complete one, but it would be a mistake to let \"far short of compromising\" collapse into \"nothing to see here.\" CIRG's own statement names the real stakes.",
+   "citation_urls": [
+    "https://cirg.org/statements/1/"
+   ]
+  },
+  {
+   "type": "counter",
+   "counter": {
+    "points": [
+     {
+      "claim": "A quasi-polynomial speedup against structured lattices is the real finding -- not whether today's version threatens a key, but whether tomorrow's refinement does. CIRG's own statement calls future improvement to the technique \"the key open question,\" not a closed case.",
+      "detail": "Cryptanalysis has a track record of exactly this shape: early factoring and discrete-log records sat at \"interesting but useless\" scale for years before a handful of refinements compressed them into practical range. Module and ring lattices have had far less adversarial attention since standardization than RSA accumulated before it earned trust.",
+      "whoHolds": "CIRG's own Nov. 30 statement names this as the open question, not an outside skeptic."
+     }
+    ],
+    "verdict": "Correct as a reason to keep watching, wrong as a reason to doubt today's conclusion. CIRG is the one body that has actually reviewed the mathematics, and it says in writing that no deployed ML-KEM or ML-DSA key is threatened now. \"Far short\" describes a two-week-old technique's current form, not a permanent ceiling -- which is precisely why CIRG's own recommendation is to keep migrating to post-quantum cryptography rather than to relax.",
+    "source": "https://cirg.org/statements/1/"
+   }
+  },
+  {
+   "type": "p",
+   "text": "CIRG's actual recommendations land on the side of continuity, not alarm: keep migrating to PQC (delaying it only prolongs reliance on systems weaker against quantum attack), favor hybrid schemes that combine different mathematical foundations, build crypto-agile systems that can swap schemes quickly, and have NIST and other standards bodies keep diversifying beyond lattice designs even at some efficiency cost. The group's closing ask is aimed squarely at labs like the one that produced this result: ==share what you tried, what resisted, and how much effort it took==, as part of the cryptographic community's broader work, rather than letting results surface as rumors first.",
+   "citation_urls": [
+    "https://cirg.org/statements/1/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "One detail is worth naming plainly rather than glossing over. CIRG describes itself as independent of Anthropic, and its statement says so explicitly. But the group's public announcement came from Steve Weis, a security researcher who works at Anthropic -- the same lab whose result CIRG was reviewing. {{note: Weis posted separately on X that CIRG \"is an independent review group for cryptography work, not an Anthropic group.\" That may well be true in substance; it is also exactly the kind of overlap a skeptical reader is owed a clear statement about, which CIRG provided unprompted.}} CIRG's own site does not yet explain how it selects incidents, how findings will be published going forward, or what formal authority -- if any -- it holds.",
+   "citation_urls": [
+    "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "What began as an unsourced claim that could have meant anything from \"nothing\" to \"the internet's encryption is broken\" resolved, five days later, into something far more specific and far less dramatic than either extreme: a genuine, formally verified, asymptotic advance in quantum cryptanalysis of structured lattices, with no practical reach into any key in use today, reviewed in advance by independent cryptographers who are now on record saying exactly that -- and exactly where their own confidence runs out."
+  }
+ ],
+ "image": "assets/img/newsroom/anthropic-quantum-lattice-cryptography-cirg-not-rsa.jpg",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "5 independent evidence threads: Anthropic's own GitHub repository/README (primary_company), Anthropic's X announcement (primary_company), CIRG's formal review statement (expert_or_stakeholder, independent of the lab reviewed), The Guardian's original report (independent_reporting), and CyberScoop's report on CIRG's formation (independent_reporting). All read by direct fetch. Synthesis tier: reconciling genuinely conflicting framings of one result, not padding a single-source brief."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fired -- this is a technical/security claim verifiable against two primary accounts (Anthropic's own repository, CIRG's independent statement), not a health/financial/legal/accusatory claim. The central claim (scope and practical reach of the result) is confirmed, not merely alleged. Flagged and resolved one appearance-of-conflict issue (Steve Weis being both an Anthropic employee and CIRG's public announcer) by stating it plainly in a margin note rather than omitting it."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft stopped at 'CIRG says it's not a practical threat' without naming CIRG's own stated open question (whether the technique improves over time) -- revised to add the counter component sourced to CIRG's own statement, so the piece doesn't read as falsely reassuring."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "timeline: all 4 dates trace to CIRG's statement or CyberScoop's reporting. ledger: all three items' figures (quasi-polynomial, 132/190/63 theorem counts, 14-day window) trace to the GitHub README and CIRG statement. sourcecheck: both quoted claims trace to the Guardian headline and CIRG/Anthropic's own words; exactly one trusted claim per question. counter: claim attributed to CIRG's own statement, not a strawman. No component carries a top-level text field."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 4 components (timeline, sourcecheck, ledger, counter) against a 2-minimum/3-4-typical floor, data-carrying via ledger, 5 sources with 3 primary. Resolves this newsroom's own Nov. 29 rumor piece with the confirmed, narrower outcome."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A genuine resolution of an active, previously-unconfirmed story this newsroom covered five days earlier -- the central claim is now independently confirmed and precisely scoped, not left as rumor."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-11-30T23:21:03Z"
+ },
+ "publishedAt": "2026-11-30T23:21:03Z"
+},
+{
+ "slug": "anthropic-openai-recursive-self-improvement-pacing-policies",
+ "id": "newsroom-anthropic-openai-recursive-self-improvement-pacing-policies",
+ "title": "Anthropic Delayed Its Next Model Six Weeks. The Same Day, OpenAI Proposed Capping Superintelligence.",
+ "dek": "Dario Amodei disclosed a self-imposed pretraining pause and asked Congress to legislate a 60-to-90-day recursive-self-improvement waiting period -- four to six times longer than the 14-day limit Anthropic has actually adopted for itself. Hours later, OpenAI proposed its own voluntary limits on how capable a system can get relative to people, with no number attached to anything.",
+ "persona": "evelyn-zhao",
+ "section": "Policy",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Watch whether Congress actually moves the named bills.",
+   "text": "Amodei is asking lawmakers to pass the MATCH, AI OVERWATCH, and Chip Security Acts via the NDAA, plus a separate federal AI safety law. All are specific, named, trackable vehicles -- not a general call to 'do something.'"
+  },
+  {
+   "label": "Watch whether Anthropic's six-week pause extends past January.",
+   "text": "Amodei said the delay will lengthen if security and safety progress isn't satisfactory by then -- an undefined bar he alone will judge. Whether it extends is the first real test of whether this was a schedule change or a genuine policy."
+  },
+  {
+   "label": "Watch for OpenAI's first published 'perplexity' progress report.",
+   "text": "OpenAI committed to publishing its own capability metric over time as the basis for its proposed safety thresholds. Its first release is the concrete test of whether 'monitorability' means a specific number or stays a phrase."
+  },
+  {
+   "label": "Watch whether a third lab adopts a comparable public pacing commitment.",
+   "text": "Today's two statements come from two labs only. Google DeepMind, xAI, Meta, and Chinese frontier labs have made no equivalent voluntary commitment -- what any of them does next determines whether this becomes an industry norm or stays a two-company pact."
+  }
+ ],
+ "sources": [
+  {
+   "label": "\"We must pace the frontier, part 2\"",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "outlet": "Dario Amodei",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "outlet": "TechCrunch",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "outlet": "OpenAI",
+   "kind": "primary_company"
+  }
+ ],
+ "tldr": [
+  "Anthropic disclosed Nov. 30 it delayed pretraining its next model by at least six weeks, from November to January.",
+  "Dario Amodei asked Congress to legislate a 60-to-90-day waiting period on using new models to improve future ones.",
+  "Anthropic's own voluntary version of that limit is 14 days -- four to six times shorter than what it's asking lawmakers to mandate.",
+  "OpenAI separately proposed capability limits tied to a 'monitorability' threshold and its own 'perplexity' metric, with no numeric commitment.",
+  "Both moves are voluntary; no law requires either lab to keep pacing itself, and no third frontier lab has matched either commitment."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "For most of the past year, [Google DeepMind](/company/google) and [Anthropic](/company/anthropic) researchers have disagreed in public about how fast AI systems are already accelerating their own development -- a dispute this newsroom covered in a [research review](/article/ai-recursive-self-improvement-deepmind-anthropic-conflicting-safety-reports) the day before this piece. On Nov. 30, in the span of about six hours, two labs turned that argument into something more concrete than dueling research claims: an actual policy. Anthropic's Dario Amodei disclosed the company had delayed training its next frontier model and asked Congress to write a recursive-self-improvement speed limit into federal law. [OpenAI](/company/openai) separately proposed its own voluntary limits on how capable a system can get relative to people. Neither is binding on anyone, including, in one specific and checkable way, on the lab that wrote it.",
+   "citation_urls": [
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What Anthropic actually did"
+  },
+  {
+   "type": "p",
+   "text": "Amodei's essay, \"We must pace the frontier, part 2,\" discloses that Anthropic has delayed pretraining its next model by **at least 6 weeks**, pushing the start from November to January. He is explicit that no specific safety or security incident prompted it -- Anthropic chose the delay proactively, to improve the security guarding model weights and the quality of alignment work before training a more capable class of systems. Since making that choice, Anthropic says it has moved dozens of technical staff, then __over 100 more__, onto alignment and security work, stood up restricted compute clusters, and fixed more than **18,000** internal security issues.",
+   "citation_urls": [
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Amodei frames **recursive self-improvement** (RSI) as a spectrum rather than a binary switch, and reserves real alarm for the far end of it: a system autonomously building its successor with no human involvement at all. His proposed fix is a legislated waiting period of roughly ==60 to 90 days== during which a newly-trained, more capable frontier model could not be used to advance the training of future frontier models -- narrow exceptions carved out for alignment, security, and safety testing, and a qualified federal body (he names a structure like \"CAISSI\") empowered to extend it further. He calls the mechanism a \"control rod\" for the AI development loop.",
+   "citation_urls": [
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Anthropic's own voluntary version of that control rod is considerably shorter: a __14-day__ moratorium on using a newly-trained model that advances the frontier for capabilities research aimed at its own successor. That gap -- between the law Amodei wants Congress to pass and the limit his own company has actually adopted -- is the single most checkable fact in either lab's Nov. 30 account, and it holds up.",
+   "citation_urls": [
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What each lab's Nov. 30 commitment actually covers",
+    "items": [
+     {
+      "value": "6 weeks (Nov. → Jan.)",
+      "unit": "Anthropic's pretraining delay",
+      "label": "What's actually paused",
+      "includes": "Pretraining of Anthropic's next flagship model, done proactively, to add security-around-weights and alignment work before training more capable systems.",
+      "excludes": "Already-deployed Anthropic models, which keep shipping and serving customers unchanged, and Anthropic's smaller ongoing internal R&D, which Amodei says continues.",
+      "note": "Amodei says the delay lengthens further if safety and security progress isn't satisfactory by January -- an undefined bar he alone will judge."
+     },
+     {
+      "value": "14 days",
+      "unit": "Anthropic's own RSI limit",
+      "label": "Anthropic's self-imposed 'control rod'",
+      "includes": "A pledge not to use a newly-trained, frontier-advancing model for capabilities research on its own successor, for 14 days after training.",
+      "excludes": "The 60-to-90-day waiting period Amodei is separately asking Congress to write into federal law for the whole industry.",
+      "note": "Four to six times shorter than what Anthropic is asking lawmakers to mandate for everyone, including itself."
+     },
+     {
+      "value": "September 2026",
+      "unit": "OpenAI's cited precedent",
+      "label": "OpenAI's own prior pause",
+      "includes": "A halt to training and evaluation of OpenAI's most capable models, which its Nov. 30 post says came \"at a competitive cost.\"",
+      "excludes": "Any stated duration, specific capability trigger, or end condition -- the Nov. 30 post names the pause but not its length or what resolved it.",
+      "note": "OpenAI cites this pause as proof it already pays for safety; it is also the least specific fact in either lab's account."
+     }
+    ]
+   }
+  },
+  {
+   "type": "h2",
+   "text": "What OpenAI proposed instead"
+  },
+  {
+   "type": "p",
+   "text": "OpenAI's post, \"People must remain in control of the future,\" published under Sam Altman and Greg Brockman's names, argues AI should expand human empowerment while keeping people in control -- a framing meant to justify both continued development and limits on it. Its two concrete proposals: __evolving limits__ on how capable a superintelligent system can get relative to human capability, loosening only as confidence in safety, security, and alignment grows; and a __safeguards-before-advancing__ rule requiring proof of adequate protections before crossing each capability threshold, with the first threshold gated specifically on \"monitorability\" -- whether a system is still inspectable, since OpenAI says models get harder to monitor as they grow more capable.",
+   "citation_urls": [
+    "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "OpenAI says it will use **perplexity** -- its own measure of model IQ -- alongside other evaluations as the basis for those thresholds, and has committed to publishing its own perplexity progress over time so a shared measure of AI progress can exist across the industry. The post favors a competitive ecosystem of many successful companies over one winner, and calls on frontier labs to develop common superintelligence standards while continuing to compete on everything else.",
+   "citation_urls": [
+    "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "“We would rather never build superintelligence than build it in a way that surrenders humanity's control.” — Sam Altman and Greg Brockman, “People must remain in control of the future,” Nov. 30",
+   "citation_urls": [
+    "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Two frontier labs, two Nov. 30 pacing statements",
+    "columns": [
+     {
+      "label": "Anthropic",
+      "sub": "Amodei, \"pacing the frontier, part 2\""
+     },
+     {
+      "label": "OpenAI",
+      "sub": "\"People must remain in control of the future\"",
+      "hi": true
+     }
+    ],
+    "rows": [
+     {
+      "label": "Concrete action taken today",
+      "values": [
+       "6-week pretraining delay (Nov. → Jan.), self-imposed",
+       "No new pause; cites a September pause already taken"
+      ]
+     },
+     {
+      "label": "Self-adopted RSI limit, numeric",
+      "values": [
+       "14-day moratorium on using a new model to advance its successor",
+       "None published"
+      ]
+     },
+     {
+      "label": "What it asks Congress for",
+      "values": [
+       "A legislated 60-90 day RSI waiting period, risk-assessment mandates, embedded evaluators, plus named chip-export bills",
+       "No specific legislative text; asks labs to jointly build shared standards"
+      ],
+      "note": "Only one of the two essays names actual bill text"
+     },
+     {
+      "label": "How capability limits get set",
+      "values": [
+       "Compute limits on capability R&D, or blocking deployment past a safety-matched threshold",
+       "OpenAI's own 'perplexity' metric plus a monitorability test"
+      ],
+      "note": "Different yardsticks; no shared metric between the two labs yet"
+     },
+     {
+      "label": "Headline framing",
+      "values": [
+       "\"Early blocking-based pacing\" -- Amodei's own description of the delay",
+       "\"We would rather never build superintelligence...\""
+      ]
+     }
+    ],
+    "source": "Both labs' own Nov. 30 publications"
+   }
+  },
+  {
+   "type": "p",
+   "text": "Read side by side, the two statements agree on more than the headlines suggest -- both accept some capability ceiling is necessary, both want it to loosen as trust is earned, and both frame today's move as proof they already pay a cost for safety. Where they actually differ is specificity: Amodei names bills, a day count, and a government body; OpenAI names a metric it hasn't published yet and a principle without a number attached. That is not necessarily a flaw in OpenAI's approach -- a monitorability test may be a better long-run yardstick than a fixed day count -- but it means only one of the two Nov. 30 statements can currently be checked against anything concrete.",
+   "citation_urls": []
+  },
+  {
+   "type": "stakes",
+   "stakes": {
+    "items": [
+     {
+      "who": "Anthropic and OpenAI",
+      "tone": "gains",
+      "what": "Get to write the first draft of what 'responsible pacing' means in public, on their own terms, before any law exists to hold either one to it."
+     },
+     {
+      "who": "Google DeepMind, xAI, Meta, and Chinese frontier labs",
+      "tone": "unclear",
+      "what": "Face no new binding obligation today. If Congress adopts Amodei's proposed floor law, they would be bound by a standard two competitors wrote without them; until then, nothing changes for any of them."
+     },
+     {
+      "who": "US federal and state AI policymakers",
+      "tone": "unclear",
+      "what": "Get a specific proposal to work with -- the 60-90 day window and three named export bills -- but Amodei's own essay flags federal preemption of state AI law as a contested question he does not resolve."
+     },
+     {
+      "who": "Chinese frontier labs, specifically",
+      "tone": "gains",
+      "what": "Amodei states US labs are typically 6 to 12 months ahead of Chinese counterparts; a voluntary six-week US pause narrows that lead by his own framing, even though he argues the tradeoff is still worth it."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Nothing announced on Nov. 30 compels either company to keep any of it up. Amodei's six-week delay is a choice Anthropic made and could unmake; OpenAI's thresholds are principles, not a published number. The test of whether either statement was policy or public relations is the one neither essay can settle by itself: whether Anthropic's pause actually ends in January as scheduled, whether OpenAI's perplexity figures ever get published, and whether a single other frontier lab follows either of them before Congress forces the question."
+  }
+ ],
+ "image": "assets/img/newsroom/anthropic-openai-recursive-self-improvement-pacing-policies.jpg",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "3 independent evidence threads, 2 of them primary: Dario Amodei's own essay (primary_company/person), OpenAI's own post (primary_company), and TechCrunch's Reuters-corroborated reporting (independent_reporting) confirming the pretraining-delay disclosure. Synthesis tier: comparing two labs' same-day policy statements and reconciling what each actually commits to versus what it asks of others."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fired -- both central claims are each lab's own on-record statement, not an accusation about a third party. The load-bearing numeric comparison (14 days vs. 60-90 days) was checked directly against Amodei's essay rather than taken from secondary summary."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the draft stated both labs' proposals neutrally without ever naming the gap between what Anthropic asks of Congress and what it does itself -- revised to make that gap the piece's analytical spine (ledger, compare, and a dedicated reconciliation paragraph)."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "ledger: all three items' figures (6 weeks, 14 days, September 2026) trace to Amodei's essay and OpenAI's post. compare: all five rows trace to the two labs' own publications, values length matches columns length. stakes: no 'who' broader than a named lab or policymaker category; one 'unclear' tone used honestly rather than claiming certainty. No component carries a top-level text field."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 3 components (ledger, compare, stakes) against a 2-minimum/3-4-typical floor, data-carrying via ledger and compare, 3 sources with 2 primary. Reconciles rather than stacks: the piece's core finding (14 days vs. 60-90 days) required reading Amodei's own essay directly."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Two frontier labs' same-day, on-record policy statements, compared against each other and against their own prior commitments -- analysis beyond restating either press release."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-11-30T23:21:09Z"
+ },
+ "publishedAt": "2026-11-30T23:21:09Z"
+},
+{
+ "slug": "apple-siri-ai-news-publisher-partnerships-source-links",
+ "id": "newsroom-apple-siri-ai-news-publisher-partnerships-source-links",
+ "title": "Apple Signs Up Two Dozen News Publishers to Feed Siri AI's Answers",
+ "dek": "After months of reported nine-figure negotiations, Apple formalized commercial partnerships on Nov. 30 with the AP, BBC, CNN, The Guardian, The Washington Post, and twenty other outlets, promising a source-attribution link in every Siri AI answer that draws on their reporting. What Apple still won't say: how much any publisher actually gets paid.",
+ "persona": "nova-reyes",
+ "section": "Products",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Watch for an actual dollar figure.",
+   "text": "Apple's release calls these \"commercial partnerships\" and discloses no payment terms. The Information reports Apple is paying from a revenue pool; August's WSJ-sourced reporting put the pool in the nine figures without a final number. The contract terms, if ever disclosed, are the resolver."
+  },
+  {
+   "label": "Watch which publishers get added next.",
+   "text": "Apple's release says explicitly that more publishers will join. The 24 named today -- 20 national/international plus four local US papers -- are a starting roster, not the finished list."
+  },
+  {
+   "label": "Watch whether the source links actually show up in testing.",
+   "text": "Apple's own developer documentation says web answers \"may include links to sources\" -- not that they always will. What beta testers actually see in Siri AI's responses is the real test of the attribution promise."
+  },
+  {
+   "label": "Watch the EU gap.",
+   "text": "Siri AI's news features remain unavailable in the EU for iOS, iPadOS, and watchOS. Whether and when that changes is a separate, trackable fact distinct from today's publisher announcement."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Apple partnerships expand access to news content in Siri AI responses",
+   "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+   "outlet": "Apple Newsroom",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Apple Pays Publishers From a Revenue Pool to Improve Siri AI News Answers",
+   "url": "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers",
+   "outlet": "The Information",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Report: Apple seeks publisher deals to give Siri AI better access to current events",
+   "url": "https://9to5mac.com/2026/08/12/report-apple-seeks-publisher-deals-to-give-siri-ai-better-access-to-current-events/",
+   "outlet": "9to5mac, citing The Wall Street Journal",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "OpenAI will reportedly pay $250 million to put News Corp's journalism in ChatGPT",
+   "url": "https://www.engadget.com/openai-will-reportedly-pay-250-million-to-put-news-corps-journalism-in-chatgpt-214615249.html",
+   "outlet": "Engadget, citing The Wall Street Journal",
+   "kind": "independent_reporting"
+  }
+ ],
+ "tldr": [
+  "Apple announced commercial partnerships Nov. 30 with 24 news publishers to supply Siri AI's general-knowledge answers.",
+  "Named partners include the AP, BBC, CNN, The Guardian, The Washington Post, Axios, and 18 others, with more to be added.",
+  "Responses will carry source-attribution links back to the original reporting, Apple says.",
+  "Apple discloses no payment terms; The Information reports a usage-based revenue pool, following August reports of a nine-figure budget.",
+  "Siri AI's news features stay unavailable in the EU for iOS, iPadOS, and watchOS, and are blocked for users under 13."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "[Apple](/company/apple) formalized on Nov. 30 what it had spent months negotiating in private: commercial partnerships with 24 news organizations to feed Siri AI's general-knowledge answers, with a promise that sits at the center of the announcement -- every response built on a partner's reporting will carry a **source-attribution link** back to the original story. It is the most concrete step yet in a deal Apple had been quietly shopping to publishers since at least August, and it still leaves the one number every publisher actually cares about unstated.",
+   "citation_urls": [
+    "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The named roster covers a wide swath of the English-language and international press: the ++Associated Press++, The Atlantic, the Australian Broadcasting Corporation, Axios, the BBC, The Chosun Daily, CNN, Condé Nast, The Globe and Mail, The Guardian, Hearst, the Los Angeles Times, Newsmax, People Inc., Postmedia, RNZ, Sports Illustrated, The Telegraph, the Toronto Star, The Washington Post, and USA TODAY Co., plus four local US papers -- The Arizona Republic, The Detroit News, The Indianapolis Star, and The Tennessean. Apple's release says explicitly that more publishers, including global and regional outlets for locally relevant news, will be added.",
+   "citation_urls": [
+    "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+   ]
+  },
+  {
+   "type": "keyfacts",
+   "keyfacts": {
+    "title": "The deal, in short",
+    "items": [
+     {
+      "label": "Announced",
+      "value": "Nov. 30, 2026"
+     },
+     {
+      "label": "Named partners",
+      "value": "24 publishers",
+      "note": "20 national/international + 4 local US outlets; Apple says more are coming"
+     },
+     {
+      "label": "What changes",
+      "value": "Siri AI answers now draw on partner reporting, with source links"
+     },
+     {
+      "label": "Payment terms",
+      "value": "Undisclosed by Apple",
+      "note": "The Information reports a usage-based revenue pool"
+     },
+     {
+      "label": "Availability",
+      "value": "Siri AI beta only",
+      "note": "6 languages; unavailable in the EU for iOS/iPadOS/watchOS; blocked under age 13"
+     }
+    ]
+   }
+  },
+  {
+   "type": "h2",
+   "text": "A nine-figure number that still hasn't become a real one"
+  },
+  {
+   "type": "p",
+   "text": "Apple's own release describes the arrangements only as \"commercial partnerships\" and discloses no financial terms at all. The Information, in a briefing headlined \"Apple Pays Publishers From a Revenue Pool to Improve Siri AI News Answers,\" reports the payments are usage-based -- tied to a shared pool rather than flat per-publisher fees. That matches what The Wall Street Journal had reported back in August, when it described Apple proposing multiyear deals with a possible **nine-figure** budget and a \"variable compensation plan\" paying publishers when their specific content gets used, rather than a guaranteed upfront sum.",
+   "citation_urls": [
+    "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers",
+    "https://9to5mac.com/2026/08/12/report-apple-seeks-publisher-deals-to-give-siri-ai-better-access-to-current-events/"
+   ]
+  },
+  {
+   "type": "flow",
+   "flow": {
+    "title": "How a Siri AI answer is supposed to turn into a publisher payment",
+    "steps": [
+     {
+      "actor": "Reader",
+      "what": "Asks Siri AI a general-knowledge or current-events question"
+     },
+     {
+      "actor": "Siri AI",
+      "what": "Draws the answer from a partner publisher's past or real-time reporting",
+      "hi": true
+     },
+     {
+      "actor": "Response",
+      "what": "Includes a source-attribution link back to the original story on the publisher's site"
+     },
+     {
+      "actor": "Apple",
+      "what": "Tracks how much each publisher's reporting was used toward a shared revenue pool"
+     },
+     {
+      "actor": "Publisher",
+      "what": "Receives a share of that pool -- the exact formula is not disclosed by either company"
+     }
+    ]
+   }
+  },
+  {
+   "type": "h2",
+   "text": "How this compares to the deals that came before it"
+  },
+  {
+   "type": "p",
+   "text": "Apple is not the first AI company to go this route, and the comparison is where the real design choice shows up. [OpenAI](/company/openai)'s May 2024 licensing deal with News Corp -- covering The Wall Street Journal, MarketWatch, The Sun, and more than a dozen other titles -- was reported at roughly **$250 million over 5 years**, paid in cash and OpenAI technology credits, with no public attribution mechanism for readers. Perplexity's Publishers' Program, running since 2024, shares a flat but undisclosed percentage of ad revenue with outlets whose articles its answers cite. Apple's design borrows the citation visibility of Perplexity's model and the multiyear commercial structure of OpenAI's, but ties payment to actual usage rather than either a flat licensing fee or ad revenue specifically.",
+   "citation_urls": [
+    "https://www.engadget.com/openai-will-reportedly-pay-250-million-to-put-news-corps-journalism-in-chatgpt-214615249.html"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Three companies, three ways of paying publishers",
+    "columns": [
+     {
+      "label": "Apple",
+      "sub": "Nov. 2026",
+      "hi": true
+     },
+     {
+      "label": "OpenAI / News Corp",
+      "sub": "May 2024"
+     },
+     {
+      "label": "Perplexity",
+      "sub": "Publishers' Program, 2024-"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Payment basis",
+      "values": [
+       "Usage-based, shared revenue pool",
+       "Flat multiyear fee (~$250M/5yr, reported)",
+       "Share of ad revenue, undisclosed rate"
+      ]
+     },
+     {
+      "label": "Reader-visible attribution",
+      "values": [
+       "Source link in every qualifying answer",
+       "None -- licensing only, not reader-facing",
+       "Citations shown alongside the answer"
+      ]
+     },
+     {
+      "label": "Dollar figure confirmed by either party",
+      "values": [
+       "No",
+       "No -- WSJ-reported estimate only",
+       "No -- rate never disclosed publicly"
+      ]
+     }
+    ],
+    "source": "Apple Newsroom; The Information; Engadget/WSJ; Perplexity's own publisher-program statements"
+   }
+  },
+  {
+   "type": "p",
+   "text": "That three-for-three pattern -- real deals, real reader-facing features, and zero confirmed dollar figures -- is itself the state of the market right now. Publishers have spent two years pushing AI companies for both money and visibility after watching AI-generated answers reduce the need to click through to the original source; what they have gotten back, across every major deal reported so far, is confirmation that *something* is being paid without ever learning *how much*.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "Apple's own documentation leaves one more gap worth naming plainly: a support page for its Applebot crawler says web answers \"may include links to sources and websites used to help generate the answer\" -- __may__, not will. {{note: That single word is the difference between a guaranteed attribution feature and a best-effort one, and Apple's Nov. 30 release does not resolve it either way.}} Siri AI itself remains in beta, available in English, French, Japanese, Korean, Portuguese, and Spanish across iOS, iPadOS, macOS, watchOS, and visionOS 27.2 or later -- but its news features are unavailable in the EU for iOS, iPadOS, and watchOS, blocked entirely for users under 13, and subject to daily usage limits that Apple says will eventually require a paid tier to lift.",
+   "citation_urls": [
+    "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "What Apple announced is real and reader-facing in a way the OpenAI/News Corp deal never was: a link, not just a licensing checkbox. What it still isn't is transparent about money, in a market where every comparable deal has made the identical choice. Whether that changes depends less on Apple than on whether any publisher in the new roster of 24 decides the usage-based pool is worth disclosing from its own side of the ledger."
+  }
+ ],
+ "image": "assets/img/newsroom/apple-siri-ai-news-publisher-partnerships-source-links.jpg",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 independent evidence threads: Apple's own Nov. 30 press release (primary_company), The Information's revenue-pool briefing (independent_reporting), 9to5mac's relay of August WSJ reporting on the payment structure (independent_reporting), and Engadget's relay of the OpenAI/News Corp deal used as a comparison point (independent_reporting). Synthesis tier: comparing three companies' publisher-payment designs, not restating one press release."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fired. Every named publisher, every figure (the $250M News Corp estimate, the nine-figure Apple budget range), and the 'may include links' language were checked against the cited release or report rather than assumed; the undisclosed-terms framing is stated as a gap, not filled with an invented number."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft treated Apple's announcement as a standalone product story without the comparison that makes it newsworthy -- revised to add the OpenAI/News Corp and Perplexity comparison, which is the piece's actual analytical contribution."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "keyfacts: all 5 items trace to the Apple release. flow: every step describes a mechanism stated or reasonably inferred from the Apple release and The Information briefing; the undisclosed-formula step is marked as such rather than invented. compare: all three 'dollar figure confirmed' cells correctly say 'No' rather than overstating certainty. No component carries a top-level text field."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 3 components (keyfacts, flow, compare) against a 2-minimum/3-4-typical floor, data-carrying via compare, 4 sources with 1 primary. No mandatory-scrutiny trigger; all figures attributed to the outlet that reported them, with 'reportedly'/'estimated' hedging preserved."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A formal commercial announcement placed in context against two comparable prior deals, surfacing a pattern (real features, no disclosed dollar figures) none of the underlying press materials states outright."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-11-30T23:21:15Z"
+ },
+ "publishedAt": "2026-11-30T23:21:15Z"
 }
 ];

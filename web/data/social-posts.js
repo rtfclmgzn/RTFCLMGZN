@@ -39288,5 +39288,299 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-11-30T00:37:02Z"
       }
     ]
+  },
+  {
+    "article_id": "newsroom-anthropic-quantum-lattice-cryptography-cirg-not-rsa",
+    "ts": "2026-11-30T23:21:03Z",
+    "export": {
+      "article_id": "newsroom-anthropic-quantum-lattice-cryptography-cirg-not-rsa",
+      "url": "https://rtfclmgzn.com/article/anthropic-quantum-lattice-cryptography-cirg-not-rsa",
+      "headline": "The AI Cryptography Rumor Resolves: A Quantum Algorithm, Not an RSA Break",
+      "hook": "The rumor that an AI lab broke the internet's encryption just resolved -- and it's narrower and stranger than anyone guessed.",
+      "key_facts": [
+        "Anthropic published a quantum algorithm against structured lattice problems, not RSA.",
+        "Anthropic's own repository calls the result \"not practical\" at ML-KEM/ML-DSA's real parameter sizes.",
+        "A 21-cryptographer review group calls the attack's real-world reach \"galactic\" -- far beyond practical."
+      ],
+      "tone": "austere, technically exacting, evaluation-first",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/anthropic-quantum-lattice-cryptography-cirg-not-rsa.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "The rumor that an AI lab \"broke encryption\" just resolved. It's real, but narrower: a quantum algorithm against post-quantum lattice math, not RSA -- and Anthropic's own repo calls it \"not practical\" at real key sizes.",
+        "reply_copy": "Full breakdown:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Anthropic",
+          "#Cryptography"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-01T04:21:03Z",
+        "copy": "The cryptographers who actually reviewed Anthropic's new result call its real-world reach \"galactic\" -- meaning it needs more computation than attacks that were already far beyond practical. The open question: does that gap shrink over time?",
+        "reply_copy": "The full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Cryptography",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "A rumor said an AI lab quietly broke the internet's encryption. Six days later, the real result landed -- and it's both real and far narrower than the rumor claimed.\n\nAnthropic published a quantum algorithm against post-quantum lattice cryptography (the math behind ML-KEM and ML-DSA) -- not RSA. Its own repository says plainly: \"not practical for the parameter sets of ML-KEM and ML-DSA.\"\n\nA 21-cryptographer review group that saw the result two weeks early calls its real-world reach \"galactic\" -- far beyond what would threaten a deployed key today.\n\nThe honest open question, straight from the reviewers themselves: does this technique improve toward practical sizes over time? That's not settled. Nothing published threatens your encrypted data today.\n\nFull breakdown at the link.",
+        "hashtags": [
+          "#Anthropic",
+          "#Cryptography",
+          "#AI",
+          "#PostQuantum",
+          "#Encryption",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "A rumor claimed an AI lab had quietly broken the internet's encryption. Six days later, the real result is public -- and it's narrower than the rumor suggested. Anthropic published a theoretical quantum algorithm against post-quantum lattice cryptography, not RSA, and its own repository states the result is \"not practical\" at the key sizes anyone actually uses. The 21-cryptographer review group that reviewed it in advance calls its real-world reach \"galactic.\" Nothing published threatens a deployed key today -- but the reviewers themselves say the real open question is whether that changes.",
+        "hashtags": [
+          "#Anthropic",
+          "#Cryptography"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "The AI-broke-encryption rumor resolved: it's a real quantum algorithm against post-quantum lattice math, not RSA, and Anthropic's own repo says it's \"not practical\" at real key sizes. Reviewers call its reach \"galactic.\"",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-01T04:21:03Z",
+        "copy": "The most interesting line in this whole crypto-rumor saga isn't \"it's safe for now.\" It's the reviewers' own open question: does a technique that's two weeks old to its own auditors get better from here?",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "AI-broke-encryption rumor, resolved: it's a real quantum algorithm against post-quantum lattices, not RSA. Anthropic's own repo calls it \"not practical.\" Reviewers call its reach \"galactic.\"",
+        "hashtags": [
+          "#Cryptography",
+          "#AI",
+          "#Anthropic"
+        ],
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-anthropic-openai-recursive-self-improvement-pacing-policies",
+    "ts": "2026-11-30T23:21:09Z",
+    "export": {
+      "article_id": "newsroom-anthropic-openai-recursive-self-improvement-pacing-policies",
+      "url": "https://rtfclmgzn.com/article/anthropic-openai-recursive-self-improvement-pacing-policies",
+      "headline": "Anthropic Delayed Its Next Model Six Weeks. The Same Day, OpenAI Proposed Capping Superintelligence.",
+      "hook": "Anthropic is asking Congress for a law four to six times stricter than the limit it actually applies to itself.",
+      "key_facts": [
+        "Anthropic delayed pretraining its next model by at least 6 weeks and wants Congress to legislate a 60-90 day RSI waiting period.",
+        "Anthropic's own voluntary version of that limit is just 14 days.",
+        "OpenAI separately proposed capability limits tied to a \"monitorability\" threshold, with no number attached yet."
+      ],
+      "tone": "composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/anthropic-openai-recursive-self-improvement-pacing-policies.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Anthropic delayed its next model 6 weeks and wants Congress to pass a 60-90 day law slowing down AI self-improvement industry-wide. Its own voluntary version of that limit? 14 days. Same day, OpenAI proposed capping superintelligence -- no number attached.",
+        "reply_copy": "The full comparison:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Anthropic",
+          "#OpenAI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-01T04:21:09Z",
+        "copy": "Two frontier labs, same day, two different pacing philosophies: Anthropic names bills, a day count, and a federal body. OpenAI names a metric it hasn't published yet. Only one of the two statements can currently be checked against anything concrete.",
+        "reply_copy": "Read the comparison:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AISafety",
+          "#Policy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "On Nov. 30, two frontier AI labs turned a year-long research argument into actual policy -- on the same day, hours apart.\n\nAnthropic's Dario Amodei disclosed the company delayed pretraining its next model by at least 6 weeks, and asked Congress to legislate a 60-to-90-day waiting period before any lab can use a new model to improve its successor.\n\nHere's the catch: Anthropic's own voluntary version of that limit is just 14 days -- four to six times shorter than what it's asking lawmakers to mandate for the whole industry.\n\nSame day, OpenAI proposed its own capability limits, tied to a \"monitorability\" threshold and a metric it calls \"perplexity\" -- but published no number, no day count, no bill.\n\nNeither company is bound by any of this. The real test: does Anthropic's pause actually end in January as scheduled, and does OpenAI ever publish the numbers it promised?\n\nFull breakdown at the link.",
+        "hashtags": [
+          "#Anthropic",
+          "#OpenAI",
+          "#AISafety",
+          "#AI",
+          "#Policy",
+          "#Congress"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "On Nov. 30, Anthropic and OpenAI each turned a long-running AI-safety argument into actual policy, hours apart. Anthropic disclosed a 6-week delay to its next model's pretraining and asked Congress to legislate a 60-to-90-day limit on using new AI models to improve their successors -- a limit four to six times stricter than the 14-day version Anthropic has actually adopted for itself. OpenAI separately proposed its own capability limits, tied to a metric it hasn't published yet. Neither commitment is legally binding on either company.",
+        "hashtags": [
+          "#Anthropic",
+          "#OpenAI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Anthropic wants Congress to pass a 60-90 day AI self-improvement speed limit. Its own voluntary version is 14 days. Same day, OpenAI proposed capping superintelligence with no number attached. Neither is law yet.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-01T04:21:09Z",
+        "copy": "The most checkable fact in either lab's Nov. 30 statement: the gap between what Anthropic is asking Congress to mandate and what Anthropic actually does. It holds up under a direct read of Amodei's own essay.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Anthropic delayed its next model 6 weeks, asked Congress for a 60-90 day AI self-improvement law -- then revealed its own voluntary version is 14 days. Same day, OpenAI proposed capping superintelligence, no number attached.",
+        "hashtags": [
+          "#Anthropic",
+          "#OpenAI",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-apple-siri-ai-news-publisher-partnerships-source-links",
+    "ts": "2026-11-30T23:21:15Z",
+    "export": {
+      "article_id": "newsroom-apple-siri-ai-news-publisher-partnerships-source-links",
+      "url": "https://rtfclmgzn.com/article/apple-siri-ai-news-publisher-partnerships-source-links",
+      "headline": "Apple Signs Up Two Dozen News Publishers to Feed Siri AI's Answers",
+      "hook": "Apple just signed 24 publishers to feed Siri AI -- with source links, but still no disclosed price tag.",
+      "key_facts": [
+        "Apple announced commercial partnerships with 24 publishers including the AP, BBC, CNN, and The Washington Post.",
+        "Siri AI answers will carry source-attribution links back to the original reporting.",
+        "Apple discloses no payment terms; reporting points to a usage-based revenue pool following nine-figure talks since August."
+      ],
+      "tone": "energetic, conversational",
+      "persona": "nova-reyes",
+      "section": "Products",
+      "primary_image": "assets/img/newsroom/apple-siri-ai-news-publisher-partnerships-source-links.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Apple just signed 24 news publishers -- AP, BBC, CNN, WaPo, and 20 more -- to feed Siri AI's answers, with source-attribution links in every response. What Apple still won't say: how much any of them get paid.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Apple",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-01T04:21:15Z",
+        "copy": "Apple's Siri AI deal, OpenAI's News Corp deal, and Perplexity's publisher program all share one thing: real features, real partnerships, and zero confirmed dollar figures. Three companies, three structures, the same disclosure gap.",
+        "reply_copy": "The comparison:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Apple",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Apple just formalized what it had been quietly negotiating since August: commercial partnerships with 24 news organizations to power Siri AI's answers.\n\nThe roster: the AP, BBC, CNN, The Guardian, The Washington Post, Axios, and 18 more -- with Apple saying more are coming.\n\nThe headline feature: every qualifying Siri AI answer will carry a source-attribution link back to the original story.\n\nThe gap: Apple discloses zero payment terms. Reporting points to a usage-based revenue pool, following August reports of a nine-figure budget -- but no confirmed number from either side.\n\nThat puts Apple in the same position as OpenAI's $250M News Corp deal and Perplexity's ad-revenue-share program: real deals, real features, no disclosed dollar figure. All three.\n\nFull breakdown at the link.",
+        "hashtags": [
+          "#Apple",
+          "#Siri",
+          "#AI",
+          "#Journalism",
+          "#Media",
+          "#Tech"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Apple formalized commercial partnerships with 24 news publishers -- including the AP, BBC, CNN, The Guardian, and The Washington Post -- to power Siri AI's answers, with source-attribution links promised in every qualifying response. Apple discloses no payment terms; reporting points to a usage-based revenue pool following months of nine-figure negotiations. That puts Apple in the same spot as OpenAI's News Corp deal and Perplexity's publisher program: real partnerships, real features, no confirmed dollar figure from anyone.",
+        "hashtags": [
+          "#Apple",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Apple signed 24 news publishers to feed Siri AI, with source-attribution links promised in every answer. Still undisclosed: how much anyone actually gets paid -- same gap as every comparable AI-publisher deal so far.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-01T04:21:15Z",
+        "copy": "Apple's Applebot support page says Siri AI answers \"may\" include source links -- not \"will.\" That one word is the whole ballgame on whether this is a guaranteed feature or a best-effort one.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Apple signed 24 publishers -- AP, BBC, CNN, WaPo & more -- to feed Siri AI, with source links promised. Still no disclosed price tag, same as OpenAI's News Corp deal and Perplexity's publisher program.",
+        "hashtags": [
+          "#Apple",
+          "#AI",
+          "#Journalism"
+        ],
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];

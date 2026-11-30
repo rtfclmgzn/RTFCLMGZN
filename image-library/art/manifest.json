@@ -1190,6 +1190,10 @@
     {
      "article_id": "newsroom-china-agent-authorization-rules",
      "used_at": "2026-07-17"
+    },
+    {
+     "article_id": "anthropic-openai-recursive-self-improvement-pacing-policies",
+     "used_at": "2026-11-30"
     }
    ]
   },
@@ -1967,6 +1971,10 @@
     {
      "article_id": "newsroom-qwen38-max-preview",
      "used_at": "2026-07-26"
+    },
+    {
+     "article_id": "anthropic-quantum-lattice-cryptography-cirg-not-rsa",
+     "used_at": "2026-11-30"
     }
    ]
   },
