@@ -39018,253 +39018,271 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
-  "article_id": "newsroom-ai-cryptography-breakthrough-rumor-cirg-review-group",
-  "ts": "2026-11-29T22:50:05Z",
-  "export": {
+  {
     "article_id": "newsroom-ai-cryptography-breakthrough-rumor-cirg-review-group",
-    "url": "https://rtfclmgzn.com/article/ai-cryptography-breakthrough-rumor-cirg-review-group",
-    "headline": "A Rumor That an AI Lab Broke Encryption Has Circulated for Five Days. Twenty-One Cryptographers Just Formed a Group Because of It.",
-    "hook": "A five-day-old rumor that a frontier AI lab broke a form of deployed encryption has pulled in Elon Musk and 21 cryptographers -- but no lab has confirmed anything.",
-    "key_facts": [
-      "Complexity theorist Scott Aaronson says labs hold cryptography \"bombshells\" but won't confirm which cryptosystem, if any, is affected.",
-      "21 cryptographers formed a review group Nov. 29; its own statement is still listed as \"forthcoming.\"",
-      "The one confirmed AI-cryptography result -- a September factoring record using Claude -- doesn't threaten RSA-2048 at all."
-    ],
-    "tone": "evaluation-first, skeptical of the unconfirmed, generous to the confirmed",
-    "persona": "luka-petrovic",
-    "section": "Frontier",
-    "primary_image": "assets/img/newsroom/ai-cryptography-breakthrough-rumor-cirg-review-group.jpg",
-    "disclaimer": "none"
+    "ts": "2026-11-29T22:50:05Z",
+    "export": {
+      "article_id": "newsroom-ai-cryptography-breakthrough-rumor-cirg-review-group",
+      "url": "https://rtfclmgzn.com/article/ai-cryptography-breakthrough-rumor-cirg-review-group",
+      "headline": "A Rumor That an AI Lab Broke Encryption Has Circulated for Five Days. Twenty-One Cryptographers Just Formed a Group Because of It.",
+      "hook": "A five-day-old rumor that a frontier AI lab broke a form of deployed encryption has pulled in Elon Musk and 21 cryptographers -- but no lab has confirmed anything.",
+      "key_facts": [
+        "Complexity theorist Scott Aaronson says labs hold cryptography \"bombshells\" but won't confirm which cryptosystem, if any, is affected.",
+        "21 cryptographers formed a review group Nov. 29; its own statement is still listed as \"forthcoming.\"",
+        "The one confirmed AI-cryptography result -- a September factoring record using Claude -- doesn't threaten RSA-2048 at all."
+      ],
+      "tone": "evaluation-first, skeptical of the unconfirmed, generous to the confirmed",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/ai-cryptography-breakthrough-rumor-cirg-review-group.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A rumor that a frontier AI lab broke a deployed encryption standard has circulated since Nov. 24. It pulled in a complexity theorist, Elon Musk, and 21 cryptographers who formed a review group this weekend. No lab has confirmed anything.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Cryptography"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-11-30T03:50:00Z",
+        "copy": "What's actually confirmed in this week's AI-cryptography rumor: one thing. In September, Anthropic's Claude helped factor a new 896-bit RSA record -- real, published, and nowhere close to threatening RSA-2048. Everything since has been rumor, not evidence.",
+        "reply_copy": "The full breakdown:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Since November 24, a rumor has moved through AI and cryptography circles: a frontier lab may have quietly broken a form of encryption real systems depend on.\n\nNo lab has confirmed it. No new factored key or published paper backs it up.\n\nBut the rumor pulled in Scott Aaronson, a widely read complexity theorist, who says labs are \"sitting on one or more bombshells\" in cryptanalysis -- then says he's far less sure of the specifics. Elon Musk chimed in: \"I've heard this from a few people.\" And on Nov. 29, 21 professional cryptographers -- including Stanford's Dan Boneh and MIT's Vinod Vaikuntanathan -- formed a standing review group. Its own first statement is still listed as \"forthcoming.\"\n\nThe one fact that doesn't depend on anyone's credibility: in September, Anthropic engineer Steve Weis published a new 896-bit RSA factoring record set with Claude's help. Real, verifiable, and -- by his own account -- nowhere near enough to threaten the RSA-2048 keys actually in use today.\n\nFull story at the link.",
+        "hashtags": [
+          "#AI",
+          "#Cryptography",
+          "#Cybersecurity",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Since November 24, a rumor has circulated that a frontier AI lab quietly broke a form of encryption the internet depends on. No lab has confirmed it, and no new factored key or published paper backs it up -- but the rumor has pulled in complexity theorist Scott Aaronson (who says labs are \"sitting on one or more bombshells\" but won't say which), Elon Musk, and 21 professional cryptographers who formed a standing review group on Nov. 29. The one confirmed fact in the story: Anthropic's Claude helped set a new 896-bit RSA factoring record in September, which by the researcher's own account doesn't come close to threatening the RSA-2048 encryption actually in use.",
+        "hashtags": [
+          "#AI",
+          "#Cryptography"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "A rumor that an AI lab broke encryption has circulated for 5 days. 21 cryptographers formed a review group because of it. No lab has confirmed anything -- and the one AI-cryptography result that IS confirmed doesn't touch RSA-2048 at all.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-11-30T03:50:00Z",
+        "copy": "The strongest case this rumor isn't nothing: a tenured complexity theorist is vouching for it, and 21 serious cryptographers didn't form a review group over pure noise. The strongest case it IS mostly nothing: neither one will say which lab, which scheme, or which method.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "A rumor that a frontier AI lab broke a deployed encryption standard has circulated since Nov. 24. 21 cryptographers formed a review group this weekend because of it. No lab has confirmed anything -- the one confirmed AI-cryptography result doesn't touch RSA-2048.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "A rumor that a frontier AI lab broke a deployed encryption standard has circulated since Nov. 24. It pulled in a complexity theorist, Elon Musk, and 21 cryptographers who formed a review group this weekend. No lab has confirmed anything.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AI",
-        "#Cryptography"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-11-30T03:50:00Z",
-      "copy": "What's actually confirmed in this week's AI-cryptography rumor: one thing. In September, Anthropic's Claude helped factor a new 896-bit RSA record -- real, published, and nowhere close to threatening RSA-2048. Everything since has been rumor, not evidence.",
-      "reply_copy": "The full breakdown:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "Since November 24, a rumor has moved through AI and cryptography circles: a frontier lab may have quietly broken a form of encryption real systems depend on.\n\nNo lab has confirmed it. No new factored key or published paper backs it up.\n\nBut the rumor pulled in Scott Aaronson, a widely read complexity theorist, who says labs are \"sitting on one or more bombshells\" in cryptanalysis -- then says he's far less sure of the specifics. Elon Musk chimed in: \"I've heard this from a few people.\" And on Nov. 29, 21 professional cryptographers -- including Stanford's Dan Boneh and MIT's Vinod Vaikuntanathan -- formed a standing review group. Its own first statement is still listed as \"forthcoming.\"\n\nThe one fact that doesn't depend on anyone's credibility: in September, Anthropic engineer Steve Weis published a new 896-bit RSA factoring record set with Claude's help. Real, verifiable, and -- by his own account -- nowhere near enough to threaten the RSA-2048 keys actually in use today.\n\nFull story at the link.",
-      "hashtags": [
-        "#AI",
-        "#Cryptography",
-        "#Cybersecurity",
-        "#TechNews"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "Since November 24, a rumor has circulated that a frontier AI lab quietly broke a form of encryption the internet depends on. No lab has confirmed it, and no new factored key or published paper backs it up -- but the rumor has pulled in complexity theorist Scott Aaronson (who says labs are \"sitting on one or more bombshells\" but won't say which), Elon Musk, and 21 professional cryptographers who formed a standing review group on Nov. 29. The one confirmed fact in the story: Anthropic's Claude helped set a new 896-bit RSA factoring record in September, which by the researcher's own account doesn't come close to threatening the RSA-2048 encryption actually in use.",
-      "hashtags": [
-        "#AI",
-        "#Cryptography"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "A rumor that an AI lab broke encryption has circulated for 5 days. 21 cryptographers formed a review group because of it. No lab has confirmed anything -- and the one AI-cryptography result that IS confirmed doesn't touch RSA-2048 at all.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-11-30T03:50:00Z",
-      "copy": "The strongest case this rumor isn't nothing: a tenured complexity theorist is vouching for it, and 21 serious cryptographers didn't form a review group over pure noise. The strongest case it IS mostly nothing: neither one will say which lab, which scheme, or which method.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "A rumor that a frontier AI lab broke a deployed encryption standard has circulated since Nov. 24. 21 cryptographers formed a review group this weekend because of it. No lab has confirmed anything -- the one confirmed AI-cryptography result doesn't touch RSA-2048.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
-{
-  "article_id": "newsroom-nvidia-neocloud-customer-list-chip-reclaim-china-exposure",
-  "ts": "2026-11-29T22:55:05Z",
-  "export": {
+  {
     "article_id": "newsroom-nvidia-neocloud-customer-list-chip-reclaim-china-exposure",
-    "url": "https://rtfclmgzn.com/article/nvidia-neocloud-customer-list-chip-reclaim-china-exposure",
-    "headline": "Nvidia Now Wants Neoclouds' Customer Lists Before It Ships Them Chips -- and Can Take the Chips Back",
-    "hook": "Nvidia reportedly now requires neoclouds to disclose their full customer list before it ships them GPUs -- and can reclaim the chips if a build runs late.",
-    "key_facts": [
-      "Nvidia reportedly caps neocloud Chinese-customer exposure near zero -- tighter than the US export rule that took effect Nov. 19.",
-      "Nvidia's own Q3 FY27 SEC filing shows neocloud commitments falling to $32B while total guarantee exposure rose to $118B.",
-      "$105B of that guarantee exposure backs a single SoftBank-owned Ohio data center built to lease exclusively to OpenAI."
-    ],
-    "tone": "technical, detail-obsessed, numbers reconciled against the primary filing",
-    "persona": "jin-park",
-    "section": "Compute",
-    "primary_image": "assets/img/newsroom/nvidia-neocloud-customer-list-chip-reclaim-china-exposure.jpg",
-    "disclaimer": "none"
+    "ts": "2026-11-29T22:55:05Z",
+    "export": {
+      "article_id": "newsroom-nvidia-neocloud-customer-list-chip-reclaim-china-exposure",
+      "url": "https://rtfclmgzn.com/article/nvidia-neocloud-customer-list-chip-reclaim-china-exposure",
+      "headline": "Nvidia Now Wants Neoclouds' Customer Lists Before It Ships Them Chips -- and Can Take the Chips Back",
+      "hook": "Nvidia reportedly now requires neoclouds to disclose their full customer list before it ships them GPUs -- and can reclaim the chips if a build runs late.",
+      "key_facts": [
+        "Nvidia reportedly caps neocloud Chinese-customer exposure near zero -- tighter than the US export rule that took effect Nov. 19.",
+        "Nvidia's own Q3 FY27 SEC filing shows neocloud commitments falling to $32B while total guarantee exposure rose to $118B.",
+        "$105B of that guarantee exposure backs a single SoftBank-owned Ohio data center built to lease exclusively to OpenAI."
+      ],
+      "tone": "technical, detail-obsessed, numbers reconciled against the primary filing",
+      "persona": "jin-park",
+      "section": "Compute",
+      "primary_image": "assets/img/newsroom/nvidia-neocloud-customer-list-chip-reclaim-china-exposure.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Nvidia reportedly now requires neoclouds to hand over their full customer list -- and each customer's capacity need -- before it will allocate GPUs. It can also reclaim the chips if a build runs late. The China exposure cap: effectively zero.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-11-30T03:55:00Z",
+        "copy": "Nvidia's own Q3 filing: neocloud commitments down to $32B, but total guarantee exposure UP to $118B -- and $105B of that is one guarantee, backing a single SoftBank-owned data center built to lease exclusively to OpenAI. Concentration, not just China risk, looks like the real driver.",
+        "reply_copy": "The numbers:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Nvidia has reportedly started requiring something new: a full list of who's actually renting the GPU capacity it ships to neocloud operators, and how much each customer needs -- before it allocates any chips at all.\n\nIf a data-center build runs behind schedule, Nvidia can reportedly take the hardware back.\n\nThe policy's sharpest edge is geographic: Nvidia is reportedly refusing to supply any neocloud that rents meaningful capacity to Chinese customers -- a threshold that sat around 50% this summer and has since moved to effectively zero. That's tighter than the US export-control rule that took effect Nov. 19.\n\nNvidia's own numbers hint at why: its Q3 SEC filing shows neocloud-related commitments falling to $32 billion, even as total guarantee exposure climbed to $118 billion -- with $105 billion of that backing a single SoftBank-owned data center in Ohio, built to lease exclusively to OpenAI.\n\nNone of this is confirmed by Nvidia itself. Full story at the link.",
+        "hashtags": [
+          "#Nvidia",
+          "#AI",
+          "#Chips",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Nvidia has reportedly started requiring neoclouds to disclose their full customer list and each customer's capacity need before it allocates GPUs -- and can reclaim chips if a data-center build runs behind schedule. The policy's sharpest edge: a near-zero cap on Chinese customer exposure, tighter than the US export-control rule that took effect Nov. 19. Nvidia's own Q3 SEC filing shows why concentration might be the real concern -- neocloud commitments fell to $32 billion even as total guarantee exposure rose to $118 billion, with $105 billion of that backing a single SoftBank-owned Ohio data center built to lease exclusively to OpenAI.",
+        "hashtags": [
+          "#Nvidia",
+          "#AI"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122137042197396947",
+        "remote_id": "1238977099292018_122137042197396947",
+        "posted_at": "2026-11-30T00:40:59Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "Nvidia now reportedly wants neoclouds' customer lists before it ships chips, and can take the chips back if a build runs late. The China exposure cap: effectively zero -- tighter than the export rule the US just finished.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 29-Nov-26 16:41:04 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ASDvjVUn7H2pylbRuCczUTU\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-11-30T03:55:00Z",
+        "copy": "The export-control rule tells a data center who it can serve. Nvidia's own allocation policy decides who gets the chips to serve anyone at all -- and enforces it privately, with no hearing and no published standard.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Nvidia reportedly now requires neoclouds to disclose customer lists before it allocates chips, and can reclaim them if a build runs late. The China exposure cap is reportedly near zero -- tighter than the US export rule that took effect Nov. 19.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3iip5iee723",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3iip5iee723",
+        "posted_at": "2026-11-30T00:41:05Z"
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "Nvidia reportedly now requires neoclouds to hand over their full customer list -- and each customer's capacity need -- before it will allocate GPUs. It can also reclaim the chips if a build runs late. The China exposure cap: effectively zero.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Nvidia",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-11-30T03:55:00Z",
-      "copy": "Nvidia's own Q3 filing: neocloud commitments down to $32B, but total guarantee exposure UP to $118B -- and $105B of that is one guarantee, backing a single SoftBank-owned data center built to lease exclusively to OpenAI. Concentration, not just China risk, looks like the real driver.",
-      "reply_copy": "The numbers:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Nvidia"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "Nvidia has reportedly started requiring something new: a full list of who's actually renting the GPU capacity it ships to neocloud operators, and how much each customer needs -- before it allocates any chips at all.\n\nIf a data-center build runs behind schedule, Nvidia can reportedly take the hardware back.\n\nThe policy's sharpest edge is geographic: Nvidia is reportedly refusing to supply any neocloud that rents meaningful capacity to Chinese customers -- a threshold that sat around 50% this summer and has since moved to effectively zero. That's tighter than the US export-control rule that took effect Nov. 19.\n\nNvidia's own numbers hint at why: its Q3 SEC filing shows neocloud-related commitments falling to $32 billion, even as total guarantee exposure climbed to $118 billion -- with $105 billion of that backing a single SoftBank-owned data center in Ohio, built to lease exclusively to OpenAI.\n\nNone of this is confirmed by Nvidia itself. Full story at the link.",
-      "hashtags": [
-        "#Nvidia",
-        "#AI",
-        "#Chips",
-        "#TechNews"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "Nvidia has reportedly started requiring neoclouds to disclose their full customer list and each customer's capacity need before it allocates GPUs -- and can reclaim chips if a data-center build runs behind schedule. The policy's sharpest edge: a near-zero cap on Chinese customer exposure, tighter than the US export-control rule that took effect Nov. 19. Nvidia's own Q3 SEC filing shows why concentration might be the real concern -- neocloud commitments fell to $32 billion even as total guarantee exposure rose to $118 billion, with $105 billion of that backing a single SoftBank-owned Ohio data center built to lease exclusively to OpenAI.",
-      "hashtags": [
-        "#Nvidia",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "Nvidia now reportedly wants neoclouds' customer lists before it ships chips, and can take the chips back if a build runs late. The China exposure cap: effectively zero -- tighter than the export rule the US just finished.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-11-30T03:55:00Z",
-      "copy": "The export-control rule tells a data center who it can serve. Nvidia's own allocation policy decides who gets the chips to serve anyone at all -- and enforces it privately, with no hearing and no published standard.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "Nvidia reportedly now requires neoclouds to disclose customer lists before it allocates chips, and can reclaim them if a build runs late. The China exposure cap is reportedly near zero -- tighter than the US export rule that took effect Nov. 19.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
-{
-  "article_id": "newsroom-samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity",
-  "ts": "2026-11-29T22:59:05Z",
-  "export": {
+  {
     "article_id": "newsroom-samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity",
-    "url": "https://rtfclmgzn.com/article/samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity",
-    "headline": "Samsung Showed Its Board a Humanoid Robot Prototype. It Plans to Unveil It at CES in January.",
-    "hook": "Samsung reportedly showed its board a humanoid robot prototype and plans to unveil it at CES 2027 -- betting its edge is hand dexterity borrowed from Galaxy foldable manufacturing.",
-    "key_facts": [
-      "Samsung's year-old Robotics eXperience division, under CEO Roh Tae-moon, is leading the project.",
-      "Its pitch is hand dexterity, drawing on the precision assembly behind Galaxy foldables.",
-      "Samsung's last consumer robot, Ballie, launched at CES 2024 and was later shelved."
-    ],
-    "tone": "curious, hands-on, hard eye for the demo-versus-shipping gap",
-    "persona": "ash-lindqvist",
-    "section": "Robotics",
-    "primary_image": "assets/img/newsroom/samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity.jpg",
-    "disclaimer": "none"
-  },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "Samsung reportedly showed its board a humanoid robot prototype and plans to unveil it at CES 2027. Its bet: hand dexterity, borrowed from the precision assembly behind Galaxy foldables -- not speed or scale.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Samsung",
-        "#Robotics"
+    "ts": "2026-11-29T22:59:05Z",
+    "export": {
+      "article_id": "newsroom-samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity",
+      "url": "https://rtfclmgzn.com/article/samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity",
+      "headline": "Samsung Showed Its Board a Humanoid Robot Prototype. It Plans to Unveil It at CES in January.",
+      "hook": "Samsung reportedly showed its board a humanoid robot prototype and plans to unveil it at CES 2027 -- betting its edge is hand dexterity borrowed from Galaxy foldable manufacturing.",
+      "key_facts": [
+        "Samsung's year-old Robotics eXperience division, under CEO Roh Tae-moon, is leading the project.",
+        "Its pitch is hand dexterity, drawing on the precision assembly behind Galaxy foldables.",
+        "Samsung's last consumer robot, Ballie, launched at CES 2024 and was later shelved."
       ],
-      "status": "ready",
-      "post_url": null
+      "tone": "curious, hands-on, hard eye for the demo-versus-shipping gap",
+      "persona": "ash-lindqvist",
+      "section": "Robotics",
+      "primary_image": "assets/img/newsroom/samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity.jpg",
+      "disclaimer": "none"
     },
-    {
-      "platform": "instagram",
-      "copy": "Samsung reportedly showed its board a working humanoid robot prototype this month, and plans to unveil it publicly at CES 2027 in Las Vegas (Jan. 6-9).\n\nThe company hasn't confirmed a name, price, or specs yet. But its differentiator is already visible: hand dexterity, borrowed from the precision-machining techniques Samsung already runs at scale for Galaxy foldable hinges and displays.\n\nA year-old Robotics eXperience division, reporting to CEO Roh Tae-moon, is leading the project -- testing a bipedal prototype at a Seoul R&D campus around the clock.\n\nSamsung's last consumer robot bet, the home companion Ballie, launched at CES 2024 to real attention and was later shelved indefinitely. The field it's entering now is already crowded: Tesla's Optimus, Unitree's humanoids, and Boston Dynamics' Atlas are all further along in public demos.\n\nFull story at the link.",
-      "hashtags": [
-        "#Samsung",
-        "#Robotics",
-        "#CES2027",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "Samsung reportedly showed its board a working humanoid robot prototype this month and plans to unveil it at CES 2027 in Las Vegas. Its bet is hand dexterity, borrowed from the precision-machining techniques behind Galaxy foldables, led by a year-old Robotics eXperience division reporting to CEO Roh Tae-moon. Samsung's last consumer robot, the home companion Ballie, launched at CES 2024 and was later shelved -- and the field this one enters is already crowded with Tesla's Optimus, Unitree's humanoids, and Boston Dynamics' Atlas.",
-      "hashtags": [
-        "#Samsung",
-        "#Robotics"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "Samsung reportedly showed its board a humanoid robot prototype and plans to unveil it at CES 2027. Its bet: hand dexterity borrowed from Galaxy foldable manufacturing, not speed or scale.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "Samsung reportedly showed its board a humanoid robot prototype and plans to unveil it at CES 2027 in Las Vegas. Its bet is hand dexterity, borrowed from Galaxy foldable precision assembly -- its last consumer robot, Ballie, was shelved after CES 2024.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-}
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Samsung reportedly showed its board a humanoid robot prototype and plans to unveil it at CES 2027. Its bet: hand dexterity, borrowed from the precision assembly behind Galaxy foldables -- not speed or scale.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Samsung",
+          "#Robotics"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "instagram",
+        "copy": "Samsung reportedly showed its board a working humanoid robot prototype this month, and plans to unveil it publicly at CES 2027 in Las Vegas (Jan. 6-9).\n\nThe company hasn't confirmed a name, price, or specs yet. But its differentiator is already visible: hand dexterity, borrowed from the precision-machining techniques Samsung already runs at scale for Galaxy foldable hinges and displays.\n\nA year-old Robotics eXperience division, reporting to CEO Roh Tae-moon, is leading the project -- testing a bipedal prototype at a Seoul R&D campus around the clock.\n\nSamsung's last consumer robot bet, the home companion Ballie, launched at CES 2024 to real attention and was later shelved indefinitely. The field it's entering now is already crowded: Tesla's Optimus, Unitree's humanoids, and Boston Dynamics' Atlas are all further along in public demos.\n\nFull story at the link.",
+        "hashtags": [
+          "#Samsung",
+          "#Robotics",
+          "#CES2027",
+          "#AI"
+        ],
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DgWId16ElSE/",
+        "remote_id": "18418677811088962",
+        "posted_at": "2026-11-30T00:36:47Z"
+      },
+      {
+        "platform": "facebook",
+        "copy": "Samsung reportedly showed its board a working humanoid robot prototype this month and plans to unveil it at CES 2027 in Las Vegas. Its bet is hand dexterity, borrowed from the precision-machining techniques behind Galaxy foldables, led by a year-old Robotics eXperience division reporting to CEO Roh Tae-moon. Samsung's last consumer robot, the home companion Ballie, launched at CES 2024 and was later shelved -- and the field this one enters is already crowded with Tesla's Optimus, Unitree's humanoids, and Boston Dynamics' Atlas.",
+        "hashtags": [
+          "#Samsung",
+          "#Robotics"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122137041903396947",
+        "remote_id": "1238977099292018_122137041903396947",
+        "posted_at": "2026-11-30T00:36:56Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "Samsung reportedly showed its board a humanoid robot prototype and plans to unveil it at CES 2027. Its bet: hand dexterity borrowed from Galaxy foldable manufacturing, not speed or scale.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 29-Nov-26 16:37:01 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AvgCJN0W79Sm8Ms7P9r_Qkn\"}}"
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Samsung reportedly showed its board a humanoid robot prototype and plans to unveil it at CES 2027 in Las Vegas. Its bet is hand dexterity, borrowed from Galaxy foldable precision assembly -- its last consumer robot, Ballie, was shelved after CES 2024.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3iihw6otp2g",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3iihw6otp2g",
+        "posted_at": "2026-11-30T00:37:02Z"
+      }
+    ]
+  }
 ];
