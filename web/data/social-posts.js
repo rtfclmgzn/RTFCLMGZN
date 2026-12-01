@@ -39382,8 +39382,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI",
           "#Anthropic"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3llfdhvy42r",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3llfdhvy42r",
+        "posted_at": "2026-12-01T06:07:16Z"
       }
     ]
   },
@@ -39457,8 +39459,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#Anthropic",
           "#OpenAI"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122137281957396947",
+        "remote_id": "1238977099292018_122137281957396947",
+        "posted_at": "2026-12-01T06:03:08Z"
       },
       {
         "platform": "threads",
@@ -39484,8 +39488,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#OpenAI",
           "#AISafety"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3ll65abdf2u",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3ll65abdf2u",
+        "posted_at": "2026-12-01T06:03:14Z"
       }
     ]
   },
@@ -39521,7 +39527,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -39536,7 +39542,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -39549,8 +39557,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#Media",
           "#Tech"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DgZSIDZGlt8/",
+        "remote_id": "18026330276953591",
+        "posted_at": "2026-12-01T05:58:55Z"
       },
       {
         "platform": "facebook",
@@ -39559,16 +39569,18 @@ window.RTFC_SOCIAL_POSTS = [
           "#Apple",
           "#AI"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122137281477396947",
+        "remote_id": "1238977099292018_122137281477396947",
+        "posted_at": "2026-12-01T05:59:04Z"
       },
       {
         "platform": "threads",
         "copy": "Apple signed 24 news publishers to feed Siri AI, with source-attribution links promised in every answer. Still undisclosed: how much anyone actually gets paid -- same gap as every comparable AI-publisher deal so far.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 30-Nov-26 15:38:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AkOmaXvziMivQF_M3s9xCKf\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 30-Nov-26 21:59:09 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AHIjR5LwEee4NsWp0OQQolw\"}}"
       },
       {
         "platform": "threads",
@@ -39576,7 +39588,9 @@ window.RTFC_SOCIAL_POSTS = [
         "not_before": "2026-12-01T04:21:15Z",
         "copy": "Apple's Applebot support page says Siri AI answers \"may\" include source links -- not \"will.\" That one word is the whole ballgame on whether this is a guaranteed feature or a best-effort one.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 30-Nov-26 21:59:10 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A7UaxigM1_T7qtMy2BqJc6G\"}}"
       },
       {
         "platform": "bluesky",
