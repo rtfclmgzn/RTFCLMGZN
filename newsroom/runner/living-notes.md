@@ -1845,3 +1845,24 @@
   spelling the number as a word in prose (house style's "spell out one-nine"
   rule) does not satisfy this, since the check is a literal digit-string
   search, not number parsing.
+
+- **2026-12-01T06:52:21Z cycle** (newsroom cycle): `verify_covers.py pick`
+  let through a library image (`art-067-mission-control-network-map`) whose
+  last recorded use was exactly 90 days before today -- `pick`'s own
+  `COOLDOWN_DAYS = 90` cooldown filter treated it as available, but the
+  separate `check` subcommand's perceptual-near-duplicate detector then
+  failed it as a collision against that same prior use. Both commands use
+  the same 90-day constant, so this reads like a boundary inconsistency
+  (`pick`'s "is it available" test and `check`'s "is it too similar" test
+  disagree at the exact edge of the window) rather than two different
+  policies -- worth a dedicated look at whether one of the two comparisons
+  should use `>=` instead of `>`. Practical effect this cycle: `pick --apply`
+  succeeded and looked clean, and the mismatch was only caught by running
+  `check` afterward per §4d -- a cycle that skipped §4d (it's easy to treat
+  as a no-op on a publish cycle) would have shipped a real duplicate. Fixed
+  by generating fresh art for the two affected articles and removing the
+  resulting stale `used_in` manifest entries (don't round-trip the whole
+  manifest through `json.dump` to do this -- it reserializes with different
+  indentation and produces a ~9,600-line diff for a 1-line removal; edit the
+  specific `used_in` array in place instead, same lesson the 2026-10-?? entry
+  already logged for `newsroom-articles.js`/`figures.js`).
