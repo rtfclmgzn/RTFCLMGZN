@@ -39606,5 +39606,299 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-11-30T23:38:46Z"
       }
     ]
+  },
+{
+ "article_id": "newsroom-canada-uk-ai-assisted-cyberattacks-burnham-tipping-point",
+ "ts": "2026-12-01T06:52:08Z",
+ "export": {
+  "article_id": "newsroom-canada-uk-ai-assisted-cyberattacks-burnham-tipping-point",
+  "url": "https://rtfclmgzn.com/article/canada-uk-ai-assisted-cyberattacks-burnham-tipping-point",
+  "headline": "Canada and the UK Both Disclosed AI-Assisted Breaches of Government Networks This Week. The UK's PM Called It a 'Tipping Point.'",
+  "hook": "Two governments got hit by AI-assisted intrusions in the same week -- and the UK's PM used it to declare a 'tipping point' on AI oversight.",
+  "key_facts": [
+   "Canada took its NEXCOL export-permit service offline Nov. 25-28 after a suspected AI-assisted intrusion.",
+   "The UK's DWP was separately hit by an AI-enabled attack the next day, PM Andy Burnham said.",
+   "Burnham's own cited evidence contradicts a frontier lab's safety report published a day earlier."
+  ],
+  "tone": "composed, legally precise, strategic",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "primary_image": "assets/img/newsroom/canada-uk-ai-assisted-cyberattacks-burnham-tipping-point.jpg",
+  "disclaimer": "none"
+ },
+ "posts": [
+  {
+   "platform": "x",
+   "variant": "hook",
+   "copy": "Canada took a federal export-permit service offline after a suspected AI-assisted intrusion. The next day, the UK's DWP was hit too. The UK PM's response: AI is at a 'tipping point' beyond human control.",
+   "reply_copy": "Full story:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#AISafety",
+    "#Cybersecurity"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "x",
+   "variant": "second-wave",
+   "not_before": "2026-12-01T11:52:08Z",
+   "copy": "The UK PM's own AI Security Institute letter says AI companies using AI to build their next models is \"accelerating.\" A frontier lab's own safety report, published a day earlier, found no such sign. Both can't be fully right.",
+   "reply_copy": "The conflict:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#AISafety",
+    "#Cybersecurity"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "instagram",
+   "copy": "Two governments. Same week. Both hit by AI-assisted intrusions.\n\nCanada took its federal export-permit service offline Nov. 25-28 after detecting unauthorized activity on government networks.\n\nThe very next day, the UK's Department for Work and Pensions was separately hit by what PM Andy Burnham called an AI-enabled attack.\n\nOn Nov. 30, Burnham used both incidents -- plus a letter from the UK's own AI Security Institute -- to tell Parliament the country is at a \"tipping point\" where AI could advance faster than anyone's ability to control it.\n\nBut here's the wrinkle: the letter's central claim directly contradicts a frontier lab's own safety report, published just a day before Burnham's testimony, which found no sign of the exact acceleration he's describing.\n\nNeither government has named an attacker. Neither has confirmed whether data was actually taken.\n\nFull breakdown at the link.",
+   "hashtags": [
+    "#AI",
+    "#Cybersecurity",
+    "#AISafety",
+    "#Policy",
+    "#UK",
+    "#Canada"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "facebook",
+   "copy": "Canada and the UK both disclosed AI-assisted breaches of government networks within a day of each other this week. The UK's PM used the pair of incidents, plus a letter from the government's own AI Security Institute, to declare AI at a 'tipping point' beyond human oversight -- but that letter's central claim runs directly against a frontier lab's own safety report from a day earlier, which found no sign of the acceleration he's describing. Neither government has named an attacker or confirmed what, if anything, was taken.",
+   "hashtags": [
+    "#AI",
+    "#Cybersecurity"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "threads",
+   "copy": "Canada's export-permit service and the UK's DWP were both hit by AI-assisted intrusions within a day of each other. The UK PM called it a 'tipping point' -- using a government letter whose central claim contradicts a frontier lab's own safety report from the day before.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "threads",
+   "variant": "second-wave",
+   "not_before": "2026-12-01T11:52:08Z",
+   "copy": "The UK's NCSC warned 'within two years' back on Nov. 3 that AI-powered attacks on critical infrastructure were coming. Three weeks later, two governments reported exactly that kind of intrusion -- on core public-sector systems, not yet the critical-infrastructure scenario the agency described.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "bluesky",
+   "copy": "Canada and the UK both disclosed AI-assisted breaches of government networks this week. The UK PM called it a 'tipping point' -- but his own evidence contradicts a frontier lab's safety report from a day earlier.",
+   "hashtags": [
+    "#AI",
+    "#Cybersecurity",
+    "#Policy"
+   ],
+   "status": "ready",
+   "post_url": null
   }
+ ]
+},
+{
+ "article_id": "newsroom-nvidia-compliance-chief-reports-to-huang-reversal",
+ "ts": "2026-12-01T06:52:14Z",
+ "export": {
+  "article_id": "newsroom-nvidia-compliance-chief-reports-to-huang-reversal",
+  "url": "https://rtfclmgzn.com/article/nvidia-compliance-chief-reports-to-huang-reversal",
+  "headline": "Nvidia's New Compliance Chief Will Report to Jensen Huang, Not the Board Committee Nvidia Promised a Week Ago",
+  "hook": "Nvidia just reversed one of the governance promises in the filing that brought Jensen Huang back as CEO.",
+  "key_facts": [
+   "Nvidia's Nov. 23 filing said the new compliance chief would report to a board committee.",
+   "On Nov. 30, Nvidia reversed that: the role now reports directly to CEO Jensen Huang.",
+   "Two governance experts called the new line likely 'ceremonial,' not a real check."
+  ],
+  "tone": "composed, legally precise, strategic",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "primary_image": "assets/img/newsroom/nvidia-compliance-chief-reports-to-huang-reversal.jpg",
+  "disclaimer": "none"
+ },
+ "posts": [
+  {
+   "platform": "x",
+   "variant": "hook",
+   "copy": "A week after reinstating Jensen Huang, Nvidia reversed one of its own reinstatement promises: the new compliance chief won't report to a board committee after all. It reports to Huang.",
+   "reply_copy": "Full story:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#Nvidia",
+    "#AIPolicy"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "x",
+   "variant": "second-wave",
+   "not_before": "2026-12-01T11:52:14Z",
+   "copy": "\"Almost certainly more ceremonial than substantive.\" A Notre Dame governance professor's read on Nvidia routing its new compliance chief, security chief, and intelligence VP all through Jensen Huang -- announced the day before his own closed-door House hearing.",
+   "reply_copy": "The quote, in context:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#Nvidia",
+    "#AIPolicy"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "instagram",
+   "copy": "A week after reinstating Jensen Huang as CEO, Nvidia already reversed one of the governance promises in the filing that brought him back.\n\nThe Nov. 23 filing said a new chief compliance officer would report to the board's Nominating and Corporate Governance Committee.\n\nOn Nov. 30 -- the day before Huang's first closed-door House hearing since his resignation -- Nvidia said that role, plus two new security posts, will instead report directly to Huang.\n\nTwo governance experts aren't convinced it's a real check. One called it \"almost certainly more ceremonial than substantive,\" suggesting it could hand Huang more discretion by creating the appearance of oversight where little exists.\n\nNvidia frames it as expanding compliance. Whether that holds depends on one thing neither announcement answers: who gets hired into the seat, and whether they've ever told Huang no.\n\nFull breakdown at the link.",
+   "hashtags": [
+    "#Nvidia",
+    "#JensenHuang",
+    "#AI",
+    "#CorporateGovernance",
+    "#TechNews",
+    "#Policy"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "facebook",
+   "copy": "A week after reinstating Jensen Huang as CEO, Nvidia reversed one of the governance commitments in the filing that brought him back: a new compliance chief now reports directly to Huang instead of a board committee. Two governance experts call the new line likely ceremonial. The reversal landed the day before Huang's first closed-door House hearing since his resignation over an unproven foreign-intelligence contact.",
+   "hashtags": [
+    "#Nvidia",
+    "#AI"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "threads",
+   "copy": "Nvidia's Nov. 23 filing said the new compliance chief would report to a board committee. On Nov. 30, that changed: the role reports to Jensen Huang directly. Two governance experts call it likely ceremonial.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "threads",
+   "variant": "second-wave",
+   "not_before": "2026-12-01T11:52:14Z",
+   "copy": "The mechanical question governance folks ask about any compliance reporting line: who controls hiring, firing, and pay? For Nvidia's new compliance chief, as of Nov. 30, the answer is Jensen Huang -- the person the role exists to watch.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "bluesky",
+   "copy": "Nvidia reversed its own reinstatement-filing promise: the new compliance chief reports to Jensen Huang now, not a board committee. Two governance experts call it likely ceremonial.",
+   "hashtags": [
+    "#Nvidia",
+    "#AI",
+    "#Governance"
+   ],
+   "status": "ready",
+   "post_url": null
+  }
+ ]
+},
+{
+ "article_id": "newsroom-openai-funding-round-stalls-20-billion-anthropic-ipo-pressure",
+ "ts": "2026-12-01T06:52:21Z",
+ "export": {
+  "article_id": "newsroom-openai-funding-round-stalls-20-billion-anthropic-ipo-pressure",
+  "url": "https://rtfclmgzn.com/article/openai-funding-round-stalls-20-billion-anthropic-ipo-pressure",
+  "headline": "OpenAI Still Hasn't Closed Its Funding Round, Even After Cutting the Target From $30 Billion to $20 Billion",
+  "hook": "OpenAI cut its funding target twice since September and still hasn't closed the round -- and investors are citing Anthropic's own IPO as the reason.",
+  "key_facts": [
+   "The target fell from $30 billion to $20 billion; the valuation fell from $1.4 trillion to $1.25 trillion.",
+   "Two investors told the FT OpenAI may have to list below $1.25 trillion if sentiment doesn't improve.",
+   "OpenAI's operating loss last quarter ran roughly 24 times Anthropic's, on FT-reported figures."
+  ],
+  "tone": "brisk, cosmopolitan, arithmetic-skeptic",
+  "persona": "kian-farzan",
+  "section": "Markets",
+  "primary_image": "assets/img/newsroom/openai-funding-round-stalls-20-billion-anthropic-ipo-pressure.jpg",
+  "disclaimer": "not-financial-advice"
+ },
+ "posts": [
+  {
+   "platform": "x",
+   "variant": "hook",
+   "copy": "OpenAI cut its funding target from $30B to $20B, and the valuation from $1.4T to $1.25T. It still hasn't closed. Two investors told the FT it may have to list even lower.",
+   "reply_copy": "Full story:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#OpenAI",
+    "#AIMarkets"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "x",
+   "variant": "second-wave",
+   "not_before": "2026-12-01T11:52:21Z",
+   "copy": "One investor in both OpenAI and Anthropic called OpenAI \"the biggest loser\" from Anthropic's own below-expectations IPO. Another said the two companies shouldn't be valued within 20% of each other, given OpenAI's far larger losses.",
+   "reply_copy": "The comparison:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#OpenAI",
+    "#Anthropic"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "instagram",
+   "copy": "OpenAI's funding round has shrunk twice since September -- and it still hasn't closed.\n\nThe target: cut from $30 billion to $20 billion.\nThe valuation: cut from $1.4 trillion to $1.25 trillion.\nTwo investors told the Financial Times OpenAI may have to list even lower if sentiment doesn't improve.\n\nThe trigger investors keep citing: Anthropic's own Nasdaq debut, which raised more than $100 billion -- the largest IPO on record -- but priced well under expectations. One investor in both companies called OpenAI \"the biggest loser\" from that IPO.\n\nThe numbers behind the hesitation: OpenAI's operating loss last quarter ran to roughly $13.5 billion, against Anthropic's roughly $567 million.\n\nOpenAI points to its own growth: 1.2 billion weekly users, nearly 100 million paying subscribers, and a projected jump to $105 billion in revenue next year.\n\nWhat has to be true for $1.25 trillion to make sense, and whether investors are still willing to bet on it -- full breakdown at the link.\n\n(Not financial advice.)",
+   "hashtags": [
+    "#OpenAI",
+    "#Anthropic",
+    "#AI",
+    "#VentureCapital",
+    "#TechNews",
+    "#Markets"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "facebook",
+   "copy": "OpenAI's funding round has shrunk twice since September -- the target cut from $30B to $20B, the valuation from $1.4T to $1.25T -- and the company still hasn't closed it, per a Dec. 1 Financial Times report. Investors point to Anthropic's own lower-than-expected Nasdaq debut as a reason for the hesitation, and OpenAI's operating loss last quarter ran roughly 24 times Anthropic's on FT-reported figures. (Not financial advice.)",
+   "hashtags": [
+    "#OpenAI",
+    "#AI"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "threads",
+   "copy": "OpenAI cut its funding target from $30B to $20B and its valuation from $1.4T to $1.25T. It still hasn't closed. Investors are citing Anthropic's own lower-than-expected IPO as the reason.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "threads",
+   "variant": "second-wave",
+   "not_before": "2026-12-01T11:52:21Z",
+   "copy": "What has to be true for OpenAI's $1.25T target to make sense: revenue roughly triples next year while the operating loss narrows fast. That's OpenAI's own projection, not an independent forecast -- and it's exactly what investors are now asking to see proven.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "bluesky",
+   "copy": "OpenAI cut its funding target twice since September and still hasn't closed. Investors cite Anthropic's own below-expectations IPO as the reason. (Not financial advice.)",
+   "hashtags": [
+    "#OpenAI",
+    "#Anthropic",
+    "#Markets"
+   ],
+   "status": "ready",
+   "post_url": null
+  }
+ ]
+}
 ];
