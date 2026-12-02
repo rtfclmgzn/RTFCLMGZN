@@ -2285,6 +2285,31 @@ this order, and mark it done here.
    cycle; did not force one. Same two §3e/§3f next steps as every entry
    since 2026-08-30, still open.
 
+   PARTIAL, checked (2026-12-02T17:33:40Z cycle) -- re-checked before
+   writing, since this cycle's own two articles (AWS re:Invent's Anthropic/
+   OpenAI on-premises-AI-Factories synthesis, and Kernel's $60M Series B
+   brief) plus the full §4b/§4c/§4d passes were already the required work;
+   guide cadence read 4 days (a guide published 2026-11-28), under the
+   >4-day threshold, so §3d needed no action. §3c backfill search
+   (`component_audit`-style component-floor check) re-ran and found zero
+   articles below their format's component floor -- still empty. Both
+   §3e/§3f blockers unchanged, re-confirmed by reading the files directly:
+   `ALLOWED_PREFIXES` in `verify_publish_surface.py` still reads `("web/",
+   "docs/operations/releases/", "image-library/art/manifest.json")`
+   (`functions/` and `newsroom/` both absent), `which wrangler` returns
+   nothing on this runner, and `find . -iname "issue-001.json"` still
+   returns nothing. No new `primer-issue.js`-only candidate found this
+   cycle; did not force one. Separately: this cycle's first cover pick for
+   the Kernel brief (`art-035-boardroom-over-the-server-vault`) hit the
+   exact same unrecorded-collision failure mode the 2026-12-02T07:45Z entry
+   above already logged -- `check` failed it as an identical-file match
+   against the BIS/Megaspeed article from 2026-11-28, which still has no
+   `used_in` entry on `art-035` despite using it. Did not chase the
+   unrecorded-use source again (already flagged for a future audit above);
+   fixed by generating fresh art for the Kernel brief instead and removing
+   the rejected pick's `used_in` entry before it ever shipped. Same two
+   §3e/§3f next steps as every entry since 2026-08-30, still open.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -2943,6 +2968,16 @@ open.
 since this cycle's own three articles (see the §3e entry above) plus the
 full §4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES`
 in `verify_publish_surface.py` still reads `("web/",
+"docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
+still returns nothing, and `which wrangler` returns nothing on this runner.
+No item worked. Same two next steps as every entry since 2026-08-30, still
+open.
+
+**Status (2026-12-02T17:33:40Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own two articles (see the §3e entry above) plus the full
+§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES` in
+`verify_publish_surface.py` still reads `("web/",
 "docs/operations/releases/", "image-library/art/manifest.json")`
 (`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
 still returns nothing, and `which wrangler` returns nothing on this runner.
