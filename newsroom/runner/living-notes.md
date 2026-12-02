@@ -1866,3 +1866,28 @@
   indentation and produces a ~9,600-line diff for a 1-line removal; edit the
   specific `used_in` array in place instead, same lesson the 2026-10-?? entry
   already logged for `newsroom-articles.js`/`figures.js`).
+
+- **2026-12-02T07:45Z cycle** (newsroom cycle): a second, different instance of
+  the `pick`/`check` cooldown gap the entry directly above already flagged --
+  worth noting because this one has a different root cause.
+  `verify_covers.py pick --article-id hut8-7-2-billion-ai-lease-unnamed-tenant`
+  offered `art-035-boardroom-over-the-server-vault` as the top semantic match,
+  and its own `used_in` array listed only one prior use (2026-07-17, long past
+  the 90-day cooldown). But `verify_covers.py check` immediately failed it as
+  an identical-file collision against
+  `newsroom-bis-remote-access-ai-chips-rule-megaspeed-southeast-asia`
+  (published 2026-11-28, inside the window) -- an article whose cover is
+  pixel-identical to this same source image, yet which never got a
+  corresponding `used_in` entry on `art-035` at all. That means the Nov. 28
+  cycle applied this image by some path other than `pick --apply` (or
+  `--apply` ran and silently failed to append), so the manifest's own record
+  of "who used this" is incomplete, not just stale -- `pick`'s cooldown filter
+  can only be as good as `used_in`, and here it had no entry to even be stale.
+  Did not chase which exact commit applied it without recording it; fixed
+  this cycle's own pick by excluding `art-035` and generating fresh art
+  instead, and did NOT add a `used_in` entry for the rejected pick (since it
+  was never actually shipped) -- only `check`, run per §4d, caught this before
+  it reached the live site. A future pass should grep `git log -p --
+  image-library/art/manifest.json` for commits that add a `newsroom-images`
+  diff without a matching `used_in` addition, to find how many other
+  cover-pick applications have gone unrecorded this way.
