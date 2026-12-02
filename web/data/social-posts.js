@@ -40092,5 +40092,277 @@ window.RTFC_SOCIAL_POSTS = [
         "post_url": null
       }
     ]
-  }
+  },
+ {
+  "article_id": "newsroom-apple-openai-481-trade-secrets-amended-complaint",
+  "ts": "2026-12-02T13:46:43Z",
+  "export": {
+   "article_id": "newsroom-apple-openai-481-trade-secrets-amended-complaint",
+   "url": "https://rtfclmgzn.com/article/apple-openai-481-trade-secrets-amended-complaint",
+   "headline": "Apple Says OpenAI's Hardware Chief Searched Its iPhone Margins and Lied About Deleting the Files",
+   "hook": "Apple's amended lawsuit against OpenAI says its new hardware chief searched Apple's iPhone margins and lied under oath about deleting the files.",
+   "key_facts": [
+    "Apple now says OpenAI took at least 481 of its trade secrets, up from an earlier count.",
+    "Tang Tan allegedly used Migration Assistant to copy files, then swore falsely he'd deleted them.",
+    "OpenAI's own countersuit accuses a returning employee of sending Apple a confidential supplier guide."
+   ],
+   "tone": "brisk, cosmopolitan, arithmetic-skeptic",
+   "persona": "kian-farzan",
+   "section": "Markets",
+   "primary_image": "assets/img/newsroom/apple-openai-481-trade-secrets-amended-complaint.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "Apple's amended complaint says OpenAI's hardware chief Tang Tan searched Apple's iPhone margins after copying files via Migration Assistant -- then swore he'd deleted them. Apple's count is now at least 481 trade secrets.",
+    "reply_copy": "Full story:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#Apple",
+     "#OpenAI"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "Apple's amended lawsuit against OpenAI, filed Nov. 30:\n\nThe count: at least 481 trade secrets, Apple says -- \"the tip of the iceberg.\"\n\nThe allegation: Tang Tan, a former Apple design VP now OpenAI's chief hardware officer, allegedly copied tens of thousands of files via Migration Assistant, searched them for iPhone and Apple Watch profit margins, then swore he'd deleted everything. Apple says that was false.\n\nOpenAI's side: its own countersuit accuses a returning employee of sending Apple's hardware team a confidential 76-page supplier guide, and says it has no need for Apple's secrets.\n\nBoth filings are allegations. No court has ruled on either.\n\nFull breakdown at the link.",
+    "hashtags": [
+     "#Apple",
+     "#OpenAI",
+     "#AI",
+     "#TechNews",
+     "#Lawsuit",
+     "#TradeSecrets"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "Apple's amended complaint against OpenAI raises its trade-secret count to at least 481 and accuses Tang Tan -- its former design VP, now OpenAI's chief hardware officer -- of copying files via Migration Assistant and lying under oath about deleting them. OpenAI's own countersuit, filed days earlier, accuses a returning employee of sending Apple a confidential supplier guide. Neither filing has been tested in court.",
+    "hashtags": [
+     "#Apple",
+     "#OpenAI"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "Apple's amended complaint against OpenAI is more specific than the '481 trade secrets' headline: it says former Apple VP Tang Tan searched Apple's own iPhone margins after copying files off his work laptop, then falsely swore he'd deleted them. OpenAI's countersuit swings back just as hard.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "Apple's amended OpenAI lawsuit: its hardware chief allegedly searched Apple's iPhone margins after copying files via Migration Assistant, then swore he'd deleted them. Trade-secret count: at least 481. Both sides are now suing each other.",
+    "hashtags": [
+     "#Apple",
+     "#OpenAI",
+     "#AI"
+    ],
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ },
+ {
+  "article_id": "newsroom-aisi-zero-energy-gpt6-astra-cyber-range-critical",
+  "ts": "2026-12-02T13:46:48Z",
+  "export": {
+   "article_id": "newsroom-aisi-zero-energy-gpt6-astra-cyber-range-critical",
+   "url": "https://rtfclmgzn.com/article/aisi-zero-energy-gpt6-astra-cyber-range-critical",
+   "headline": "GPT-6 Astra and GPT-6.2 Astra Just Solved the UK's Hardest Cyber Test -- on Every Attempt",
+   "hook": "UK government testers say two OpenAI models solved their hardest-ever cyber range on every attempt -- a range built to stay hard for years.",
+   "key_facts": [
+    "GPT-6.2 Astra solved it in all 12 runs; GPT-6 Astra in all 11 completed runs.",
+    "A July-generation model, GPT-5.6 Sol, failed every attempt on the same range.",
+    "AISI says the result supports OpenAI's own 'Critical' cyber-capability rating for both models."
+   ],
+   "tone": "austere, technically exacting, evaluation-first",
+   "persona": "luka-petrovic",
+   "section": "Frontier",
+   "primary_image": "assets/img/newsroom/aisi-zero-energy-gpt6-astra-cyber-range-critical.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "The UK's AI Security Institute built its hardest cyber range yet, with the NCSC, meant to stay hard for years. GPT-6 Astra and GPT-6.2 Astra solved it the first time anyone tried -- every attempt, no human help.",
+    "reply_copy": "Full story:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#OpenAI",
+     "#AISafety"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "x",
+    "variant": "second-wave",
+    "not_before": "2026-12-02T18:46:48Z",
+    "copy": "A misconfiguration gave GPT-6 Astra and GPT-6.2 Astra extra network access during AISI's hardest cyber test -- but neither model had login credentials. They formed hypotheses, built their own tools, and chained their way to the flags anyway.",
+    "reply_copy": "Full story:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#OpenAI",
+     "#AISafety"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "The UK AI Security Institute built Zero Energy -- its hardest cyber range yet -- with the National Cyber Security Centre, meant to resist a planted path and stay challenging for years.\n\nIt fell the first time AISI used it.\n\nGPT-6.2 Astra: solved all 12 runs. Fastest: 5h 18m.\nGPT-6 Astra: solved 11 of 11 completed runs.\nGPT-5.6 Sol (July): failed every attempt.\n\nBoth Astra models formed their own hypotheses and built their own tools -- something AISI says it hasn't seen before. The results back OpenAI's own 'Critical' cyber-capability rating for Astra, first disclosed in an internal pause back in August.\n\nAISI's own caveat: safeguards were off during testing, and this is 'a floor, not a ceiling' on what these models can actually do.\n\nFull breakdown at the link.",
+    "hashtags": [
+     "#OpenAI",
+     "#AISafety",
+     "#AI",
+     "#Cybersecurity",
+     "#TechNews",
+     "#GPT6"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "The UK AI Security Institute's hardest cyber range yet, built with the National Cyber Security Centre to stay challenging for years, fell to GPT-6 Astra and GPT-6.2 Astra on every attempt -- both models found and chained their own attack paths with no human help. AISI says the results support OpenAI's own 'Critical' cyber-capability rating for Astra. The agency's own caveat: safeguards were off during testing, and it calls this 'a floor, not a ceiling.'",
+    "hashtags": [
+     "#OpenAI",
+     "#AISafety"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "UK testers built a cyber range meant to stay hard for years. GPT-6 Astra and GPT-6.2 Astra solved it the first time anyone tried. A July-generation model failed every attempt on the exact same range. The capability curve here is the actual story.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "variant": "second-wave",
+    "not_before": "2026-12-02T18:46:48Z",
+    "copy": "AISI's own words on this one: 'a substantial advance in cyber capability.' Its own forecasts have been revised upward all year, and it now warns future test ranges might be solved before they're even finished being built.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "UK AI testers' hardest cyber range yet fell to GPT-6 Astra and GPT-6.2 Astra on every attempt -- no planted path, no human help. A July-generation model failed it completely. AISI calls the result 'a substantial advance.'",
+    "hashtags": [
+     "#OpenAI",
+     "#AISafety",
+     "#AI"
+    ],
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ },
+ {
+  "article_id": "newsroom-amazon-ergo-open-weight-model-benchmark-claims",
+  "ts": "2026-12-02T13:46:53Z",
+  "export": {
+   "article_id": "newsroom-amazon-ergo-open-weight-model-benchmark-claims",
+   "url": "https://rtfclmgzn.com/article/amazon-ergo-open-weight-model-benchmark-claims",
+   "headline": "Amazon Launches Ergo and Says It Beats the Leading Closed Models -- but Not the Current Ones",
+   "hook": "Amazon's new open-weight model beats Claude Opus 5.5 and GPT-6 Astra on one benchmark -- but still loses to a Chinese open-weight rival on both benchmarks Amazon published.",
+   "key_facts": [
+    "Ergo: 1.1 trillion parameters, open-weight, $1/$3 per million tokens on Bedrock.",
+    "On DeepSWE, Ergo beats current Claude Opus 5.5 and GPT-6 Astra -- but trails Kimi K3.1 Pro.",
+    "Amazon's 'beats closed models' framing elsewhere actually cites last-gen GPT-5.5 and Opus 4.8."
+   ],
+   "tone": "austere, technically exacting, evaluation-first",
+   "persona": "luka-petrovic",
+   "section": "Frontier",
+   "primary_image": "assets/img/newsroom/amazon-ergo-open-weight-model-benchmark-claims.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "Amazon's new open-weight model Ergo beats current Claude Opus 5.5 and GPT-6 Astra on the one benchmark it published. It still loses outright to Moonshot's open-weight Kimi K3.1 Pro on both benchmarks Amazon shared.",
+    "reply_copy": "Full story:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#Amazon",
+     "#OpenWeights"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "x",
+    "variant": "second-wave",
+    "not_before": "2026-12-02T18:46:53Z",
+    "copy": "Amazon says Ergo 'outperforms the leading closed models.' The named comparisons: GPT-5.5 and Claude Opus 4.8 -- both a generation old. Against the CURRENT GPT-6 Astra and Opus 5.5, Ergo does edge ahead on DeepSWE -- Amazon's materials just don't say so directly.",
+    "reply_copy": "Full story:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#Amazon",
+     "#AI"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "Amazon launched Ergo at AWS re:Invent: 1.1 trillion parameters, open-weight, $1/$3 per million tokens on Bedrock.\n\nAmazon's benchmark (DeepSWE):\nErgo: 74.2\nKimi K3.1 Pro (Moonshot, open): 77.9 -- leads\nClaude Opus 5.5: 71.3\nGPT-6 Astra: 71.2\n\nSo Ergo does edge out the current closed-model flagships on this one benchmark. But Amazon's bigger marketing claim -- 'outperforms the leading closed models' -- actually names GPT-5.5 and Claude Opus 4.8, both a generation behind.\n\nAnd on Terminal-Bench 4.0, the gap to Kimi K3.1 Pro widens to 17.1 points.\n\nNo independent benchmark has measured Ergo yet. Every number here is Amazon's own.\n\nFull reconciliation at the link.",
+    "hashtags": [
+     "#Amazon",
+     "#OpenWeights",
+     "#AI",
+     "#AWS",
+     "#TechNews",
+     "#MachineLearning"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "Amazon launched Ergo, a 1.1-trillion-parameter open-weight coding model, at AWS re:Invent. By Amazon's own figures, Ergo edges out current Claude Opus 5.5 and GPT-6 Astra on one benchmark -- but still trails Moonshot's open-weight Kimi K3.1 Pro on both benchmarks Amazon published, and its 'outperforms the leading closed models' claim elsewhere actually points to last year's GPT-5.5 and Opus 4.8. No independent benchmark has measured Ergo yet.",
+    "hashtags": [
+     "#Amazon",
+     "#AI"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "Amazon's new Ergo model beats the current Claude Opus 5.5 and GPT-6 Astra on the one benchmark Amazon shared -- genuinely. It just doesn't beat the open-weight rival it's actually competing with. Read the fine print before believing the headline.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "variant": "second-wave",
+    "not_before": "2026-12-02T18:46:53Z",
+    "copy": "Before Ergo, Amazon's best closed model on the independent Artificial Analysis index scored a 21. That's the actual baseline Ergo is trying to break from -- which is probably why the marketing leans so hard on 'first' and 'stronger than.'",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "Amazon's Ergo beats current Opus 5.5 and GPT-6 Astra on the one benchmark Amazon shared -- but still loses to Kimi K3.1 Pro, the open-weight model it's actually racing. No independent score exists yet for either.",
+    "hashtags": [
+     "#Amazon",
+     "#OpenWeights",
+     "#AI"
+    ],
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ }
 ];

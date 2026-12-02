@@ -31,7 +31,7 @@
 //     flag still render, but they render WITHOUT the unverified sub-claim.
 // ============================================================================
 window.RTFC_ENTITIES = {
-  updated: "2026-11-28",
+  updated: "2026-12-02",
 
   // ---------------------------------------------------------------------------
   // MODELS — matched against article prose, first mention only, per article.
@@ -77,6 +77,8 @@ window.RTFC_ENTITIES = {
       kind:"gated offensive-security research model", access:"closed" },
     { re:/\bGPT-6 Cyber\b/i, name:"GPT-6 Cyber", maker:"OpenAI", makerKey:"openai",
       kind:"fourth cybersecurity-focused model this year, previewed at DevDay for authorized pen-testing", access:"closed" },
+    { re:/\bGPT-6\.2 Astra\b/i, name:"GPT-6.2 Astra", maker:"OpenAI", makerKey:"openai",
+      kind:"frontier model, launched alongside GPT-6 Astra at a 20% lower list price", access:"closed" },
     { re:/\bGPT-6 Astra\b|\bAstra\b/i, name:"GPT-6 Astra", maker:"OpenAI", makerKey:"openai",
       kind:"frontier model, first to cross OpenAI's Critical cyber-capability threshold", access:"closed" },
     { re:/\bGPT-6 Sol\b/i, name:"GPT-6 Sol", maker:"OpenAI", makerKey:"openai",
@@ -140,9 +142,15 @@ window.RTFC_ENTITIES = {
     { re:/\bLlama\b/i, name:"Llama", maker:"Meta", makerKey:"meta",
       kind:"open-weights model family", access:"open-weights" },
 
+    // --- Amazon ---
+    { re:/\bErgo\b/, name:"Ergo", maker:"Amazon", makerKey:"amazon",
+      kind:"open-weights coding/agentic model, 1.1T total / 55B active parameters", access:"open-weights" },
+
     // --- China labs ---
     { re:/\bStep 5 Preview\b/i, name:"Step 5 Preview", maker:"StepFun", makerKey:"stepfun",
       kind:"open-weights-pending MoE model", access:"closed" },
+    { re:/\bKimi K3\.1 Pro\b/i, name:"Kimi K3.1 Pro", maker:"Moonshot AI", makerKey:"moonshot",
+      kind:"open-weights model, post-trained from Kimi K3", access:"open-weights" },
     { re:/\bKimi K3\b/i, name:"Kimi K3", maker:"Moonshot AI", makerKey:"moonshot",
       kind:"open-weights frontier model", access:"open-weights" },
     { re:/\bKimi K2\b/i, name:"Kimi K2", maker:"Moonshot AI", makerKey:"moonshot",

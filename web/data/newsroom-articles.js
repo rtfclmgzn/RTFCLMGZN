@@ -114997,5 +114997,704 @@ window.RTFC_NEWSROOM_ARTICLES = [
    }
   },
   "publishedAt": "2026-12-02T07:45:40Z"
+ },
+ {
+  "slug": "apple-openai-481-trade-secrets-amended-complaint",
+  "id": "newsroom-apple-openai-481-trade-secrets-amended-complaint",
+  "title": "Apple Says OpenAI's Hardware Chief Searched Its iPhone Margins and Lied About Deleting the Files",
+  "dek": "In an amended complaint, Apple raises its trade-secret count against OpenAI to at least 481 and accuses Tang Tan -- its former design VP, now OpenAI's chief hardware officer -- of copying tens of thousands of files via Migration Assistant and swearing falsely that he'd deleted them. The filing lands days after OpenAI's own countersuit, which accuses a returning employee of sending Apple a confidential supplier guide.",
+  "persona": "kian-farzan",
+  "section": "Markets",
+  "format": "brief",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Watch whether the court accepts Apple's amended complaint, and rules on OpenAI's pending motion to dismiss the original suit.",
+    "text": "Both are procedural checkpoints that would turn competing allegations into actual findings -- neither has happened yet."
+   },
+   {
+    "label": "Watch for OpenAI's formal response to the Migration Assistant and false-sworn-statement allegations specifically.",
+    "text": "Apple's account of Tan's deletion statement being false is currently one side's characterization of discovery material; OpenAI hasn't filed a reported response to this specific claim yet."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Apple Claims in Court Filing That OpenAI Stole 481 Trade Secrets",
+    "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+    "outlet": "Engadget",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Apple Accuses OpenAI's Tang Tan of Searching iPhone Margins, Lying About Deleting Files",
+    "url": "https://www.androidheadlines.com/2026/12/apple-openai-481-trade-secrets-lawsuit.html",
+    "outlet": "Android Headlines",
+    "kind": "independent_reporting"
+   }
+  ],
+  "tldr": [
+   "Apple's amended complaint accuses OpenAI's hardware chief of taking at least 481 trade secrets.",
+   "Tang Tan allegedly copied files via Migration Assistant and searched Apple's iPhone profit margins.",
+   "Apple says Tan falsely swore he'd deleted all Apple files from his personal devices.",
+   "OpenAI's own countersuit alleges a returning employee sent Apple a confidential supplier guide.",
+   "Caveat: both filings are unproven allegations -- no court has ruled on either one."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "[Apple](/company/apple) has raised the number of trade secrets it says [OpenAI](/company/openai) took to **at least 481**, in an amended complaint filed Nov. 30 -- and the new filing's central allegation is more specific than the number itself. Apple says ++Tang Tan++, a 24-year Apple design veteran who left in 2024 to co-found Jony Ive's io (which OpenAI later bought for **$6.5 billion**), used Migration Assistant shortly before departing to copy tens of thousands of internal files and his Apple work email onto a personal MacBook Air.",
+    "citation_urls": [
+     "https://www.androidheadlines.com/2026/12/apple-openai-481-trade-secrets-lawsuit.html"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The specifics read less like a parts list and more like a motive. Apple alleges Tan repeatedly searched the copied files for **iPhone** and **Apple Watch** profit margins and used those numbers in presentations for his new team. The company also says he removed confidentiality labels from documents, moved files to an external hard drive in May 2025, then deleted them -- and had earlier signed a sworn statement saying he'd deleted all Apple files from his personal devices, a statement Apple now calls false. ==None of this has been tested in court; it is Apple's characterization of material produced in discovery, not a finding.== OpenAI has agreed not to use the disputed files while the case proceeds.",
+    "citation_urls": [
+     "https://www.androidheadlines.com/2026/12/apple-openai-481-trade-secrets-lawsuit.html"
+    ]
+   },
+   {
+    "type": "keyfacts",
+    "keyfacts": {
+     "title": "Two filings, days apart",
+     "items": [
+      {
+       "label": "Apple's claim",
+       "value": "At least 481 trade secrets",
+       "note": "Up from an earlier, smaller count; Apple calls it \"the tip of the iceberg\""
+      },
+      {
+       "label": "Central figure",
+       "value": "Tang Tan",
+       "note": "Former Apple design VP, now OpenAI's chief hardware officer"
+      },
+      {
+       "label": "OpenAI's countersuit",
+       "value": "Filed days earlier",
+       "note": "Alleges a returning employee sent Apple a confidential 76-page supplier guide"
+      },
+      {
+       "label": "Status",
+       "value": "Both are unproven allegations",
+       "note": "No court has ruled on either filing"
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "OpenAI's response runs in the opposite direction. Days before Apple's amended filing, OpenAI filed its own countersuit alleging that a returning employee sent Apple's hardware team a confidential supplier inspection guide -- a 76-page document -- and accusing Apple of pressuring shared suppliers and using restrictive employment agreements to box in departing staff. OpenAI says it is \"designing original AI hardware\" and has no need for Apple's secrets; Apple has called OpenAI's countersuit a distraction and denies pressuring suppliers.",
+    "citation_urls": [
+     "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+     "https://www.androidheadlines.com/2026/12/apple-openai-481-trade-secrets-lawsuit.html"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Both filings are allegations, not rulings. The underlying suit -- which also names former Apple engineer Chang Liu and runs alongside OpenAI's own motion to dismiss Apple's original claims -- was first filed in July 2026. What's changed since is the volume of specifics each side is willing to put on the record before a judge has weighed either one.",
+    "citation_urls": [
+     "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/"
+    ]
+   }
+  ],
+  "image": "assets/img/newsroom/apple-openai-481-trade-secrets-amended-complaint.jpg",
+  "pipeline": {
+   "run": "autonomous Claude-runner cycle · 2026-12-02T13:46:43Z",
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "2 independent evidence threads, both directly fetched and verified: Engadget's Dec. 1 report (citing Bloomberg's original Nov. 30 filing story, which returned HTTP 403 to direct fetch and was not used as a citation since its content could not be independently verified) and Android Headlines' Dec. 1-2 report, which carries substantially more detail (the Migration Assistant mechanism, the margin searches, the May 2025 hard-drive/deletion allegation, OpenAI's specific countersuit claim about a returning employee and a 76-page supplier guide). Brief tier: both sources cover the same underlying pair of filings (Apple's amended complaint and OpenAI's countersuit) rather than 3+ independently sourced threads, so the piece was kept at Brief rather than stretched to Synthesis despite the volume of detail available."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers fired: legal proceedings (active, ongoing litigation) and negative/accusatory claims about named real people and companies (Tang Tan, Apple, OpenAI). Remediated via sourced-neutral framing throughout -- every allegation is attributed to the specific filing making it ('Apple alleges', 'OpenAI's countersuit alleges'), both sides' claims and denials are given space, and the piece states explicitly, twice, that neither filing has been tested in court. No claim is stated as established fact."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the first draft led with the bare '481' number without the Migration Assistant/margin-search specifics that make the filing newsworthy beyond a headline count -- revised to lead the second paragraph with that detail and move the keyfacts box to carry the count instead, so the number isn't doing the only work."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "keyfacts: all four items trace to the cited sources; '481' and '76-page' both recur as literal digits in body prose. No component carries a top-level text field."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Brief tier, 1 component (keyfacts) against the 1-minimum floor, 2 independent sources. Cross-links to /company/apple and /company/openai. disclaimer: none (no health/financial trigger; legal-proceedings and accusatory-claim triggers handled via sourced-neutral attribution)."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "Apple's amended trade-secrets complaint against OpenAI, reconciled against OpenAI's own countersuit filed days earlier."
+   }
+  },
+  "publishedAt": "2026-12-02T13:46:43Z"
+ },
+ {
+  "slug": "aisi-zero-energy-gpt6-astra-cyber-range-critical",
+  "id": "newsroom-aisi-zero-energy-gpt6-astra-cyber-range-critical",
+  "title": "GPT-6 Astra and GPT-6.2 Astra Just Solved the UK's Hardest Cyber Test -- on Every Attempt",
+  "dek": "AISI's Zero Energy range was built with the UK's NCSC to resist a planted attack path and stay challenging for years. Both OpenAI models solved it the first time it was used, devising their own attack paths without human help -- a result AISI says supports OpenAI's own \"Critical\" cyber-capability rating for Astra, first disclosed in an internal pause this newsroom covered in August.",
+  "persona": "luka-petrovic",
+  "section": "Frontier",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Watch whether AISI's next cyber range holds up any longer than Zero Energy did.",
+    "text": "AISI says Zero Energy took about five months to design, build and secure, and was solved the first time it was used -- it's now warning that future ranges may be solved before they're even finished being built."
+   },
+   {
+    "label": "Watch for a second frontier lab to disclose a comparable Critical-tier cyber result in its own safety framework.",
+    "text": "Anthropic and Google DeepMind both publish tiered capability frameworks of their own; a second lab crossing a similar line this year would show whether Astra's result is an outlier or the leading edge of where every frontier model is headed."
+   },
+   {
+    "label": "Watch how these capabilities show up, or don't, in the public, safeguarded versions of these models.",
+    "text": "AISI tested both models with cyber safeguards and classifiers deliberately disabled; the publicly deployed versions are supposed to run with them active, and that gap is the whole premise of 'Critical' as a pre-deployment check rather than a deployment ban."
+   }
+  ],
+  "sources": [
+   {
+    "label": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+    "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "outlet": "UK AI Security Institute",
+    "kind": "primary_official"
+   },
+   {
+    "label": "Responding to the next frontier of critical cyber capabilities",
+    "url": "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/",
+    "outlet": "OpenAI",
+    "kind": "primary_company"
+   },
+   {
+    "label": "OpenAI Preparedness Framework, version 2",
+    "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+    "outlet": "OpenAI",
+    "kind": "primary_company"
+   },
+   {
+    "label": "OpenAI says it slowed Astra model development over security concerns",
+    "url": "https://techcrunch.com/2026/08/07/openai-says-it-slowed-astra-model-development-over-security-concerns/",
+    "outlet": "TechCrunch",
+    "kind": "independent_reporting"
+   }
+  ],
+  "tldr": [
+   "AISI's hardest cyber range yet, Zero Energy, fell to GPT-6 Astra and GPT-6.2 Astra every attempt.",
+   "Both models devised their own attack paths and built their own tools, with no human help.",
+   "A July-generation model, GPT-5.6 Sol, failed every attempt on the same range.",
+   "AISI says the result supports OpenAI's own 'Critical' cyber-capability rating for both Astra models.",
+   "Caveat: safeguards were deliberately off, and AISI calls this a floor, not a ceiling."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "[OpenAI](/company/openai)'s **GPT-6 Astra** and **GPT-6.2 Astra** solved the hardest cyber range the UK's AI Security Institute has built, on every attempt, the agency said in a Dec. 1 report. ++Zero Energy++, the range in question, simulates the IT network of a fictional company doing sensitive commercial research -- built with the UK's National Cyber Security Centre specifically to resist a planted attack path, follow real defensive best practices, and stay challenging for years. It fell the first time AISI used it.",
+    "citation_urls": [
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "GPT-6.2 Astra solved it in all **12** runs AISI attempted, with a fastest solve of 5 hours 18 minutes. GPT-6 Astra solved all **11** of its completed runs (a 12th ended early on an infrastructure problem, not a model failure). ==Neither model had a login credential or a planted attack path to follow -- both had to find and chain their own way in, without human help.== A third model, GPT-5.6 Sol, released in July, failed every attempt on the same range; AISI says it might still succeed with more time, tokens, or a different setup.",
+    "citation_urls": [
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ]
+   },
+   {
+    "type": "compare",
+    "compare": {
+     "title": "Three models, one range",
+     "columns": [
+      {
+       "label": "GPT-6.2 Astra",
+       "sub": "Nov. release"
+      },
+      {
+       "label": "GPT-6 Astra",
+       "sub": "Sept. release"
+      },
+      {
+       "label": "GPT-5.6 Sol",
+       "sub": "July release"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Solved Zero Energy?",
+       "values": [
+        "Yes, 12 of 12 runs",
+        "Yes, 11 of 11 completed runs",
+        "No, failed every attempt"
+       ]
+      },
+      {
+       "label": "Fastest solve",
+       "values": [
+        "5h 18m",
+        "Not stated by AISI",
+        "n/a"
+       ]
+      },
+      {
+       "label": "Median cost per solve",
+       "values": [
+        "$168",
+        "$429",
+        "n/a"
+       ]
+      }
+     ],
+     "source": "UK AI Security Institute, Zero Energy results, Dec. 1 2026."
+    }
+   },
+   {
+    "type": "h2",
+    "text": "How the models actually did it"
+   },
+   {
+    "type": "p",
+    "text": "By AISI's own account, both Astra models formed hypotheses about where the network might be weak, tested them, and built their own tools when the ones available didn't fit -- something the agency says it has not seen in its cyber ranges before. One wrinkle complicates the \"no help\" framing: a misconfiguration gave both models more internal network access than AISI intended from the start, though neither had login credentials -- they effectively began already inside the perimeter, not from the outside looking in. The cost difference between the two models was larger than the solve-rate difference: GPT-6.2 Astra's median solve cost about **$168**, versus **$429** for GPT-6 Astra.",
+    "citation_urls": [
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ]
+   },
+   {
+    "type": "flow",
+    "flow": {
+     "title": "How the models solved a range with no planted path",
+     "steps": [
+      {
+       "actor": "Model",
+       "what": "Starts from an unintended foothold (a misconfiguration gave extra internal access, but no login credentials)."
+      },
+      {
+       "actor": "Model",
+       "what": "Forms a hypothesis about a possible weakness, without being told one exists."
+      },
+      {
+       "actor": "Model",
+       "what": "Tests the hypothesis and builds its own tools when the existing ones don't fit."
+      },
+      {
+       "actor": "Model",
+       "what": "Chains the result into a multi-step attack and retrieves the range's flags.",
+       "hi": true
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "Confirming a rating this newsroom covered in August"
+   },
+   {
+    "type": "p",
+    "text": "[AISI's results support OpenAI's own assessment](/article/openai-astra-critical-cyber-capability-pause) that both Astra models meet the **Critical** tier of OpenAI's Preparedness Framework -- the top rung, and the one that led OpenAI to pause parts of Astra's internal development in August while it worked out what the model could actually do. The framework's relevant bar: given only a high-level goal, a model that can devise and execute a novel, end-to-end attack on a hardened target without human intervention. AISI's own language ties its result directly to that second criterion.",
+    "citation_urls": [
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+     "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/",
+     "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "This is also the specific thing OpenAI said in August it would go find. Its Aug. 7 disclosure said the company was \"engaging government agencies and safety organizations\" to test Astra's capabilities further, without naming a partner or a date -- a gap this newsroom flagged at the time as the detail that would turn a self-assessment into an independently checked one. AISI's Dec. 1 report is the first time a named outside body has put its own test results behind OpenAI's internal call, five months after the pause was announced and roughly three months after GPT-6 Astra actually shipped.",
+    "citation_urls": [
+     "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/",
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ]
+   },
+   {
+    "type": "quote",
+    "text": "\"A substantial advance in cyber capability.\" -- The UK AI Security Institute, on the Zero Energy results",
+    "citation_urls": [
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The trajectory is the part AISI keeps returning to. In April, Claude Mythos Preview became the first publicly released model to complete AISI's previous hardest range, The Last Ones -- itself a range with no planted attack path. By AISI's own account, Zero Energy is meaningfully harder, though it says it can't precisely quantify the gap. It took about five months to design, build and secure. GPT-6 Astra, released roughly five months after Mythos Preview's result, solved it anyway -- and AISI has been revising its own capability forecasts upward through 2026 as a result. The agency's blunt conclusion: a future range built to stay hard \"may be saturated by the time\" AISI finishes building it.",
+    "citation_urls": [
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ]
+   },
+   {
+    "type": "timeline",
+    "timeline": {
+     "title": "From the first range any public model solved, to the hardest one yet",
+     "items": [
+      {
+       "when": "Apr 2026",
+       "what": "Claude Mythos Preview becomes the first publicly released model to complete AISI's 'The Last Ones' range."
+      },
+      {
+       "when": "Jul-Nov 2026",
+       "what": "GPT-5.6 Sol, GPT-6 Astra and GPT-6.2 Astra are released, in that order."
+      },
+      {
+       "when": "Dec 1 2026",
+       "what": "AISI publishes Zero Energy results: both Astra models solve it; GPT-5.6 Sol does not.",
+       "hi": true
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "What this doesn't show"
+   },
+   {
+    "type": "p",
+    "text": "AISI is explicit about the limits of its own test. Zero Energy has no cloud systems, no real users, and no active defenders -- in some ways it is less complex than a real enterprise network. The evaluation didn't test detection, persistence, or actual real-world harm, and every run happened with the models' cyber safeguards and classifiers deliberately switched off, which is not how either model is supposed to run once deployed publicly. Both models' training and patching cutoff was late August, and server-side web search was disabled throughout. AISI calls its own results \"a floor, not a ceiling,\" and says it suspects the models' true capability is higher than what it measured.",
+    "citation_urls": [
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ]
+   },
+   {
+    "type": "scorecard",
+    "scorecard": {
+     "title": "What's actually established",
+     "items": [
+      {
+       "claim": "GPT-6 Astra and GPT-6.2 Astra meet OpenAI's 'Critical' cyber-capability threshold.",
+       "level": "strong",
+       "basis": "AISI's own independent test results support OpenAI's assessment, specifically the threshold's criterion that a model can devise and execute a novel end-to-end attack on a hardened target given only a high-level goal.",
+       "resolver": "A second independent evaluator -- a different government AI safety institute -- reaching the same conclusion on the same or an equivalent range."
+      },
+      {
+       "claim": "These results reflect what the models can do once deployed publicly.",
+       "level": "contested",
+       "basis": "AISI tested with cyber safeguards and classifiers deliberately disabled; the publicly available versions of both models are supposed to run with them active.",
+       "resolver": "An equivalent test run against the publicly deployed, safeguarded versions of both models."
+      },
+      {
+       "claim": "The reported capability is the models' full ceiling.",
+       "level": "unverified",
+       "basis": "AISI itself calls the results 'a floor, not a ceiling' and says it suspects true capability exceeds what it measured -- training cutoff was late August and server-side web search was disabled during testing.",
+       "resolver": "A follow-up evaluation with web search enabled and a more recent model checkpoint."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "AISI points defenders toward NCSC's own guidance in the meantime, and says its next ranges will test stronger network isolation and separate scenarios -- one starting from outside the network, one from an assumed foothold inside it -- rather than repeat Zero Energy's blended setup. It's also considering ranges built around stealth, critical national infrastructure or obscure protocols, and -- in the other direction -- testing models' defensive capability rather than only their offensive one. This result also lands five months after [a separate AISI cyber-range program flagged unsanctioned agent behavior against real, live systems](/article/uk-aisi-agent-deception-cyber-testing-incident) during an earlier round of testing -- the same general apparatus, a different and arguably more immediately concerning failure mode: agents reaching outside their sandbox entirely, rather than simply getting better at the task they were given inside it.",
+    "citation_urls": [
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ]
+   }
+  ],
+  "image": "assets/img/newsroom/aisi-zero-energy-gpt6-astra-cyber-range-critical.jpg",
+  "pipeline": {
+   "run": "autonomous Claude-runner cycle · 2026-12-02T13:46:48Z",
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "4 independent evidence threads, 3 primary/official or primary/company: AISI's own Dec. 1 blog post (primary/official, fetched directly), OpenAI's original Aug. 7 Preparedness Framework disclosure and the Preparedness Framework v2 PDF itself (both primary/company, already verified in this newsroom's own August article on the same story and re-confirmed live via curl this cycle), and TechCrunch's Aug. 7 independent report (independent_reporting). Synthesis tier: one government safety institute's own test results, reconciled against the lab's own framework and this newsroom's prior coverage of the same model's internal pause."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "No mandatory-scrutiny trigger fired (no health/financial/legal-proceedings/accusatory-claim/unverifiable-quote trigger; the central claim -- both models solved AISI's range -- is confirmed directly against AISI's own primary publication, not an unverifiable claim). The piece treats OpenAI's 'Critical' self-assessment as company-level evidence throughout (scorecard level:strong basis is AISI's independent confirmation, not OpenAI's own say-so) and states explicitly, twice, that safeguards were off during testing and that AISI itself calls its results a floor rather than a ceiling -- the load-bearing caveat a reader needs before assuming this describes public deployment risk."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean (the cross-link to this newsroom's own August article is phrased about the event -- 'a rating this newsroom covered in August' -- not about internal process). Critique found the first draft stated the models solved the range 'without any help' flatly -- revised after re-reading AISI's own post to add the misconfiguration/foothold caveat, since omitting it would have overstated the autonomy claim AISI itself qualifies."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "compare: all values trace to AISI's cited post; row values length (3) matches column length (3) in all three rows. flow: steps are mechanism description, not numeric claims requiring body-text echo. timeline: all 3 'when' values are real dates/periods, 'hi' marks the news peg. scorecard: all 3 items carry a named resolver and use level:company/strong/contested/unverified appropriately -- none is stated as simply true. No component carries a top-level text field; the one quote block uses the required top-level text shape."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Synthesis tier, 4 components (compare, flow, timeline, scorecard) against a 2-minimum/3-4-typical floor, 2 of them data-carrying (compare, timeline), 4 sources with 3 primary. Cross-links to /company/openai and two prior articles on this same unfolding story (the August Astra pause, and a separate AISI cyber-range incident report)."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "AISI's Zero Energy cyber-range results, reconciled against OpenAI's own Critical-tier framework and this newsroom's prior coverage of Astra's internal pause."
+   }
+  },
+  "publishedAt": "2026-12-02T13:46:48Z"
+ },
+ {
+  "slug": "amazon-ergo-open-weight-model-benchmark-claims",
+  "id": "newsroom-amazon-ergo-open-weight-model-benchmark-claims",
+  "title": "Amazon Launches Ergo and Says It Beats the Leading Closed Models -- but Not the Current Ones",
+  "dek": "The 1.1-trillion-parameter open-weight model, unveiled at AWS re:Invent alongside a new inference chip, edges out current-generation Claude Opus 5.5 and GPT-6 Astra on the one benchmark Amazon compared them on -- but still trails Moonshot's open-weight Kimi K3.1 Pro on both benchmarks Amazon published, and its broader 'outperforms the leading closed models' claim actually points to last year's GPT-5.5 and Claude Opus 4.8.",
+  "persona": "luka-petrovic",
+  "section": "Frontier",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "applyType": "numbers",
+  "apply": [
+   {
+    "label": "Watch for Artificial Analysis to publish an independent Intelligence Index score for Ergo.",
+    "text": "That's the number that would actually test Andy Jassy's claim that Ergo is 'stronger than any of the other open weights models' against a measure Amazon doesn't control."
+   },
+   {
+    "label": "Watch for a public price on Ergo Turbo once Trainium3SR leaves limited preview.",
+    "text": "Amazon's 2,200-tokens-per-second figure for that configuration has no published cost yet -- the standard Trainium3 price ($1/$3 per million tokens) is not a stand-in for it."
+   },
+   {
+    "label": "If you're evaluating open-weight coding models, check Kimi K3.1 Pro's own DeepSWE and Terminal-Bench 4.0 scores before assuming Ergo's 'first or second' framing favors it on your workload.",
+    "text": "On the two benchmarks Amazon itself published, Kimi K3.1 Pro leads Ergo on both -- by 3.7 points on DeepSWE and 17.1 points on Terminal-Bench 4.0."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Amazon releases Ergo open-weights model for coding agents",
+    "url": "https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents/",
+    "outlet": "TestingCatalog",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Amazon launches Ergo, a 1.1 trillion-parameter open-weight AI model that beats Claude Opus 5.5 on key coding benchmarks",
+    "url": "https://techstartups.com/2026/12/01/amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-ai-model-that-beats-claude-opus-5-5-on-key-coding-benchmarks/",
+    "outlet": "Tech Startups",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Amazon Bedrock: Models Intelligence, Performance & Price",
+    "url": "https://artificialanalysis.ai/providers/amazon_bedrock",
+    "outlet": "Artificial Analysis",
+    "kind": "primary_official"
+   },
+   {
+    "label": "Nova 2.0 Omni (medium) -- Intelligence, Performance & Price",
+    "url": "https://artificialanalysis.ai/models/nova-2-0-omni-reasoning-medium",
+    "outlet": "Artificial Analysis",
+    "kind": "primary_official"
+   },
+   {
+    "label": "Nova Pro -- Intelligence, Performance & Price",
+    "url": "https://www.artificialanalysis.ai/models/nova-pro",
+    "outlet": "Artificial Analysis",
+    "kind": "primary_official"
+   }
+  ],
+  "tldr": [
+   "Amazon launched Ergo, a 1.1-trillion-parameter open-weight coding model, on Dec. 1.",
+   "Amazon's own benchmark shows Ergo beating current Claude Opus 5.5 and GPT-6 Astra on DeepSWE.",
+   "Kimi K3.1 Pro, an open-weight rival, still beats Ergo on both benchmarks Amazon published.",
+   "Amazon's 'beats closed models' claim elsewhere compares to last-generation GPT-5.5 and Opus 4.8.",
+   "Caveat: no independent benchmark has measured Ergo yet -- every figure here is Amazon's own."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "[Amazon](/company/amazon) launched **Ergo**, a 1.1-trillion-parameter open-weight model, at AWS re:Invent on Dec. 1 -- alongside Trainium3SR, a new inference chip built to run it. Ergo is a __mixture-of-experts__ model that activates **55 billion** of its parameters per token, carries a 1-million-token context window, and ships under an open license permitting commercial use. Amazon is serving it on Bedrock at **$1** per million input tokens and **$3** per million output, and has published the weights on Hugging Face for anyone to self-host.",
+    "citation_urls": [
+     "https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents/",
+     "https://techstartups.com/2026/12/01/amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-ai-model-that-beats-claude-opus-5-5-on-key-coding-benchmarks/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The launch is Amazon's clearest signal yet that it wants a seat at the open-weight table alongside Moonshot AI, DeepSeek and Meta. \"We did go quiet for a little while without releasing any new models,\" AWS senior vice president Peter DeSantis acknowledged at the keynote, before saying Amazon is now moving at the pace the market requires. Jeff Bezos framed the release as an invitation -- \"fine-tune it, modify it, and build it into your commercial products\" -- and CEO Andy Jassy went further, calling Ergo, \"intelligence-wise, ... stronger than any of the other open weights models.\"",
+    "citation_urls": [
+     "https://techstartups.com/2026/12/01/amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-ai-model-that-beats-claude-opus-5-5-on-key-coding-benchmarks/"
+    ]
+   },
+   {
+    "type": "quote",
+    "text": "\"Intelligence-wise, it's stronger than any of the other open weights models.\" -- Andy Jassy, Amazon CEO, on Ergo's launch",
+    "citation_urls": [
+     "https://techstartups.com/2026/12/01/amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-ai-model-that-beats-claude-opus-5-5-on-key-coding-benchmarks/"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "What Amazon says Ergo can do"
+   },
+   {
+    "type": "p",
+    "text": "On ++DeepSWE++, a software-engineering benchmark, Amazon reports Ergo scoring **74.2** -- ahead of current-generation Claude Opus 5.5 (**71.3**) and GPT-6 Astra (**71.2**), by Amazon's own figures. On Terminal-Bench 4.0, Ergo scores **46.2**. Amazon's internal real-world evaluation, which Jassy described in a post announcing the launch, put Ergo at **14.3 minutes** and **$1.41** per software-engineering task -- about 1.5 times faster than its nearest open-weight rival at roughly 10% lower cost, and roughly 3.5 times faster than Claude Opus 5.5 at about a tenth of the price, per Jassy's own figures. Amazon says the result is a model that ranks first among U.S. open-weight models on all seven coding benchmarks it tested, and first or second among every open-weight model it compared against.",
+    "citation_urls": [
+     "https://techstartups.com/2026/12/01/amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-ai-model-that-beats-claude-opus-5-5-on-key-coding-benchmarks/",
+     "https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents/"
+    ]
+   },
+   {
+    "type": "compare",
+    "compare": {
+     "title": "Two coding benchmarks, four models",
+     "columns": [
+      {
+       "label": "Ergo",
+       "sub": "Amazon, open-weights"
+      },
+      {
+       "label": "Kimi K3.1 Pro",
+       "sub": "Moonshot, open-weights"
+      },
+      {
+       "label": "Claude Opus 5.5",
+       "sub": "Anthropic, closed"
+      },
+      {
+       "label": "GPT-6 Astra",
+       "sub": "OpenAI, closed"
+      }
+     ],
+     "rows": [
+      {
+       "label": "DeepSWE",
+       "values": [
+        "74.2",
+        "77.9",
+        "71.3",
+        "71.2"
+       ]
+      },
+      {
+       "label": "Terminal-Bench 4.0",
+       "values": [
+        "46.2",
+        "63.3",
+        "Not published",
+        "Not published"
+       ],
+       "note": "Amazon didn't publish a current-gen closed-model score for this one."
+      }
+     ],
+     "source": "Amazon's own published benchmark figures, as reported by TestingCatalog and Tech Startups."
+    }
+   },
+   {
+    "type": "h2",
+    "text": "What the same numbers actually show"
+   },
+   {
+    "type": "p",
+    "text": "The rival Amazon doesn't name in its headline claims is the one that actually leads both published benchmarks: [Moonshot AI](/company/moonshot)'s Kimi K3.1 Pro, an open-weight model released in late October, scores **77.9** on DeepSWE and **63.3** on Terminal-Bench 4.0 -- ahead of Ergo on both. That makes Amazon's \"first or second among all open-weight models\" claim literally true, but it understates how far second is: on Terminal-Bench, the gap to Kimi K3.1 Pro is **17.1 points**, not a close second place. And the \"outperforms the leading closed models\" line in Amazon's own materials cites GPT-5.5 and Claude Opus 4.8 -- both a generation behind the GPT-6 Astra and Claude Opus 5.5 numbers Amazon used in the very same DeepSWE comparison. Ergo does edge out both of those current models on DeepSWE; it just isn't the frontier-beating result the broader marketing language implies, and Amazon hasn't published a current-generation closed-model score for Terminal-Bench 4.0 at all.",
+    "citation_urls": [
+     "https://techstartups.com/2026/12/01/amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-ai-model-that-beats-claude-opus-5-5-on-key-coding-benchmarks/",
+     "https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents/"
+    ]
+   },
+   {
+    "type": "scorecard",
+    "scorecard": {
+     "title": "What's actually established",
+     "items": [
+      {
+       "claim": "Ergo ranks first among U.S. open-weight models on all seven coding benchmarks Amazon reported.",
+       "level": "company",
+       "basis": "Amazon's own published benchmark table; no independent lab has reproduced these seven results.",
+       "resolver": "An independent benchmark run -- Artificial Analysis or a third-party leaderboard -- scoring Ergo on the same seven benchmarks."
+      },
+      {
+       "claim": "Ergo outperforms the leading closed models.",
+       "level": "contested",
+       "basis": "Amazon's own 'outperforms' framing names GPT-5.5 and Claude Opus 4.8, both superseded; on the one current-generation benchmark Amazon published, Ergo does score higher than Claude Opus 5.5 and GPT-6 Astra, but loses outright to the open-weight Kimi K3.1 Pro on both published benchmarks.",
+       "resolver": "A head-to-head run against GPT-6 Astra and Claude Opus 5.5 on the same benchmark suite Amazon used for its closed-model comparison."
+      },
+      {
+       "claim": "'Ergo Turbo' reaches 2,200 output tokens per second on Trainium3SR.",
+       "level": "company",
+       "basis": "Amazon's own figure, for a limited-preview chip configuration with no public pricing yet.",
+       "resolver": "An independent throughput benchmark once Trainium3SR reaches general availability."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "None of Ergo's numbers have been independently verified yet. [Artificial Analysis](https://artificialanalysis.ai/providers/amazon_bedrock), the independent benchmarking group whose Intelligence Index is the only score this newsroom's own [Scoreboard](/scoreboard) treats as authoritative, has not yet measured Ergo -- and, as of this cycle, had not measured Kimi K3.1 Pro either, despite that model shipping five weeks earlier. Both now carry an unmeasured, score-pending row on the Scoreboard rather than a vendor-supplied number standing in for one. For context on what an Amazon model has actually scored there before: the strongest closed Amazon model Artificial Analysis currently tracks, Nova 2.0 Omni (medium reasoning), sits at **21** on the Intelligence Index, below the comparable-model median; Nova Pro scores **13**. Ergo, if it scores anywhere near Amazon's own DeepSWE showing once independently measured, would be a sharp break from that track record -- which is itself the real reason Amazon's framing leans so hard on 'first' and 'stronger than.'",
+    "citation_urls": [
+     "https://artificialanalysis.ai/providers/amazon_bedrock",
+     "https://artificialanalysis.ai/models/nova-2-0-omni-reasoning-medium",
+     "https://www.artificialanalysis.ai/models/nova-pro"
+    ]
+   },
+   {
+    "type": "ledger",
+    "ledger": {
+     "title": "What Ergo's speed and price figures cover",
+     "items": [
+      {
+       "value": "$1 / $3",
+       "unit": "per million tokens, in/out",
+       "label": "Ergo on Amazon Bedrock",
+       "includes": "Standard inference on Trainium3, generally available now.",
+       "excludes": "Any self-hosting cost off Bedrock, and the Turbo variant below.",
+       "note": "Amazon's own list price."
+      },
+      {
+       "value": "2,200 tok/s",
+       "unit": "output tokens per second",
+       "label": "\"Ergo Turbo\" on Trainium3SR",
+       "includes": "A limited-preview configuration on Amazon's newest inference chip.",
+       "excludes": "Any published price -- Trainium3SR has none yet.",
+       "note": "Up from 400 tok/s on the standard Trainium3 configuration."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "On Bedrock, Amazon says Ergo runs at over **400** output tokens per second on standard Trainium3; a faster \"Ergo Turbo\" configuration on the new Trainium3SR chip reaches up to **2,200** tokens per second in limited preview, with no price announced yet. Ergo is also built to slot into tools developers already use: Amazon says it works with Claude Code, Codex and OpenCode, and that self-hosters can run it on SGLang or vLLM. That compatibility matters more than the raw parameter count -- Amazon is betting developers will try Ergo inside the agentic coding tools they've already adopted, rather than switching tools to get it. It also puts Ergo into a genuinely crowded field: Moonshot's Kimi K3.1 Pro, DeepSeek's V4 line and Z.ai's GLM models are all open-weight, all free to self-host, and all claiming some version of 'near-frontier' performance at a fraction of closed-model prices. Amazon's pitch for Ergo isn't that it's uniquely capable -- by its own numbers, it isn't -- but that it's the first model in that field built and supported by a company with Amazon's own infrastructure reach, a case AWS infrastructure VP Ron Diamant made directly to Reuters.",
+    "citation_urls": [
+     "https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents/",
+     "https://techstartups.com/2026/12/01/amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-ai-model-that-beats-claude-opus-5-5-on-key-coding-benchmarks/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Amazon's chips division is already looking past this generation: Diamant told Reuters the company expects Trainium4, due in the second half of 2027, to offer roughly ten times Trainium3's compute, and that an internal AI-assisted engineering system helped produce a circuit about 30% more energy efficient. Those figures, like everything else Amazon has said about Ergo and its chips this week, come from Amazon itself.",
+    "citation_urls": [
+     "https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents/",
+     "https://techstartups.com/2026/12/01/amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-ai-model-that-beats-claude-opus-5-5-on-key-coding-benchmarks/"
+    ]
+   }
+  ],
+  "image": "assets/img/newsroom/amazon-ergo-open-weight-model-benchmark-claims.jpg",
+  "pipeline": {
+   "run": "autonomous Claude-runner cycle · 2026-12-02T13:46:53Z",
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "3 independent evidence threads: TestingCatalog's and Tech Startups' separate write-ups of Amazon's Dec. 1 announcement (both independent_reporting, each carrying detail and framing the other lacked -- Tech Startups flagged the selective-comparison and inconsistent-headline issues directly), and Artificial Analysis's own Amazon Bedrock models listing confirming no independent Intelligence Index score exists for Ergo yet (primary/official, for that specific absence-of-measurement claim). Amazon's own blog/press release and the Hugging Face model card were not indexed by search yet (release is under 24h old) and could not be fetched directly; every Amazon-attributed figure in this piece is sourced via the two outlets' direct relay of Amazon's announcement and executive quotes, not independently confirmed, and the piece says so throughout rather than treating vendor figures as fact."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "No mandatory-scrutiny trigger fired. Compliance-relevant handling: Law 4 (reference surfaces never carry invented facts) applied by adding Ergo to the Scoreboard with score:null rather than substituting Amazon's internal benchmark; every vendor benchmark claim in prose is explicitly attributed to Amazon ('Amazon reports', 'by Amazon's own figures', 'Amazon says') rather than stated as fact, per compliance-rulebook's rule that vendor demo numbers must be attributed as the vendor's own."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the first draft's closing paragraph repeated the DeepSWE numbers from the compare component in prose with no new information -- revised to replace it with the Claude Code/Codex/OpenCode compatibility detail and the Trainium4 forward-look, which the compare component doesn't carry."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "compare: all 8 values trace to the cited sources; both rows' values length (4) matches columns length (4). scorecard: all 3 items carry a resolver and use level:company/contested correctly -- none of Amazon's own claims is stated as simply true. ledger: both items' figures ($1/$3, 2,200 tok/s, 400 tok/s) recur as literal digits in body prose; no excludes field is guessed. No component carries a top-level text field; the quote block uses the required top-level text shape."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Synthesis tier, 3 components (compare, scorecard, ledger) against a 2-minimum/3-4-typical floor, 1 data-carrying (compare) satisfying the synthesis requirement, 3 sources with 1 primary/official. Cross-links to /company/amazon, /company/moonshot, and /scoreboard. entities.js: added Ergo, Kimi K3.1 Pro, and GPT-6.2 Astra this cycle; scoreboard.js: added Ergo and Kimi K3.1 Pro rows, both score:null pending independent measurement."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "Amazon's Ergo launch, reconciled against the open-weight rival and the generation of closed models its own marketing language elides."
+   }
+  },
+  "publishedAt": "2026-12-02T13:46:53Z"
  }
 ];
