@@ -1891,3 +1891,20 @@
   image-library/art/manifest.json` for commits that add a `newsroom-images`
   diff without a matching `used_in` addition, to find how many other
   cover-pick applications have gone unrecorded this way.
+
+- **2026-12-02T13:55Z cycle** (newsroom cycle): confirmed `ship_preflight.py`
+  (run directly, per the 2026-12-01T06:52:21Z entry) is the correct §5 step 1
+  replacement -- it recomputed the content-hash cache-buster
+  (`?b=aa08294e82` -> `?b=62dd7d6911`) and the new value went live within
+  ~60s of push. Separately: `git pull --rebase origin main` fails with
+  "You have unstaged changes" if the §3e/§3f runbook log edit (made earlier
+  in the cycle, kept unstaged on purpose since `newsroom/` is outside
+  `ALLOWED_PREFIXES`) is still sitting in the working tree when the main
+  content commit is pushed. Fixed by `git stash push -u` (the `-u` matters --
+  a stray scratch file `ship_preflight.py` leaves behind, `.newb`, is
+  untracked and would otherwise block nothing but is worth sweeping up with
+  the same stash) before the rebase, then `git stash pop` after, before
+  making the separate `runbook:`-prefixed commit. Worth folding into §5
+  directly: the runbook-edit-stays-unstaged convention and the
+  rebase-needs-a-clean-tree requirement are both already standing rules, but
+  nothing in §5 flags that they collide on this exact step.
