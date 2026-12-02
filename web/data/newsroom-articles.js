@@ -114576,5 +114576,426 @@ window.RTFC_NEWSROOM_ARTICLES = [
   "run": "autonomous Claude-runner cycle · 2026-12-01T06:52:21Z"
  },
  "publishedAt": "2026-12-01T06:52:21Z"
-}
+},
+ {
+  "slug": "jensen-huang-house-testimony-megaspeed-china-diversion",
+  "id": "newsroom-jensen-huang-house-testimony-megaspeed-china-diversion",
+  "title": "Jensen Huang Spent 12 Hours Telling Congress 'I Don't Recall' -- and Wouldn't Repeat His 2025 'No Diversion' Claim",
+  "dek": "In a closed-door transcribed interview with two House committees on Dec. 1, the Nvidia CEO said he couldn't recall key Megaspeed details despite 27 days to prepare, denied believing his mistress was a Chinese intelligence asset, and admitted the affair outright -- while declining to say whether he still stands by his October 2025 statement that there was \"no evidence of any AI chip diversion.\"",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Nvidia general counsel Tim Teter testifies before the same two House committees today, Dec. 2.",
+    "text": "Teter is the person Huang repeatedly said handled export-control compliance, customer due diligence and the Megaspeed relationship -- his account is the next check on whether Huang's answers hold up."
+   },
+   {
+    "label": "Huang testifies publicly before the Senate Banking Committee on Thursday, Dec. 3.",
+    "text": "Tuesday's session was closed-door and summarized only through committee releases and lawmakers' own accounts. Thursday is a public hearing -- the first chance to hear him answer directly, on the record."
+   },
+   {
+    "label": "The House Intelligence Committee's classified review is still open.",
+    "text": "Chairman Rick Crawford's committee, excluded from Tuesday's interview, is handling the classified half of the investigation. Its findings, if ever made public, are the clearest thing that could resolve the diversion question."
+   },
+   {
+    "label": "No transcript of Tuesday's interview has been released.",
+    "text": "Every account in this piece, including the committee's own \"Top Five Takeaways\" release, is a summary, not the underlying record. A released transcript is the document that would let outside reporting check it against what was actually said."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee",
+    "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+    "outlet": "House Foreign Affairs Committee",
+    "kind": "primary_official"
+   },
+   {
+    "label": "READ: Huang's statement to Congress defending Nvidia chip exports",
+    "url": "https://www.washingtonexaminer.com/news/house/4818524/jensen-huang-statement-congress-nvidia-chip-exports-china/",
+    "outlet": "Washington Examiner",
+    "kind": "primary_company"
+   },
+   {
+    "label": "Jensen Huang had 'willful blindness' on chips and national security, GOP rep says after Nvidia CEO testimony",
+    "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+    "outlet": "CNBC",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Huang testimony: Nvidia CEO didn't think Megaspeed exec. was spy",
+    "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+    "outlet": "CNBC",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+    "url": "https://cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+    "outlet": "CNBC",
+    "kind": "independent_reporting"
+   }
+  ],
+  "tldr": [
+   "Huang testified roughly 12 hours before two House committees on Dec. 1, closed to the press.",
+   "He said he could not recall key Megaspeed facts despite having 27 days to prepare.",
+   "He denied believing Alice Huang was a Chinese intelligence asset, but admitted the affair.",
+   "He would not say whether he still stands by his 2025 \"no diversion\" claim.",
+   "The transcript isn't public -- every detail here comes from lawmakers' and Nvidia's own accounts."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "[Jensen Huang](/company/nvidia) spent roughly **12 hours** on Dec. 1 behind closed doors with the House Foreign Affairs Committee and the House Select Committee on China, in a transcribed interview covering his company's chip sales, his relationship with a Chinese national U.S. officials suspect of spying, and his own account of what he knew and when. It was not a public hearing -- no cameras, no live testimony -- and what the public knows about it comes entirely from a committee press release, lawmakers' own statements afterward, and Huang's five-page prepared statement.",
+    "citation_urls": [
+     "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The interview is the latest turn in a story that has moved fast even by this year's standard: Huang [resigned as Nvidia's CEO and was reinstated 11 days later](/article/nvidia-jensen-huang-resignation-reinstatement-trump) after reports tied him to Alice Huang, a Chinese national and former ++Megaspeed++ executive the *New York Times* reported U.S. officials suspect of being a Chinese intelligence asset. [Megaspeed](/company/megaspeed) is the Singapore-based data-center operator already under criminal investigation for allegedly diverting Nvidia chips to China -- the same company whose Blackwell-class machines were [reported turning up at a Shanghai data center](/article/nvidia-blackwell-chips-shanghai-megaspeed-export-controls) Nvidia itself says it blocked in 2025.",
+    "citation_urls": []
+   },
+   {
+    "type": "h2",
+    "text": "What he said he couldn't recall",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "Per the Foreign Affairs Committee's own summary, Huang had **27 days** to prepare for the interview, yet said he did not recall or did not know several basic facts about Megaspeed: how many chips Nvidia sold it, whether it has subsidiaries, what due diligence Nvidia ran on it or on Alice Huang, why sales to it stopped, or how much revenue it generated. He said he had thought Megaspeed had \"good operations.\" On his own security clearance, he said he did not recall whether he currently holds one, whether he disclosed his affairs as the terms of a clearance require, or what training he received on those terms. Rep. Brian Mast, the committee's Republican chairman, said afterward that \"I do not recall or I don't know\" was the phrase Huang used most.",
+    "citation_urls": [
+     "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+     "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+    ]
+   },
+   {
+    "type": "timeline",
+    "timeline": {
+     "title": "Three weeks, three testimonies",
+     "items": [
+      {
+       "when": "Nov. 17",
+       "what": "Huang agrees to testify before Congress, after weeks of resisting a public hearing."
+      },
+      {
+       "when": "Nov. 28",
+       "what": "Nvidia's board forces Huang out as CEO, then reinstates him 11 days later after White House pressure.",
+       "hi": true
+      },
+      {
+       "when": "Nov. 30",
+       "what": "Democrats on the House Intelligence Committee say they were excluded from the interview; its chairman declines to attend."
+      },
+      {
+       "when": "Dec. 1",
+       "what": "Huang's roughly 12-hour closed-door transcribed interview with the Foreign Affairs and China committees.",
+       "hi": true
+      },
+      {
+       "when": "Dec. 2",
+       "what": "Nvidia general counsel Tim Teter testifies before the same two House committees.",
+       "future": true,
+       "detail": "Teter is the executive Huang pointed to for export-compliance and due-diligence detail."
+      },
+      {
+       "when": "Dec. 3",
+       "what": "Huang testifies publicly before the Senate Banking Committee.",
+       "future": true,
+       "detail": "The first open, on-the-record hearing in this round."
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "The diversion question he wouldn't answer directly",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "The sharpest exchange, by the committee's own account, was about chip smuggling generally. In October 2025, not under oath, Huang said there was \"no evidence of any AI chip diversion.\" Asked repeatedly on Dec. 1 whether he still stood by that statement, he did not answer directly -- he said he had seen reports that smuggling occurred, called it \"a complex problem,\" and pointed to Nvidia's \"strong\" export-compliance procedures rather than repeating the denial. ==That is a narrower, more careful position than the one he took in 2025, even though it stops short of an admission.== On [Megaspeed](/company/megaspeed) specifically, his written statement is more direct: \"Megaspeed did not divert chips to China, to the best of my knowledge.\" The hedge in that last clause is doing real work -- it is a statement about what he believes, not a finding about what happened.",
+    "citation_urls": [
+     "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+     "https://www.washingtonexaminer.com/news/house/4818524/jensen-huang-statement-congress-nvidia-chip-exports-china/"
+    ]
+   },
+   {
+    "type": "scorecard",
+    "scorecard": {
+     "title": "What's actually established, and what isn't",
+     "items": [
+      {
+       "claim": "Megaspeed diverted Nvidia chips to China.",
+       "level": "contested",
+       "basis": "Megaspeed is under active US criminal investigation for alleged diversion. Huang's own written statement denies it \"to the best of my knowledge\" -- his belief, not a finding.",
+       "resolver": "The outcome of the Commerce Department / Justice Department investigation into Megaspeed, or a charging document."
+      },
+      {
+       "claim": "Huang no longer stands behind his October 2025 statement that there is no evidence of chip diversion industry-wide.",
+       "level": "strong",
+       "basis": "Per the House Foreign Affairs Committee's own release, he was asked directly and repeatedly, and did not reaffirm it -- he acknowledged smuggling reports instead.",
+       "resolver": "The transcript of the Dec. 1 interview, which has not been made public."
+      },
+      {
+       "claim": "Alice Huang is a Chinese intelligence asset.",
+       "level": "unverified",
+       "basis": "The New York Times reported that US officials suspect this. Huang testified he did not believe it and never received a defensive intelligence briefing about her from the government.",
+       "resolver": "An FBI or Justice Department charging document, or a declassified counterintelligence assessment."
+      },
+      {
+       "claim": "A White House official asked Huang for a donation to the administration's ballroom project while chip-export policy was under review.",
+       "level": "company",
+       "basis": "Rep. Ro Khanna said Huang reported this during the interview. No document or second witness account has surfaced.",
+       "resolver": "Visitor logs, ethics-office disclosures, or corroborating testimony -- including from Tim Teter's Dec. 2 appearance."
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "The affair, the spying question, and what he'd say about both",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "On the personal allegation driving the whole inquiry, Huang's written statement is unusually direct for a corporate filing: he does not dispute an affair, writes that he was in \"sporadic\" contact with Alice Huang from late 2023 until a few months ago, and says he does not know her alleged husband, Kang Wei. He testified he never believed she was a Chinese intelligence asset and never received a government briefing warning him about her. He also said he has no reason to believe she took anything from his phone or computer -- even though the committee's release says she had unmonitored access to both, in China, on at least one occasion, to devices that held sensitive, nonpublic Nvidia business information.",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+     "https://www.washingtonexaminer.com/news/house/4818524/jensen-huang-statement-congress-nvidia-chip-exports-china/"
+    ]
+   },
+   {
+    "type": "quote",
+    "text": "\"I was unfaithful to my wife. My actions hurt her, our children, and our families.\" -- Jensen Huang, in his prepared statement to Congress",
+    "citation_urls": [
+     "https://www.washingtonexaminer.com/news/house/4818524/jensen-huang-statement-congress-nvidia-chip-exports-china/"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Not even the committees agree on how this should be run",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "The partisan reaction split along predictable lines, but the procedural fight is its own story. Three House committees jointly sought Huang's and Teter's testimony: Foreign Affairs, the China Select Committee, and Intelligence. Only the first two actually questioned Huang on Dec. 1 -- Intelligence Chairman Rick Crawford chose not to attend, leaving his committee's classified portion of the inquiry separate and, for now, closed. Democrats on that panel, led by ranking member Jim Himes, said they were cut out of a process that should have included them, and House Minority Leader Hakeem Jeffries criticized Republicans for keeping the whole thing out of public view in the first place. Separately, Rep. Ro Khanna said Huang told the committees that someone from the White House -- not President Trump himself -- had called Nvidia's board to help push for Huang's reinstatement after his ouster.",
+    "citation_urls": [
+     "https://cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+     "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+    ]
+   },
+   {
+    "type": "stakes",
+    "stakes": {
+     "title": "Who this lands on",
+     "items": [
+      {
+       "who": "China-hawk Republicans (Mast, Moolenaar)",
+       "tone": "gains",
+       "what": "Get an on-record, bipartisan-flavored \"willful blindness\" narrative to build export-enforcement legislation on, regardless of what the classified review eventually finds."
+      },
+      {
+       "who": "House Intelligence Committee Democrats (Himes)",
+       "tone": "loses",
+       "what": "Excluded from the unclassified questioning entirely; their own committee's classified findings are now the only avenue left to them."
+      },
+      {
+       "who": "Nvidia shareholders",
+       "tone": "unclear",
+       "what": "No material financial disclosure came out of the interview itself -- the exposure here is reputational and regulatory, not yet a stated numbers problem."
+      },
+      {
+       "who": "The Trump administration's chip-export posture",
+       "tone": "exposed",
+       "what": "Khanna's account puts a White House contact, and a personal fundraising ask, inside the same timeline as the export-policy review and Huang's reinstatement."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Nvidia's own statement after the interview called Huang's appearance a reflection of the company's \"commitment to transparency\" and said it would keep engaging with Congress. Nothing about Tuesday closes the matter -- Teter's House appearance and Huang's Senate hearing are both still ahead, and the House Intelligence Committee's classified review hasn't reported anything yet.",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+    ]
+   }
+  ],
+  "image": "assets/img/newsroom/jensen-huang-house-testimony-megaspeed-china-diversion.jpg",
+  "pipeline": {
+   "run": "autonomous Claude-runner cycle · 2026-12-02T07:45:36Z",
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "5 independent evidence threads: the House Foreign Affairs Committee's own 'Top Five Takeaways' release (primary/official), Huang's five-page prepared statement as reported by the Washington Examiner (primary/company), and three separate CNBC pieces covering distinct facets (the 'willful blindness' GOP reaction, the Megaspeed/Alice Huang exchange, and the Nov. 30 Intelligence Committee exclusion dispute). Synthesis tier: reconciling one 12-hour closed-door event through its only public traces -- a committee release, a prepared statement, and lawmakers' own after-the-fact accounts, several of which characterize the same exchange differently."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers fired: legal/investigative proceedings (Megaspeed criminal probe, Congressional investigation) and negative/accusatory claims about named real people (Alice Huang's alleged espionage ties, Huang's own conduct). Remediated by sourced-neutral framing throughout -- every allegation against Alice Huang is attributed to NYT reporting / officials' suspicion, never stated as this newsroom's own fact; every claim about Huang's conduct is attributed to the committee release, his own statement, or a named lawmaker's account. No transcript of the interview is public, so the scorecard states exactly that as the piece's own load-bearing caveat rather than treating any single account as the final word."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the first draft blurred Huang's general 'no diversion' non-answer with his Megaspeed-specific denial as if they were the same statement -- revised to separate them explicitly in prose and as two distinct scorecard items, since conflating a hedge ('to the best of my knowledge') with a flat denial would have overstated what the record shows."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "timeline: all 6 dates and events trace to the cited sources; 'when'/'what'/'detail' fields are framing, not numeric claims requiring body-text echo. scorecard: all 4 items' 'claim'/'basis'/'resolver' fields are attribution/framing fields per the schema's own exemption list, and each item carries a real resolver naming a specific document or event. stakes: all 4 'who' names are specific parties, not 'the industry' or 'consumers'. No component carries a top-level text field."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Synthesis tier, 3 components (timeline, scorecard, stakes) against a 2-minimum/3-4-typical floor, data-carrying via the timeline, 5 sources with 2 primary. Cross-links to /company/nvidia, /company/megaspeed, and two prior articles on this same unfolding story. disclaimer: none (no health/financial trigger; legal-proceedings and accusatory-claim triggers handled via sourced-neutral attribution, not a boilerplate disclaimer)."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "Jensen Huang's Dec. 1 closed-door Congressional testimony, reconciled against his own written statement and against the one prior public claim it most directly contradicts."
+   }
+  },
+  "publishedAt": "2026-12-02T07:45:36Z"
+ },
+ {
+  "slug": "hut8-7-2-billion-ai-lease-unnamed-tenant",
+  "id": "newsroom-hut8-7-2-billion-ai-lease-unnamed-tenant",
+  "title": "Hut 8 Signs an 18-Year, $7.2 Billion AI Lease -- and Won't Say Who It's Leasing To",
+  "dek": "The former Bitcoin miner's newest data-center tenant, described only as \"a developer of frontier AI models,\" is paying about 49% more per megawatt than Hut 8's earlier leases -- because the site is already energized and ready now, not in 2028.",
+  "persona": "kian-farzan",
+  "section": "Markets",
+  "format": "brief",
+  "disclaimer": "not-financial-advice",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Watch for the tenant's name to surface in an earnings call or an SEC filing of its own.",
+    "text": "Hut 8's press release and 8-K both describe the counterparty only as \"a developer of frontier AI models.\" No outlet has independently confirmed who that is -- the tenant's own disclosure, not further speculation, is what would settle it."
+   },
+   {
+    "label": "Watch Hut 8's Q2 2027 completion target.",
+    "text": "That's the date Hut 8 itself set for finishing the build-out on the roughly 200 MW site. A slip would be the first real test of whether its now-$35.2 billion AI-lease backlog is actually buildable on schedule."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001964789/000110465926133026/tm2630922d1_ex99-1.htm",
+    "outlet": "Hut 8 Corp. / SEC 8-K exhibit",
+    "kind": "primary_company"
+   },
+   {
+    "label": "Hut 8's $7.2B AI Lease Earns About 49% More per Megawatt Than Earlier Deals",
+    "url": "https://i10x.ai/news/hut-8-7-2-billion-ai-data-center-lease-200-mw",
+    "outlet": "i10x.ai",
+    "kind": "independent_reporting"
+   }
+  ],
+  "tldr": [
+   "Hut 8 signed an 18-year, $7.2 billion triple-net lease on Dec. 1 with an unnamed AI model developer.",
+   "The tenant gets about 200 MW of already-energized capacity; Hut 8 builds the data center itself.",
+   "The deal prices out to roughly 49% more per megawatt than Hut 8's earlier AI leases.",
+   "It lifts Hut 8's total contracted AI-lease value to about $35.4 billion across three sites.",
+   "The tenant's identity is unconfirmed -- Hut 8 names it only as \"a developer of frontier AI models.\""
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "**Hut 8**, the former Bitcoin miner that has spent the past year turning itself into an AI-data-center landlord, signed an **18-year**, **$7.2 billion** triple-net lease on Dec. 1 -- its third major AI deal this year, and the first one it is building entirely itself rather than through a third-party developer. The tenant gets roughly **200 MW** of utility capacity that is already energized and interconnected, which is the detail doing most of the work in this deal's pricing.",
+    "citation_urls": [
+     "https://www.sec.gov/Archives/edgar/data/0001964789/000110465926133026/tm2630922d1_ex99-1.htm"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Hut 8 names the counterparty only as \"++a developer of frontier AI models++\" -- the same vague phrasing it used in its own SEC filing. No outlet has independently confirmed who that is, and this piece isn't going to guess. What is confirmed: Hut 8's affiliate will self-perform the build-out, targeting completion in **Q2 2027**, and the company says it expects to fund its share without issuing new equity. The lease carries a **3.0%** annual rent escalator and two 10-year renewal options that could eventually lift its own value to roughly $21.3 billion. Hut 8 expects about **$400 million** a year in net operating income from the deal on average over its base term.",
+    "citation_urls": [
+     "https://www.sec.gov/Archives/edgar/data/0001964789/000110465926133026/tm2630922d1_ex99-1.htm"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Hut 8's blended rate across its two earlier campuses works out to roughly **$1.34 million** per megawatt a year; this new lease prices out to roughly **$2.0 million** -- the ledger below breaks down what each figure covers.",
+    "citation_urls": [
+     "https://i10x.ai/news/hut-8-7-2-billion-ai-data-center-lease-200-mw"
+    ]
+   },
+   {
+    "type": "ledger",
+    "ledger": {
+     "title": "Why this lease is priced higher than Hut 8's earlier ones",
+     "items": [
+      {
+       "value": "$1.34M",
+       "unit": "per MW per year",
+       "label": "Hut 8's blended rate at River Bend and Beacon Point",
+       "includes": "Average annual net operating income across those two campuses' combined utility capacity.",
+       "excludes": "This new lease, and any renewal-option value.",
+       "note": "Both of those sites' power had to be built out or newly connected before tenants could move in."
+      },
+      {
+       "value": "$2.0M",
+       "unit": "per MW per year",
+       "label": "This new lease's rate",
+       "includes": "The $400 million a year Hut 8 expects, divided across the roughly 200 MW of utility capacity involved.",
+       "excludes": "The IT-load (usable compute) capacity, which is smaller than utility capacity and would push the per-MW figure higher still.",
+       "note": "About 49% above the blended rate on the earlier two campuses, per i10x.ai's analysis of Hut 8's own disclosed figures."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "The gap isn't arbitrary. [i10x.ai's](https://i10x.ai/news/hut-8-7-2-billion-ai-data-center-lease-200-mw) analysis attributes most of it to time: River Bend and Beacon Point both required years of new grid connection work before a tenant could draw power, while this site's **200 MW** is already live. A tenant racing to train or serve a frontier model is paying for immediacy, not just capacity. Lease terms have stretched the same way across Hut 8's deals -- 15 years at River Bend and Beacon Point's first phase, 17 at Beacon Point's second, and now 18 -- which is itself a sign of how far out both sides are willing to lock in AI-era power prices.",
+    "citation_urls": [
+     "https://i10x.ai/news/hut-8-7-2-billion-ai-data-center-lease-200-mw"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "This is Hut 8's third AI-lease campus, after the Fluidstack-anchored River Bend deal tied to [Anthropic's compute buildout](/article/anthropic-lambda-35-billion-nvidia-hut8-compute-chain) and the Beacon Point campus in Texas. Across all three, Hut 8 now says its contracted AI leases carry about **$35.4 billion** in base-term value and roughly **1,530 MW** of utility capacity -- a backlog that keeps growing largely on the strength of deals where the tenant's name never actually appears in the press release.",
+    "citation_urls": [
+     "https://www.sec.gov/Archives/edgar/data/0001964789/000110465926133026/tm2630922d1_ex99-1.htm"
+    ]
+   }
+  ],
+  "image": "assets/img/newsroom/hut8-7-2-billion-ai-lease-unnamed-tenant.jpg",
+  "pipeline": {
+   "run": "autonomous Claude-runner cycle · 2026-12-02T07:45:36Z",
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "2 independent evidence threads: Hut 8's own Dec. 1 press release/SEC 8-K exhibit (primary) and i10x.ai's independent per-megawatt pricing analysis comparing the new lease to Hut 8's two earlier AI campuses. Brief tier: one discrete corporate disclosure plus one piece of independent analysis of its own numbers -- not enough distinct source diversity to reconcile into a synthesis, and no second source confirms or contests the primary filing's own facts."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Financial/markets mandatory-scrutiny trigger fired (public-company lease disclosure): not-financial-advice disclaimer attached per the Markets section rule. The tenant's identity is explicitly flagged as unconfirmed rather than guessed -- several secondary outlets were checked and none named it either, so the piece states that absence rather than filling it with speculation (Law 4: a blank field is always acceptable, a plausible guess never is)."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the first draft stated the 49% premium without saying what it was a premium ON -- revised to add the ledger's two comparison rows so the figure is a computed comparison the reader can check, not an asserted adjective."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "ledger: both items' $1.34M/$2.0M/49% figures trace to i10x.ai's cited analysis of Hut 8's own disclosed $400M/200MW figures, and every digit (7.2, 18, 200, 3.0, 35.4, 1.34, 2.0, 49, 21.3, 1530) recurs as a literal figure in body prose. No component carries a top-level text field."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Brief tier, 410 body words, 1 component (ledger, data-carrying) against the 1-minimum floor, 2 sources. Cross-links to /article/anthropic-lambda-35-billion-nvidia-hut8-compute-chain for the prior Hut 8 compute-chain story. companies.js: added a Hut 8 entry this cycle (23 prior mentions across the archive with no dossier entry yet)."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "Hut 8's newest, unnamed-tenant AI lease, reconciled against its own prior leases' per-megawatt economics."
+   }
+  },
+  "publishedAt": "2026-12-02T07:45:40Z"
+ }
 ];

@@ -39918,5 +39918,179 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-02T03:19:22Z"
       }
     ]
+  },
+  {
+    "article_id": "newsroom-jensen-huang-house-testimony-megaspeed-china-diversion",
+    "ts": "2026-12-02T07:45:36Z",
+    "export": {
+      "article_id": "newsroom-jensen-huang-house-testimony-megaspeed-china-diversion",
+      "url": "https://rtfclmgzn.com/article/jensen-huang-house-testimony-megaspeed-china-diversion",
+      "headline": "Jensen Huang Spent 12 Hours Telling Congress 'I Don't Recall' -- and Wouldn't Repeat His 2025 'No Diversion' Claim",
+      "hook": "Nvidia's CEO spent 12 hours behind closed doors with Congress and wouldn't repeat his own 2025 claim that there's no evidence of AI chip diversion.",
+      "key_facts": [
+        "Huang had 27 days to prepare, then said he couldn't recall basic facts about Megaspeed, the company at the center of the probe.",
+        "He denied believing his mistress, Alice Huang, was a Chinese intelligence asset -- but admitted the affair outright.",
+        "Nvidia's general counsel testifies today; Huang faces the Senate Banking Committee publicly on Thursday."
+      ],
+      "tone": "composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/jensen-huang-house-testimony-megaspeed-china-diversion.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Huang spent 12 hours behind closed doors with Congress on Dec. 1 -- and wouldn't repeat his own 2025 claim that there's no evidence of AI chip diversion. He also admitted an affair with the woman at the center of the Megaspeed probe.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#ExportControls"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-02T12:45:36Z",
+        "copy": "Huang told Congress he didn't believe his mistress was a Chinese intelligence asset, and never got a government briefing warning him about her -- even though she reportedly had unmonitored access to his devices in China.",
+        "reply_copy": "The testimony:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Jensen Huang spent roughly 12 hours behind closed doors with two House committees on Dec. 1.\n\nWhat he couldn't recall: how many chips Nvidia sold Megaspeed, what due diligence it ran, why sales stopped.\n\nWhat he wouldn't repeat: his October 2025 statement that there's \"no evidence of any AI chip diversion.\" Asked directly and repeatedly, he didn't say it again.\n\nWhat he did say: he doesn't believe Alice Huang -- the woman he had an affair with -- was ever a Chinese intelligence asset, and never got a government briefing warning him about her.\n\nNvidia's general counsel testifies today. Huang faces the Senate Banking Committee publicly on Thursday.\n\nFull breakdown, with the scorecard on what's actually established versus what isn't -- at the link.",
+        "hashtags": [
+          "#Nvidia",
+          "#JensenHuang",
+          "#AI",
+          "#Congress",
+          "#ChipExports",
+          "#TechPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Jensen Huang's roughly 12-hour closed-door interview with two House committees on Dec. 1 is summarized only through a committee press release, his own written statement, and lawmakers' accounts afterward -- no transcript is public. He said he couldn't recall key facts about Megaspeed despite 27 days to prepare, wouldn't repeat his 2025 claim that there's no evidence of chip diversion, and admitted an affair with Alice Huang while denying he believed she was a Chinese intelligence asset. Nvidia's general counsel testifies today; Huang testifies publicly before the Senate Banking Committee on Thursday.",
+        "hashtags": [
+          "#Nvidia",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Jensen Huang spent 12 hours behind closed doors with Congress and wouldn't repeat his own 2025 line that there's no evidence of chip diversion. He acknowledged smuggling reports instead, and admitted an affair with the woman at the center of the Megaspeed probe.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-02T12:45:36Z",
+        "copy": "Huang says he never got a government briefing warning him about Alice Huang, and didn't believe she was a Chinese intelligence asset -- even though the committee says she had unmonitored device access in China.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Huang spent 12 hours with Congress and wouldn't repeat his 2025 'no diversion' claim. He admitted the affair at the center of the Megaspeed probe, but denied believing she's a spy.",
+        "hashtags": [
+          "#Nvidia",
+          "#AIPolicy",
+          "#Congress"
+        ],
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-hut8-7-2-billion-ai-lease-unnamed-tenant",
+    "ts": "2026-12-02T07:45:40Z",
+    "export": {
+      "article_id": "newsroom-hut8-7-2-billion-ai-lease-unnamed-tenant",
+      "url": "https://rtfclmgzn.com/article/hut8-7-2-billion-ai-lease-unnamed-tenant",
+      "headline": "Hut 8 Signs an 18-Year, $7.2 Billion AI Lease -- and Won't Say Who It's Leasing To",
+      "hook": "Hut 8 just signed an 18-year, $7.2 billion AI data-center lease -- and won't say who it's leasing to.",
+      "key_facts": [
+        "The tenant, named only as \"a developer of frontier AI models,\" gets about 200 MW that's already energized and ready now.",
+        "That immediacy is costing them roughly 49% more per megawatt than Hut 8's earlier AI leases.",
+        "It lifts Hut 8's total contracted AI-lease backlog to about $35.4 billion."
+      ],
+      "tone": "brisk, cosmopolitan, arithmetic-skeptic",
+      "persona": "kian-farzan",
+      "section": "Markets",
+      "primary_image": "assets/img/newsroom/hut8-7-2-billion-ai-lease-unnamed-tenant.jpg",
+      "disclaimer": "not-financial-advice"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Hut 8 just signed an 18-year, $7.2B AI data-center lease -- and named the tenant only as 'a developer of frontier AI models.' The immediacy of already-energized power is costing them about 49% more per megawatt.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Hut8",
+          "#DataCenters"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Hut 8 signed an 18-year, $7.2 billion AI data-center lease on Dec. 1.\n\nThe tenant: unnamed. Hut 8 calls it only \"a developer of frontier AI models.\" No outlet has confirmed who that is -- and we're not going to guess.\n\nThe capacity: about 200 MW, already energized and interconnected -- no multi-year wait for power.\n\nThe price: roughly $2.0 million per megawatt a year, about 49% above Hut 8's blended rate at its two earlier campuses. Immediacy has a price tag.\n\nIt lifts Hut 8's total contracted AI-lease backlog to about $35.4 billion, across sites in Texas and Louisiana.\n\nThe full per-megawatt breakdown -- at the link.\n\n(Not financial advice.)",
+        "hashtags": [
+          "#Hut8",
+          "#AI",
+          "#DataCenters",
+          "#AIInfrastructure",
+          "#Markets",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Hut 8, the former Bitcoin miner turned AI-data-center landlord, signed an 18-year, $7.2 billion triple-net lease on Dec. 1 with a tenant it names only as \"a developer of frontier AI models.\" The roughly 200 MW site is already energized, which is why this lease prices out about 49% higher per megawatt than Hut 8's earlier two campuses -- and it lifts the company's total contracted AI-lease value to about $35.4 billion. (Not financial advice.)",
+        "hashtags": [
+          "#Hut8",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Hut 8 signed an 18-year, $7.2B AI lease and won't say who it's leasing to -- just \"a developer of frontier AI models.\" The already-energized site is costing the tenant about 49% more per megawatt than Hut 8's earlier leases.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Hut 8's new $7.2B, 18-year AI lease prices out ~49% higher per megawatt than its earlier ones -- because the site is already powered. The tenant's name: still unknown.",
+        "hashtags": [
+          "#Hut8",
+          "#AIInfrastructure",
+          "#Markets"
+        ],
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];
