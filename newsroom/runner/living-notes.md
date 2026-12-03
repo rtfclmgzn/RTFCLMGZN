@@ -1908,3 +1908,22 @@
   directly: the runbook-edit-stays-unstaged convention and the
   rebase-needs-a-clean-tree requirement are both already standing rules, but
   nothing in §5 flags that they collide on this exact step.
+
+- **2026-12-03T12:34:23Z cycle** (newsroom cycle): the §2 dedup check
+  (`grep -oE '"slug"...' web/data/newsroom-articles.js`) is piped through
+  nothing by default, so in an interactive run it prints the whole match
+  list and a cycle that only reads the tail of that output (as this one
+  did, expecting "the last ~20 entries") can miss an already-published
+  article sitting earlier in the file from the same day. That's exactly
+  what happened: a Nov. 30 Anthropic lattice-cryptography article was
+  missed by the dedup check and only surfaced while picking a cover image,
+  because the image manifest's `used_in` record happened to name the
+  sibling slug. The draft had to be substantially rewritten mid-cycle to
+  stop duplicating it. Fix applied this cycle: none to the check itself
+  (out of scope for a single run) -- worked around by reading the full
+  grep output rather than a truncated tail before treating "nothing found"
+  as confirmed. A future pass should either add `| tail -80` with a
+  comment explaining why 80 and not some smaller number, or switch the
+  dedup check to filter by today's date plus the last 2-3 days explicitly
+  rather than relying on how much of the raw grep output a cycle happens
+  to read.

@@ -2310,6 +2310,34 @@ this order, and mark it done here.
    the rejected pick's `used_in` entry before it ever shipped. Same two
    §3e/§3f next steps as every entry since 2026-08-30, still open.
 
+   PARTIAL, checked (2026-12-03T12:34:23Z cycle) -- re-checked before
+   writing, since this cycle's own synthesis (NSA's Dec. 2 post-quantum
+   notice and the eight-company statement) and companion guide plus the
+   full §4b/§4c/§4d passes were already the required work; guide cadence
+   read 5 days (a guide published 2026-11-28), over the >4-day threshold,
+   so this cycle wrote the overdue guide per §3d before anything else.
+   §3c backfill search (component-floor check) re-ran and found zero
+   articles below their format's component floor -- still empty. Both
+   §3e/§3f blockers unchanged, re-confirmed by reading the files directly:
+   `ALLOWED_PREFIXES` in `verify_publish_surface.py` still reads `("web/",
+   "docs/operations/releases/", "image-library/art/manifest.json")`
+   (`functions/` and `newsroom/` both absent), `which wrangler` returns
+   nothing on this runner, and `find . -iname "issue-001.json"` still
+   returns nothing. No new `primer-issue.js`-only candidate found this
+   cycle; did not force one. Separately, worth flagging for a future
+   cycle: this cycle's research turned up an already-published sibling
+   article (`anthropic-quantum-lattice-cryptography-cirg-not-rsa`,
+   2026-11-30) covering the same underlying Anthropic finding this
+   cycle's NSA/industry-statement piece follows on from -- caught only
+   while picking a cover image (the library's `used_in` record on
+   `art-068-glass-encased-mainframe-cube` named the sibling slug), not
+   during the §2 dedup grep, because that grep's `head_limit` cut off
+   before reaching it in a file this large. A dedicated pass should check
+   whether §2's dedup command needs a higher head limit or a `tail`
+   anchor so same-day duplicates further back in the file aren't missed
+   by a cycle that only reads the end of the output. Same two §3e/§3f
+   next steps as every entry since 2026-08-30, still open.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
