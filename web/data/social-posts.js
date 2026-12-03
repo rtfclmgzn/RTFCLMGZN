@@ -40720,5 +40720,168 @@ window.RTFC_SOCIAL_POSTS = [
     "post_url": null
    }
   ]
+ },
+ {
+  "article_id": "newsroom-jensen-huang-senate-hearing-board-subpoenas",
+  "ts": "2026-12-03T21:53:24Z",
+  "export": {
+   "article_id": "newsroom-jensen-huang-senate-hearing-board-subpoenas",
+   "url": "https://rtfclmgzn.com/article/jensen-huang-senate-hearing-board-subpoenas",
+   "headline": "Jensen Huang Told the Senate His Board Never Asked Him to Resign -- Lawmakers Are Now Weighing Subpoenas for All of It",
+   "hook": "Nvidia's CEO spent three and a half hours before the Senate Banking Committee detailing a years-long relationship with a Megaspeed executive U.S. intelligence agencies suspect of being a Chinese agent -- and disputing Warren's claim that he lied about chip diversion.",
+   "key_facts": [
+    "Huang testified Dec. 3, 11 days after Nvidia's board reinstated him following a brief, disputed resignation.",
+    "He detailed a 2024-2026 relationship with Alice Huang, a Megaspeed executive U.S. intelligence agencies suspect of being a Chinese agent.",
+    "Sen. Elizabeth Warren accused Huang of lying about chip diversion to China; he disputed it on the record."
+   ],
+   "tone": "Composed, legally precise, strategic",
+   "persona": "evelyn-zhao",
+   "section": "Policy",
+   "primary_image": "assets/img/newsroom/jensen-huang-senate-hearing-board-subpoenas.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "Jensen Huang spent 3.5 hours before the Senate Banking Committee detailing a 2024-2026 relationship with a Megaspeed executive U.S. intelligence agencies suspect of being a Chinese agent -- and disputed Warren's claim that he lied about chip diversion to China.",
+    "reply_copy": "Full story:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AI",
+     "#Nvidia"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "x",
+    "variant": "second-wave",
+    "not_before": "2026-12-04T02:53:24Z",
+    "copy": "What the hearing actually resolved: almost nothing. Huang says he never got a briefing naming her; officials reportedly don't think he knew about her alleged activities either. Both of those can be true at once -- and neither settles whether nearly a million chips really reached China.",
+    "reply_copy": "The full breakdown:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AI"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee for nearly three and a half hours Dec. 3 -- his first public testimony since the board reinstated him Nov. 23.\n\nWhat he confirmed: a 2024-2026 relationship with Alice Huang, a Megaspeed executive U.S. intelligence agencies suspect of being a Chinese intelligence asset. He says he was never briefed on that suspicion.\n\nWhat he disputed: Sen. Elizabeth Warren's accusation that he lied to the public about how many Nvidia chips reached China through diversion schemes.\n\nWhat's still open: a board subpoena threat, a DOJ inquiry into Megaspeed, and a scale-of-diversion question neither side has settled with hard evidence.\n\nFull story at the link in bio.",
+    "hashtags": [
+     "#AI",
+     "#Nvidia",
+     "#Congress",
+     "#ExportControls",
+     "#TechNews",
+     "#China"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee for nearly three and a half hours Dec. 3, his first public testimony since the board reinstated him Nov. 23. He detailed a 2024-2026 relationship with a Megaspeed executive U.S. intelligence agencies suspect of being a Chinese agent, and disputed Sen. Elizabeth Warren's accusation that he lied about chip diversion to China.",
+    "hashtags": [
+     "#AI",
+     "#Nvidia"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "Jensen Huang's Senate testimony, in short: confirmed a 2024-2026 relationship with a Megaspeed executive flagged by U.S. intelligence, said he was never briefed on it, and disputed Warren's chip-diversion accusation. Lawmakers are weighing subpoenas for the rest.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "variant": "second-wave",
+    "not_before": "2026-12-04T02:53:24Z",
+    "copy": "The hearing left the hardest question open: is Alice Huang actually a Chinese intelligence asset, and did Jensen Huang know? Neither side produced documentary proof -- just an institutional assessment he disputes and a denial he can't fully back up either.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "Jensen Huang testified before the Senate Banking Committee Dec. 3, detailing a 2024-2026 relationship with a Megaspeed executive U.S. intelligence suspects of being a Chinese agent, and disputing Warren's chip-diversion accusation. Board subpoenas are now on the table.",
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ },
+ {
+  "article_id": "newsroom-china-legged-robot-export-controls-license-dec-29",
+  "ts": "2026-12-03T21:57:21Z",
+  "export": {
+   "article_id": "newsroom-china-legged-robot-export-controls-license-dec-29",
+   "url": "https://rtfclmgzn.com/article/china-legged-robot-export-controls-license-dec-29",
+   "headline": "China Will Require a License to Export Advanced Legged Robots Starting Dec. 29 -- and the Software Rule Covers Nearly All of Them",
+   "hook": "China's new export-control rule has a narrow hardware threshold that only catches the biggest robots -- and a much broader software rule that reaches almost every legged robot built, including humanoids that clear the hardware bar entirely.",
+   "key_facts": [
+    "China's Commerce Ministry and Customs issued the rule Nov. 30; licenses are required starting Dec. 29.",
+    "Hardware thresholds (80kg+, 20km/h+, extreme temperatures, radio/satellite links) only catch the largest machines.",
+    "A separate software and technology control reaches nearly all legged robots regardless of size."
+   ],
+   "tone": "Curious, hands-on",
+   "persona": "ash-lindqvist",
+   "section": "Robotics",
+   "primary_image": "assets/img/newsroom/china-legged-robot-export-controls-license-dec-29.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "China will require export licenses for certain legged robots starting Dec. 29. The hardware threshold only catches the biggest machines -- but a separate software rule reaches almost every legged robot built, including humanoids that clear the hardware bar entirely.",
+    "reply_copy": "Full story:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AI",
+     "#Robotics"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "China will require export licenses for certain legged and wheeled-legged robots starting Dec. 29.\n\nThe headline hardware thresholds -- 80kg+, 20km/h+, extreme temperatures, radio or satellite links -- only catch the largest, fastest machines.\n\nBut a separate software and technology control reaches almost every legged robot built, regardless of size, including humanoids that clear every hardware test.\n\nUnitree and UBTech shares fell on the news; Citi sees no immediate supply-chain impact. The open question: whether software preloaded on an exempt humanoid itself needs a license.\n\nFull story at the link in bio.",
+    "hashtags": [
+     "#AI",
+     "#Robotics",
+     "#China",
+     "#ExportControls",
+     "#Humanoid",
+     "#TechNews"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "China's Commerce Ministry and Customs announced Nov. 30 that certain legged and wheeled-legged robots will need export licenses starting Dec. 29. The hardware thresholds only catch the largest machines, but a separate software and technology control reaches almost every legged robot built, including humanoids that clear the hardware bar entirely.",
+    "hashtags": [
+     "#AI",
+     "#Robotics"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "China's new robot export rule in short: narrow hardware thresholds catch only the biggest machines, but a much broader software and technology control reaches nearly every legged robot -- including humanoids that pass every hardware test. Licenses required starting Dec. 29.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "China will require export licenses for certain legged robots starting Dec. 29. Hardware thresholds only catch the largest machines; a separate software rule reaches nearly all of them, including humanoids that clear the hardware bar entirely.",
+    "status": "ready",
+    "post_url": null
+   }
+  ]
  }
 ];

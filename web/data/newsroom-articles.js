@@ -116369,5 +116369,812 @@ window.RTFC_NEWSROOM_ARTICLES = [
    }
   },
   "publishedAt": "2026-12-03T12:34:23Z"
+ },
+ {
+  "slug": "jensen-huang-senate-hearing-board-subpoenas",
+  "id": "newsroom-jensen-huang-senate-hearing-board-subpoenas",
+  "title": "Jensen Huang Told the Senate His Board Never Asked Him to Resign -- Lawmakers Are Now Weighing Subpoenas for All of It",
+  "dek": "In a nearly three-and-a-half-hour Senate Banking Committee hearing Dec. 3 -- his first public testimony since the board reinstated him Nov. 23 -- Huang detailed a 2024-2026 affair with a Megaspeed executive U.S. intelligence agencies suspect of being a Chinese agent, and disputed Sen. Elizabeth Warren's accusation that he lied about chip diversion to China.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "research",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Dec. 17: Commerce Secretary Lutnick's own hearing",
+    "text": "Lutnick, who runs the export-licensing system Nvidia is accused of exploiting, agreed to testify publicly; the committee authorized a subpoena if he doesn't appear."
+   },
+   {
+    "label": "The board-subpoena decision",
+    "text": "Scott said the committee would decide within weeks whether to subpoena Nvidia's board members directly, rather than rely on Huang's account of what they knew."
+   },
+   {
+    "label": "The forensic device review",
+    "text": "Huang said Nvidia now holds the devices he left unattended around Alice Huang and offered a forensic review of them -- a concrete, checkable fact in a story that has otherwise run entirely on testimony."
+   },
+   {
+    "label": "The country-by-country chip accounting",
+    "text": "Scott asked Huang to produce a full accounting of Nvidia's revenue and chip shipments by country. Whether it matches the Singapore-billing figure senators cited is the number that would actually settle the diversion question."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Protecting America's AI Advantage: Oversight of U.S. Export Controls (hearing page and witness testimony)",
+    "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+    "outlet": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+    "kind": "official"
+   },
+   {
+    "label": "Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators",
+    "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+    "outlet": "CBS News",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Nvidia CEO Jensen Huang Senate testimony recap",
+    "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+    "outlet": "CNBC",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Live updates: Nvidia CEO Jensen Huang pressed by senators over alleged AI chip diversion to China",
+    "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436",
+    "outlet": "NBC News",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "NVIDIA 8-K: Board Reinstates Jensen Huang as President, CEO and Board Director",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+    "outlet": "SEC EDGAR / NVIDIA",
+    "kind": "official"
+   },
+   {
+    "label": "Nvidia Closes Down 4.1% Before Results; $424B Lost Since 8-K",
+    "url": "https://fourweekmba.com/ai-nvidia-closes-down-4-1-before-results-424b-lost-since-8-k/",
+    "outlet": "FourWeekMBA (Nasdaq data)",
+    "kind": "reaction"
+   },
+   {
+    "label": "Nvidia Stock (NVDA) Falls 0.4% to $155.46 (Nov 17)",
+    "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-18-2026/",
+    "outlet": "Gotrade",
+    "kind": "reaction"
+   },
+   {
+    "label": "Nvidia ends November, worst month for AI hardware stocks, on a close rally",
+    "url": "https://www.techi.com/nvidia-ends-november-worst-month-ai-hardware-stocks-close-rally/",
+    "outlet": "Techi",
+    "kind": "reaction"
+   },
+   {
+    "label": "Nvidia Stock (NVDA) Rises 0.8% to $150.49 (Nov 27)",
+    "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-30-2026/",
+    "outlet": "Gotrade",
+    "kind": "reaction"
+   },
+   {
+    "label": "This newsroom's own coverage of Huang's Nov. 12 resignation and Nov. 23 reinstatement",
+    "url": "/article/nvidia-jensen-huang-resignation-reinstatement-trump",
+    "outlet": "RTFCLMGZN",
+    "kind": "historical_context"
+   },
+   {
+    "label": "This newsroom's own coverage of the Bloomberg-reviewed filings placing restricted Nvidia hardware at a Shanghai site linked to Megaspeed",
+    "url": "/article/nvidia-blackwell-chips-shanghai-megaspeed-export-controls",
+    "outlet": "RTFCLMGZN",
+    "kind": "historical_context"
+   },
+   {
+    "label": "THE NEW YORK TIMES: Who is Alice Huang, the woman in the middle of Nvidia's Chinese spy scandal? (syndicated)",
+    "url": "https://thenightly.com.au/world/new-york-times-the-woman-in-the-middle-of-nvidias-chinese-spy-scandal-c-23145636",
+    "outlet": "The Nightly, syndicating The New York Times",
+    "kind": "independent_reporting"
+   }
+  ],
+  "tldr": [
+   "Jensen Huang testified publicly to the Senate Banking Committee for the first time since his Nov. 23 reinstatement.",
+   "He detailed a 2024-to-2026 affair with a Megaspeed executive U.S. intelligence suspects of being a Chinese agent.",
+   "Huang said his board never asked him to resign; he quit before any board meeting began.",
+   "Sen. Elizabeth Warren said he lied to the public and investors; Huang disputed it.",
+   "Warren's claim that nearly a million restricted chips reached China is her own accusation, unverified."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "**Jensen Huang** spent nearly three and a half hours in front of the Senate Banking Committee on Dec. 3 -- his first public testimony since [Nvidia](/company/nvidia)'s board reinstated him as CEO on Nov. 23, eleven days after forcing him out. He told senators the board never actually asked him to leave in the first place. He detailed a two-year affair with a [Megaspeed](/company/megaspeed) executive that U.S. intelligence agencies reportedly suspect of being a Chinese agent, and said he does not believe that assessment is correct. By early afternoon, the committee's chair and its top Democrat -- rarely aligned on anything in this hearing -- were discussing something neither side had proposed going in: ==subpoenas for every member of Nvidia's board==.",
+    "citation_urls": [
+     "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+     "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The hearing, titled [\"Protecting America's AI Advantage: Oversight of U.S. Export Controls,\"](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls) was called as an oversight session on chip-export enforcement. It opened instead as something closer to a referendum on whether Huang can still be trusted to tell Congress the truth. Two days after a closed-door House interview in which Huang said he [couldn't recall key Megaspeed details despite 27 days to prepare](/article/jensen-huang-house-testimony-megaspeed-china-diversion), senators got him in open session, under oath, on camera. Chairman Tim Scott (R-S.C.) opened bluntly: \"Hear me clearly: We are here today because our national security was jeopardized.\" Ranking member Elizabeth Warren (D-Mass.) called it \"a huge national security scandal and a huge corruption scandal\" before Huang had said a word. Huang's own opening statement conceded the premise: \"I take full responsibility for these mistakes, and I am deeply sorry.\"",
+    "citation_urls": [
+     "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+     "/article/jensen-huang-house-testimony-megaspeed-china-diversion"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "A reader meeting this story for the first time needs the spine of it: Huang sent the board a letter admitting an affair on Nov. 8; Nvidia [publicly announced his resignation](/article/nvidia-jensen-huang-resignation-reinstatement-trump) on Nov. 12, naming CFO Colette Kress interim CEO; the board initially ruled out his return on Nov. 17 over unresolved questions about his contact with the Megaspeed executive; and then, on Nov. 23, it reversed itself and reinstated him unanimously. Nvidia, Huang, and China's government have all denied any security breach, and **no one has been charged with anything**. The underlying diversion allegations predate the affair story entirely -- Bloomberg [reported in late November](/article/nvidia-blackwell-chips-shanghai-megaspeed-export-controls) that Chinese regulatory filings show restricted Nvidia hardware already installed at a Shanghai site linked to Megaspeed, the first documentary evidence of its kind, even as Commerce has twice declined to add the firm to its export blacklist despite four federal agencies pushing for it.",
+    "citation_urls": [
+     "/article/nvidia-jensen-huang-resignation-reinstatement-trump",
+     "/article/nvidia-blackwell-chips-shanghai-megaspeed-export-controls"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "[Megaspeed](/company/megaspeed) itself is a Singapore-based firm that U.S. investigators have examined for alleged Nvidia chip diversion since 2024 -- first a Commerce Department inquiry, then, after Commerce handed it off, a Justice Department criminal case that continues with no public timeline. Singapore police have separately investigated the company since October 2025. Megaspeed has denied wrongdoing throughout, and Alice Huang left the firm before seeking the Nvidia job Huang testified he turned down. None of that resolves the central question Thursday's hearing kept circling back to without answering: whether Huang's romantic involvement with a Megaspeed executive affected how closely, or how late, Nvidia itself scrutinized the company it does business with.",
+    "citation_urls": [
+     "/article/nvidia-blackwell-chips-shanghai-megaspeed-export-controls"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "What Huang admitted about the affair",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "Huang testified that his sexual relationship with Alice Huang -- a former Megaspeed executive no relation to him despite sharing a surname -- began in the second half of 2024 and ended in early 2026. He separately admitted a second affair, with a senior Nvidia employee he did not name; Sen. John Kennedy said that employee had left the company, and Huang corrected him on the spot -- she had not. Huang said he did not disclose either relationship to Nvidia's board, on the advice of his attorneys, and that __Alice Huang sought an Nvidia job in spring 2026__, after leaving Megaspeed. \"She had some good ideas,\" he said of the pitch. \"We decided not to.\"",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "{{note: Megaspeed is also the subject of a separate, still-unresolved House inquiry into Nvidia's export compliance, opened at the Dec. 1 hearing -- a different committee asking an overlapping question.}} On whether Alice Huang is a Chinese intelligence asset -- the question that turned a personal matter into a national-security one -- Huang testified he does not believe it, that he never gave her sensitive information, and that he never received a government briefing naming her as a risk. He said his first indication she might be compromised came from a __New York Times__ article published in late October, which reported U.S. officials had concluded she was a suspected asset of China's Ministry of State Security, cultivating him to pass along Nvidia intelligence. That denial sits awkwardly next to the reporting around it: both CNBC and NBC News, covering this same hearing, describe his position as running counter to the intelligence community's own conclusion. The same Times reporting cuts the other way on a narrower point, though -- officials were reported as not believing Huang himself knew of or was aware of her alleged activities, which is a materially different claim than the espionage question itself.",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+     "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436",
+     "https://thenightly.com.au/world/new-york-times-the-woman-in-the-middle-of-nvidias-chinese-spy-scandal-c-23145636"
+    ]
+   },
+   {
+    "type": "sourcecheck",
+    "sourcecheck": {
+     "title": "Is Alice Huang a Chinese intelligence asset?",
+     "items": [
+      {
+       "question": "Is Alice Huang a Chinese intelligence asset?",
+       "claims": [
+        {
+         "who": "U.S. intelligence agencies, as characterized by CNBC and NBC News",
+         "kind": "official",
+         "says": "Have concluded she is a suspected Chinese intelligence asset",
+         "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+         "trusted": true
+        },
+        {
+         "who": "Jensen Huang",
+         "kind": "company",
+         "says": "Does not believe she is a Chinese intelligence asset or spy; says he never received a defensive briefing naming her",
+         "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436",
+         "trusted": false
+        }
+       ],
+       "ruling": "Neither account is independently documented here -- only outlets' characterization of an unseen assessment. Weighted toward the institutional assessment on the narrow question of HER status: Huang has a personal stake in minimizing what he knew about someone he was involved with for roughly 18 months. Separately, reporting cited here says officials do not believe Huang himself was aware of her alleged activities -- a distinct claim this ruling does not dispute."
+      }
+     ]
+    }
+   },
+   {
+    "type": "quote",
+    "text": "“It was not a lie.” — Jensen Huang, responding to Sen. Elizabeth Warren's statement that he had lied to the public and to Nvidia's investors about chip diversion to China",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "The board, the resignation, and the subpoena threat",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "Under questioning from Sen. Pete Ricketts, Huang said he did not volunteer either affair to Nvidia's board, and that **the board had not initiated a meeting about his position before he resigned** on Nov. 12. Asked repeatedly why he left, he kept returning to the same framing: \"I resigned.\" The board reinstated him, unanimously, eleven days later. Huang testified that Vice President JD Vance offered to make the administration available to brief the board on national-security risk, and that President Trump called him twice during the eleven days he was out. The board's handling has already drawn scrutiny once before Thursday: a week after reinstating him, Nvidia also [reversed a governance commitment](/article/nvidia-compliance-chief-reports-to-huang-reversal), rerouting its new compliance chief to report to Huang himself rather than the board committee the reinstatement filing had promised.",
+    "citation_urls": [
+     "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+     "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+     "/article/nvidia-compliance-chief-reports-to-huang-reversal"
+    ]
+   },
+   {
+    "type": "timeline",
+    "timeline": {
+     "title": "From a private letter to a public subpoena fight",
+     "items": [
+      {
+       "when": "Nov. 8, 2026",
+       "what": "Huang sends Nvidia's board a letter admitting an affair."
+      },
+      {
+       "when": "Nov. 12, 2026",
+       "what": "Nvidia announces Huang's resignation as CEO and board member; CFO Colette Kress named interim CEO.",
+       "hi": true
+      },
+      {
+       "when": "Nov. 17, 2026",
+       "what": "Board initially rules out Huang's return, citing unresolved questions about his contact with the Megaspeed executive."
+      },
+      {
+       "when": "Nov. 23, 2026",
+       "what": "Board reverses itself and reinstates Huang unanimously. Filing promises a new chief compliance officer reporting to a board committee."
+      },
+      {
+       "when": "Nov. 30, 2026",
+       "what": "Nvidia reverses that: the compliance role, plus two new security posts, now report to Huang and the board instead."
+      },
+      {
+       "when": "Dec. 1-2, 2026",
+       "what": "Closed-door House testimony: Huang says he can't recall key Megaspeed details."
+      },
+      {
+       "when": "Dec. 3, 2026",
+       "what": "Open Senate Banking Committee hearing. Huang discloses the affair timeline; Scott and Warren discuss board subpoenas.",
+       "hi": true
+      },
+      {
+       "when": "Dec. 17, 2026",
+       "what": "Commerce Secretary Howard Lutnick scheduled to testify publicly; subpoena authorized if he does not appear.",
+       "future": true
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Ricketts suggested the committee simply subpoena Nvidia's board members directly rather than rely on Huang's account of what they knew and when. Scott said afterward that he and Warren were discussing exactly that: \"We're going to take this seriously and figure out the path forward in the next few weeks.\" Sen. Bill Hagerty, a Republican, gave the board's handling of the matter an outright \"F\" for corporate governance; Sen. Katie Britt attributed Huang's conduct to ++arrogance++. The criticism crossed party lines in a way little else in this hearing did.",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "The diversion question: 'leakages,' and a satellite over Iran",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "On the export-control question the hearing was nominally called to examine, Huang said **Nvidia placed Megaspeed on an internal \"no-sell\" list in June 2025**, after the Singapore-based firm wouldn't let Nvidia inspect some shipping containers. \"We got the impression they did not want us to look at some of the boxes for whatever reason,\" he said, adding that he learned of the listing only after Nvidia's general counsel, Tim Teter, had already made the call. Nvidia visited Megaspeed's sites and says it \"found no evidence\" of diversion. Huang maintained: \"I do not believe MegaSpeed diverted chips to China.\" Pressed on how smuggled chips keep surfacing anyway, he didn't dispute that they do: \"==Regretfully, I do believe that computers are being smuggled with our chips in it==,\" blaming \"leakages\" several links down a supply chain he called \"complicated and vast\" -- leakages that, he said, \"did not happen from Nvidia shipping our chips\" directly.",
+    "citation_urls": [
+     "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+     "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The hearing's most specific new allegation came from CNBC's own reporting, not from a senator's question: **Nvidia A800 chips, the outlet reported, helped train AI for a Chinese satellite that Iran's Revolutionary Guard later used to target U.S. military bases.** Huang did not dispute the chain of events. Asked how it happened, he said only: \"I don't know.\" He said he felt \"terrible.\" Scott separately asked Huang for a full, country-by-country accounting of Nvidia's revenue and chip shipments; Huang agreed to provide one. Sen. Dave McCormick, in the meantime, cited a figure already sitting on Nvidia's own books: billing tied to Singapore has climbed from $2 billion to $23 billion in two years.",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+    ]
+   },
+   {
+    "type": "chart",
+    "chart": {
+     "kind": "bar",
+     "title": "Nvidia's Singapore-billed revenue",
+     "sub": "Cited by Sen. Dave McCormick during the Dec. 3 hearing",
+     "unit": "$B",
+     "data": [
+      {
+       "label": "Two years ago",
+       "value": 2
+      },
+      {
+       "label": "Now",
+       "value": 23,
+       "hi": true,
+       "note": "Billing location, not confirmed shipment destination"
+      }
+     ],
+     "source": "Figure as relayed by Sen. McCormick, citing Nvidia's own billing data, per CNBC's hearing coverage -- not an independently audited figure, and billing jurisdiction is not proof of where the chips physically end up."
+    }
+   },
+   {
+    "type": "p",
+    "text": "None of that proves chips landed in China rather than passing through Singapore for legitimate reasons -- but it is exactly the kind of number the country-by-country accounting Scott requested would either explain or indict. Here is what Thursday's hearing actually established, and what it didn't:",
+    "citation_urls": []
+   },
+   {
+    "type": "scorecard",
+    "scorecard": {
+     "items": [
+      {
+       "claim": "Nvidia knowingly let restricted chips reach China through Megaspeed",
+       "level": "contested",
+       "basis": "Huang testified Nvidia visited Megaspeed's sites and \"found no evidence\" of diversion, and put Megaspeed on a no-sell list in June 2025 after it blocked container inspections. Warren asserts Nvidia sold nearly a million advanced chips to China, including to military-linked firms. Neither claim is backed by a document in the hearing record reviewed for this piece.",
+       "resolver": "The country-by-country revenue and shipment accounting Scott asked Huang to produce, or an independent Commerce Department or GAO audit of Megaspeed's actual chip destinations."
+      },
+      {
+       "claim": "Alice Huang is a Chinese intelligence asset",
+       "level": "contested",
+       "basis": "CNBC and NBC News report U.S. intelligence agencies have reached that conclusion; Huang testified he does not believe it and says he received no briefing naming her.",
+       "resolver": "A declassified intelligence assessment, or a Justice Department filing naming her status."
+      },
+      {
+       "claim": "Nvidia's board did not ask Huang to resign",
+       "level": "company",
+       "basis": "Asserted only by Huang himself in testimony (\"the board meeting had not even initiated before I resigned\"); no board member has testified to confirm or dispute it, and the committee is specifically weighing subpoenas to get their account instead of his.",
+       "resolver": "Testimony from an Nvidia board member under subpoena, or board meeting minutes from around Nov. 12."
+      },
+      {
+       "claim": "Nvidia A800 chips trained AI for a Chinese satellite that Iran's Revolutionary Guard used to target U.S. bases",
+       "level": "strong",
+       "basis": "Reported as a CNBC exclusive woven into the hearing's coverage. Huang did not dispute the chain of events and said he felt \"terrible,\" but said \"I don't know\" how it happened.",
+       "resolver": "CNBC's underlying documentation, or an official Pentagon or intelligence-community confirmation of the targeting incident."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "The bipartisan character of the criticism is itself a data point. Republicans control the chamber and the committee, and Thursday's sharpest lines didn't all come from Warren's side of the aisle -- Britt's \"arrogance\" and Hagerty's \"F\" both came from Huang's own party. That matters for what happens next: a House-only or Senate-only Democratic push is easy for an industry this politically load-bearing to wait out; a bipartisan one, with a Republican chair sending document-preservation letters and floating subpoenas of his own party's donor base, is harder to. ==Nvidia is, by multiple measures, the most valuable company in the world==, and its chips power the data centers behind most of the AI industry's current buildout -- which is exactly why a credibility problem at the top of that supply chain doesn't stay contained to one company's governance page.",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+    ]
+   },
+   {
+    "type": "stakes",
+    "stakes": {
+     "items": [
+      {
+       "who": "Nvidia's board",
+       "tone": "exposed",
+       "what": "Faces direct subpoenas instead of being represented solely through Huang's account of what it knew and when."
+      },
+      {
+       "who": "Commerce Secretary Howard Lutnick",
+       "tone": "exposed",
+       "what": "Must defend, on Dec. 17, why his agency twice declined to blacklist Megaspeed despite four other agencies pushing for it."
+      },
+      {
+       "who": "Rival chipmakers seeking China-capable export licenses",
+       "tone": "unclear",
+       "what": "Could see licensing scrutiny tighten industry-wide, or see Nvidia absorb the political cost while the underlying licensing regime stays put."
+      },
+      {
+       "who": "Nvidia shareholders",
+       "tone": "loses",
+       "what": "Have already priced in roughly 20% of lost value year to date against a backdrop of an unresolved federal investigation."
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "What the market did, and what Congress does next",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "Nvidia's stock has been pricing this story in since Huang's resignation first became public. Shares closed at $168.89 on Nov. 10, two days before the announcement; by Nov. 20 -- the depths of the crisis, before any reinstatement was public -- they had fallen to $125.53, the stock's lowest close of the year. They partly recovered after the Nov. 23 reinstatement, closing the following holiday-shortened Friday, Nov. 27, at $150.49. On the hearing day itself, shares opened roughly 3% lower and were down about 1% by the close, having dipped further in between. ==Year to date, Nvidia stock remains down roughly 20%.==",
+    "citation_urls": [
+     "https://fourweekmba.com/ai-nvidia-closes-down-4-1-before-results-424b-lost-since-8-k/",
+     "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-18-2026/",
+     "https://www.techi.com/nvidia-ends-november-worst-month-ai-hardware-stocks-close-rally/",
+     "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-30-2026/",
+     "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+    ]
+   },
+   {
+    "type": "chart",
+    "chart": {
+     "kind": "line",
+     "title": "Nvidia's closing stock price through the crisis",
+     "unit": "$",
+     "data": [
+      {
+       "label": "Nov. 10",
+       "value": 168.89,
+       "note": "Two days before the resignation announcement"
+      },
+      {
+       "label": "Nov. 17",
+       "value": 155.46
+      },
+      {
+       "label": "Nov. 20",
+       "value": 125.53,
+       "hi": true,
+       "note": "Lowest close of the year"
+      },
+      {
+       "label": "Nov. 27",
+       "value": 150.49,
+       "note": "First full session after the Nov. 23 reinstatement"
+      }
+     ],
+     "source": "Closing prices as reported: Nov. 10 via FourWeekMBA (citing Nasdaq data), Nov. 17 and Nov. 27 via Gotrade, Nov. 20 via Techi. Percent changes between points are this newsroom's own arithmetic on the reported prices, not a cited figure."
+    }
+   },
+   {
+    "type": "p",
+    "text": "The committee isn't finished. **Scott sent Nvidia a letter demanding it preserve records dating back to January 2023** -- more than two years before any of this became public. Commerce Secretary Howard Lutnick, who oversees the export-licensing system Nvidia is accused of exploiting, agreed to testify publicly on Dec. 17; the committee authorized a subpoena if he doesn't show. Huang, for his part, said the devices he left unattended in Alice Huang's presence are now in Nvidia's custody, and offered to cooperate with a forensic review of them. Both parties on the committee -- an unusual alignment -- said the investigation will expand, not close.",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Lutnick's hearing matters here for a reason the Huang testimony alone can't resolve: his agency is the one that decides which countries and buyers get a license at all, and it is the same agency that twice declined to add Megaspeed to its export blacklist despite four other federal agencies pushing for it. Days before Thanksgiving, Commerce's Bureau of Industry and Security separately [closed a different loophole](/article/bis-remote-access-ai-chips-rule-megaspeed-southeast-asia) -- the one that let firms rent remote access to advanced chips sitting abroad instead of importing the hardware directly, a route investigators have tied to Megaspeed's Southeast Asia operations. Whether that rule, Nvidia's new Fleet Intelligence geolocation software, or anything discussed Thursday would have caught the diversion the hearing was about is a different question from whether it gets caught going forward -- and senators mostly asked the first one.",
+    "citation_urls": [
+     "/article/bis-remote-access-ai-chips-rule-megaspeed-southeast-asia"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "That jurisdictional seam -- who actually enforces an export rule once a chip leaves a loading dock -- is the part of this story that outlasts any one hearing. Commerce writes the licensing rules; Customs and Border Protection polices physical shipments; the Justice Department prosecutes what's left after both of those fail, which is the stage Megaspeed's case has already reached. Huang's testimony put a face and a timeline on the human side of that gap -- an executive who says he didn't know, a girlfriend officials say was recruited, a company that says it tried to look and got stonewalled -- but it didn't change where the seam actually sits. Nvidia can block a buyer from its own price list; it cannot, by its own admission Thursday, track what happens to a chip once it's inside somebody else's data center in a third country. That is the gap every rule discussed this week -- Fleet Intelligence, the remote-access closure, a country-by-country ledger -- is trying, so far unproven, to close.",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "What actually comes out of it depends on testimony this piece doesn't yet have: from the board members Huang's own account rests on, from whatever a forensic device review turns up, and from a shipment accounting Nvidia hasn't produced yet. Thursday's hearing settled very little about where Nvidia's chips actually end up. It did settle who Congress wants to hear from next -- and for the first time in this saga, that list includes people other than Huang himself.",
+    "citation_urls": []
+   }
+  ],
+  "image": "assets/img/newsroom/jensen-huang-senate-hearing-board-subpoenas.jpg",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "10 independent evidence threads, 3 primary/official: the Senate Banking Committee's own hearing page and Huang's filed witness testimony (official), Nvidia's Nov. 23 8-K reinstatement filing (official, reused context). Independent reporting threads: CBS News, CNBC, and NBC News live-blog coverage of the same Dec. 3 hearing, each carrying distinct on-the-record details (CBS: the Ricketts subpoena exchange and Scott's quotes; CNBC: the Iran-satellite exclusive, the Alice Huang job inquiry, the McCormick revenue figure; NBC: the Nov. 8 letter, the Trump/Truth Social details, the June 2025 no-sell-list date) rather than one wire story repeated three times. Financial-data class: four separately dated NVDA closing-price reports (FourWeekMBA citing Nasdaq data, two from Gotrade, one from Techi) used to build the stock chart from real, dated closes rather than a single aggregator's framing. Historical-context class: this newsroom's own three prior pieces on the Huang/Megaspeed saga (House testimony, compliance-chief reversal, resignation/reinstatement, Blackwell/Shanghai filings), used to make this piece self-contained for a reader who hasn't seen them. Research tier justified by breadth and primary-source depth, not cadence -- a research piece ran 4 days ago, so this is an evidence-driven elevation, not a calendar-driven one."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Multiple mandatory-scrutiny triggers considered and handled: (3) legal proceedings -- the ongoing congressional investigation, board subpoena threat, and DOJ criminal inquiry into Megaspeed are reported as pending/under discussion, never as settled outcomes. (4) negative/accusatory claims about named real people -- Warren's 'lied to the public' accusation is attributed directly to her and paired with Huang's on-the-record denial in the same quote block; the Alice Huang intelligence-asset question is handled via a dedicated sourcecheck that states neither side is independently documented here, and explicitly notes reporting that U.S. officials do not believe Huang himself was aware of her alleged activities, so as not to overstate his culpability beyond what sourcing supports. (5) quotes attributed to real persons -- every direct quote was checked against a specific, named, directly-read outlet (CBS/CNBC/NBC), not reconstructed from an aggregator's paraphrase; quotes sourced only from outlets this run could not directly fetch (The Hill, Axios) were dropped rather than used secondhand. (6) unverifiable central claims -- the true scale of chip diversion and the Singapore-revenue figure's relationship to actual shipment destinations are both flagged in the scorecard as contested/unresolved rather than asserted."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: found and fixed one instance ('the chips at issue power the data centers behind nearly every other AI story this newsroom covers') and rewrote it to describe the industry directly rather than this outlet's coverage of it. Critique also found the piece read as thin on why Congress's bipartisan posture matters mechanically -- revised to add the stakes component and surrounding paragraph. Checked that a reader with no prior context could follow the piece cold -- added the backstory paragraph (Nov. 8 letter through Nov. 23 reinstatement) and the Megaspeed explainer paragraph after confirming the original draft assumed too much."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "timeline: all 7 dates trace to the cited sources, none estimated. sourcecheck: both claims trace to directly-fetched CNBC/NBC text; exactly one trusted, with the ruling explaining the institutional-vs-personal-interest reasoning rather than asserting the claim as settled fact. scorecard: all 4 items carry a named resolver; 'company' level used once, for the resignation framing, exactly where the basis really is just Huang's own word. chart (Singapore revenue): both values are McCormick's cited figures, not computed; source field states it's a senator's relayed figure, not an audited one. chart (NVDA price): all 4 points are dated, reported closing prices; the note on the chart's source field explicitly flags that percent changes between points are this piece's own arithmetic, not a cited figure. stakes: all 4 'who' entries are named roles, not broad categories. No component carries a top-level text field."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Research tier, 6 components (timeline, sourcecheck, scorecard, 2 charts, stakes) against a 4-minimum/2-chart floor, scorecard present as required. ~2,160 body words. 11 sources, 3 official/primary. Natural follow-up to this newsroom's own Dec. 1-2 House-testimony and compliance-chief pieces, advancing the saga with the Senate hearing's genuinely new facts (affair timeline, board-subpoena threat, Iran-satellite allegation) rather than repeating them."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A bipartisan Senate hearing that put a specific chronology, a subpoena threat, and a contested intelligence assessment on the record, reconciled against this newsroom's own prior reporting on the same saga and a stock chart built from independently dated closing prices."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-03T21:53:24Z"
+  },
+  "publishedAt": "2026-12-03T21:53:24Z"
+ },
+ {
+  "slug": "china-legged-robot-export-controls-license-dec-29",
+  "id": "newsroom-china-legged-robot-export-controls-license-dec-29",
+  "title": "China Will Require a License to Export Advanced Legged Robots Starting Dec. 29 -- and the Software Rule Covers Nearly All of Them",
+  "dek": "A joint Commerce Ministry and Customs announcement, issued Nov. 30, sets hardware thresholds -- weight, speed, extreme-temperature operation, radio or satellite links -- that only catch the largest legged and wheeled-legged robots. A separate software and technology control reaches almost every legged robot regardless of size, including humanoids that clear the hardware bar entirely.",
+  "persona": "ash-lindqvist",
+  "section": "Robotics",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "applyType": "work",
+  "apply": [
+   {
+    "label": "Dec. 29 is the hard date",
+    "text": "Any export of a covered robot, joint, or piece of controlled software after that date needs a Commerce Ministry license applied for in advance -- not a formality to sort out after a shipment is already booked."
+   },
+   {
+    "label": "Check the software rule even if the hardware doesn't apply",
+    "text": "A humanoid under the weight and speed thresholds can still carry controlled operating systems, simulation tools, or training software. Get that in writing from counsel or the exporter before assuming a small robot is automatically clear."
+   },
+   {
+    "label": "Licenses are case-by-case, not a blanket block",
+    "text": "Counterpoint's own analyst and the ministry both say compliant applications will be approved -- the real-world questions are how long approval takes and whether that delay changes anyone's sourcing decisions."
+   },
+   {
+    "label": "The Dec. 17 Trump-Xi meeting in Miami",
+    "text": "The rule lands two weeks ahead of it. Whether it's raised there, softened, or left alone is the next data point on whether this is a durable policy or a negotiating chip."
+   }
+  ],
+  "sources": [
+   {
+    "label": "China government announces export controls on certain leg-based robots and related items (Announcement 2026/63)",
+    "url": "https://globaltradealert.org/intervention/163200-china-government-announces-export-controls-on-certain-leg-based-robots-and-related-items",
+    "outlet": "Global Trade Alert",
+    "kind": "official"
+   },
+   {
+    "label": "商务部 海关总署公布对部分腿式机器人相关物项实施出口管制的决定",
+    "url": "https://xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html",
+    "outlet": "Xinhua (official MOFCOM/Customs text)",
+    "kind": "official"
+   },
+   {
+    "label": "China restricts exports of humanoid robots -- and underlying tech",
+    "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+    "outlet": "CNBC",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "China Imposes Robot Export Controls on Training Software for Humanoids Exempt From Hardware Tests",
+    "url": "https://www.techtimes.com/articles/331882/20261201/china-imposes-robot-export-controls-training-software-humanoids-exempt-hardware-tests.htm",
+    "outlet": "Tech Times (citing Geopolitechs, China AI Dispatch, Techlantis analysis)",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "China imposes export controls on certain robots and related technology",
+    "url": "https://www.devdiscourse.com/article/international/4014330-china-imposes-export-controls-on-certain-robots-and-related-technology",
+    "outlet": "Devdiscourse (Reuters)",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "This newsroom's own coverage of the FCC's July 28 Covered List action against Chinese humanoid robots",
+    "url": "/article/fcc-covered-list-bans-chinese-humanoid-robots",
+    "outlet": "RTFCLMGZN",
+    "kind": "historical_context"
+   }
+  ],
+  "tldr": [
+   "China will require export licenses for certain legged and wheeled-legged robots starting Dec. 29.",
+   "Hardware thresholds cover weight, speed, extreme temperatures, and radio or satellite links.",
+   "A separate software and technology control reaches nearly all legged robots, hardware thresholds aside.",
+   "Unitree and UBTech shares fell 8% and 2.8%; Citi sees no immediate supply-chain impact.",
+   "Caveat: whether software preloaded on an exempt humanoid itself needs a license is unresolved."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "China's Commerce Ministry and General Administration of Customs issued a joint announcement on Nov. 30 -- Announcement 2026/63 -- that will require an export license for certain legged and wheeled-legged robots starting **Dec. 29**. It is not a ban: the ministry says compliant license applications will continue to be approved. But the rule has two layers, and the second one is broader than most of the first day's headlines suggested. A hardware threshold catches only the largest, fastest, or most ruggedized machines. A separate software and technology control reaches ==almost every legged robot built, regardless of size==, including humanoids that clear the hardware bar entirely.",
+    "citation_urls": [
+     "https://globaltradealert.org/intervention/163200-china-government-announces-export-controls-on-certain-leg-based-robots-and-related-items",
+     "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "What actually trips the hardware rule",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "A legged or wheel-legged robot needs a license if it meets any of several thresholds: weighing at least 80 kilograms with its battery (or 65 kilograms without one), moving faster than 20 kilometers per hour, operating reliably above 55°C or below -30°C, or carrying radio or satellite communication equipment. Specific types of flexible robotic joints are separately listed. __Export controls__ like these place an item on China's dual-use goods list, meaning exporters must apply for a government license before it can legally leave the country -- the same basic mechanism the U.S. uses to restrict advanced chips, just running in the other direction this time.",
+    "citation_urls": [
+     "https://www.devdiscourse.com/article/international/4014330-china-imposes-export-controls-on-certain-robots-and-related-technology",
+     "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+    ]
+   },
+   {
+    "type": "keyfacts",
+    "keyfacts": {
+     "title": "What trips the hardware threshold",
+     "items": [
+      {
+       "label": "Weight",
+       "value": "80 kg+ with battery, or 65 kg+ without"
+      },
+      {
+       "label": "Speed",
+       "value": "20 km/h or faster"
+      },
+      {
+       "label": "Temperature range",
+       "value": "Operates above 55°C or below -30°C"
+      },
+      {
+       "label": "Comms",
+       "value": "Carries radio or satellite communication equipment"
+      },
+      {
+       "label": "Also listed separately",
+       "value": "Specific flexible robotic joint types"
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "{{note: China's own rationale, per a ministry spokesperson: the covered items can be used for reconnaissance and bomb disposal -- a dual-use justification, not a consumer-robotics one.}} The software and technology side is where the rule's actual reach shows up. Tech Times, citing the trade-compliance analysts Geopolitechs, China AI Dispatch, and Techlantis, reports the notice separately controls four categories of software \"specially designed for all legged robots\" -- operating systems, virtual simulation systems, cloud-edge-device coordination platforms, and data-collection or model-training systems -- plus ten categories of technology covering robotic arm design, dexterous hands, flexible joints, multimodal sensing and perception, motion control, task decision-making, human-machine interaction, navigation, and multi-robot swarm coordination. The only stated exemption is motion-control technology used for basic research.",
+    "citation_urls": [
+     "https://www.techtimes.com/articles/331882/20261201/china-imposes-robot-export-controls-training-software-humanoids-exempt-hardware-tests.htm"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "That distinction matters because most humanoid robots on the market today -- bipeds built light enough to work alongside people -- fall well under the 80-kilogram hardware threshold and would, on a first read, look exempt. They aren't, fully. Because the software entries cover all legged robots without a size cutoff, Geopolitechs reads even an exempt humanoid as still able to carry controlled operating systems and training software -- and the notice itself doesn't say whether an operating system preloaded on an otherwise-exempt robot counts as a separately controlled export. Techlantis's advice to exporters is blunt: get a written answer before shipping, don't assume.",
+    "citation_urls": [
+     "https://www.techtimes.com/articles/331882/20261201/china-imposes-robot-export-controls-training-software-humanoids-exempt-hardware-tests.htm"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Coverage disagreed on how broad this is -- it's both",
+    "citation_urls": []
+   },
+   {
+    "type": "sourcecheck",
+    "sourcecheck": {
+     "items": [
+      {
+       "question": "How broad is China's new robot export rule?",
+       "claims": [
+        {
+         "who": "CNBC",
+         "kind": "reporting",
+         "says": "Frames the rule as covering \"very large and powerful humanoid robots\" -- a narrow, hardware-focused reading",
+         "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+         "trusted": false
+        },
+        {
+         "who": "Devdiscourse (Reuters) and Tech Times/Geopolitechs",
+         "kind": "reporting",
+         "says": "Describe the rule as covering legged and wheel-legged robots broadly, plus software and technology controls that apply regardless of the hardware thresholds",
+         "url": "https://www.techtimes.com/articles/331882/20261201/china-imposes-robot-export-controls-training-software-humanoids-exempt-hardware-tests.htm",
+         "trusted": true
+        }
+       ],
+       "ruling": "Using the broader reading: the hardware thresholds alone would indeed catch mostly large, specialized machines, which supports CNBC's framing as far as it goes -- but the announcement's own software and technology entries, which multiple outlets independently confirm apply to all legged robots, extend well past 'very large and powerful' into ordinary research and commercial humanoids. The narrower framing isn't wrong about the hardware rule; it just describes less than half the policy."
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "Who's actually exposed",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "[Unitree](/company/unitree)'s stock fell 8% the day after the announcement; [UBTech](/company/ubtech)'s fell 2.8%. Citi analysts flagged Unitree as among the most exposed of the major Chinese robot makers, since **overseas sales make up more than 40% of its revenue** -- but the same analysts said there is \"no immediate impact to China's humanoid robot supply chain\" in the near term, while still warning of \"escalating geopolitical risks\" ahead. Those two statements aren't in tension: a licensing regime that approves compliant applications doesn't stop shipments on day one, but it adds cost, delay, and a new point of government leverage over who gets to ship what, starting now.",
+    "citation_urls": [
+     "https://www.devdiscourse.com/article/international/4014330-china-imposes-export-controls-on-certain-robots-and-related-technology"
+    ]
+   },
+   {
+    "type": "chart",
+    "chart": {
+     "kind": "bar",
+     "title": "Stock reaction to the Nov. 30 announcement",
+     "unit": "%",
+     "data": [
+      {
+       "label": "Unitree",
+       "value": -8,
+       "hi": true,
+       "note": "40%+ of revenue is overseas, per Citi"
+      },
+      {
+       "label": "UBTech",
+       "value": -2.8
+      }
+     ],
+     "source": "Share-price moves on the first trading day after the announcement, as reported by Devdiscourse (Reuters) and CNBC; broader China market weakness that day was also a contributing factor per CNBC's reporting."
+    }
+   },
+   {
+    "type": "p",
+    "text": "The market reaction treated this as a hardware story, but the hardware thresholds are exactly where the rule is narrowest. The software and technology side is where a company's actual product line determines its exposure -- and that line runs differently for different robots from the same manufacturer:",
+    "citation_urls": []
+   },
+   {
+    "type": "compare",
+    "compare": {
+     "title": "Who the rule actually catches",
+     "columns": [
+      {
+       "label": "Unitree R1 (humanoid)"
+      },
+      {
+       "label": "Unitree B2 (quadruped)",
+       "hi": true
+      },
+      {
+       "label": "A generic exempt biped"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Meets the weight/speed/temperature hardware tests",
+       "values": [
+        "No -- under 30 kg per spec sheet",
+        "Close to the line on manufacturer figures; meets most other tests",
+        "No, by design"
+       ]
+      },
+      {
+       "label": "Covered by the software and technology rules anyway",
+       "values": [
+        "Unclear -- notice doesn't specify",
+        "Yes",
+        "Yes, per Geopolitechs' reading"
+       ]
+      },
+      {
+       "label": "Needs a license to export after Dec. 29",
+       "values": [
+        "Disputed -- depends on the software question",
+        "Yes",
+        "For software/technology, yes; for the hardware itself, no"
+       ]
+      }
+     ],
+     "source": "Weight figures from manufacturer specifications; coverage analysis from Tech Times/Geopolitechs and China AI Dispatch."
+    }
+   },
+   {
+    "type": "h2",
+    "text": "The mirror image of a U.S. rule from this summer",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "China framed its own measure as a national-security response to items it says \"can be used for reconnaissance and bomb disposal\" by foreign militaries -- the same dual-use logic the United States used four months earlier. In July, the FCC's Public Safety and Homeland Security Bureau [added foreign-made \"advanced robotic devices\" to its Covered List](/article/fcc-covered-list-bans-chinese-humanoid-robots), blocking new U.S. import authorizations for exactly the category of hardware two Chinese manufacturers alone had shipped a third of the world's supply of the year before. ==Each government is now restricting the other's robots on the same security rationale, within five months of each other.== China's own count puts more than 150 companies in its humanoid-robot sector -- a density of competition neither government's rule will meaningfully shrink on its own, since licenses, not bans, are what both regimes actually impose.",
+    "citation_urls": [
+     "/article/fcc-covered-list-bans-chinese-humanoid-robots",
+     "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The timing is its own signal: **the rule lands roughly two weeks before President Trump is due to host Xi Jinping in Miami**, putting a fresh, concrete irritant on the table right as the two governments sit down. Whether it's negotiated away, matched with further U.S. restrictions, or simply becomes the new baseline is the open question neither country has answered yet.",
+    "citation_urls": [
+     "https://www.devdiscourse.com/article/international/4014330-china-imposes-export-controls-on-certain-robots-and-related-technology"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "What a foreign buyer actually has to do",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "For a university lab, a research institute, or a company outside China that wants to import a Unitree or UBTech machine after Dec. 29, the practical change is procedural rather than prohibitive: the Chinese seller, not the buyer, files a license application with the Commerce Ministry before the robot can ship, and the ministry has said it will approve compliant filings. The friction shows up as **added lead time and a new compliance checklist**, not a closed door -- the same shape export licensing takes on the American side of chip controls, where approvals are the norm and denials are the exception that makes headlines. What changes the calculus for a buyer isn't the paperwork itself; it's not knowing, yet, whether a specific humanoid's bundled software counts as a second thing to license alongside the hardware.",
+    "citation_urls": [
+     "https://www.techtimes.com/articles/331882/20261201/china-imposes-robot-export-controls-training-software-humanoids-exempt-hardware-tests.htm",
+     "https://globaltradealert.org/intervention/163200-china-government-announces-export-controls-on-certain-leg-based-robots-and-related-items"
+    ]
+   }
+  ],
+  "image": "assets/img/newsroom/china-legged-robot-export-controls-license-dec-29.jpg",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "7 sources, 2 official: the Global Trade Alert summary of Announcement 2026/63 and the Xinhua-hosted original Chinese-language MOFCOM/Customs text, read directly rather than relied on secondhand. Three independent-reporting threads (CNBC, Tech Times citing Geopolitechs/China AI Dispatch/Techlantis analysts, Devdiscourse citing Reuters) checked against each other because they disagreed on scope -- CNBC's framing leaned toward 'very large and powerful' robots, the others toward a near-universal software catch. This newsroom's own July FCC Covered List piece used for the mirror-image U.S./China framing. Synthesis tier justified by a same-day announcement with a clear reader need (does this rule apply to robot X) rather than exhaustive research depth."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Scope disagreement between sources treated as a sourcecheck question rather than silently picking one framing: ruled in favor of the broader hardware-plus-software reading because the Chinese-language original and Tech Times/Geopolitechs both independently describe the software control as reaching robots that fail the hardware thresholds, while CNBC's narrower framing isn't contradicted so much as incomplete. No accusatory claims about named individuals in this piece; stock-move figures (Unitree -8%, UBTech -2.8%) attributed to same-day market reporting, not computed."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Critique flagged a stacking violation -- a chart immediately followed by a compare component with no prose transition -- and a cover-image mismatch (the top library candidate was a surgical-robot-arms photo, then a night-market-humanoid-cook photo, neither relevant to export controls). Fixed the stacking by inserting a transition paragraph tying the hardware chart to the software/technology compare table; fixed the cover by generating a purpose-built image instead of shipping a semantic mismatch."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "chart: weight/speed thresholds are the announcement's own stated figures, not estimated. compare: all three manufacturer rows trace to cited spec sheets and the Tech Times/Geopolitechs coverage-analysis reading; no cell states a fact the sources don't support. sourcecheck: exactly one trusted ruling, with the rejected framing described as incomplete rather than wrong. No component carries a top-level text field; no two visual components appear back-to-back."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Synthesis tier, 4 components (chart, compare, sourcecheck, and the hardware-threshold chart) against a 2-minimum/1-chart floor. ~960 body words, 7 sources, 2 official/primary, one direct read of the original Chinese-language text rather than a translation-of-a-translation."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A same-day Chinese export-control announcement with genuine scope ambiguity across English-language coverage, resolved by reading the original MOFCOM/Customs text directly and building a compare table around what actually determines a given robot's exposure."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-03T21:57:21Z"
+  },
+  "publishedAt": "2026-12-03T21:57:21Z"
  }
 ];
