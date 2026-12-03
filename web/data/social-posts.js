@@ -40396,7 +40396,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -40435,14 +40437,18 @@ window.RTFC_SOCIAL_POSTS = [
           "#AWS",
           "#AI"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122137684251396947",
+        "remote_id": "1238977099292018_122137684251396947",
+        "posted_at": "2026-12-03T02:57:49Z"
       },
       {
         "platform": "threads",
         "copy": "Two AI labs, one cloud, same move this week: Anthropic and OpenAI both got AWS to run their models inside a customer's own data center for the first time. Real customers named on both sides. What's missing from both announcements: a price, and a date you could actually use it.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 02-Dec-26 18:57:54 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AwT_cdWleKOa9qDktG9mWSg\"}}"
       },
       {
         "platform": "threads",
@@ -40460,8 +40466,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI",
           "#Claude"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3qbqm4rp42r",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3qbqm4rp42r",
+        "posted_at": "2026-12-03T02:57:56Z"
       }
     ]
   },
@@ -40496,7 +40504,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#VentureCapital"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -40509,8 +40519,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#TechNews",
           "#Fintech"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DgeGgZCG3vh/",
+        "remote_id": "17977488924172192",
+        "posted_at": "2026-12-03T02:53:35Z"
       },
       {
         "platform": "facebook",
@@ -40519,14 +40531,18 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI",
           "#Startups"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122137683867396947",
+        "remote_id": "1238977099292018_122137683867396947",
+        "posted_at": "2026-12-03T02:53:45Z"
       },
       {
         "platform": "threads",
         "copy": "Kernel just raised $60M at a $600M valuation, 14 months after its first round, to build the browser layer AI agents use to log in and pay on regular websites. Worth noting: the one customer quote in Kernel's own post comes from a named investor in the round.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 02-Dec-26 18:53:50 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AfhLIEm5c_jAHZMDRQY46_2\"}}"
       },
       {
         "platform": "bluesky",
@@ -40536,8 +40552,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#Startups",
           "#VC"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3qbjdovza2u",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3qbjdovza2u",
+        "posted_at": "2026-12-03T02:53:52Z"
       }
     ]
   }
