@@ -40558,5 +40558,167 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-03T02:53:52Z"
       }
     ]
-  }
+  },
+ {
+  "article_id": "newsroom-nsa-post-quantum-notice-eight-company-statement-anthropic",
+  "ts": "2026-12-03T12:34:23Z",
+  "export": {
+   "article_id": "newsroom-nsa-post-quantum-notice-eight-company-statement-anthropic",
+   "url": "https://rtfclmgzn.com/article/nsa-post-quantum-notice-eight-company-statement-anthropic",
+   "headline": "Two Days After Anthropic's Cryptography Papers, the NSA Told National-Security Systems to Move Faster",
+   "hook": "The NSA urged national-security systems to speed up post-quantum encryption two days after Anthropic published cryptography papers -- and eight tech giants backed the call, though nobody's confirmed the two are actually linked.",
+   "key_facts": [
+    "The NSA, CISA and ONCD cited unnamed 'major AI companies' sharing cryptographic findings with the government.",
+    "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed the guidance hours later.",
+    "National-security systems must support quantum-resistant algorithms by 2027, legacy systems phased out by 2030."
+   ],
+   "tone": "Technical, detail-obsessed, reads the spec sheet",
+   "persona": "jin-park",
+   "section": "Compute",
+   "primary_image": "assets/img/newsroom/nsa-post-quantum-notice-eight-company-statement-anthropic.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "The NSA told national-security systems to speed up post-quantum encryption migration on Dec. 2 -- two days after Anthropic published cryptography papers. Hours later, 8 companies (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) backed the call. Nobody's confirmed the two are linked.",
+    "reply_copy": "Full story:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AI",
+     "#Cybersecurity"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "x",
+    "variant": "second-wave",
+    "not_before": "2026-12-03T17:34:23Z",
+    "copy": "What the NSA's post-quantum notice doesn't say: it never names Anthropic, and never confirms its findings were the \"discoveries\" referenced. The deadlines it's enforcing -- 2027, 2030 -- already existed. What changed is who said so, loudly, in the same week.",
+    "reply_copy": "The full breakdown:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AI"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "The NSA just told national-security systems to speed up their move to post-quantum encryption.\n\nThe timing: two days after Anthropic published papers describing a new (if wildly impractical) quantum attack on lattice-based cryptography.\n\nHours after the NSA's notice, eight companies -- Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle -- jointly backed the guidance.\n\nWhat's NOT confirmed: that Anthropic's papers were actually what prompted the notice. The NSA only cited unnamed \"major AI companies.\"\n\nFull story at the link in bio.",
+    "hashtags": [
+     "#AI",
+     "#Cybersecurity",
+     "#Encryption",
+     "#Anthropic",
+     "#TechNews",
+     "#QuantumComputing"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "The NSA urged national-security systems on Dec. 2 to accelerate their move to post-quantum encryption, two days after Anthropic published cryptography papers. Eight companies -- Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle -- backed the call hours later. What's still unconfirmed: whether the two events are actually connected, or just well-timed.",
+    "hashtags": [
+     "#AI",
+     "#Cybersecurity"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "NSA tells national-security systems to speed up post-quantum migration, two days after Anthropic's cryptography papers. 8 companies back the call. Nobody's confirmed a link between the two -- the NSA only cited unnamed \"major AI companies.\"",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "variant": "second-wave",
+    "not_before": "2026-12-03T17:34:23Z",
+    "copy": "The deadlines in the NSA's new post-quantum notice -- 2027 for new national-security procurement, 2030 for legacy phase-out -- already existed before this week. What's new is the urgency, not the calendar.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "NSA urges national-security systems to speed up post-quantum encryption migration, 2 days after Anthropic's cryptography papers. 8 companies back the call. Link between the two events: still unconfirmed.",
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ },
+ {
+  "article_id": "g33",
+  "ts": "2026-12-03T12:34:23Z",
+  "export": {
+   "article_id": "g33",
+   "url": "https://rtfclmgzn.com/article/check-whether-a-site-supports-post-quantum-encryption",
+   "headline": "How to Check Whether a Site You Use Already Supports Post-Quantum Encryption",
+   "hook": "Two minutes in your own browser tells you whether a site you use has already made the post-quantum encryption switch -- no cryptography degree required.",
+   "key_facts": [
+    "Cloudflare Radar's browser-support check shows whether your browser negotiates post-quantum key exchange.",
+    "Your browser's DevTools Security panel shows whether a specific site supports it right now.",
+    "A site that hasn't migrated yet isn't an emergency -- the real deadlines run to 2030-2035."
+   ],
+   "tone": "Technical, practical, calm",
+   "persona": "jin-park",
+   "section": "Guide",
+   "primary_image": "assets/img/newsroom/g33.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "After this week's post-quantum encryption news: here's how to check in under 2 minutes whether a site you actually use has made the switch yet. No cryptography degree needed.",
+    "reply_copy": "The how-to:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AI",
+     "#Cybersecurity"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "After this week's post-quantum encryption news, the real question isn't whether to panic -- it's whether anything you actually use has made the switch yet.\n\nTwo checks, about two minutes combined:\n1. Check your own browser's post-quantum support.\n2. Check a specific site's connection in DevTools.\n\nA site that hasn't migrated isn't an emergency -- the real deadlines run to 2030-2035. The risk that's real today is \"harvest now, decrypt later\": data captured now, decrypted years later.\n\nFull how-to at the link in bio.",
+    "hashtags": [
+     "#AI",
+     "#Cybersecurity",
+     "#Encryption",
+     "#HowTo",
+     "#TechTips"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "After this week's post-quantum encryption news: a 2-minute way to check whether a site you actually use has made the switch yet, using nothing but your own browser.",
+    "hashtags": [
+     "#AI",
+     "#Cybersecurity"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "Quick guide: how to check in under 2 minutes whether a site you use already supports post-quantum encryption. Your browser's DevTools Security panel is the fast path.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "How to check in under 2 minutes whether a site you use already supports post-quantum encryption -- using nothing but your own browser's security panel.",
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ }
 ];

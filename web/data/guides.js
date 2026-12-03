@@ -9076,5 +9076,144 @@ window.RTFC_GUIDES = [
    }
   ],
   "corrections": []
+ },
+ {
+  "id": "g33",
+  "slug": "check-whether-a-site-supports-post-quantum-encryption",
+  "image": "assets/img/newsroom/g33.jpg",
+  "title": "How to Check Whether a Site You Use Already Supports Post-Quantum Encryption",
+  "dek": "After Anthropic's Nov. 30 lattice-cryptography papers and the NSA's Dec. 2 call to accelerate post-quantum migration, the real question for most readers isn't whether to panic -- it's whether anything you actually use has made the switch yet. Two minutes in your own browser answers it.",
+  "persona": "jin-park",
+  "section": "Guide",
+  "format": "guide",
+  "publishedAt": "2026-12-03T12:34:23Z",
+  "readMins": 4,
+  "sample": false,
+  "disclaimer": "none",
+  "tldr": [
+   "Post-quantum encryption protects against decryption by a future, more powerful quantum computer.",
+   "Cloudflare Radar's browser check shows whether your own browser already negotiates it.",
+   "Your browser's DevTools Security panel shows whether a specific site you're on supports it.",
+   "A site using only classical key exchange isn't an emergency -- migration deadlines run to 2030-2035.",
+   "The real risk today is 'harvest now, decrypt later': encrypted data stored now, decrypted years later."
+  ],
+  "applyType": "work",
+  "apply": [
+   {
+    "label": "Check your own browser first -- it takes one page load.",
+    "text": "Cloudflare Radar's dedicated browser-support check confirms whether your browser negotiates post-quantum key agreement by default; if it doesn't, updating to a current release usually fixes it."
+   },
+   {
+    "label": "Prioritize checking providers that hold data you need secret for years, not months.",
+    "text": "'Harvest now, decrypt later' only matters for data an attacker would still want to read after a future quantum computer exists -- health records, legal files, and long-lived secrets matter far more here than a login session that expires in an hour."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Is your domain using post-quantum encryption? Now you can see for yourself",
+    "url": "https://blog.cloudflare.com/post-quantum-visibility/",
+    "outlet": "Cloudflare",
+    "kind": "primary"
+   },
+   {
+    "label": "Post-quantum cryptography support",
+    "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/",
+    "outlet": "Cloudflare Developer Docs",
+    "kind": "primary"
+   },
+   {
+    "label": "Prepare your network for quantum-secure encryption in TLS",
+    "url": "https://support.apple.com/en-bw/122756",
+    "outlet": "Apple Support",
+    "kind": "primary"
+   }
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "The fastest way to check whether post-quantum encryption actually touches anything you use is to stop asking about the internet in general and check two specific things: your own browser, and one site you actually care about. Both take under two minutes and need nothing installed.",
+    "citation_urls": [
+     "https://blog.cloudflare.com/post-quantum-visibility/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "This matters now because of timing, not danger: Anthropic published papers on **Nov. 30** describing a new, if wildly impractical, quantum attack on the __lattice-based__ math behind two NIST encryption standards, and the NSA followed on **Dec. 2** by urging national-security systems to speed up their already-scheduled move to __post-quantum cryptography__. Nothing in either event means an ordinary account is newly at risk this week. {{note: The migration deadlines on the books run to 2030 for national-security systems and 2035 for NIST's own broader phase-out -- this is a multi-year industry transition, not an active break happening today.}} But it's a reasonable moment to find out where the services you rely on actually stand.",
+    "citation_urls": []
+   },
+   {
+    "type": "flow",
+    "flow": {
+     "title": "Why it's worth checking at all: \"harvest now, decrypt later\"",
+     "steps": [
+      {
+       "actor": "An attacker",
+       "what": "Intercepts and stores your encrypted traffic today, even without being able to read it yet."
+      },
+      {
+       "actor": "An attacker",
+       "what": "Waits -- potentially for years -- while quantum computing hardware matures.",
+       "hi": true
+      },
+      {
+       "actor": "A future quantum computer",
+       "what": "Eventually becomes powerful enough to break the classical (non-post-quantum) key exchange used back when the data was captured."
+      },
+      {
+       "actor": "A connection using post-quantum key exchange from the start",
+       "what": "Cannot be unwound this way, no matter how powerful a future computer gets.",
+       "blocked": true
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "That's the scenario a post-quantum migration actually defends against -- not today's computers reading today's traffic, but tomorrow's reading what was captured years earlier. Here's how to see where you actually stand.",
+    "citation_urls": []
+   },
+   {
+    "type": "procedure",
+    "procedure": {
+     "kicker": "DO IT",
+     "title": "Check what you're actually using",
+     "sub": "Two checks, about two minutes combined.",
+     "est": "2 min",
+     "level": "Beginner",
+     "track": true,
+     "prereqs": [
+      "Any current desktop browser -- Chrome, Edge, or Firefox."
+     ],
+     "steps": [
+      {
+       "do": "Open Cloudflare Radar's browser-support check.",
+       "detail": "Go to radar.cloudflare.com/post-quantum and look for the browser-support section -- it runs a live connection test against Cloudflare and reports what your browser negotiated.",
+       "verify": "The page names a specific key-exchange group. One containing \"MLKEM\" (for example X25519MLKEM768) means your browser already supports post-quantum key exchange.",
+       "ifnot": "If it reports only a classical group (X25519, P-256, P-384) alone, update your browser to its current version and re-run the check."
+      },
+      {
+       "do": "Pick one site you actually use and check its own connection.",
+       "detail": "With the site open, right-click the page, choose \"Inspect,\" and open the \"Security\" tab (Chrome and Edge both have this). It lists the key exchange algorithm negotiated for that specific connection.",
+       "verify": "The panel names a group with \"MLKEM\" in it -- that site's server supports post-quantum key exchange for you right now.",
+       "ifnot": "If it names only a classical group, or none at all, that site hasn't migrated this part of its stack yet -- which, per the NSA's own timeline, is still normal for most of the internet in 2026."
+      },
+      {
+       "do": "Decide whether it actually matters for that site.",
+       "detail": "Ask what the site holds and for how long. A login session or a news article doesn't carry the same stakes as medical records, legal files, or anything you need to stay secret for a decade or more.",
+       "verify": "You can name, specifically, what data you'd be protecting and for how long -- not just a general sense of unease.",
+       "ifnot": "If you can't name a concrete stake, this is a 'note it and move on' result, not a 'switch providers today' one."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "**None of this requires becoming a cryptographer.** The two checks above tell you where you actually stand, which is a more useful answer than either panic or indifference -- and it's the same question a security team at any of the companies covered in this week's news is asking about their own systems, just at a larger scale.",
+    "citation_urls": [
+     "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/"
+    ]
+   }
+  ],
+  "corrections": []
  }
 ];
