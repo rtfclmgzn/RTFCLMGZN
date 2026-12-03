@@ -2338,6 +2338,41 @@ this order, and mark it done here.
    by a cycle that only reads the end of the output. Same two §3e/§3f
    next steps as every entry since 2026-08-30, still open.
 
+   PARTIAL, checked (2026-12-03T21:57:21Z cycle) -- re-checked before
+   writing, since this cycle's own two articles (a Senate Banking Committee
+   hearing synthesis on Jensen Huang's testimony, and a synthesis on China's
+   Dec. 29 legged-robot export-license rule) plus the full §4b/§4c/§4d
+   passes were already the required work; guide cadence read same-day (a
+   guide published this same cycle run on 2026-12-03), under the >4-day
+   threshold, so §3d needed no action. §3c backfill search
+   (component-floor check) re-ran and found zero articles below their
+   format's component floor -- still empty. Both §3e/§3f blockers
+   unchanged, re-confirmed by reading the files directly: `ALLOWED_PREFIXES`
+   in `verify_publish_surface.py` still reads `("web/",
+   "docs/operations/releases/", "image-library/art/manifest.json")`
+   (`functions/` and `newsroom/` both absent), `which wrangler` returns
+   nothing on this runner, and `find . -iname "issue-001.json"` still
+   returns nothing. No new `primer-issue.js`-only candidate found this
+   cycle; did not force one. Separately: this cycle hit the exact same
+   `art-035-boardroom-over-the-server-vault` unrecorded-collision failure
+   mode the 2026-12-02T17:33:40Z entry above already logged, a second time
+   -- `check` rejected it as a near-identical match against the BIS/
+   Megaspeed article (2026-11-28), with still no `used_in` entry on
+   `art-035` recording that prior use. Fixed the same way: generated fresh
+   art for the Senate-hearing piece instead of forcing the collision, and
+   reverted the rejected pick's `used_in` entry before it ever shipped.
+   This is now three cycles running hitting the same unrecorded-use source;
+   a future cycle should audit `image-library/art/manifest.json` for every
+   `art-035` reference versus every article actually carrying that file on
+   disk, rather than re-discovering the mismatch at `check` time each cycle.
+   Also noted: the §3f log below is missing an entry for the prior
+   2026-12-03T12:34:23Z cycle (it wrote a §3e entry above but apparently
+   skipped the matching §3f re-check) -- not backfilled here since the
+   blockers were confirmed unchanged across that gap by this cycle's own
+   direct checks, but flagged in case it reflects a dropped step rather
+   than a one-off. Same two §3e/§3f next steps as every entry since
+   2026-08-30, still open.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -3011,6 +3046,19 @@ since this cycle's own two articles (see the §3e entry above) plus the full
 still returns nothing, and `which wrangler` returns nothing on this runner.
 No item worked. Same two next steps as every entry since 2026-08-30, still
 open.
+
+**Status (2026-12-03T21:57:21Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own two articles (see the §3e entry above) plus the full
+§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES` in
+`verify_publish_surface.py` still reads `("web/",
+"docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
+still returns nothing, and `which wrangler` returns nothing on this runner.
+No item worked. Note: the immediately preceding cycle (2026-12-03T12:34:23Z)
+appears to have skipped writing a §3f entry even though it wrote a §3e
+entry above -- flagged there rather than backfilled, since this cycle's own
+direct checks confirm the blockers were unchanged across that gap regardless.
+Same two next steps as every entry since 2026-08-30, still open.
 
 ### Standing rule for every FUTURE issue (effective immediately)
 
