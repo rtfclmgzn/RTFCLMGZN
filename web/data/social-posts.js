@@ -40646,8 +40646,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "NSA urges national-security systems to speed up post-quantum encryption migration, 2 days after Anthropic's cryptography papers. 8 companies back the call. Link between the two events: still unconfirmed.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3u3bvzg4o2s",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3u3bvzg4o2s",
+        "posted_at": "2026-12-04T15:12:59Z"
       }
     ]
   },
@@ -40716,8 +40718,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "How to check in under 2 minutes whether a site you use already supports post-quantum encryption -- using nothing but your own browser's security panel.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3u3j4os5j2d",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3u3j4os5j2d",
+        "posted_at": "2026-12-04T15:17:01Z"
       }
     ]
   },
@@ -40753,7 +40757,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -40800,8 +40804,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Jensen Huang's Senate testimony, in short: confirmed a 2024-2026 relationship with a Megaspeed executive flagged by U.S. intelligence, said he was never briefed on it, and disputed Warren's chip-diversion accusation. Lawmakers are weighing subpoenas for the rest.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 03-Dec-26 20:45:41 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A5C-Nwuh-IMkiEyPbhQCzM4\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 04-Dec-26 07:12:57 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AqZ0c2LjqDdGCs0BuSl3lex\"}}"
       },
       {
         "platform": "threads",
@@ -40853,7 +40857,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -40889,8 +40893,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "China's new robot export rule in short: narrow hardware thresholds catch only the biggest machines, but a much broader software and technology control reaches nearly every legged robot -- including humanoids that pass every hardware test. Licenses required starting Dec. 29.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 03-Dec-26 20:41:37 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Af2Adc_TdEsA8l4HQQRzTUJ\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 04-Dec-26 07:12:57 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AP2K16FEm3DA-vkoYCqJnQk\"}}"
       },
       {
         "platform": "bluesky",
