@@ -1982,3 +1982,27 @@
   `image-library/art/manifest.json` against which articles actually carry that
   file on disk, rather than each cycle re-discovering the mismatch at `check`
   time.
+
+- **2026-12-04T19:13:38Z** (newsroom cycle): confirmed the sitemap-gap pattern
+  the 2026-12-03T22:12:50Z entry flagged recurs by default -- `site_guard.py`
+  caught this cycle's own new article missing from `web/sitemap.xml` because
+  `gen_sitemap.py` still isn't one of §5's own numbered steps. Fixed the same
+  way (ran it before committing, not after), but a future pass should still
+  add the explicit invocation to §5 itself so this stops being something only
+  the closing guard catches. Separately: also found a pre-existing cover-reuse
+  failure unrelated to this cycle's own work -- a breaking-scan run had shipped
+  the new Cognition Series F brief reusing the older Series E article's exact
+  cover file (`verify_covers.py check` caught it as an identical-file match
+  within 90 days). Repaired it this cycle per §4d (new cover assigned, `image`
+  field updated) rather than leaving it for a future cycle to notice.
+- **2026-12-04T19:13:38Z** (newsroom cycle, same run): `post_social.py --live`
+  has working credentials in this environment (unlike what a missing
+  `agents/social/.secrets.json` file would suggest -- the dispatcher reads
+  credentials from somewhere else entirely, confirmed by it actually posting
+  to Bluesky live). X is failing with "account is temporarily locked, log in
+  to unlock" (HTTP 403) and Threads is failing with an access token that
+  expired "Monday, 12-Oct-26" (HTTP 400) -- both look like they need a human
+  to re-authenticate rather than something a future cycle's retry will fix on
+  its own. Facebook and Instagram were already at their daily post caps when
+  this cycle ran (not failures). Worth the owner's attention directly rather
+  than waiting for another cycle to re-discover the same two dead platforms.
