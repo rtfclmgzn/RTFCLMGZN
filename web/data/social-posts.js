@@ -40905,5 +40905,99 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-04T04:41:39Z"
       }
     ]
+  },
+  {
+    "article_id": "newsroom-congress-ndaa-chip-export-bills-nvidia-stops-lobbying",
+    "ts": "2026-12-04T19:02:47Z",
+    "export": {
+      "article_id": "newsroom-congress-ndaa-chip-export-bills-nvidia-stops-lobbying",
+      "url": "https://rtfclmgzn.com/article/congress-ndaa-chip-export-bills-nvidia-stops-lobbying",
+      "headline": "Congress Moves to Attach Three China Chip-Export Bills to the Defense Bill -- the Same Week Nvidia Stopped Fighting Them",
+      "hook": "Senate Banking Chair Tim Scott signed off on folding three China chip-export bills into this year's defense bill, the same week Nvidia -- which spent months and a reported $5 million lobbying against them -- told Congress it has \"confidence\" in exactly this kind of legislation.",
+      "key_facts": [
+        "The AI Overwatch Act, Chip Security Act and MATCH Act had each stalled in committee for months before this week.",
+        "Nvidia's own Nov. 30 statement said it has \"confidence\" in Congress setting chip-export limits -- a reversal from a year of lobbying against similar bills.",
+        "The MATCH Act was formally rejected by the Netherlands on Nov. 18; folding it into the defense bill doesn't resolve that objection."
+      ],
+      "tone": "Composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/congress-ndaa-chip-export-bills-nvidia-stops-lobbying.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Congress is folding three China chip-export bills into this year's defense bill. Nvidia, which spent $5M+ fighting bills like these, just told Congress it has \"confidence\" in it setting the limits instead.",
+        "reply_copy": "Full analysis:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#AI",
+          "#ChipExports"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-05T00:02:47Z",
+        "copy": "The number worth sitting with: Sen. Jim Banks says Nvidia \"spent $5 million, hired dozens of lobbyists\" to fight his chip-export bill. This week, Nvidia stopped fighting it.",
+        "reply_copy": "Why the reversal:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#Congress"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Congress just moved three China chip-export bills into this year's defense bill.\n\nThe twist: Nvidia spent months and a reported $5 million fighting bills like these. This week, it told Congress it has \"confidence\" in exactly this kind of law.\n\nOne of the three bills was already rejected by the Netherlands two weeks ago -- Congress is routing around that, not resolving it.\n\nFull story at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Nvidia",
+          "#ChipExports",
+          "#Congress",
+          "#China",
+          "#TechPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Senate Banking Chair Tim Scott signed off on attaching three China chip-export bills to this year's defense bill -- the same week Nvidia stopped lobbying against them and said it has \"confidence\" in Congress setting the limits. The bills still have to survive conference and a president who's loosened these same rules twice already.",
+        "hashtags": [
+          "#AI",
+          "#ChipExports"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Nvidia fought chip-export bills in Congress for most of 2026. This week it stopped, right as Senate Banking Chair Tim Scott signed off on folding three of them into the defense bill. One of the three was already rejected by the Netherlands. None of it is law yet -- Trump has loosened these exact rules twice before.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-05T00:02:47Z",
+        "copy": "A regulation can be undone by the next administration without a vote. A statute can't. That's most of the reason Nvidia telling Congress it has \"confidence\" in writing chip-export limits into law matters more than a one-line statement sounds like.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Nvidia spent a year and ~$5M fighting chip-export bills in Congress. This week it stopped, the same day a Senate chair signed off on folding three of them into the defense bill. Law? Not yet -- Trump's loosened these rules twice already.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];

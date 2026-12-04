@@ -1,5 +1,352 @@
 window.RTFC_NEWSROOM_ARTICLES = [
  {
+  "slug": "congress-ndaa-chip-export-bills-nvidia-stops-lobbying",
+  "title": "Congress Moves to Attach Three China Chip-Export Bills to the Defense Bill — the Same Week Nvidia Stopped Fighting Them",
+  "dek": "Senate Banking Chairman Tim Scott signed off on folding the AI Overwatch Act, the Chip Security Act and the MATCH Act into this year's defense bill around Jensen Huang's Dec. 3 Senate testimony. Days earlier, Nvidia -- which spent months and a reported $5 million lobbying against similar restrictions -- told Congress on the record that it has \"confidence\" in exactly this kind of legislation.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "The NDAA conference text",
+    "text": "All three bills still have to survive the House-Senate conference process intact before the defense bill reaches the floor; sponsors already softened one piece of the MATCH Act once, in a late amendment."
+   },
+   {
+    "label": "Trump's signature",
+    "text": "Trump has twice loosened the same chip-export rules Congress is now trying to lock into statute; whether he signs a defense bill carrying all three provisions is the next real test, not this week's committee sign-off."
+   },
+   {
+    "label": "The Dutch objection, unresolved",
+    "text": "The Netherlands formally rejected the MATCH Act's reach into its own export licensing on Nov. 18. Folding the bill into the NDAA doesn't answer that objection -- whether negotiators change the allied-matching mechanism before final passage, or just override it, is still open."
+   },
+   {
+    "label": "Dec. 17: Lutnick's hearing",
+    "text": "Commerce Secretary Howard Lutnick, who runs the licensing system these bills would rewrite into law, is scheduled to testify publicly -- the next point where enforcement mechanics, not just bill text, get tested."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+    "outlet": "NVIDIA",
+    "kind": "official"
+   },
+   {
+    "label": "US Congress Nears Tighter China AI Chip and Tool Export Curbs Via Defense Bill, Bloomberg Reports",
+    "url": "https://mlq.ai/news/us-congress-nears-tighter-china-ai-chip-and-tool-export-curbs-via-defense-bill-bloomberg-reports/",
+    "outlet": "mlq.ai, citing Bloomberg",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Congress Nears Tougher China AI Chip Export Curbs",
+    "url": "https://www.aichatdaily.com/ai-security/congress-nears-tougher-china-ai-chip-export-curbs",
+    "outlet": "AI Chat Daily",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Nvidia Stands Down From Lobbying Against US NDAA Chip Export Restrictions",
+    "url": "https://casrai.org/news/nvidia-stands-down-lobbying-us-ndaa-chip-export-restrictions-2026",
+    "outlet": "CASRAI, citing Politico",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "China's Access to Nvidia Chips in Doubt as Curbs Gain Traction in US Congress",
+    "url": "https://www.koreatimes.co.kr/world/20261113/chinas-access-to-nvidia-chips-in-doubt-as-curbs-gain-traction-in-us-congress",
+    "outlet": "Korea Times, citing Reuters",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "China's Commerce Ministry and Foreign Ministry respond to the US remote-access chip rule",
+    "url": "https://globaltimes.cn/page/202611/1374456.shtml",
+    "outlet": "Global Times",
+    "kind": "reporting"
+   },
+   {
+    "label": "This newsroom's own reporting on the MATCH Act's formal Dutch rejection",
+    "url": "/article/match-act-chip-export-controls-dutch-rejection-asml",
+    "outlet": "RTFCLMGZN",
+    "kind": "historical_context"
+   },
+   {
+    "label": "This newsroom's own reporting on Huang's Dec. 3 Senate testimony",
+    "url": "/article/jensen-huang-senate-hearing-board-subpoenas",
+    "outlet": "RTFCLMGZN",
+    "kind": "historical_context"
+   },
+   {
+    "label": "This newsroom's own reporting on the Commerce Department's remote-access chip rule",
+    "url": "/article/bis-remote-access-ai-chips-rule-megaspeed-southeast-asia",
+    "outlet": "RTFCLMGZN",
+    "kind": "historical_context"
+   }
+  ],
+  "tldr": [
+   "Senate Banking Chair Tim Scott backed folding three China chip-export bills into this year's defense bill.",
+   "The AI Overwatch Act, Chip Security Act and MATCH Act had each stalled in committee for months.",
+   "Nvidia fought similar restrictions for a year, then reversed course and stopped lobbying against them last week.",
+   "One of the three bills, the MATCH Act, was formally rejected by the Netherlands on Nov. 18.",
+   "The bills still must survive NDAA conference and a president who has loosened these same controls twice already."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "Senate Banking Committee Chairman **Tim Scott** gave the sign-off this week on folding three separate China-focused chip-export bills into this year's National Defense Authorization Act, according to Bloomberg and AI Chat Daily -- ==the clearest sign yet that legislation stalled in committee for the better part of a year is about to move==. The ++AI Overwatch Act++, the Chip Security Act and the [MATCH Act](/article/match-act-chip-export-controls-dutch-rejection-asml) would each restrict how, and to whom, American companies can sell advanced AI chips and the tools that make them. Scott's approval landed the same day [Nvidia](/company/nvidia) CEO **Jensen Huang** testified publicly before his committee for the first time since the board that forced him out in November brought him back.",
+    "citation_urls": [
+     "https://mlq.ai/news/us-congress-nears-tighter-china-ai-chip-and-tool-export-curbs-via-defense-bill-bloomberg-reports/",
+     "https://www.aichatdaily.com/ai-security/congress-nears-tougher-china-ai-chip-export-curbs"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The timing follows a year defined by one company's crisis. [Huang's Dec. 3 testimony](/article/jensen-huang-senate-hearing-board-subpoenas) covered his own conduct -- an affair with a Megaspeed executive U.S. officials suspect of being a Chinese intelligence asset, and the board upheaval it triggered. This week's legislative news is a separate story: whether the scandal around one CEO is about to produce the first law in years that takes Washington's discretion over advanced-chip exports away from whichever administration holds office next.",
+    "citation_urls": [
+     "https://www.aichatdaily.com/ai-security/congress-nears-tougher-china-ai-chip-export-curbs"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Three bills, one vehicle",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "Here is what each bill would actually do. The AI Overwatch Act would write chip-export licensing oversight -- and the Commerce Department's __remote-access rule__ -- into statute instead of leaving it to regulation. The Chip Security Act would require location tracking on advanced AI chips shipped abroad, so a diverted shipment gets flagged instead of discovered months later in a filing review. The MATCH Act would give the Netherlands and Japan 150 days to match new US controls on chipmaking tools, or have Washington impose those controls on their companies anyway.",
+    "citation_urls": [
+     "https://www.aichatdaily.com/ai-security/congress-nears-tougher-china-ai-chip-export-curbs",
+     "/article/match-act-chip-export-controls-dutch-rejection-asml"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Each had spent months going nowhere on its own. The House version of the AI Overwatch Act, introduced in December 2025, cleared the Foreign Affairs Committee by a lopsided vote in January; its Senate companion was introduced in May and hadn't been marked up since. The Chip Security Act, filed in the Senate as S. 1705, never got a floor vote in either chamber. The MATCH Act's House and Senate versions have sat in committee since April. Attaching all three to the NDAA is the same shortcut Congress has used before to move export-control language the White House might not sign on its own -- a Senate aide told Reuters last month that the defense bill is \"a must-pass measure that typically attracts bipartisan support,\" months before any of the three had a chairman's sign-off.",
+    "citation_urls": [
+     "https://www.koreatimes.co.kr/world/20261113/chinas-access-to-nvidia-chips-in-doubt-as-curbs-gain-traction-in-us-congress"
+    ]
+   },
+   {
+    "type": "compare",
+    "compare": {
+     "title": "Three bills, one vehicle, different fights",
+     "columns": [
+      {
+       "label": "AI Overwatch Act",
+       "sub": "H.R. 6875 / Senate companion"
+      },
+      {
+       "label": "Chip Security Act",
+       "sub": "S. 1705"
+      },
+      {
+       "label": "MATCH Act",
+       "sub": "H.R. 8170 / Senate companion"
+      }
+     ],
+     "rows": [
+      {
+       "label": "What it would change",
+       "values": [
+        "Writes chip-export licensing oversight, and the Commerce remote-access rule, into statute instead of regulation",
+        "Requires location tracking on advanced AI chips shipped abroad, to flag diversion",
+        "Gives the Netherlands and Japan 150 days to match new US chipmaking-tool controls, or have Washington impose them anyway"
+       ]
+      },
+      {
+       "label": "Status before this week",
+       "values": [
+        "House version advanced by a lopsided committee vote in January; Senate companion introduced in May, no markup since",
+        "Introduced in the Senate; no floor vote in either chamber",
+        "In committee since April; formally rejected by the Dutch government on Nov. 18"
+       ]
+      },
+      {
+       "label": "Industry and allied reaction",
+       "values": [
+        "Nvidia opposed it for months, then said on Nov. 30 it has \"confidence\" in Congress setting these limits",
+        "Nvidia pre-empted it: its Nov. 30 release requires non-US neocloud customers to adopt its own chip-location tracking voluntarily",
+        "The only one of the three with a formal foreign-government rejection on the record"
+       ],
+       "note": "Nvidia's reversal applies to the package as reported, not a confirmed line-by-line endorsement of each bill's text."
+      }
+     ],
+     "source": "AI Chat Daily's Dec. 4 review of the bill text; CASRAI's Dec. 1 report on Nvidia's lobbying shift; this newsroom's Nov. 28 reporting on the MATCH Act's Dutch rejection."
+    }
+   },
+   {
+    "type": "h2",
+    "text": "The company that stopped fighting",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "What makes this week different is who stopped objecting. For most of 2026, Nvidia **ran one of Washington's most visible lobbying campaigns** against exactly this kind of restriction. Sen. Jim Banks (R-Ind.), an AI Overwatch Act sponsor, told reporters this week that the company \"spent US$5 million dollars, hired dozens of lobbyists in this town to lobby against my bill.\" Banks separately said Huang had called the bill \"detrimental\"; Huang said he didn't recall making that comment.",
+    "citation_urls": [
+     "https://www.aichatdaily.com/ai-security/congress-nears-tougher-china-ai-chip-export-curbs"
+    ]
+   },
+   {
+    "type": "quote",
+    "text": "“Nvidia spent US$5 million dollars, hired dozens of lobbyists in this town to lobby against my bill.” — Sen. Jim Banks (R-Ind.), AI Overwatch Act sponsor, Dec. 3",
+    "citation_urls": [
+     "https://www.aichatdaily.com/ai-security/congress-nears-tougher-china-ai-chip-export-curbs"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "On Nov. 30 -- a day before Huang's first closed-door session with House investigators -- Nvidia put its new position on the record, in its own press release announcing expanded compliance programs: \"We have confidence in Congress, working with the Administration, to establish appropriate limits,\" the company said, adding that it \"supports efforts by Congress to pass legislation to provide statutory authorization\" for the remote-access rule the Commerce Department had already issued by regulation two weeks earlier. {{note: A regulation can be unwound by the next administration without a vote; a statute can't. That distinction is most of the reason Nvidia's one-paragraph statement matters more than it reads.}} The same release requires Nvidia's non-US [neocloud](/dictionary) customers to adopt ++Fleet Intelligence++, the company's own chip-location-tracking tool -- a voluntary version of roughly what the Chip Security Act would mandate by law. Politico reported the next day that Nvidia had **formally stood down from lobbying** against the NDAA package -- the clearest public account yet that the fight over these bills, not just the scandal surrounding Nvidia's CEO, had changed sides.",
+    "citation_urls": [
+     "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+     "https://casrai.org/news/nvidia-stands-down-lobbying-us-ndaa-chip-export-restrictions-2026"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "What the timing leaves unsettled",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "Accounts of this week differ on one detail worth being precise about, because it changes what caused what.",
+    "citation_urls": []
+   },
+   {
+    "type": "sourcecheck",
+    "sourcecheck": {
+     "title": "Did Scott's NDAA sign-off come before or after Huang's hearing?",
+     "items": [
+      {
+       "question": "Did Scott's NDAA sign-off come before or after Huang's hearing?",
+       "claims": [
+        {
+         "who": "AI Chat Daily, citing people familiar with the negotiations",
+         "kind": "independent_reporting",
+         "says": "Scott's sign-off came \"hours before\" Huang's Dec. 3 testimony -- the last approval needed after House and Senate leaders had already agreed to fold the bills in.",
+         "url": "https://www.aichatdaily.com/ai-security/congress-nears-tougher-china-ai-chip-export-curbs",
+         "trusted": true
+        },
+        {
+         "who": "mlq.ai, citing Bloomberg",
+         "kind": "independent_reporting",
+         "says": "Frames the three-bill push as following \"sharp bipartisan questioning\" of Huang before Scott's committee.",
+         "url": "https://mlq.ai/news/us-congress-nears-tighter-china-ai-chip-and-tool-export-curbs-via-defense-bill-bloomberg-reports/",
+         "trusted": false
+        }
+       ],
+       "ruling": "Not necessarily a contradiction: AI Chat Daily's claim is specific and sequenced (sign-off landed hours before the hearing opened, as a procedural last step), while Bloomberg's framing describes months of pressure culminating in the hearing -- true either way. Trusting the more specific sequencing claim here."
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "The ally that already said no",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "The MATCH Act arrives at the NDAA carrying unfinished business. [The Dutch government **formally rejected the bill's reach** into its own export licensing](/article/match-act-chip-export-controls-dutch-rejection-asml) on Nov. 18, calling it \"unacceptable between partners\" -- objecting specifically to the mechanism meant to align [ASML](/company/asml)'s home country with Washington's rules. ==Folding the bill into the NDAA doesn't resolve that objection; it mostly routes around the need to.== According to AI Chat Daily, sponsors already softened one piece of the bill in a late amendment, replacing an outright ban on servicing restricted tools inside China with a requirement that companies first obtain US permission -- a smaller ask of allied toolmakers, but one that still runs through Washington rather than through The Hague or Tokyo.",
+    "citation_urls": [
+     "https://www.aichatdaily.com/ai-security/congress-nears-tougher-china-ai-chip-export-curbs"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "China's government has already shown how it answers this kind of move. When [the Commerce Department's remote-access rule](/article/bis-remote-access-ai-chips-rule-megaspeed-southeast-asia) -- the regulation Nvidia now wants Congress to write into statute -- took effect in mid-November, a Commerce Ministry spokesperson called it economic coercion and said China \"will take countermeasures to firmly defend its sovereignty\"; the Foreign Ministry's Guo Jiakun separately called it \"typical economic coercion and long-arm jurisdiction.\" ==Three more bills aimed at the same trade, written into permanent law instead of a rule a future administration could simply reverse, is a harder target for that argument to soften.==",
+    "citation_urls": [
+     "https://globaltimes.cn/page/202611/1374456.shtml"
+    ]
+   },
+   {
+    "type": "timeline",
+    "timeline": {
+     "title": "Five days, one reversal",
+     "items": [
+      {
+       "when": "Nov. 30, 2026",
+       "what": "Nvidia announces expanded compliance programs and says it has \"confidence\" in Congress setting chip-export limits.",
+       "source": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+      },
+      {
+       "when": "Dec. 1, 2026",
+       "what": "Politico reports Nvidia has stood down from lobbying against the NDAA export-control package; Huang begins closed-door House testimony.",
+       "hi": true,
+       "source": "https://casrai.org/news/nvidia-stands-down-lobbying-us-ndaa-chip-export-restrictions-2026"
+      },
+      {
+       "when": "Dec. 3, 2026",
+       "what": "Huang testifies publicly before the Senate Banking Committee; Scott signs off on attaching all three bills to the NDAA.",
+       "hi": true,
+       "source": "https://www.aichatdaily.com/ai-security/congress-nears-tougher-china-ai-chip-export-curbs"
+      },
+      {
+       "when": "Dec. 4, 2026",
+       "what": "Bloomberg reports the finalized three-bill NDAA package; the defense bill could be released as soon as this week.",
+       "source": "https://mlq.ai/news/us-congress-nears-tighter-china-ai-chip-and-tool-export-curbs-via-defense-bill-bloomberg-reports/"
+      },
+      {
+       "when": "Dec. 17, 2026",
+       "what": "Commerce Secretary Howard Lutnick is scheduled to testify publicly; a subpoena is authorized if he doesn't appear.",
+       "future": true,
+       "source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "What still has to happen",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "None of this is law yet. A committee chairman's sign-off gets a bill into the defense package, not through it -- the full NDAA still has to clear conference between the House and Senate versions, then a floor vote in both chambers, then a presidential signature. Bloomberg reported Dec. 4 that the finalized defense package could be released as soon as this week, with Commerce Secretary Howard Lutnick due to testify publicly on Dec. 17 about the licensing system these bills would rewrite. Trump has approved two separate rounds of looser chip-export rules for Nvidia since 2025 and has been reported as unenthusiastic about tighter limits generally. A president who spent a year loosening these exact restrictions signing a bill that locks tighter ones into permanent statute **would be the biggest reversal in this story** -- bigger than Nvidia's.",
+    "citation_urls": [
+     "https://www.aichatdaily.com/ai-security/congress-nears-tougher-china-ai-chip-export-curbs",
+     "https://mlq.ai/news/us-congress-nears-tighter-china-ai-chip-and-tool-export-curbs-via-defense-bill-bloomberg-reports/",
+     "/article/jensen-huang-senate-hearing-board-subpoenas"
+    ]
+   }
+  ],
+  "id": "newsroom-congress-ndaa-chip-export-bills-nvidia-stops-lobbying",
+  "image": "assets/img/newsroom/congress-ndaa-chip-export-bills-nvidia-stops-lobbying.jpg",
+  "publishedAt": "2026-12-04T19:02:47Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "6 independent evidence threads, 1 primary/official: Nvidia's own Nov. 30 press release announcing expanded compliance programs (official, company's own on-record statement). Independent reporting threads: mlq.ai's Dec. 4 relay of Bloomberg's report that Senate Banking Chair Tim Scott signed off on attaching all three bills to the NDAA; AI Chat Daily's Dec. 4 piece with the Banks/Warren quotes and bill-text specifics; CASRAI's Dec. 1 report (citing Politico) on Nvidia's lobbying reversal; Korea Times' Nov. 13 report (citing Reuters) on the earlier congressional push and the 'must-pass' framing; Global Times' Nov. 17 report of China's Commerce Ministry and Foreign Ministry reaction to the related remote-access rule. Historical-context class: three of this newsroom's own prior pieces (MATCH Act/Dutch rejection, Huang's Dec. 3 Senate hearing, the BIS remote-access rule) used to make this piece self-contained without re-litigating facts already reported elsewhere. Routed as synthesis, not elevated to research, since a research piece (the Huang Senate-hearing piece) already ran the day before -- this is an evidence-driven follow-on, not a calendar-driven one."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers considered: (3) legal proceedings / pending legislation -- the NDAA attachment is reported throughout as a committee sign-off and a step toward passage, never as enacted law; the piece states explicitly what still has to happen (conference, floor votes, signature). (4) accusatory claims about named real people -- Sen. Jim Banks's claim that Huang called his bill 'detrimental' is paired in the same paragraph with Huang's on-the-record denial that he recalls saying it. (6) unverifiable/central claims -- Banks's '$5 million, dozens of lobbyists' figure is attributed directly to him as a quote, not asserted as this piece's own verified figure; the 'technological iron curtain' phrase surfaced in initial research could not be confirmed as tied to this specific policy action and was dropped in favor of the directly-fetched, dated Global Times quotes from named officials. A contested sequencing question (whether Scott's sign-off preceded or followed Huang's hearing) is handled via a dedicated sourcecheck rather than silently picking one account."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found two early gaps: (1) the compare component asserted what each bill does and what Nvidia's Fleet Intelligence tool does without either fact appearing in body prose -- revised by adding a dedicated 'what each bill would actually do' paragraph and a sentence on Fleet Intelligence in the Nvidia-reversal paragraph, so no component is the only place a fact appears. (2) the closing paragraph didn't carry the timeline's Dec. 4/Dec. 17 forward-looking facts in prose -- added them directly. Also added the cross-link to the MATCH Act piece's own Dutch-rejection reporting to avoid re-deriving facts this newsroom already published, phrased about the event rather than this outlet's coverage of it."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "compare: all three bills' 'what it would change' row traces to the dedicated explainer paragraph; 'status before this week' row traces to the stall paragraph (committee vote, S. 1705, Dutch Nov. 18 rejection); 'industry and allied reaction' row traces to the Nvidia-reversal paragraph and Fleet Intelligence sentence -- the row's 'called chip tracking untested' framing was cut because that specific claim wasn't restated in prose and wasn't essential. sourcecheck: both claims trace to directly-fetched AI Chat Daily and mlq.ai/Bloomberg text; ruling explains the sequencing reasoning rather than asserting either account as simply correct. timeline: all 5 items trace to body prose, including the Dec. 4 release-timing and Dec. 17 Lutnick details added during Loop 1. No component carries a top-level text field. No two components sit back to back."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Synthesis tier, 3 components (compare, sourcecheck, timeline), compare carrying the data floor. ~1,100 body words. 9 sources, 1 official/primary (Nvidia's own press release), plus 3 cross-links to this newsroom's own prior reporting on directly related facts. Genuinely new angle this week: the legislative mechanics of the NDAA attachment and Nvidia's own lobbying reversal, neither of which this newsroom's prior Huang/Megaspeed/MATCH Act pieces covered directly."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A same-day legislative development (Scott's NDAA sign-off) reconciled against a genuinely new corporate angle (Nvidia's lobbying reversal, sourced to the company's own statement) and this newsroom's existing coverage of the underlying scandal and the MATCH Act's Dutch rejection, with one real sourcing conflict handled via sourcecheck rather than silently resolved."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-04T19:02:47Z"
+  }
+ },
+ {
   "slug": "cognition-devin-78-billion-valuation-3-billion-series-f",
   "title": "Cognition closes $3 billion+ Series F at $78 billion valuation — 60 percent above September's $48 billion",
   "dek": "Announced December 3, 2026, Cognition's new funding round is led by Founders Fund and General Catalyst, joined by Lightspeed, Khosla Ventures, and Avenir. The valuation jump from $48 billion to $78 billion marks the fourth priced funding round in twelve months. Cognition says its annualized revenue run-rate has reached $1.4 billion, up from $900 million three months earlier. The round funds product expansion into coordinated AI-agent teams and software-security tools.",
@@ -104,7 +451,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
     }
   ],
   "id": "newsroom-cognition-devin-78-billion-valuation-3-billion-series-f",
-  "image": "assets/img/newsroom/cognition-devin-2-billion-series-e-48-billion-valuation.jpg",
+  "image": "assets/img/newsroom/cognition-devin-78-billion-valuation-3-billion-series-f.jpg",
   "pipeline": {
     "run": "breaking-scan",
     "stages": [
