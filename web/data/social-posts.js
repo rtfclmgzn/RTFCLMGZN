@@ -41038,7 +41038,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIPolicy"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -41067,7 +41069,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "The EU AI Act's Dec. 2 deadline isn't a new rule -- it's the end of a grace period for an old one. Machine-readable marking of AI-generated content has been required since August; systems already on the market before then just got until Dec. 2 to retrofit it. Fines now reach €15 million or 3% of global turnover.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 04-Dec-26 15:16:07 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ai7cHedOBmwdFepyLxW5f3_\"}}"
       },
       {
         "platform": "bluesky",
@@ -41109,7 +41113,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Anthropic"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -41153,7 +41159,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "OpenAI's November revenue run rate stalled near $50B, about 20% below its own Q4 target -- and that report knocked the Nasdaq down 2.4% Friday. Nvidia fell further still, dragged down in part by a 10-Q that's now more than two weeks overdue with no explanation given. The one riser: Anthropic, on reported Nasdaq-100 fast-entry news.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 04-Dec-26 15:16:08 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AugCo44HMq--7IeMzJNUGdG\"}}"
       },
       {
         "platform": "threads",
