@@ -40855,9 +40855,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI",
           "#Robotics"
         ],
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
+        "attempts": 3,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -40891,10 +40891,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "threads",
         "copy": "China's new robot export rule in short: narrow hardware thresholds catch only the biggest machines, but a much broader software and technology control reaches nearly every legged robot -- including humanoids that pass every hardware test. Licenses required starting Dec. 29.",
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 04-Dec-26 07:12:57 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AP2K16FEm3DA-vkoYCqJnQk\"}}"
+        "attempts": 3,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 04-Dec-26 11:13:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AcpDna1HICYU43bSfy6hwxN\"}}"
       },
       {
         "platform": "bluesky",
@@ -40938,7 +40938,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#ChipExports"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -40982,7 +40984,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "Nvidia fought chip-export bills in Congress for most of 2026. This week it stopped, right as Senate Banking Chair Tim Scott signed off on folding three of them into the defense bill. One of the three was already rejected by the Netherlands. None of it is law yet -- Trump has loosened these exact rules twice before.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 04-Dec-26 11:13:10 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ayw9jNi8rhfP3_H5uFNxGne\"}}"
       },
       {
         "platform": "threads",
@@ -40995,8 +40999,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Nvidia spent a year and ~$5M fighting chip-export bills in Congress. This week it stopped, the same day a Senate chair signed off on folding three of them into the defense bill. Law? Not yet -- Trump's loosened these rules twice already.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3uiphjpkq2y",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3uiphjpkq2y",
+        "posted_at": "2026-12-04T19:13:13Z"
       }
     ]
   }
