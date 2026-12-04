@@ -41005,5 +41005,170 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-04T19:13:13Z"
       }
     ]
+  },
+  {
+    "article_id": "newsroom-eu-ai-act-december-2-content-marking-deadline-article-50",
+    "ts": "2026-12-04T23:07:12Z",
+    "export": {
+      "article_id": "newsroom-eu-ai-act-december-2-content-marking-deadline-article-50",
+      "url": "https://rtfclmgzn.com/article/eu-ai-act-december-2-content-marking-deadline-article-50",
+      "headline": "The EU's AI Content-Marking Deadline Landed Dec. 2 -- Quietly, for Systems That Predate the Law",
+      "hook": "A grace period letting older AI tools skip machine-readable marking of their outputs expired Dec. 2, closing the last open compliance window under the EU AI Act's transparency rules.",
+      "key_facts": [
+        "The grace period applied only to systems already on the market before Aug. 2, 2026 -- newer systems already had to comply.",
+        "Deepfake- and chatbot-disclosure duties took effect in August and were never delayed.",
+        "Fines can reach €15 million or 3 percent of global turnover, enforced by national regulators, not Brussels directly."
+      ],
+      "tone": "Composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/eu-ai-act-december-2-content-marking-deadline-article-50.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A quiet EU AI Act deadline just passed: the grace period letting older AI tools skip machine-readable content marking expired Dec. 2. Deepfake labeling was never delayed -- that's been required since August.",
+        "reply_copy": "What actually changed:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIAct",
+          "#EU",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "The EU's AI content-marking rules just closed their last loophole.\n\nSince August, any AI tool that generates images, audio, video or text has had to mark it as AI-made. Older tools got until Dec. 2 to retrofit that marking in -- and that grace period just ended.\n\nFines for non-compliance: up to €15 million or 3% of global turnover.\n\nFull story at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#EUAIAct",
+          "#AIPolicy",
+          "#Deepfakes",
+          "#TechRegulation"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "A narrow but real EU AI Act deadline passed Dec. 2: AI tools already on the market before August got an extra four months to add machine-readable marks to their generated content. That extension just ended -- every covered system, old or new, is now on the hook. Deepfake- and chatbot-disclosure rules were never delayed; those have applied since August.",
+        "hashtags": [
+          "#AIAct",
+          "#EU"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "The EU AI Act's Dec. 2 deadline isn't a new rule -- it's the end of a grace period for an old one. Machine-readable marking of AI-generated content has been required since August; systems already on the market before then just got until Dec. 2 to retrofit it. Fines now reach €15 million or 3% of global turnover.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "EU AI Act update: the grace period for marking AI-generated content from older systems expired Dec. 2. Deepfake disclosure was never delayed -- required since August. Fines up to €15M or 3% of global turnover, enforced nationally.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-ai-stock-selloff-openai-revenue-miss-nvidia-10q-delay-anthropic-nasdaq-100",
+    "ts": "2026-12-04T23:05:39Z",
+    "export": {
+      "article_id": "newsroom-ai-stock-selloff-openai-revenue-miss-nvidia-10q-delay-anthropic-nasdaq-100",
+      "url": "https://rtfclmgzn.com/article/ai-stock-selloff-openai-revenue-miss-nvidia-10q-delay-anthropic-nasdaq-100",
+      "headline": "AI Stocks Sink as OpenAI's Revenue Falls Short -- and Nvidia's Overdue Earnings Filing Still Hasn't Shown Up",
+      "hook": "A Dec. 4 report that OpenAI's revenue sat roughly 20 percent below its own Q4 target knocked the Nasdaq down 2.4 percent, Nvidia's still-unfiled 10-Q dragged chip stocks further, and Anthropic was the one name that rose.",
+      "key_facts": [
+        "OpenAI's November revenue run rate sat near $50 billion, about 20 percent below its own fourth-quarter target.",
+        "Nvidia fell more than 7 percent; its 10-Q, delayed since Nov. 18, still hasn't been filed.",
+        "Anthropic rose instead, on word it will join the Nasdaq-100 later this month."
+      ],
+      "tone": "Brisk, cosmopolitan, arithmetic-skeptic",
+      "persona": "kian-farzan",
+      "section": "Markets",
+      "primary_image": "assets/img/newsroom/ai-stock-selloff-openai-revenue-miss-nvidia-10q-delay-anthropic-nasdaq-100.jpg",
+      "disclaimer": "not-financial-advice"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "OpenAI's revenue came in ~20% below its own Q4 target. Nasdaq fell 2.4%. Nvidia fell 7%+ and still hasn't filed the 10-Q it said would arrive \"within weeks\" on Nov. 18. Anthropic was the one name that went up.",
+        "reply_copy": "The full breakdown:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#OpenAI",
+          "#Nvidia",
+          "#Anthropic"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-05T04:05:39Z",
+        "copy": "Three separate clocks landed on the same bad day: OpenAI's revenue miss, Nvidia's now two-weeks-overdue 10-Q, and Anthropic's reported Nasdaq-100 entry. None of them actually resolves today -- the real tests are still ahead.",
+        "reply_copy": "How it adds up:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Markets"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Friday's AI stock selloff, broken down:\n\n-- OpenAI's revenue run rate landed near $50B, about 20% below its own Q4 target\n-- Nvidia fell 7%+, and its 10-Q (promised \"within weeks\" back on Nov. 18) is still unfiled\n-- Anthropic was the exception, rising on word it's set to join the Nasdaq-100 this month\n\nNone of these three stories actually resolves today. Full breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#OpenAI",
+          "#Nvidia",
+          "#Anthropic",
+          "#StockMarket",
+          "#Nasdaq"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "A Dec. 4 report that OpenAI's revenue run rate sat about 20 percent below its own fourth-quarter target knocked the Nasdaq down 2.4 percent, with chip stocks falling further on word that Nvidia's quarterly filing -- delayed since Nov. 18 -- still hasn't appeared. Anthropic was the exception, rising on reports it will join the Nasdaq-100 later this month.",
+        "hashtags": [
+          "#AI",
+          "#Markets"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "OpenAI's November revenue run rate stalled near $50B, about 20% below its own Q4 target -- and that report knocked the Nasdaq down 2.4% Friday. Nvidia fell further still, dragged down in part by a 10-Q that's now more than two weeks overdue with no explanation given. The one riser: Anthropic, on reported Nasdaq-100 fast-entry news.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-05T04:05:39Z",
+        "copy": "What actually resolves this: OpenAI's next disclosure, Nvidia's real 10-Q filing date, and Nasdaq's Dec. 11 index announcement. Friday's selloff was three separate, already-building stories landing on the same trading day -- not one new crisis.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "OpenAI's revenue ran ~20% below its own Q4 target, per Friday's report -- Nasdaq fell 2.4%. Nvidia fell 7%+ on top of a still-unfiled, two-weeks-overdue 10-Q. Anthropic rose instead, on reported Nasdaq-100 entry later this month.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];

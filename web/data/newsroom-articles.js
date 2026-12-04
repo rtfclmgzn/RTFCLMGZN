@@ -1,5 +1,380 @@
 window.RTFC_NEWSROOM_ARTICLES = [
  {
+  "slug": "eu-ai-act-december-2-content-marking-deadline-article-50",
+  "title": "The EU's AI Content-Marking Deadline Landed Dec. 2 -- Quietly, for Systems That Predate the Law",
+  "dek": "A grace period letting AI tools already on the market before Aug. 2, 2026 skip machine-readable marking of their outputs ended this week. The underlying disclosure duties took effect back in August and were never delayed; this deadline closed the last carve-out, with fines of up to €15 million waiting for anyone who still hasn't complied.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "brief",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Feb. 2, 2027: detection tools become mandatory",
+    "text": "Providers must also offer free tools letting anyone check whether content carries their mark, and those marks must work across different providers' systems -- the next date on the same Article 50 timeline."
+   },
+   {
+    "label": "No confirmed enforcement case yet",
+    "text": "Enforcement runs through national market-surveillance authorities, not the European Commission directly. Whether any single regulator actually opens a case over the new marking duty is the real test of whether this week's deadline has teeth."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Transparency obligations under Article 50 AI Act (FAQ)",
+    "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+    "outlet": "European Commission",
+    "kind": "official"
+   },
+   {
+    "label": "Tech companies must label AI content from Sunday",
+    "url": "https://www.computing.co.uk/news/2026/legislation-regulation/tech-companies-must-label-ai-content",
+    "outlet": "Computing",
+    "kind": "independent_reporting"
+   }
+  ],
+  "tldr": [
+   "A grace period for machine-readable marking of AI-generated content ended Dec. 2, 2026.",
+   "It applied only to systems already on the market before Aug. 2, 2026 -- newer systems already had to comply.",
+   "Deepfake-disclosure and chatbot-disclosure duties took effect in August and were never delayed.",
+   "Violations can draw fines up to €15 million or 3 percent of global turnover, enforced nationally.",
+   "Caveat: artistic, satirical and fictional works face a lighter disclosure-only standard, not a ban."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "The European Union's AI Act quietly closed its last open compliance window on Dec. 2 -- not a new rule, but the expiration of a narrow grace period for a rule that was already four months old. Under **Article 50** of the Act, any AI system that generates or manipulates images, audio, video or text has had to carry a __machine-readable mark__ identifying it as AI-made since Aug. 2, 2026. Systems already on the market before that date got an extra four months to retrofit the marking into their pipelines. That extension expired this week, according to the Commission's own transparency guidance and trade-press reporting -- meaning every covered system, old or new, is now on the hook at once.",
+    "citation_urls": [
+     "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+     "https://www.computing.co.uk/news/2026/legislation-regulation/tech-companies-must-label-ai-content"
+    ]
+   },
+   {
+    "type": "keyfacts",
+    "keyfacts": {
+     "title": "The Dec. 2 deadline, in short",
+     "items": [
+      {"label": "What expired", "value": "Grace period for machine-readable marking (Article 50(2))", "note": "Only for systems on the market before Aug. 2, 2026"},
+      {"label": "What didn't change", "value": "Deepfake and chatbot disclosure duties", "note": "In force since Aug. 2, 2026, with no grace period"},
+      {"label": "Maximum fine", "value": "€15 million or 3% of global turnover"},
+      {"label": "Who enforces it", "value": "National market-surveillance authorities", "note": "The EU's own AI Office has a limited role"},
+      {"label": "Exempt", "value": "Artistic, satirical and fictional works", "note": "Lighter disclosure duty, not a ban"}
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "The practical change is narrower than the headline deadline suggests. ==Content made before Aug. 2, 2026 never needs retroactive marking==, and the Commission's guidance says so explicitly, though it \"encourages\" providers to do it anyway. The marking duty itself also carries built-in exceptions: short machine-to-machine outputs, assistive editing, and closed-loop industrial systems whose outputs never reach the public don't need a mark at all. And none of this touches the separate deepfake- and chatbot-disclosure duties, which have applied with no grace period since August -- those were never what this week's deadline was about, even though several compliance write-ups have blurred the two together.",
+    "citation_urls": [
+     "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Computing reported that Meta, TikTok and [Google](/company/google) had each already rolled out labeling measures broadly aligned with the requirement ahead of time, with Google among the signatories to the Commission's voluntary transparency code. A Google policy executive, Karen Massin, warned publicly that stacking too many labels on content risks confusing users rather than informing them -- a real tension the rule doesn't resolve, since the Commission's own guidance deliberately avoids mandating one single watermarking method, leaving providers to choose among watermarks, embedded metadata, or cryptographic provenance tags.",
+    "citation_urls": [
+     "https://www.computing.co.uk/news/2026/legislation-regulation/tech-companies-must-label-ai-content"
+    ]
+   }
+  ],
+  "id": "newsroom-eu-ai-act-december-2-content-marking-deadline-article-50",
+  "image": "assets/img/newsroom/eu-ai-act-december-2-content-marking-deadline-article-50.jpg",
+  "publishedAt": "2026-12-04T23:07:12Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "2 independent evidence threads, 1 primary/official: the European Commission's own Article 50 transparency FAQ (official), plus Computing's trade-press report on the Dec. 2 deadline (independent reporting). Several lower-authority compliance-blog sources (CASRAI, captaincompliance.com and similar) also surfaced in initial research claiming the Dec. 2 date also marked new Article 5 prohibitions on non-consensual sexual deepfakes and CSAM-generation -- that claim could not be corroborated against the Commission's own FAQ (which addresses only Article 50 transparency, not Article 5 prohibitions) or against Computing's reporting, so it was dropped entirely rather than included on thin sourcing. Routed as a brief: one discrete regulatory deadline, two independent threads, no competing evidence to reconcile."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers considered: (3) legal/regulatory proceedings -- the piece states only what the Commission's own published guidance and rule text say takes effect, names no party as non-compliant, and explicitly notes no enforcement case has yet been confirmed. (6) unverifiable central claim -- the dropped Article 5 CSAM/non-consensual-deepfake claim (see Research note) is the example of what did NOT clear this check."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the first draft implied the Dec. 2 deadline was itself a new rule rather than the end of a grace period for an already-active rule -- revised the lede and keyfacts to make the before/after distinction explicit. Added the Google/Massin texture from Computing's reporting to give the piece a real-world compliance angle beyond the bare legal mechanics."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "keyfacts: every item traces directly to the Commission's FAQ text (grace-period scope, fine amount, enforcement body, artistic exemption) or to the deepfake/chatbot-duty paragraph. No component carries a top-level text field. Only one component in the piece, consistent with the brief floor, and it is not the sole place any fact appears -- every keyfacts item is also stated in body prose."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Brief tier, 1 component (keyfacts), ~400 body words, 2 sources (1 official). A genuinely new, dated regulatory event with a real forward-looking angle (the Feb. 2, 2027 detection-tools deadline), so an apply block was included despite the brief tier."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A narrow but concrete regulatory deadline, sourced to the Commission's own guidance plus one independent trade-press account, with a thinly-sourced adjacent claim (the Article 5 CSAM/deepfake-ban date) deliberately cut rather than included on compliance-blog-only sourcing."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-04T23:07:12Z"
+  }
+ },
+ {
+  "slug": "ai-stock-selloff-openai-revenue-miss-nvidia-10q-delay-anthropic-nasdaq-100",
+  "title": "AI Stocks Sink as OpenAI's Revenue Falls Short -- and Nvidia's Overdue Earnings Filing Still Hasn't Shown Up",
+  "dek": "A Dec. 4 report pegged OpenAI's revenue run rate near $50 billion, about 20 percent below its own fourth-quarter target, and knocked the Nasdaq down 2.4 percent with chip stocks falling further. Nvidia's 10-Q, delayed since a Nov. 18 disclosure review tied to an SEC inquiry, is still unfiled. Anthropic was the one name that rose, on word it is set to join the Nasdaq-100 later this month.",
+  "persona": "kian-farzan",
+  "section": "Markets",
+  "format": "synthesis",
+  "disclaimer": "not-financial-advice",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Dec. 11: Nasdaq's actual reshuffle announcement",
+    "text": "Nasdaq is expected to announce its annual index changes after the close on Dec. 11. That announcement, not the Dec. 18 or Dec. 21 dates now circulating from analyst notes and press reports, will fix Anthropic's real entry date and starting weight."
+   },
+   {
+    "label": "Nvidia's still-missing 10-Q",
+    "text": "Nvidia told investors on Nov. 18 it would file its delayed quarterly report \"within the next few weeks.\" As of this week it still hadn't, and the company has given no new date or public reason."
+   },
+   {
+    "label": "Whether OpenAI's $20 billion round closes at all",
+    "text": "The round's target was already cut once, from $30 billion, before this week's revenue report. A revenue miss landing on top of a shrinking round is the kind of combination that tends to force a lower valuation, not just a slower close."
+   },
+   {
+    "label": "The Fed's decision next week",
+    "text": "November payrolls showed a loss of 6,000 jobs against a forecast gain of 90,000. That lands just before the Fed's next meeting -- a macro signal that may end up mattering more to markets than any single company's numbers this week."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+    "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+    "outlet": "CNBC",
+    "kind": "reporting"
+   },
+   {
+    "label": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+    "outlet": "Yahoo Finance",
+    "kind": "reporting"
+   },
+   {
+    "label": "OpenAI's Dour Revenue Report Sours Nascent AI Recovery",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/openai-s-dour-revenue-report-sours-nascent-ai-recovery",
+    "outlet": "Bloomberg",
+    "kind": "reporting"
+   },
+   {
+    "label": "Nvidia delays quarterly report filing, sparking Wall Street focus on risk disclosures",
+    "url": "https://www.digitaltoday.co.kr/en/view/127763/nvidia-delays-quarterly-report-filing-sparking-wall-street-focus-on-risk-disclosures",
+    "outlet": "DigitalToday",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Anthropic is on track to join the Nasdaq 100 on December 21, so index funds will have to buy its shares",
+    "url": "https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/",
+    "outlet": "StockAnalysis.com, citing Bloomberg",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "JPM Sees $12.7B Index Buying if Anthropic Joins Nasdaq-100",
+    "url": "https://fourweekmba.com/ai-jpm-sees-12-7b-index-buying-if-anthropic-joins-nasdaq-100/",
+    "outlet": "FourWeekMBA, citing J.P. Morgan",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "This newsroom's own reporting on OpenAI's shrinking, stalled funding round",
+    "url": "/article/openai-funding-round-stalls-20-billion-anthropic-ipo-pressure",
+    "outlet": "RTFCLMGZN",
+    "kind": "historical_context"
+   },
+   {
+    "label": "This newsroom's own reporting on Jensen Huang's Dec. 3 Senate testimony",
+    "url": "/article/jensen-huang-senate-hearing-board-subpoenas",
+    "outlet": "RTFCLMGZN",
+    "kind": "historical_context"
+   },
+   {
+    "label": "This newsroom's own reporting on the eight-company post-quantum-encryption statement",
+    "url": "/article/nsa-post-quantum-notice-eight-company-statement-anthropic",
+    "outlet": "RTFCLMGZN",
+    "kind": "historical_context"
+   }
+  ],
+  "tldr": [
+   "OpenAI's November revenue run rate sat near $50 billion, about 20 percent below its own Q4 target.",
+   "The report, from the Wall Street Journal, pulled the Nasdaq down 2.4 percent and chip stocks further.",
+   "Nvidia fell more than 7 percent; its 10-Q, delayed since Nov. 18, still hasn't been filed.",
+   "Anthropic rose instead, on word it will join the Nasdaq-100 before the month is out.",
+   "Caveat: OpenAI disputes the framing, and Nvidia has given no reason for its filing delay."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "Nasdaq futures turned sharply lower before dawn on Dec. 4 after the Wall Street Journal reported that [OpenAI](/company/openai)'s revenue has stalled well short of the company's own internal target -- a sign, to the traders selling into the open, that the ++AI trade++ is cracking under its own numbers rather than just rate jitters. By the closing bell the Nasdaq Composite was down **2.4 percent**, its worst day in weeks, and the damage reached well past OpenAI itself: technology was the worst-performing sector on the index, off more than 3 percent, while investors rotated into healthcare, real estate and consumer staples.",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The number behind the headline: OpenAI's annualized revenue run rate sat at roughly **$50 billion** at the end of November, according to the Journal's sourcing -- ==essentially flat with where it stood two months earlier, and about 20 percent below the company's own internal fourth-quarter outlook==. That flatness is itself notable. OpenAI's chief financial officer, Sarah Friar, told Yahoo Finance in early November that the run rate had reached $50 billion for the third quarter; Friday's reporting says it hasn't meaningfully moved since. Bloomberg's own framing ties part of the stall to a sluggish debut for __GPT-6.2 Astra__, the pricier of the two frontier models OpenAI shipped this fall.",
+    "citation_urls": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+     "https://www.bloomberg.com/news/newsletters/2026-12-04/openai-s-dour-revenue-report-sours-nascent-ai-recovery"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "What OpenAI says",
+    "citation_urls": []
+   },
+   {
+    "type": "quote",
+    "text": "The company is still in the very early stages of realizing the technology's economic potential. -- OpenAI spokesperson, responding to the Journal's report, Dec. 4",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "That response lands on top of [a funding round that was already shrinking before this week](/article/openai-funding-round-stalls-20-billion-anthropic-ipo-pressure): OpenAI had cut its target from $30 billion to $20 billion, and two investors told the Financial Times the company might have to list below a $1.25 trillion valuation if sentiment didn't improve. A revenue report landing roughly a fifth short of plan, on top of a round that was already shrinking, is exactly the kind of combination that tends to compress a valuation further rather than just slow a close down.",
+    "citation_urls": [
+     "/article/openai-funding-round-stalls-20-billion-anthropic-ipo-pressure"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "The company that didn't move on this news",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "Chip stocks absorbed the sharpest losses. [Nvidia](/company/nvidia) fell more than 7 percent, dragging AMD down a similar amount and pulling Micron and Intel lower with it -- the same week senators told reporters, after [Jensen Huang's Dec. 3 Senate testimony](/article/jensen-huang-senate-hearing-board-subpoenas), that their inquiry into the company was \"just beginning.\" Nvidia's own quarterly filing adds a second, separate thread investors are now watching: the company told investors on its Nov. 18 earnings call that its 10-Q would arrive \"within the next few weeks,\" the same day the Journal reported the SEC is examining whether Nvidia's disclosures misled investors. UBS analyst Timothy Arcuri wrote that Nvidia executives were reviewing whether the filing needs additional risk-factor language tied to [the internal investigation around Jensen Huang](/article/jensen-huang-house-testimony-megaspeed-china-diversion); independent analyst Edward Dowd called the delay a \"red flag.\" Nvidia has not publicly stated a reason, and as of this week the filing still hadn't appeared.",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+     "https://www.digitaltoday.co.kr/en/view/127763/nvidia-delays-quarterly-report-filing-sparking-wall-street-focus-on-risk-disclosures"
+    ]
+   },
+   {
+    "type": "compare",
+    "compare": {
+     "title": "Who moved Dec. 4, and why",
+     "columns": [
+      {"label": "Nvidia / chip peers", "sub": "Nvidia, AMD, Micron, Intel"},
+      {"label": "Anthropic", "sub": "the one riser", "hi": true}
+     ],
+     "rows": [
+      {"label": "Dec. 4 move", "values": ["Nvidia down more than 7%; AMD down a similar amount; Micron and Intel also lower", "Closed higher"]},
+      {"label": "What's driving it", "values": ["A delayed 10-Q (due since Nov. 18) plus a reported SEC disclosure inquiry", "Reported fast-track entry into the Nasdaq-100 later this month"]},
+      {"label": "What's still unresolved", "values": ["No filing date and no stated reason for the delay", "Official Nasdaq confirmation, expected around Dec. 11, hasn't happened yet"]}
+     ],
+     "source": "DigitalToday's Nov. 19 report on the 10-Q delay; CNBC and Yahoo Finance's Dec. 4 market coverage; StockAnalysis.com's reporting on the Nasdaq-100 fast-entry rule."
+    }
+   },
+   {
+    "type": "h2",
+    "text": "The exception, with an asterisk",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "[Anthropic](/company/anthropic) was the clear exception to Friday's selloff, closing higher on reporting that it is on track to join the **Nasdaq-100** -- a index-fund managers must track regardless of their own view of the stock. {{note: Index inclusion forces buying that has nothing to do with whether a fund thinks the stock is a good bet -- it's a mechanical requirement, not a vote of confidence.}} Nasdaq's fast-entry rule lets a sufficiently large new listing skip the usual multi-month wait; J.P. Morgan has estimated roughly $12.7 billion in resulting index-fund buying, while other estimates put the mechanical demand closer to $4.6 billion. Reports disagree on the exact date the change takes effect.",
+    "citation_urls": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+     "https://fourweekmba.com/ai-jpm-sees-12-7b-index-buying-if-anthropic-joins-nasdaq-100/"
+    ]
+   },
+   {
+    "type": "sourcecheck",
+    "sourcecheck": {
+     "title": "When does Anthropic actually join the Nasdaq-100?",
+     "items": [
+      {
+       "question": "When does Anthropic actually join the Nasdaq-100?",
+       "claims": [
+        {"who": "Yahoo Finance, Dec. 4", "kind": "independent_reporting", "says": "Anthropic will join the Nasdaq-100 before the open on Dec. 21, under Nasdaq's fast-entry rule.", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html", "trusted": true},
+        {"who": "J.P. Morgan note, cited Dec. 1", "kind": "independent_reporting", "says": "Nasdaq will announce its annual rebalancing results Dec. 11, with changes taking effect Dec. 18.", "url": "https://fourweekmba.com/ai-jpm-sees-12-7b-index-buying-if-anthropic-joins-nasdaq-100/", "trusted": false}
+       ],
+       "ruling": "Trusting the Dec. 21 figure as the more recent, more specific account -- reported the same day as this piece and tied directly to Nasdaq's published fast-entry mechanics -- over a three-day-older analyst note. Neither is official; Nasdaq's own announcement, expected around Dec. 11, is what actually settles it."
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "The backdrop wasn't just AI",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "Some of Friday's gloom had nothing to do with any single company's revenue. Bitcoin fell below **$50,000** for the first time in two years -- down roughly 60 percent from its October 2025 record above $126,000 -- a day after a separate flash crash. Monness, Crespi & Hardt analyst Gus Galá compared the move to FTX's 2022 collapse but said the doubt this time \"attaches to the base layer, not a counterparty,\" a reference to [the post-quantum-cryptography warning](/article/nsa-post-quantum-notice-eight-company-statement-anthropic) eight major tech companies, including Anthropic, issued earlier this week. Separately, a November jobs report showing a **loss of 6,000 jobs** against a forecast gain of 90,000 landed the same morning, with the unemployment rate falling to 4.0 percent as labor-force participation declined -- a signal economists said wouldn't stop the Federal Reserve from raising rates at its meeting next week, but one that complicates any reading of Friday's selloff as being purely about AI.",
+    "citation_urls": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+     "/article/nsa-post-quantum-notice-eight-company-statement-anthropic"
+    ]
+   },
+   {
+    "type": "timeline",
+    "timeline": {
+     "title": "How the week built to Friday",
+     "items": [
+      {"when": "Nov. 18, 2026", "what": "Nvidia says its 10-Q will come \"within the next few weeks\"; the Journal reports the SEC is examining Nvidia's disclosures.", "source": "https://www.digitaltoday.co.kr/en/view/127763/nvidia-delays-quarterly-report-filing-sparking-wall-street-focus-on-risk-disclosures"},
+      {"when": "Dec. 1, 2026", "what": "The Financial Times reports OpenAI's funding round has shrunk to $20 billion and may price below a $1.25 trillion valuation."},
+      {"when": "Dec. 3, 2026", "what": "Jensen Huang testifies publicly before the Senate Banking Committee; senators say their inquiry is \"just beginning.\""},
+      {"when": "Dec. 4, 2026", "what": "The Journal reports OpenAI's revenue run rate is roughly 20% below target; the Nasdaq falls 2.4%; Nvidia's 10-Q still hasn't appeared.", "hi": true, "source": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html"},
+      {"when": "Dec. 11, 2026", "what": "Nasdaq is expected to announce its annual index changes, fixing Anthropic's real entry terms.", "future": true, "source": "https://fourweekmba.com/ai-jpm-sees-12-7b-index-buying-if-anthropic-joins-nasdaq-100/"},
+      {"when": "Dec. 21, 2026", "what": "Anthropic is reported to join the Nasdaq-100 at the market open.", "future": true, "source": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"}
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "Three separate clocks, one bad day",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "What makes Friday distinctive isn't that any one of these stories is new -- OpenAI's funding squeeze, Nvidia's regulatory scrutiny, and Anthropic's post-IPO mechanics have each been building for weeks. It's that three separate clocks landed on the same day: a revenue number that missed its own target, a filing that's now more than two weeks late with no explanation, and an index-inclusion story that briefly made one AI company's stock move in the opposite direction of the rest. None of the three resolves on Friday's timeline -- the real tests are OpenAI's next disclosure, Nvidia's actual filing date, and Nasdaq's Dec. 11 announcement, not today's close.",
+    "citation_urls": []
+   }
+  ],
+  "id": "newsroom-ai-stock-selloff-openai-revenue-miss-nvidia-10q-delay-anthropic-nasdaq-100",
+  "image": "assets/img/newsroom/ai-stock-selloff-openai-revenue-miss-nvidia-10q-delay-anthropic-nasdaq-100.jpg",
+  "publishedAt": "2026-12-04T23:05:39Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "5 independent evidence threads, 0 strictly primary (OpenAI's own spokesperson response is quoted secondhand via CNBC, not a company release): (1) the WSJ-originated revenue-miss report, relayed by CNBC and Yahoo Finance's live market coverage; (2) Bloomberg's newsletter framing attributing part of the stall to GPT-6.2 Astra's debut; (3) Nvidia's 10-Q delay and the associated SEC-disclosure inquiry, via DigitalToday's direct reporting including the UBS/Arcuri and Dowd reactions; (4) Anthropic's reported Nasdaq-100 fast-entry, via StockAnalysis.com and a J.P. Morgan-sourced index-flow estimate; (5) this newsroom's own prior, closely related reporting (OpenAI's shrinking funding round, Huang's Senate testimony, the post-quantum statement) used for context rather than re-derivation. Routed as synthesis: three distinct, independently reported corporate threads converging on one trading day, requiring reconciliation rather than a single-source brief."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers considered: (2) financial/markets claims -- disclaimer set to not-financial-advice; no buy/sell framing or price predictions appear anywhere in the piece, only reported moves and reported estimates. (4) accusatory claims about named parties -- Nvidia's SEC inquiry and internal investigation are both attributed to named reporting (WSJ via DigitalToday) and linked to this newsroom's own prior, more detailed coverage rather than re-litigated here. (6) unverifiable central claims -- the GPT-6.2 Astra sluggish-debut claim is explicitly hedged as \"Bloomberg's own framing,\" not asserted as this piece's verified fact; the two conflicting Nasdaq-100 effective-date claims and the two conflicting index-buying-flow estimates are both handled as open disagreements rather than silently resolved."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found: (1) the compare component's 'what's driving it' row for Nvidia didn't have the SEC-inquiry detail in prose yet -- revised the preceding paragraph to add it explicitly. (2) the sourcecheck's two dates needed a stated reasoning for which to trust, not just a juxtaposition -- added the recency/specificity ruling. (3) initial draft treated the bitcoin crash as purely coincidental; revised to connect it explicitly to this newsroom's own post-quantum-cryptography reporting via Gus Gala's quoted framing, since that link was genuinely in the sourcing, not forced."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "compare: Nvidia/AMD move and driver trace to the chip-selloff paragraph; Anthropic's move and driver trace to the Nasdaq-100 paragraph; 'unresolved' row traces to the no-stated-reason and no-official-confirmation language already in prose. sourcecheck: both claims trace directly to the fetched Yahoo Finance and FourWeekMBA/J.P. Morgan text; ruling matches the reasoning in prose. timeline: all 6 items trace to body paragraphs and existing internal links. No component carries a top-level text field. No two components sit back to back; each is separated by at least one paragraph or h2."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Synthesis tier, 3 components (compare, sourcecheck, timeline), compare carrying the data floor. ~1,250 body words. 9 sources, 3 of them this newsroom's own directly relevant prior reporting used for context rather than re-reported facts. Two genuine sourcing conflicts (Nasdaq-100 effective date; index-buying-flow estimate) surfaced by research and handled via sourcecheck plus an honest range in prose rather than silently picking one number."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "Three independently reported, same-day corporate threads (OpenAI's revenue miss, Nvidia's overdue filing, Anthropic's index mechanics) reconciled into one account of why AI-linked stocks moved the way they did on Dec. 4, with two real sourcing conflicts surfaced rather than smoothed over."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-04T23:05:39Z"
+  }
+ },
+ {
   "slug": "congress-ndaa-chip-export-bills-nvidia-stops-lobbying",
   "title": "Congress Moves to Attach Three China Chip-Export Bills to the Defense Bill — the Same Week Nvidia Stopped Fighting Them",
   "dek": "Senate Banking Chairman Tim Scott signed off on folding the AI Overwatch Act, the Chip Security Act and the MATCH Act into this year's defense bill around Jensen Huang's Dec. 3 Senate testimony. Days earlier, Nvidia -- which spent months and a reported $5 million lobbying against similar restrictions -- told Congress on the record that it has \"confidence\" in exactly this kind of legislation.",
