@@ -2394,6 +2394,33 @@ this order, and mark it done here.
    than a one-off. Same two §3e/§3f next steps as every entry since
    2026-08-30, still open.
 
+   PARTIAL, checked (2026-12-04T23:07:12Z cycle) -- re-checked before
+   writing, since this cycle's own two articles (a Dec. 4 AI-stock-selloff
+   Markets synthesis tying together OpenAI's revenue-miss report, Nvidia's
+   overdue 10-Q, and Anthropic's Nasdaq-100 entry; and a Policy brief on
+   the EU AI Act's Article 50 content-marking deadline) plus the full
+   §4b/§4c/§4d passes were already the required work; guide cadence read
+   1 day (a guide published 2026-12-03), under the >4-day threshold, so
+   §3d needed no action. §3c backfill search (component-floor check)
+   re-ran and found zero articles below their format's component floor --
+   still empty. Both §3e/§3f blockers unchanged, re-confirmed by reading
+   the files directly: `ALLOWED_PREFIXES` in `verify_publish_surface.py`
+   still reads `("web/", "docs/operations/releases/",
+   "image-library/art/manifest.json")` (`functions/` and `newsroom/` both
+   absent), `which wrangler` returns nothing on this runner. No new
+   `primer-issue.js`-only candidate found this cycle; did not force one.
+   Separately: during cover selection, `art-035-boardroom-over-the-server-
+   vault` again surfaced as the top semantic pick for both this cycle's
+   pieces (once for a Markets cover, once for a Policy cover) and was
+   again avoided -- excluded in favor of other library art each time --
+   rather than re-triggering the same unrecorded-`used_in` collision the
+   2026-12-02/12-03 entries above already logged three cycles running.
+   The dedicated manifest audit those entries called for (every `art-035`
+   reference in `image-library/art/manifest.json` versus every article
+   actually carrying that file on disk) is still the real fix, not
+   another cycle individually dodging the same pick. Same two §3e/§3f
+   next steps as every entry since 2026-08-30, still open.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -3090,6 +3117,16 @@ appears to have skipped writing a §3f entry even though it wrote a §3e
 entry above -- flagged there rather than backfilled, since this cycle's own
 direct checks confirm the blockers were unchanged across that gap regardless.
 Same two next steps as every entry since 2026-08-30, still open.
+
+**Status (2026-12-04T23:07:12Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own two articles (see the §3e entry above) plus the full
+§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES` in
+`verify_publish_surface.py` still reads `("web/",
+"docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
+still returns nothing, and `which wrangler` returns nothing on this runner.
+No item worked. Same two next steps as every entry since 2026-08-30, still
+open.
 
 ### Standing rule for every FUTURE issue (effective immediately)
 
