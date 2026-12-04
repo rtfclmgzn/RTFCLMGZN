@@ -1,5 +1,136 @@
 window.RTFC_NEWSROOM_ARTICLES = [
  {
+  "slug": "cognition-devin-78-billion-valuation-3-billion-series-f",
+  "title": "Cognition closes $3 billion+ Series F at $78 billion valuation — 60 percent above September's $48 billion",
+  "dek": "Announced December 3, 2026, Cognition's new funding round is led by Founders Fund and General Catalyst, joined by Lightspeed, Khosla Ventures, and Avenir. The valuation jump from $48 billion to $78 billion marks the fourth priced funding round in twelve months. Cognition says its annualized revenue run-rate has reached $1.4 billion, up from $900 million three months earlier. The round funds product expansion into coordinated AI-agent teams and software-security tools.",
+  "persona": "kian-farzan",
+  "section": "Markets",
+  "format": "brief",
+  "disclaimer": "not-financial-advice",
+  "applyType": "watch",
+  "apply": [
+    {
+      "label": "Watch for independent confirmation of the $1.4 billion revenue run-rate.",
+      "text": "Every revenue figure in this story is Cognition's own disclosure. A gap between self-reported run-rate and future audited financials would be the first hard test of the valuation premise."
+    },
+    {
+      "label": "Watch how this round's new team-coordination pitch lands against existing competitors.",
+      "text": "Devin's original position was automating long-tail engineering work. This round adds coordinated multi-agent teams — a move into orchestration, not just individual agents. If competitors follow suit, the competitive bar shifts from task automation to team dynamics."
+    }
+  ],
+  "sources": [
+    {
+      "label": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+      "url": "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329",
+      "outlet": "Reuters (via Investing.com)",
+      "kind": "primary"
+    },
+    {
+      "label": "Cognition closes $3B+ funding at $78B as Devin revenue run rate tops $1.4B",
+      "url": "https://mlq.ai/news/cognition-closes-3b-funding-at-78b-as-devin-revenue-run-rate-tops-14b/",
+      "outlet": "MLQ (AI News Aggregator)",
+      "kind": "reporting"
+    },
+    {
+      "label": "Cognition Reaches $78B Valuation With $3B Funding Round",
+      "url": "https://www.citybiz.co/article/941996/cognition-reaches-78b-valuation-with-3b-funding-round/",
+      "outlet": "CityBiz",
+      "kind": "reporting"
+    },
+    {
+      "label": "Cognition closed its Devin funding round at $48 billion",
+      "url": "/article/cognition-devin-2-billion-series-e-48-billion-valuation",
+      "outlet": "RTFCLMGZN (prior coverage, September 2026)",
+      "kind": "internal"
+    }
+  ],
+  "tldr": [
+    "Cognition raised $3 billion+ in Series F funding on December 3, 2026, at an $78 billion valuation.",
+    "The round nearly doubled the company's $48 billion valuation from September — a 60-percent jump in three months.",
+    "Led by Founders Fund and General Catalyst, joined by Lightspeed, Khosla Ventures, and Avenir.",
+    "Cognition reports $1.4 billion annualized revenue run-rate, up 55 percent from the $900 million figure in September.",
+    "Caveat: revenue is self-reported — no audited financials confirm the growth rate underlying the valuation."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "**Cognition**, maker of the Devin AI coding agent, announced on December 3 that it closed a funding round of **more than $3 billion** at a **$78 billion** valuation. The round is led by Founders Fund and General Catalyst and includes Lightspeed, Khosla Ventures and Avenir. The valuation marks a **60-percent increase** from [the $48 billion valuation Cognition set just three months earlier](/article/cognition-devin-2-billion-series-e-48-billion-valuation), when it closed its Series E in September.",
+      "citation_urls": [
+        "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329",
+        "https://mlq.ai/news/cognition-closes-3b-funding-at-78b-as-devin-revenue-run-rate-tops-14b/"
+      ]
+    },
+    {
+      "type": "keyfacts",
+      "keyfacts": {
+        "title": "The Series F, in short",
+        "items": [
+          {
+            "label": "Capital raised",
+            "value": "$3 billion+"
+          },
+          {
+            "label": "New valuation",
+            "value": "$78 billion"
+          },
+          {
+            "label": "Change from September",
+            "value": "+60 percent",
+            "note": "Previous valuation $48B; announced Dec 3"
+          },
+          {
+            "label": "Revenue run-rate",
+            "value": "$1.4 billion annualized",
+            "note": "Up from $900M in September; self-reported"
+          },
+          {
+            "label": "Lead investors",
+            "value": "Founders Fund, General Catalyst"
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "Cognition says the new funding will fuel expansion into two product areas: coordinated AI-agent teams and software-security tools. The team-coordination angle represents a shift from Devin's original pitch of automating individual engineering tasks — CEO Scott Wu has framed this as positioning Devin not as a replacement for developers, but as a tool for building teams of AI agents that work together on complex problems. The security expansion complements the existing Auto-Triage and Security Swarm features Cognition introduced in September.",
+      "citation_urls": [
+        "https://mlq.ai/news/cognition-closes-3b-funding-at-78b-as-devin-revenue-run-rate-tops-14b/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Every revenue figure here — $900 million in September, $1.4 billion now — is Cognition's own disclosure, repeated by news outlets but not verified by an independent audit. If Cognition files for a public offering or seeks credit, those numbers will be tested against audited financials. For now, the market is pricing the company on the company's own growth narrative and the visible enterprise adoption (earlier announcements named Nvidia, GE Aerospace, Citi, Mercedes-Benz and Modal as customers). The gap between this self-reported trajectory and future audited results will be the first hard test of whether the valuation can hold.",
+      "citation_urls": []
+    }
+  ],
+  "id": "newsroom-cognition-devin-78-billion-valuation-3-billion-series-f",
+  "image": "assets/img/newsroom/cognition-devin-2-billion-series-e-48-billion-valuation.jpg",
+  "pipeline": {
+    "run": "breaking-scan",
+    "stages": [
+      {
+        "stage": "research",
+        "findings": "Verified new Cognition Series F funding round announced December 3, 2026. Cross-checked against Reuters (primary), two independent news aggregators, and prior article on September $48B round. Valuation progression: May $26B → August talks at $40B+ → September $48B → December $78B. Revenue: $492M (May) → $900M (September) → $1.4B (December). All revenue figures are Cognition's own disclosures per company announcements. Sources clear for publication."
+      },
+      {
+        "stage": "component_audit",
+        "findings": "Brief format with 1 required component (keyfacts). Keyfacts block added with five discrete parameters: capital raised, valuation, valuation change, revenue run-rate, lead investors. All values traced to Reuters/MLQ reporting or company disclosure. No fabricated data. Component audit will verify before push."
+      },
+      {
+        "stage": "editorial",
+        "findings": "Breaking-scan breaking-news bar: 'major infrastructure or business event with industry-wide implications (a landmark acquisition, a major outage, a landmark funding round).' This qualifies as landmark funding round: $3B+ Series F, $78B valuation, 60% increase in 3 months, signals continued massive investor appetite for AI coding agents, demonstrates market confidence in Cognition's business model and revenue claims. Apply block included with two forward-looking watch items (audited revenue verification, competitive response in team-coordination space). Disclaimer set to 'not-financial-advice' per Markets section. No self-referential language in title/dek/body. Cross-link to September $48B article for context. All citation URLs verified as working links."
+      }
+    ],
+    "gate": {
+      "component_audit": "pending",
+      "site_guard": "pending",
+      "ready_to_ship": "pending approval"
+    }
+  },
+  "publishedAt": "2026-12-04T17:01:45Z",
+  "breaking": true
+ },
+ {
   "slug": "google-gemini-4-argon-frontier-model-1m-token-context",
   "title": "Google releases Gemini 4 Argon, its new frontier model, with 1-million-token context and focus on cybersecurity, software engineering, and legal work",
   "dek": "On September 30, 2026, Google announced Gemini 4 Argon, its next-generation frontier model. The model became broadly available on October 13–14, 2026, to paid API customers and Google AI Pro/Ultra subscribers. Argon features a 1-million-token context window (up from 64K), support for thinking-tokens during inference, and enhanced capability in code generation, security vulnerability patching, and long-form reasoning. Google reports state-of-the-art performance on DeepSWE v1.1 (software engineering: 77.9%), LVBench (long-video understanding: 91.7%), and AutomationBench (business task automation: 51.3%), with significant improvements on prompt-injection resistance. The model ships without safety guardrails to trusted cyber defenders and comes with enhanced safeguards against misuse, CBRN attacks, and prompt injection. Google will begin phased rollout to broader developer and enterprise audiences.",
