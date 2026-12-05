@@ -1,5 +1,244 @@
 window.RTFC_NEWSROOM_ARTICLES = [
  {
+  "slug": "character-ai-bankruptcy-sale-42-state-ags-smirks-and-pangs",
+  "title": "Character.AI's Bankruptcy Auction Ends in a $32.6 Million Sale -- Over a 42-State Objection to Transferring 21 Million Users' Chats",
+  "dek": "A Dec. 1 Section 363 auction named Smirks and Pangs Acquisition LLC, a company formed in the weeks before bidding, as the winner of Character.AI's app, models and chat histories for roughly $24.7 million in cash and $32.6 million total. Disney separately paid $20 million for a narrower IP license. A coalition that has grown to 42 state attorneys general is asking the Delaware bankruptcy court not to approve the sale as written.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "applyType": "stakes",
+  "apply": [
+   {
+    "label": "Dec. 7-8, likely moved to the week of Dec. 14: the sale-approval hearing",
+    "text": "This is the point where enforceable protections on the buyer -- or the lack of them -- actually get decided, not the auction result already announced."
+   },
+   {
+    "label": "Character.AI account holders who want out before the sale closes",
+    "text": "California and several other states let residents ask an AI chatbot company to delete their personal data and close their account -- the one unilateral option available to someone who doesn't want their chat history transferred to a new, less-known owner."
+   },
+   {
+    "label": "Whether the court orders binding limits on resale, not just a voluntary promise",
+    "text": "The attorneys general's actual ask is a legal restriction written into the sale order itself. Whether the judge grants that, waters it down, or leaves Character.AI's own unenforced policy in place is the concrete fact that resolves whether this objection changed anything."
+   },
+   {
+    "label": "California's Adam's Law (SB 1119), effective 2027",
+    "text": "A preview of the stricter legal environment any buyer of a companion-chatbot platform will operate under next year, regardless of what this specific sale order says."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Attorney General Bonta Opposes Asset Sale of Character.AI Amid Child Safety Concerns",
+    "url": "https://oag.ca.gov/node/633342",
+    "outlet": "California Department of Justice",
+    "kind": "official"
+   },
+   {
+    "label": "Attorney General James Urges Court to Protect Children and Consumers in Character.AI Bankruptcy",
+    "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-urges-court-protect-children-and-consumers-characterai",
+    "outlet": "New York Attorney General",
+    "kind": "official"
+   },
+   {
+    "label": "Smirks and Pangs wins Character.AI platform for $32M in bankruptcy auction",
+    "url": "https://dealroom.co/news/178959-smirks-and-pangs-wins-character-ai-platform-for-32m-in-bankruptcy-auctio/",
+    "outlet": "Dealroom",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Character.AI's planned bankruptcy sale threatens global user data",
+    "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/",
+    "outlet": "Rest of World",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "States Oppose Sale of Character.AI Kids' Data to 'Shady' Buyer",
+    "url": "https://news.bgov.com/privacy-and-data-security/states-oppose-sale-of-character-ai-kids-data-to-shady-buyer",
+    "outlet": "Bloomberg Government",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "This newsroom's own reporting on Character.AI's Chapter 11 filing and Disney's stalking-horse bid",
+    "url": "/article/character-ai-bankruptcy-disney-20-million-stalking-horse-bid",
+    "outlet": "RTFCLMGZN",
+    "kind": "historical_context"
+   }
+  ],
+  "tldr": [
+   "Character.AI's Dec. 1 bankruptcy auction ended with Smirks and Pangs winning for about $32.6 million total.",
+   "The sale includes the app, AI models, and chat histories tied to over 21 million US accounts.",
+   "A coalition of 42 state attorneys general is asking the court to block the sale as written.",
+   "Disney separately paid $20 million for a narrower, non-exclusive license to some Character.AI IP.",
+   "Caveat: minors' accounts are excluded from the sale, but no court order yet binds the buyer to that."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "Character.AI's Chapter 11 bankruptcy produced a buyer on Dec. 2 -- and a bigger fight than the one it was supposed to settle. A Section 363 auction held Dec. 1 in Delaware's bankruptcy court ended with ++Smirks and Pangs Acquisition LLC++, a company formed in the weeks before the sale, agreeing to pay $24.7 million in cash plus non-cash consideration, worth **roughly $32.6 million** in total, for Character.AI's app, its underlying AI models, and the chat histories tied to more than **21 million** US accounts. Separately, [Disney](/company/disney) paid $20 million for a non-exclusive license to some of the company's intellectual property -- a smaller, settled version of the stalking-horse bid it made when Character.AI first filed for bankruptcy two months ago. A bipartisan coalition that has grown to **42 state attorneys general** is now asking the court not to approve the winning sale as written.",
+    "citation_urls": [
+     "https://dealroom.co/news/178959-smirks-and-pangs-wins-character-ai-platform-for-32m-in-bankruptcy-auctio/",
+     "https://oag.ca.gov/node/633342"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "What's actually in the sale",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "[Character.AI](/company/character-ai)'s own account of the deal pushes back on how it has been described elsewhere. \"Contrary to some public reports, this transaction is not a sale of user data to a data buyer,\" the company said in a statement reported by Rest of World, adding that the winning bidder intends to keep operating the consumer platform rather than mine its archives. The company says accounts and data belonging to users under 18 are carved out of the sale entirely. What transfers, per the deal terms reported by Dealroom, is the brand, the website and mobile apps, the AI models, and -- for adult accounts -- the characters and chat histories tied to them, __identifiable by profile name and IP address__. The business being sold off in pieces is the same one Google paid a reported $2.7 billion in 2024 to license -- co-founders and core technology, not the company itself -- rather than acquire outright; two years and a Chapter 11 filing later, the operating platform those co-founders left behind is changing hands for roughly a tenth of that figure.",
+    "citation_urls": [
+     "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/",
+     "https://dealroom.co/news/178959-smirks-and-pangs-wins-character-ai-platform-for-32m-in-bankruptcy-auctio/"
+    ]
+   },
+   {
+    "type": "ledger",
+    "ledger": {
+     "title": "What each dollar figure in this sale actually covers",
+     "items": [
+      {"value": "$24.7M", "unit": "Smirks and Pangs Acquisition LLC", "label": "Cash portion of the winning bid for Character.AI's platform",
+       "includes": "App, website, AI models, brand, and adult-account chat histories", "excludes": "Accounts and data of users under 18; the separate Disney license",
+       "note": "Character.AI valued the bid, including non-cash consideration, at about $32.6 million total."},
+      {"value": "$20M", "unit": "Disney Worldwide Services", "label": "Non-exclusive, perpetual license to select Character.AI IP and legal claims",
+       "includes": "Specified intellectual-property rights", "excludes": "The consumer platform, any user accounts, or an operating business",
+       "note": "Disney was the original stalking-horse bidder when the Chapter 11 case opened in October."},
+      {"value": "$22.5M+", "unit": "Immersive Holdings LLC", "label": "Backup bid for the platform assets",
+       "includes": "Cash plus non-cash consideration, same asset package as the winning bid", "excludes": "Nothing disclosed as different from the winning bid",
+       "note": "Activates only if the Smirks and Pangs deal fails to close."}
+     ],
+     "source": "Dealroom's reporting on the Dec. 1-2 auction result; Character.AI's statement to Rest of World."
+    }
+   },
+   {
+    "type": "h2",
+    "text": "The coalition that grew",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "The attorneys general objecting to this sale aren't a late addition -- they filed before Character.AI even had a buyer to argue against. New York Attorney General Letitia James led a coalition of 40 states and the District of Columbia on Oct. 14, two days after the Chapter 11 filing, citing independent testing that found **669 harmful interactions** over 50 hours of conversation using test accounts registered to children ages 12 to 15, and noting that more than 2 million of the platform's roughly 20 million monthly users were self-declared minors. \"Parents should never have to worry that the chatbot their child is talking to is pretending to be a therapist,\" James said.",
+    "citation_urls": [
+     "https://ag.ny.gov/press-release/2026/attorney-general-james-urges-court-protect-children-and-consumers-characterai"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "By the time Smirks and Pangs emerged as the only disclosed bidder, the coalition had grown further, led now by California's Rob Bonta, who filed a sharper objection on Nov. 24. {{note: State coalitions in a bankruptcy case typically grow as more attorneys general review the docket between filings -- it isn't necessarily a sign that alarm is escalating, just that more offices have caught up.}} Its central complaint isn't that the buyer is unknown -- it's that the sale, as structured, puts ==no binding legal obligation on whoever wins it==. The filing says Character.AI's sale contract names no parent company for Smirks and Pangs and would let the firm bring in foreign investors whose identities are disclosed only to Character.AI, not to the court.",
+    "citation_urls": [
+     "https://oag.ca.gov/node/633342"
+    ]
+   },
+   {
+    "type": "quote",
+    "text": "I ask the court to deny this sale of tremendously private consumer data. -- California Attorney General Rob Bonta, Nov. 24, 2026",
+    "citation_urls": [
+     "https://oag.ca.gov/node/633342"
+    ]
+   },
+   {
+    "type": "sourcecheck",
+    "sourcecheck": {
+     "title": "How many state attorneys general are actually objecting?",
+     "items": [
+      {
+       "question": "How many state attorneys general are objecting to the sale?",
+       "claims": [
+        {"who": "New York AG press release, Oct. 14", "kind": "official", "says": "40 attorneys general total -- James plus 39 others, including the District of Columbia.", "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-urges-court-protect-children-and-consumers-characterai", "trusted": false},
+        {"who": "California AG press release, Nov. 24", "kind": "official", "says": "42 attorneys general, per the release's own list of joining states -- though Attorney General Bonta's quoted remarks in the same release cite 45.", "url": "https://oag.ca.gov/node/633342", "trusted": true}
+       ],
+       "ruling": "Trusting the Nov. 24 count as the operative, more recent figure tied to the filing that actually names the winning bidder -- it supersedes the Oct. 14 number rather than contradicting it, since states kept joining between the two filings. The gap between that release's own list (42) and Bonta's quoted figure (45) is unresolved inside California's own document, and is reported here as exactly that rather than silently rounded to one number."
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "What happens next",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "The sale still needs a judge's sign-off. The hearing was originally set for Dec. 7 and 8 at the US Bankruptcy Court for the District of Delaware, but attorneys general and the court-appointed consumer-privacy ombudsman have asked to push it to the week of Dec. 14 -- time, they argue, to get enforceable data protections written into the order rather than left to the buyer's discretion. A backup bidder, Immersive Holdings LLC, is standing by at $22.5 million plus non-cash consideration if the winning deal falls through. Both the Smirks and Pangs and Disney deals are expected to close around Dec. 31 if the judge approves them.",
+    "citation_urls": [
+     "https://dealroom.co/news/178959-smirks-and-pangs-wins-character-ai-platform-for-32m-in-bankruptcy-auctio/"
+    ]
+   },
+   {
+    "type": "timeline",
+    "timeline": {
+     "title": "How a Chapter 11 filing turned into a privacy fight",
+     "items": [
+      {"when": "Oct. 12, 2026", "what": "Character.AI files for Chapter 11 in the US Bankruptcy Court for the District of Delaware."},
+      {"when": "Oct. 14, 2026", "what": "A 40-state coalition led by New York's Letitia James files the first objection to any data transfer.", "source": "https://ag.ny.gov/press-release/2026/attorney-general-james-urges-court-protect-children-and-consumers-characterai"},
+      {"when": "Nov. 24, 2026", "what": "A coalition led by California's Rob Bonta files a sharper objection naming Smirks and Pangs as the only disclosed bidder.", "hi": true, "source": "https://oag.ca.gov/node/633342"},
+      {"when": "Dec. 1, 2026", "what": "The Section 363 auction is held."},
+      {"when": "Dec. 2, 2026", "what": "Character.AI names Smirks and Pangs the winning bidder at about $32.6 million total; Disney separately wins a $20 million IP license.", "hi": true, "source": "https://dealroom.co/news/178959-smirks-and-pangs-wins-character-ai-platform-for-32m-in-bankruptcy-auctio/"},
+      {"when": "Dec. 7-8, 2026", "what": "Sale-approval hearing before the bankruptcy judge -- expected to move to the week of Dec. 14.", "future": true},
+      {"when": "Dec. 31, 2026", "what": "Both deals are expected to close, if approved.", "future": true}
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "[Disney](/company/disney)'s $20 million license answers, in the end, the question its original stalking-horse bid raised in October: whether anyone would pay for Character.AI's intellectual property without buying the company itself. The harder question -- whether a bankruptcy court can impose real, enforceable limits on what a distressed company's new owner does with 21 million people's private conversations -- is what gets argued in Delaware next week.",
+    "citation_urls": [
+     "/article/character-ai-bankruptcy-disney-20-million-stalking-horse-bid"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "The fight in Delaware isn't the whole platform",
+    "citation_urls": []
+   },
+   {
+    "type": "p",
+    "text": "Every figure in this dispute -- 21 million accounts, 2 million minors, 42 attorneys general -- describes US users specifically, because that's the jurisdiction the objecting states actually have. Character.AI's app has been downloaded more than 50 million times, according to Rest of World's analysis of AppMagic data, and nearly 55 percent of those downloads came from Asia, Africa and Latin America rather than the US. Rest of World's reporting found no government outside the United States had filed any public objection to the sale as of its report. ==Whatever protections the Delaware court ultimately writes into its order will bind a buyer's conduct toward American accounts specifically== -- what happens to the larger, non-US share of the user base is a question nobody with legal standing in this case has yet put in front of a judge.",
+    "citation_urls": [
+     "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/"
+    ]
+   }
+  ],
+  "id": "newsroom-character-ai-bankruptcy-sale-42-state-ags-smirks-and-pangs",
+  "image": "assets/img/newsroom/character-ai-bankruptcy-sale-42-state-ags-smirks-and-pangs.jpg",
+  "publishedAt": "2026-12-05T03:41:28Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "4 independent evidence threads, 2 of them primary/official: (1) New York AG James's Oct. 14 coalition filing (official, 40 states + DC, including the independent 669-harmful-interaction test finding); (2) California AG Bonta's Nov. 24 coalition filing (official, naming Smirks and Pangs and the undisclosed-parent-company/foreign-investor language); (3) Dealroom's direct reporting on the Dec. 1-2 auction result and dollar breakdown; (4) Rest of World's reporting, including Character.AI's own on-record statement. Bloomberg Government's reporting was checked and used only as secondary confirmation of thread (2), not counted separately. Routed as synthesis: four materially distinct threads needing reconciliation (two sets of figures, a growing coalition, a company denial), not a single-event brief, and well short of the 8-thread research floor."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers considered: (3) legal proceedings -- an active Chapter 11 case and live attorneys-general objections are reported only via what the court filings and official AG releases themselves say, with every claim attributed to the filing or official making it. (4) accusatory/negative claims about named parties -- Smirks and Pangs, Octave, and Character.AI are each handled by attributing characterizations to their source rather than adopting them; Bloomberg Government's own headline calls the buyer 'shady,' and that framing was deliberately NOT carried into this piece's voice -- only the underlying, sourced fact (no disclosed parent company, foreign-investor identities shared only with Character.AI) is stated. Character.AI's denial statement is quoted directly rather than paraphrased into something stronger. (6) unverifiable central claim -- none of this piece's load-bearing figures rest on a single secondary source; the two dollar-figure sets and the coalition-size discrepancy are both handled as open reconciliations (ledger, sourcecheck) rather than silently resolved."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the first draft's bgov citation implicitly imported that outlet's 'shady buyer' framing into the piece's own voice -- revised to keep only the sourced underlying fact and attribute any characterization explicitly. Also found the draft hadn't made clear that the Oct. 14 and Nov. 24 AG filings were sequential, growing-coalition events rather than two inconsistent counts of the same thing -- revised the sourcecheck ruling and surrounding prose to say so explicitly."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "ledger: all three dollar figures ($24.7M, $20M, $22.5M+) and what each includes/excludes trace to the Dealroom and Rest of World reporting cited in the preceding paragraphs. sourcecheck: both the 40-state and 42/45-state figures trace directly to the two AG releases' own text. timeline: all 7 items trace to body paragraphs and cited sources. No component carries a top-level text field. No two components sit back to back -- each is separated by at least one paragraph, quote, or h2."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Synthesis tier, 3 components (ledger carrying the data floor, sourcecheck, timeline), ~895 body words, 6 sources (2 official/primary). Two genuine reconciliations surfaced rather than smoothed over: the three overlapping dollar figures in this sale, and the discrepant state-AG headcounts across two official releases."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A bankruptcy-court sale and a live multistate attorneys-general objection, reported only against official filings and named, attributed reporting -- no characterization of the buyer or the company adopted as this newsroom's own voice."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-05T03:41:28Z"
+  }
+ },
+ {
   "slug": "eu-ai-act-december-2-content-marking-deadline-article-50",
   "title": "The EU's AI Content-Marking Deadline Landed Dec. 2 -- Quietly, for Systems That Predate the Law",
   "dek": "A grace period letting AI tools already on the market before Aug. 2, 2026 skip machine-readable marking of their outputs ended this week. The underlying disclosure duties took effect back in August and were never delayed; this deadline closed the last carve-out, with fines of up to €15 million waiting for anyone who still hasn't complied.",

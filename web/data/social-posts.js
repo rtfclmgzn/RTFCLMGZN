@@ -41178,5 +41178,98 @@ window.RTFC_SOCIAL_POSTS = [
         "post_url": null
       }
     ]
+  },
+  {
+    "article_id": "newsroom-character-ai-bankruptcy-sale-42-state-ags-smirks-and-pangs",
+    "ts": "2026-12-05T03:41:28Z",
+    "export": {
+      "article_id": "newsroom-character-ai-bankruptcy-sale-42-state-ags-smirks-and-pangs",
+      "url": "https://rtfclmgzn.com/article/character-ai-bankruptcy-sale-42-state-ags-smirks-and-pangs",
+      "headline": "Character.AI's Bankruptcy Auction Ends in a $32.6 Million Sale -- Over a 42-State Objection to Transferring 21 Million Users' Chats",
+      "hook": "Character.AI's bankruptcy auction named a buyer for its chat archives this week, and a 42-state attorneys-general coalition is asking the court to block the transfer as written.",
+      "key_facts": [
+        "Smirks and Pangs Acquisition LLC won the Dec. 1 auction for about $32.6 million total, including chat histories tied to 21 million+ US accounts.",
+        "Disney separately paid $20 million for a non-exclusive license to some Character.AI IP.",
+        "The sale contract names no parent company for the winning bidder, per the attorneys general's own filing."
+      ],
+      "tone": "Composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/character-ai-bankruptcy-sale-42-state-ags-smirks-and-pangs.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Character.AI's bankruptcy auction named a buyer this week: Smirks and Pangs Acquisition LLC, ~$32.6M total, chat histories included. A 42-state AG coalition says the sale contract names no parent company for the buyer and is asking the court to block it as written.",
+        "reply_copy": "The full breakdown:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#CharacterAI",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-05T08:41:28Z",
+        "copy": "Every figure in the Character.AI sale fight -- 21M accounts, 2M minors, 42 state AGs -- describes US users only. The app's been downloaded 50M+ times, ~55% from Asia, Africa and Latin America. No government outside the US has objected to the sale.",
+        "reply_copy": "The full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Privacy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Character.AI's bankruptcy auction has a buyer -- and a fight over it.\n\n-- Smirks and Pangs Acquisition LLC won Dec. 1 for about $32.6M total, including chat histories tied to 21M+ US accounts\n-- Disney separately paid $20M for a narrower IP license\n-- A 42-state attorneys-general coalition says the sale contract names no parent company for the buyer, and is asking the court to block it\n\nMinors' accounts are excluded from the sale -- but no court order yet binds the buyer to that. Full breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#CharacterAI",
+          "#DataPrivacy",
+          "#AIPolicy",
+          "#TechNews",
+          "#Bankruptcy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "A Dec. 1 bankruptcy auction named Smirks and Pangs Acquisition LLC the winner of Character.AI's platform -- about $32.6 million total, including chat histories tied to more than 21 million US accounts. Disney separately paid $20 million for a narrower IP license. A coalition that has grown to 42 state attorneys general is asking the Delaware bankruptcy court not to approve the sale as written, arguing the contract puts no binding legal obligation on whoever wins it.",
+        "hashtags": [
+          "#AI",
+          "#Policy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Character.AI's Chapter 11 case produced a buyer this week -- Smirks and Pangs Acquisition LLC, ~$32.6M total -- and a bigger fight than the one it was supposed to settle. A 42-state AG coalition says the sale contract doesn't bind the buyer to anything, and wants the Delaware court to say otherwise before it closes.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-05T08:41:28Z",
+        "copy": "The US fight over Character.AI's data sale covers 21 million American accounts. The app's been downloaded 50M+ times worldwide, more than half from outside the US -- and no government outside the US has filed any public objection to the sale.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Character.AI's bankruptcy auction has a buyer: Smirks and Pangs Acquisition LLC, ~$32.6M total, 21M+ accounts' chat histories included. 42 state AGs say the sale contract names no parent company for the buyer and want the court to block it.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];
