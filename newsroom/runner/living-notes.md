@@ -2006,3 +2006,21 @@
   its own. Facebook and Instagram were already at their daily post caps when
   this cycle ran (not failures). Worth the owner's attention directly rather
   than waiting for another cycle to re-discover the same two dead platforms.
+
+- **2026-12-05T22:35:24Z cycle** (newsroom cycle): building article JSON via
+  `python3 -c "..."` inside a bash double-quoted string, with a dollar
+  figure like `\$200M` embedded in the python source, silently corrupted to
+  a NUL byte in the written file -- bash's `\$` escape consumed the
+  backslash before python ever saw the string, leaving `$2` (an empty
+  positional-parameter expansion) plus literal `00M`, and python's string
+  parser then read the resulting `\00` as an octal escape for `chr(0)`.
+  `node --check` and the component audit both stayed silent; only a direct
+  `repr()` of the written text caught it before push. Fixed by writing the
+  dollar sign from a context with no bash variable expansion in play
+  (single-quoted heredoc, or writing the JSON with a real `$` literal
+  passed through `Write`/`Edit` rather than a `bash -c "python3 -c ..."`
+  double-nesting). General lesson: never build a `python3 -c "..."` string
+  inside bash double quotes if the payload contains a literal `$` -- use a
+  script file (`Write` then `python3 file.py`) or a single-quoted heredoc
+  instead, every time, not just when something looks obviously wrong
+  afterward.
