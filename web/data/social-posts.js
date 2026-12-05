@@ -41455,5 +41455,243 @@ window.RTFC_SOCIAL_POSTS = [
         "post_url": null
       }
     ]
-  }
+  },
+ {
+  "article_id": "newsroom-openai-apollo-evaluator-access-dispute",
+  "ts": "2026-12-05T22:43:40Z",
+  "export": {
+   "article_id": "newsroom-openai-apollo-evaluator-access-dispute",
+   "url": "https://rtfclmgzn.com/article/openai-apollo-evaluator-access-dispute",
+   "headline": "OpenAI's First Outside Safety Evaluator Says Its Access Doesn't Match What Altman Promised",
+   "hook": "Apollo Research says the OpenAI evaluator access it got covers one part of one model's training -- not the 'employee-like access' Altman promised in September.",
+   "key_facts": [
+    "Sam Altman pledged evaluators \"employee-like access\" on Sept. 12, matching a promise from Anthropic.",
+    "OpenAI's Nov. 16 pilot scoped Apollo's access to \"selected\" checkpoints of one reinforcement-learning run.",
+    "Critics say the pilot excludes internal Slack access and limits most contacts to a pre-approved employee list."
+   ],
+   "tone": "Austere, technically exacting, evaluation-first",
+   "persona": "luka-petrovic",
+   "section": "Frontier",
+   "primary_image": "assets/img/newsroom/openai-apollo-evaluator-access-dispute.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "OpenAI promised outside safety evaluators \"employee-like access.\" 83 days later, Apollo Research's head of research says what it actually got was one part of one model's training.",
+    "reply_copy": "Full story:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#OpenAI",
+     "#AISafety"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "x",
+    "variant": "second-wave",
+    "not_before": "2026-12-06T03:43:40Z",
+    "copy": "OpenAI's own Nov. 16 announcement already scoped its evaluator access to \"stage one\" and \"selected\" checkpoints -- before Apollo ever complained. The receipts were public the whole time.",
+    "reply_copy": "The breakdown:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AISafety"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "In September, OpenAI promised outside safety evaluators \"employee-like access.\" This week, the first group through the door said what it actually got was access to one part of one model's training.\n\n-- Apollo Research's head of research: the scope is narrower than promised\n-- Critics say the pilot excludes internal Slack and limits contacts to a pre-approved list\n-- OpenAI's own Nov. 16 announcement already described the narrower scope, before this dispute\n\nFull breakdown at the link in bio.",
+    "hashtags": [
+     "#OpenAI",
+     "#AI",
+     "#AISafety",
+     "#TechNews",
+     "#Apollo"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "Sam Altman promised outside AI safety evaluators \"employee-like access\" in September. Apollo Research, the first group OpenAI actually let in, says the real scope is one part of one model's training -- and OpenAI's own prior announcement backs that narrower account up, even as its head of research calls it a mischaracterization.",
+    "hashtags": [
+     "#OpenAI",
+     "#AISafety"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "OpenAI's first outside safety evaluator says its access doesn't match what Altman promised in September. OpenAI's own prior announcement, read closely, agrees with the narrower account more than it disagrees.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "Apollo Research says its OpenAI evaluator access covers one part of one model's training, not the \"employee-like access\" Altman promised. OpenAI's own Nov. 16 post already said as much.",
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ },
+ {
+  "article_id": "newsroom-soket-ai-200-million-trillion-parameter-raise",
+  "ts": "2026-12-05T22:47:27Z",
+  "export": {
+   "article_id": "newsroom-soket-ai-200-million-trillion-parameter-raise",
+   "url": "https://rtfclmgzn.com/article/soket-ai-200-million-trillion-parameter-raise",
+   "headline": "Fresh Off a $27 Million Seed Mostly Paid in GPU Hours, an Indian AI Startup Is Already Talking to Raise $200 Million More",
+   "hook": "Soket AI's \"$27 million\" seed is mostly metered compute, not cash -- and the Bengaluru startup is already talking to raise 7x that for a trillion-parameter model with no paying customer.",
+   "key_facts": [
+    "About $21M of Soket's $27M seed is government compute/storage/cash paid out as used, not banked.",
+    "Soket has drawn only about $152,000 of its committed cash so far.",
+    "Soket is in talks for $200M+ for a trillion-parameter model targeted for H2 2027, with no named customer yet."
+   ],
+   "tone": "Brisk, cosmopolitan, arithmetic-skeptic",
+   "persona": "kian-farzan",
+   "section": "Markets",
+   "primary_image": "assets/img/newsroom/soket-ai-200-million-trillion-parameter-raise.jpg",
+   "disclaimer": "not-financial-advice"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "Soket AI's \"$27 million\" seed round is mostly metered GPU hours, not cash. It's already in talks to raise $200M+ more, for a trillion-parameter model with zero paying customers.",
+    "reply_copy": "The breakdown:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AIFunding",
+     "#India"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "Soket AI's headline \"$27 million\" seed round isn't quite what it looks like.\n\n-- ~$21M is government compute/storage/cash, paid out only as used\n-- Soket has drawn just ~$152K of its cash commitment so far\n-- Now in talks for $200M+ more, for a trillion-parameter model -- with no paying customer yet\n\nWhat the number actually covers, at the link in bio.",
+    "hashtags": [
+     "#AI",
+     "#India",
+     "#StartupFunding",
+     "#TechNews"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "Soket AI's government-backed \"$27 million\" seed round is mostly metered GPU compute and a grant, not cash in the bank -- the Bengaluru startup has drawn only about $152,000 of its cash commitment. Now it's in talks to raise more than $200 million for a trillion-parameter model, with no paying customer yet.",
+    "hashtags": [
+     "#AI",
+     "#India"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "Soket AI's \"$27 million\" seed is mostly metered compute, not cash. It's already talking to raise 7x that for a trillion-parameter model it has no paying customer for.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "Soket AI's \"$27M\" seed is mostly metered GPU hours, not cash -- and it's already in talks for $200M+ more, for a trillion-parameter model with no paying customer.",
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ },
+ {
+  "article_id": "newsroom-openai-anthropic-joint-cryptography-weakness-statement",
+  "ts": "2026-12-05T22:55:21Z",
+  "export": {
+   "article_id": "newsroom-openai-anthropic-joint-cryptography-weakness-statement",
+   "url": "https://rtfclmgzn.com/article/openai-anthropic-joint-cryptography-weakness-statement",
+   "headline": "OpenAI and Anthropic Say Their Models Found a Cryptography Weakness. Neither Will Say What It Is.",
+   "hook": "OpenAI and Anthropic jointly confirmed their models found a real cryptography weakness -- then declined to say what it is, as Bitcoin fell 14% and $200B left the crypto market in 24 hours.",
+   "key_facts": [
+    "Both labs say the weakness is unrelated to Anthropic's Dec. 1 lattice-cryptography research and not an immediate threat.",
+    "Cloudflare's CEO had already called it \"a big deal\" and said \"there are things worse\" than RSA-2048 being cracked.",
+    "No outside cryptographer has verified the claim -- every detail so far is the companies' own word."
+   ],
+   "tone": "Technical, detail-obsessed",
+   "persona": "jin-park",
+   "section": "Compute",
+   "primary_image": "assets/img/newsroom/openai-anthropic-joint-cryptography-weakness-statement.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "OpenAI and Anthropic jointly confirmed their models found a cryptography weakness. They won't say what it is, how bad it is, or when they found it. Bitcoin had already fallen 14% by the time they spoke.",
+    "reply_copy": "Full story:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#OpenAI",
+     "#Anthropic",
+     "#Cryptography"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "x",
+    "variant": "second-wave",
+    "not_before": "2026-12-06T03:55:21Z",
+    "copy": "Cloudflare's CEO, on whether AI cracked RSA-2048: \"There are things worse than that.\" He didn't say it was cracked. Nobody has shown it was. The panic and the evidence are not the same size.",
+    "reply_copy": "The full reconstruction:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#Cryptography"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "OpenAI and Anthropic just confirmed their models found a weakness in internet cryptography. What they won't say: which algorithm, how severe, or exactly when.\n\n-- Not the same as Anthropic's Dec. 1 post-quantum research, both companies say\n-- Cloudflare's CEO called it \"a big deal\" days before the statement -- Bitcoin fell 14%, ~$200B left crypto markets\n-- No outside cryptographer has verified any of it\n\nThe full reconstruction, at the link in bio.",
+    "hashtags": [
+     "#AI",
+     "#Cryptography",
+     "#OpenAI",
+     "#Anthropic",
+     "#TechNews",
+     "#Bitcoin"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "OpenAI and Anthropic issued a joint statement confirming their unreleased models separately found weaknesses in cryptography that protects the internet -- distinct, they say, from Anthropic's earlier post-quantum research, and not an immediate threat. Neither company will say what the weakness is. By the time the statement landed, Cloudflare's CEO had already called it \"a big deal\" and crypto markets had lost roughly $200 billion in 24 hours.",
+    "hashtags": [
+     "#OpenAI",
+     "#Anthropic",
+     "#Cryptography"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "OpenAI and Anthropic confirmed a cryptography weakness exists. They won't say what it is. Cloudflare's CEO had already called it \"a big deal\" -- and Bitcoin fell 14% before the companies said a word publicly.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "OpenAI and Anthropic jointly confirmed their models found a cryptography weakness, call it not urgent, and won't say what it is. No outside cryptographer has verified any of it.",
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ }
 ];

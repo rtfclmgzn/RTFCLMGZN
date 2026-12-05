@@ -365,6 +365,10 @@
     {
      "article_id": "newsroom-moonshot-ai-50-billion-pre-ipo",
      "used_at": "2026-07-24"
+    },
+    {
+     "article_id": "newsroom-soket-ai-200-million-trillion-parameter-raise",
+     "used_at": "2026-12-05"
     }
    ]
   },
@@ -1667,6 +1671,10 @@
     {
      "article_id": "newsroom-france-antitrust-ai-agents",
      "used_at": "2026-07-24"
+    },
+    {
+     "article_id": "newsroom-openai-apollo-evaluator-access-dispute",
+     "used_at": "2026-12-05"
     }
    ]
   },
@@ -2485,6 +2493,10 @@
     {
      "article_id": "newsroom-blomfield-compute",
      "used_at": "2026-07-16"
+    },
+    {
+     "article_id": "newsroom-openai-anthropic-joint-cryptography-weakness-statement",
+     "used_at": "2026-12-05"
     }
    ]
   },
