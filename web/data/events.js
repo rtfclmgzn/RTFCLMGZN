@@ -14,7 +14,7 @@ window.RTFC_EVENTS = {
   items: [
     { name:"NeurIPS 2026", org:"NeurIPS", when:"Dec 6–12 (Sydney); Dec 9–13 (Atlanta, Paris)", sort:"2026-12-07",
       type:"Research", place:"Sydney (main), Atlanta & Paris (satellites)", tag:"research",
-      status:"soon", checkedAt:"2026-12-01T03:15:00Z",
+      status:"soon", checkedAt:"2026-12-05T08:31:31Z",
       url:"https://neurips.cc/", blurb:"The field's flagship machine-learning research conference." },
     { name:"CES 2027", org:"CTA", when:"Expected early Jan 2027", sort:"2027-01-06",
       type:"Expo", place:"Las Vegas", tag:"industry",
