@@ -41039,7 +41039,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -41062,22 +41062,26 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIAct",
           "#EU"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122138071983396947",
+        "remote_id": "1238977099292018_122138071983396947",
+        "posted_at": "2026-12-05T08:17:51Z"
       },
       {
         "platform": "threads",
         "copy": "The EU AI Act's Dec. 2 deadline isn't a new rule -- it's the end of a grace period for an old one. Machine-readable marking of AI-generated content has been required since August; systems already on the market before then just got until Dec. 2 to retrofit it. Fines now reach €15 million or 3% of global turnover.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 04-Dec-26 15:16:07 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ai7cHedOBmwdFepyLxW5f3_\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 05-Dec-26 00:17:57 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AL0tvYk-gS8ILR4b2ya8b3l\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "EU AI Act update: the grace period for marking AI-generated content from older systems expired Dec. 2. Deepfake disclosure was never delayed -- required since August. Fines up to €15M or 3% of global turnover, enforced nationally.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3vukqjcya2s",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3vukqjcya2s",
+        "posted_at": "2026-12-05T08:17:58Z"
       }
     ]
   },
@@ -41210,7 +41214,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIPolicy"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -41237,8 +41243,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#TechNews",
           "#Bankruptcy"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/Dgj0utUEYYL/",
+        "remote_id": "17884475853545538",
+        "posted_at": "2026-12-05T08:13:39Z"
       },
       {
         "platform": "facebook",
@@ -41247,14 +41255,18 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI",
           "#Policy"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122138071803396947",
+        "remote_id": "1238977099292018_122138071803396947",
+        "posted_at": "2026-12-05T08:13:48Z"
       },
       {
         "platform": "threads",
         "copy": "Character.AI's Chapter 11 case produced a buyer this week -- Smirks and Pangs Acquisition LLC, ~$32.6M total -- and a bigger fight than the one it was supposed to settle. A 42-state AG coalition says the sale contract doesn't bind the buyer to anything, and wants the Delaware court to say otherwise before it closes.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 05-Dec-26 00:13:53 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A2b8oV8tTgLYqsCXHTKVgWw\"}}"
       },
       {
         "platform": "threads",
@@ -41267,8 +41279,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Character.AI's bankruptcy auction has a buyer: Smirks and Pangs Acquisition LLC, ~$32.6M total, 21M+ accounts' chat histories included. 42 state AGs say the sale contract names no parent company for the buyer and want the court to block it.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3vudiip3p2s",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3vudiip3p2s",
+        "posted_at": "2026-12-05T08:13:55Z"
       }
     ]
   }
