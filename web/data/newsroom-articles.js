@@ -118268,5 +118268,378 @@ window.RTFC_NEWSROOM_ARTICLES = [
    "run": "autonomous Claude-runner cycle · 2026-12-03T21:57:21Z"
   },
   "publishedAt": "2026-12-03T21:57:21Z"
+ },
+ {
+  "slug": "anthropic-openai-security-reviews-nation-state-rand-sl3",
+  "title": "Security Reviews Put Anthropic and OpenAI One Level Short of Stopping a Nation-State Hacker",
+  "dek": "Assessments described to the Financial Times and Reuters rate both labs' model-weight defenses at or just below RAND's SL-3 security tier -- enough to stop organized cybercriminals, not the China- or Russia-grade intelligence agencies the reviews name as the real threat. Anthropic's own ASL-3 standard has excluded nation-state attackers from its scope since May 2025; neither lab has said when that changes.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Whether any lab publishes an SL-4 roadmap",
+    "text": "Reaching RAND's SL-4 tier means air-gapped compute clusters and multi-party authorization for anyone touching the weights -- expensive enough that no lab has committed to a timeline. The first one to publish a dated roadmap is the clearest sign this report changed anything."
+   },
+   {
+    "label": "A confirmed weight-theft disclosure",
+    "text": "Neither US law nor the labs' own policies require disclosing an attempted or successful theft of model weights. The first public confirmation of one -- not another assessment warning of exposure -- is the real test of whether this gap has already been exploited."
+   },
+   {
+    "label": "Whether federal agencies start sharing classified threat intelligence with labs",
+    "text": "Rosen's proposed fix is government-held threat assessments reaching labs directly, the way they reach defense contractors. Watch for any lab statement citing new government-shared intelligence as the reason its posture changed."
+   }
+  ],
+  "sources": [
+   {
+    "label": "OpenAI & Anthropic Vulnerable To Chinese Hackers (RAND SL-3)",
+    "url": "https://theoptimist.news/openai-anthropic-chinese-state-hackers-rand-sl3/",
+    "outlet": "The Optimist, citing Financial Times/Reuters reporting",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Anthropic and OpenAI AI models are vulnerable to attacks by state-sponsored hackers",
+    "url": "https://en.oninvest.com/article/anthropic-and-openai-ai-models-are-vulnerable-to-attacks-by-state-sponsored-hackers-ft",
+    "outlet": "Oninvest, citing the Financial Times",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Securing AI Model Weights",
+    "url": "https://www.rand.org/pubs/research_reports/RRA2849-1.html",
+    "outlet": "RAND Corporation",
+    "kind": "filing_or_official"
+   },
+   {
+    "label": "Activating ASL-3 Protections",
+    "url": "https://www.anthropic.com/news/activating-asl3-protections",
+    "outlet": "Anthropic",
+    "kind": "primary_company"
+   }
+  ],
+  "tldr": [
+   "Security assessments rate Anthropic and OpenAI at or just below RAND's SL-3 model-weight defense tier.",
+   "SL-3 stops organized cybercriminals; SL-4 and SL-5 are built for nation-state intelligence agencies.",
+   "Anthropic's own ASL-3 standard has excluded nation-state threats from its scope since May 2025.",
+   "Experts say labs could invest more; labs say stronger security could slow frontier research.",
+   "Caveat: no theft has been confirmed -- the warning is about exposure, not a known breach."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "Independent security assessments, described to the Financial Times and Reuters by people familiar with them, rate Anthropic and OpenAI's defenses against model-weight theft **at or just below Level 3 of a five-level scale** the RAND Corporation built for exactly this threat -- a tier calibrated to stop organized cybercriminals, not the state intelligence services the reviews name as the real danger. Neither lab, per the reporting, is yet equipped to stop a determined, well-resourced nation-state actor from walking out with the weights themselves: the billions of trained parameters that are, functionally, the product each company spends tens of billions of dollars a year to build and is now being told it cannot adequately protect.",
+    "citation_urls": [
+     "https://theoptimist.news/openai-anthropic-chinese-state-hackers-rand-sl3/",
+     "https://en.oninvest.com/article/anthropic-and-openai-ai-models-are-vulnerable-to-attacks-by-state-sponsored-hackers-ft"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "__Model weights__ are a different kind of secret than a source-code repository or a customer database. Steal them whole, and a rival -- state-backed or otherwise -- doesn't just read what a lab built; it runs the finished model itself, skipping the hundreds of millions of dollars and months of compute that training it the first time required. That is the specific scenario RAND's framework was built to price out, which is why it grades defenses against the capability of the attacker rather than against a generic security checklist.",
+    "citation_urls": [
+     "https://www.rand.org/pubs/research_reports/RRA2849-1.html"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "RAND's scale, first published in 2024, grades security against the capability of the attacker rather than a fixed checklist. SL-1 and SL-2 cover hobbyists and organized cybercriminals, and the major labs cleared both years ago. SL-4 and SL-5 are a different order of defense: air-gapped compute clusters, multi-party authorization for anyone touching the weights, zero-day containment, and -- at SL-5 -- ==SCIF-grade facilities built for sovereign intelligence operations==. Those top tiers are where China's Ministry of State Security or Russia's military intelligence actually operate, and labs themselves told RAND's researchers in 2024 that reaching that level would take at least five years and government-level backing they don't yet have.",
+    "citation_urls": [
+     "https://www.rand.org/pubs/research_reports/RRA2849-1.html"
+    ]
+   },
+   {
+    "type": "ledger",
+    "ledger": {
+     "title": "What SL-3 covers -- and what it doesn't",
+     "items": [
+      {
+       "value": "SL-3",
+       "unit": "current tier, per the assessments",
+       "label": "Where Anthropic and OpenAI sit today",
+       "includes": "Hardware security keys, hardened build pipelines, continuous anomaly monitoring",
+       "excludes": "Air-gapped clusters, multi-party authorization, zero-day containment -- the SL-4 controls needed against a top-tier intelligence agency",
+       "note": "Rated 'at or just below' SL-3 by the assessments described to the FT and Reuters."
+      },
+      {
+       "value": "SL-4",
+       "unit": "tier the reviews say is needed",
+       "label": "Defends against leading state-sponsored groups",
+       "includes": "Air-gapped compute clusters, multi-party authorization, zero-day containment",
+       "excludes": "Not yet achieved by any lab, per RAND and the reporting on the assessments",
+       "note": "Labs told RAND in 2024 this would take years and government-level support."
+      },
+      {
+       "value": "SL-5",
+       "unit": "theoretical ceiling",
+       "label": "Full-spectrum sovereign intelligence operations, hardware supply-chain attacks",
+       "includes": "SCIF-grade facilities, custom silicon verification, full insider isolation",
+       "excludes": "A near-term target for any current frontier model",
+       "note": "RAND frames this as a benchmark for systems well beyond today's frontier models."
+      }
+     ],
+     "source": "RAND Corporation, 'Securing AI Model Weights' (2024), as applied to Anthropic and OpenAI by assessments described to the Financial Times and Reuters (Dec. 4-5, 2026)."
+    }
+   },
+   {
+    "type": "p",
+    "text": "The gap isn't a secret, and it isn't new. Anthropic's own security framework, ++ASL-3++, has carried a footnote excluding nation-state threats since the company activated those protections in May 2025: the standard, Anthropic wrote at the time, is \"suitable against sophisticated non-state attackers,\" and nation-state threats -- along with sophisticated insider risk -- are explicitly \"out of the scope of the ASL-3 Standard.\" Eighteen months later, that disclosure is **the plainest evidence in this story**: the company most associated with taking AI security seriously has been on record, in its own words, as not defending against the attacker class this week's reporting says is the live threat.",
+    "citation_urls": [
+     "https://www.anthropic.com/news/activating-asl3-protections"
+    ]
+   },
+   {
+    "type": "scorecard",
+    "scorecard": {
+     "items": [
+      {
+       "claim": "Current defenses meet the bar needed to stop a top-tier nation-state attacker from stealing model weights",
+       "level": "contested",
+       "basis": "Anthropic's own ASL-3 standard explicitly excludes nation-state threats; outside assessments described to the FT and Reuters put both labs at or just below SL-3, one tier below SL-4.",
+       "resolver": "An independent red-team exercise testing each lab's actual controls against RAND's published SL-4 criteria, with results made public."
+      },
+      {
+       "claim": "No nation-state actor has yet stolen a frontier lab's model weights",
+       "level": "unverified",
+       "basis": "The assessments warn of exposure and insufficient defenses, not a confirmed breach; neither lab is legally required to disclose an attempted or successful weight theft.",
+       "resolver": "Public disclosure of an actual incident -- from a lab, a government agency, or independent forensic reporting."
+      },
+      {
+       "claim": "Raising defenses to SL-4 is achievable without materially slowing frontier AI research",
+       "level": "contested",
+       "basis": "Rosen and Neuberger say the labs could and should invest more; the same reporting notes SL-4 measures -- air-gapped clusters, multi-party authorization -- carry real R&D costs the industry has resisted.",
+       "resolver": "A lab publishing its own cost and timeline estimate for reaching SL-4, rather than a third party's."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Two people who've sat inside the government side of this problem say the gap is a choice, not a limit. Brianna Rosen, a former White House National Security Council staffer now at the Institute for AI Policy and Strategy, told the FT the labs **need to raise their security posture as an industry**, and that federal agencies could help by sharing classified threat assessments the labs don't currently see. Anne Neuberger, who ran NSA intelligence operations before becoming deputy national security adviser, was blunter: there's \"a gap between the risks they talk about and the investments and the focus they're putting on cybersecurity,\" and the labs \"could do a lot more and should frankly be required to do a lot more.\"",
+    "citation_urls": [
+     "https://theoptimist.news/openai-anthropic-chinese-state-hackers-rand-sl3/"
+    ]
+   },
+   {
+    "type": "quote",
+    "text": "They are not even fully at RAND SL-3, which is well below what you need to counter a capable nation-state actor. -- Brianna Rosen, Institute for AI Policy and Strategy",
+    "citation_urls": [
+     "https://theoptimist.news/openai-anthropic-chinese-state-hackers-rand-sl3/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The counterargument the labs make, through the FT's reporting, is that SL-4-grade defenses -- stricter system isolation, locked-down supply chains, tighter limits on which employees can touch the weights at all -- are exactly the kind of friction that slows the research these companies exist to do. {{note: It's the tradeoff every high-security industry eventually hits: the controls that stop a nation-state also stop the fast iteration that made you worth stealing from in the first place.}} An Anthropic spokesperson told the paper the company has invested further in protecting model weights over the past few months, and that defending frontier models from governments is **a matter of national security**. OpenAI did not respond to the FT's request for comment.",
+    "citation_urls": [
+     "https://en.oninvest.com/article/anthropic-and-openai-ai-models-are-vulnerable-to-attacks-by-state-sponsored-hackers-ft"
+    ]
+   },
+   {
+    "type": "stakes",
+    "stakes": {
+     "items": [
+      {
+       "who": "Anthropic and OpenAI",
+       "tone": "exposed",
+       "what": "Carry the reputational and legal exposure of a disclosed security gap, with no confirmed breach yet to point to as proof it's being exploited."
+      },
+      {
+       "who": "US national-security agencies",
+       "tone": "gains",
+       "what": "Hold classified threat intelligence the labs say they need; sharing it is a cost-free lever the government hasn't pulled yet."
+      },
+      {
+       "who": "State-sponsored intelligence services",
+       "tone": "gains",
+       "what": "Face a documented, named window -- SL-3 instead of SL-4 -- for as long as it stays open."
+      },
+      {
+       "who": "Everyone using a frontier model downstream",
+       "tone": "unclear",
+       "what": "Would inherit the consequences of a successful theft, but has no way to independently verify either lab's actual posture today."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "This isn't the only security signal out of the big labs this week. Days earlier, Anthropic and OpenAI joined the [NSA, CISA and six other companies](/article/nsa-post-quantum-notice-eight-company-statement-anthropic) in urging a faster government migration to post-quantum cryptography, after frontier models reportedly surfaced weaknesses in some existing encryption methods -- a reminder that the labs now flagged as under-defended against state hackers are also the ones discovering, and disclosing, capabilities a state hacker would want. Separately, prosecutors say a former [OpenAI](/company/openai) engineer, arrested by the FBI in October, planted a hidden recording device in an executive conference room; he was charged with intercepting oral communications rather than espionage, and has pleaded not guilty -- the kind of insider-adjacent incident ASL-3 was never built to stop either. None of this proves a theft has happened. It establishes, on the record and largely in the companies' own words, that if one does, ==nobody can say the warning wasn't given==.",
+    "citation_urls": [
+     "https://theoptimist.news/openai-anthropic-chinese-state-hackers-rand-sl3/"
+    ]
+   }
+  ],
+  "id": "newsroom-anthropic-openai-security-reviews-nation-state-rand-sl3",
+  "image": "assets/img/newsroom/anthropic-openai-security-reviews-nation-state-rand-sl3.jpg",
+  "publishedAt": "2026-12-05T18:52:51Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "3 independent evidence threads, 2 primary/official: RAND Corporation's own published 'Securing AI Model Weights' framework (official/paper), and Anthropic's own May 2025 ASL-3 blog post explicitly scoping nation-state threats out (primary_company); plus FT/Reuters reporting of the security assessments themselves (independent_reporting, corroborated across two separate aggregator write-ups of the same underlying report, counted as one thread per format-routing.md dedup rules). The FT article itself is paywalled; cited via two secondary outlets that relayed its specific findings and quotes in full, both independently legible and consistent with each other. Routed as synthesis: three distinct source classes, a real counterweight (the labs' cost argument), no padding needed to clear 800 words."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers considered: (4) negative/accusatory claims about named companies -- reframed throughout as a reported security assessment with company responses included, not an accusation of wrongdoing; Anthropic's and OpenAI's own words are quoted rather than paraphrased into something harsher. (3) legal proceedings -- the closing paragraph's mention of a former OpenAI engineer's October arrest states only the charge as charged, notes he is not accused of espionage, and adds that he has pleaded not guilty; his name is omitted as unnecessary to the point being made. (5) quotes attributed to real people -- Rosen's and Neuberger's quotes are reproduced consistently across independent write-ups of the same on-record statements to the FT, not reconstructed from memory."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the first draft bolded company/outlet proper nouns rather than load-bearing claims -- revised per the ink-layer rule (bold the claims, accent the names). Critique also found the Alfozan-case paragraph named the individual without clear need -- revised to drop the name and add the not-guilty plea for fairness."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "ledger: SL-3/4/5 scope descriptions trace to the RAND report; the 'at or just below SL-3' framing traces to the cited reporting. scorecard: all three resolvers name a specific document or event, not 'time will tell.' stakes: no party is as vague as 'the industry' or 'consumers.' No component carries a top-level text field. No two components sit back to back -- a paragraph separates every one of them, and the quote block sits between two paragraphs."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Synthesis tier, 2 visual components (ledger, stakes) plus scorecard -- 3 total against a 2-minimum floor -- plus one pull quote. ~900 body words, 4 sources across 3 independent threads, 2 primary/official (RAND, Anthropic's own ASL-3 post)."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A genuinely new security-assessment story, distinct from this week's NSA post-quantum coverage and the Huang/Nvidia saga already covered three times this week -- chosen deliberately to diversify the cycle rather than add a fourth Huang piece. Sourced to RAND's own framework and Anthropic's own prior disclosure, not just to the paywalled FT story."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-05T18:52:51Z"
+  }
+ },
+ {
+  "slug": "aws-reinvent-trainium4-trainium3sr-graviton5-chips",
+  "title": "AWS Says Its Next AI Chip Now Targets 10x Trainium3's Compute, Up From the 6x Goal It Set a Year Ago",
+  "dek": "At re:Invent on Dec. 1, Amazon also shipped Trainium3SR -- an SRAM-paired chip in limited preview -- pushing its own Ergo model to 2,200 tokens per second, and said its combined Trainium, Graviton and Nitro silicon business topped a $25 billion annualized run rate in the second quarter.",
+  "persona": "jin-park",
+  "section": "Compute",
+  "format": "brief",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Trainium4's second-half-2027 launch",
+    "text": "Amazon says it's tracking ahead of its own revised target. The first independent benchmark of a shipped chip, not another preview claim, is what actually tests that."
+   },
+   {
+    "label": "OpenAI's 2-gigawatt Trainium commitment starting 2027",
+    "text": "OpenAI has committed to that capacity starting next year -- the clearest sign yet a frontier lab is willing to build at scale on AWS silicon instead of Nvidia's."
+   }
+  ],
+  "sources": [
+   {
+    "label": "AWS re:Invent 2026: Trainium3SR AI inference chip",
+    "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+    "outlet": "Amazon",
+    "kind": "primary_company"
+   },
+   {
+    "label": "AWS Trainium4, Nitro v7, Graviton5 announcements at re:Invent 2026",
+    "url": "https://itdaily.com/news/datacenter/aws-trainium4-nitro-v7-graviton5/",
+    "outlet": "ITdaily",
+    "kind": "independent_reporting"
+   }
+  ],
+  "tldr": [
+   "Amazon's Trainium3SR chip shipped into limited preview Dec. 1, pairing Trainium3 with new SRAM hardware.",
+   "Trainium3SR pushes Amazon's own Ergo model to 2,200 tokens per second, nearly 5x its standalone speed.",
+   "Trainium4, due in late 2027, now targets 10x Trainium3's compute, up from last year's 6x goal.",
+   "Amazon's combined chip business topped a $25 billion annualized run rate in Q2 2026.",
+   "Caveat: the 10x figure and the run-rate total are Amazon's own, unaudited, self-reported numbers."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "Amazon used its re:Invent conference on Dec. 1 to reset expectations for its in-house AI silicon upward, not down. The company said Trainium4, the chip it first detailed in December 2025 with a target of 6x the compute and 4x the memory bandwidth of its predecessor, is now tracking toward **10x the compute**, 5x the memory bandwidth and 2x the memory capacity -- a target it won't ship until the second half of 2027. The news that actually arrived that day was smaller and immediate: ++Trainium3SR++, a new __SRAM-based__ chip paired with the existing Trainium3, went into limited preview, and Amazon says the pairing pushes its own Ergo coding model to 2,200 tokens per second, up from a little over 400 tokens per second on Trainium3 alone -- nearly a 5x jump.",
+    "citation_urls": [
+     "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+     "https://itdaily.com/news/datacenter/aws-trainium4-nitro-v7-graviton5/"
+    ]
+   },
+   {
+    "type": "ledger",
+    "ledger": {
+     "title": "What's shipping now, and what's still a target",
+     "items": [
+      {
+       "value": "2,200 tok/s",
+       "unit": "Ergo on Trainium3 + Trainium3SR",
+       "label": "Available today, limited preview",
+       "includes": "Prefill on Trainium3, decode on the new SRAM-based Trainium3SR chip, running Amazon's own Ergo model",
+       "excludes": "Trainium3 running alone, which Amazon says reaches a little over 400 tokens/sec without the SR pairing",
+       "note": "Nearly a 5x jump, per Amazon's own benchmark -- not an independent one."
+      },
+      {
+       "value": "10x",
+       "unit": "Trainium4 vs. Trainium3 compute (revised target)",
+       "label": "Chip has not shipped; due H2 2027",
+       "includes": "Amazon's own revision, announced this week, of a goal it first set in December 2025",
+       "excludes": "Any independent benchmark -- none exists yet for a chip that isn't built",
+       "note": "The original target, set a year ago, was 6x."
+      },
+      {
+       "value": "$25B+",
+       "unit": "annualized run rate, Q2 2026",
+       "label": "Combined Trainium + Graviton + Nitro silicon revenue",
+       "includes": "Training, inference and networking chips designed in-house, self-reported by Amazon",
+       "excludes": "Revenue from reselling third-party GPUs (Nvidia and others) on AWS, and any independent audit of the figure",
+       "note": "Amazon says the business grew more than 100% year-over-year in Q3."
+      }
+     ],
+     "source": "Amazon's own re:Invent 2026 announcement (Dec. 1) and ITdaily's reporting on it."
+    }
+   },
+   {
+    "type": "p",
+    "text": "Alongside the two AI chips, Amazon rolled out six new Graviton5 instances, including one pairing the CPU with a new networking chip, Nitro v7, that AWS says moves up to **1.6 terabits per second** per card -- four times the prior generation. Early customers cited by Amazon include Supabase, which says moving its database workloads to Graviton5 cut costs by 38%, and RunwayML, which says a robotics model trained on Trainium3 now responds in 104 milliseconds, ==enough to beat real-time benchmarks by more than 30%==.",
+    "citation_urls": [
+     "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The broader pitch, repeated in nearly every AWS chip announcement since Trainium2, is that in-house silicon is cheaper per unit of inference than buying Nvidia GPUs outright -- a case Amazon backs with adoption numbers rather than price comparisons it won't publish. The company says Trainium now carries the majority of Amazon Bedrock's traffic, that [Anthropic](/company/anthropic)'s Claude runs on more than a million Trainium2 chips, and that [OpenAI](/company/openai) has committed to 2 gigawatts of Trainium capacity starting in 2027. None of that makes Trainium4 real before 2027, or turns a vendor's own 10x projection into a measured result -- it means the company two of the industry's most-watched labs already partly depend on for chips is promising, again, that the next generation will be bigger than it first said.",
+    "citation_urls": [
+     "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+    ]
+   }
+  ],
+  "id": "newsroom-aws-reinvent-trainium4-trainium3sr-graviton5-chips",
+  "image": "assets/img/newsroom/aws-reinvent-trainium4-trainium3sr-graviton5-chips.jpg",
+  "publishedAt": "2026-12-05T18:58:00Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "2 independent evidence threads, 1 primary/official: Amazon's own re:Invent announcement (primary_company) plus ITdaily's independent trade-press reporting on the same event (independent_reporting). Routed as brief: one discrete announcement event (a single conference keynote), no competing claims to reconcile, complete at under 450 words."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "No mandatory-scrutiny triggers present. All performance figures (10x, 2,200 tok/s, $25B+, 1.6 Tbps, 38%, 104ms) are Amazon's own self-reported claims, stated as such rather than as independently measured facts -- flagged explicitly in the ledger's excludes fields and the TL;DR caveat."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found an earlier draft bolded multiple chip product names rather than claims -- revised per the ink-layer rule (bold the claim, accent the flagship product name once, underline the first-use term of art)."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "ledger: all three scoped figures (2,200 tok/s, 10x, $25B+) trace directly to Amazon's own announcement as reported by both sources; each includes/excludes pair states what the number is and is not measuring, per the anti-fabrication rule. No top-level text field on the component. One component against a one-minimum brief floor."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Brief tier, 1 component (ledger), ~355 body words, 2 sources (1 primary company announcement, 1 independent confirmation)."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A single vendor announcement event, reported with the self-reported/unaudited caveat stated explicitly rather than implied -- no claim presented as more certain than Amazon's own framing of it."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-05T18:52:51Z"
+  }
  }
 ];

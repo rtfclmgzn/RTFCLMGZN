@@ -41291,5 +41291,169 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-05T08:13:55Z"
       }
     ]
+  },
+  {
+    "article_id": "newsroom-anthropic-openai-security-reviews-nation-state-rand-sl3",
+    "ts": "2026-12-05T18:52:51Z",
+    "export": {
+      "article_id": "newsroom-anthropic-openai-security-reviews-nation-state-rand-sl3",
+      "url": "https://rtfclmgzn.com/article/anthropic-openai-security-reviews-nation-state-rand-sl3",
+      "headline": "Security Reviews Put Anthropic and OpenAI One Level Short of Stopping a Nation-State Hacker",
+      "hook": "Independent security reviews rate Anthropic and OpenAI's defenses against model-weight theft one tier below what RAND says is needed to stop a nation-state hacker.",
+      "key_facts": [
+        "Assessments described to the FT and Reuters put both labs at or just below RAND's SL-3 security tier -- sufficient for cybercriminals, not state intelligence agencies.",
+        "Anthropic's own ASL-3 standard has excluded nation-state threats from its scope since May 2025, in the company's own words.",
+        "No theft of model weights has been confirmed; the assessments warn of exposure, not a known breach."
+      ],
+      "tone": "Composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/anthropic-openai-security-reviews-nation-state-rand-sl3.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Security reviews put Anthropic and OpenAI's defenses against model-weight theft one tier below what's needed to stop a nation-state hacker. Anthropic's own 2025 security standard admits nation-states are out of scope -- and still are.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Anthropic",
+          "#AISecurity"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-05T23:52:51Z",
+        "copy": "RAND told frontier labs in 2024 that stopping a top-tier nation-state hacker would take years and government-level backing. Two years later, no lab has a public timeline for getting there -- and no breach has been confirmed either.",
+        "reply_copy": "The full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#CyberSecurity"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Anthropic and OpenAI say they take AI security seriously. A new review says not seriously enough.\n\n-- Independent assessments put both labs at or just below RAND's SL-3 security tier\n-- SL-3 stops organized cybercriminals. SL-4 and SL-5 are built for nation-state spy agencies\n-- Anthropic's own security standard has excluded nation-state threats from its scope since May 2025\n\nNo theft has been confirmed. The warning is that the door's unlocked -- not that anyone's walked through it. Full breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Anthropic",
+          "#OpenAI",
+          "#CyberSecurity",
+          "#AISecurity",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "A new round of security assessments, described to the Financial Times and Reuters, rates Anthropic and OpenAI's defenses against model-weight theft at or just below RAND's SL-3 tier -- enough to stop organized cybercriminals, not the nation-state intelligence agencies the reviews name as the real threat. Anthropic's own security standard has excluded nation-state attackers from its scope since May 2025. No theft has been confirmed; the question is whether the labs close the gap before one happens.",
+        "hashtags": [
+          "#AI",
+          "#CyberSecurity"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Security reviews just put a number on something Anthropic admitted in writing 18 months ago: its defenses against model-weight theft aren't built for nation-state hackers. OpenAI's in the same boat. No breach confirmed yet -- just a documented gap nobody's closed.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-05T23:52:51Z",
+        "copy": "RAND told frontier labs in 2024 that stopping a top-tier nation-state hacker would take years and government-level help. Two years later: still no public timeline from any lab for getting there.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Security reviews rate Anthropic and OpenAI's model-weight defenses at or just below RAND's SL-3 -- enough for cybercriminals, not nation-state hackers. Anthropic's own 2025 standard already admitted that gap. No theft confirmed yet.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-aws-reinvent-trainium4-trainium3sr-graviton5-chips",
+    "ts": "2026-12-05T18:58:00Z",
+    "export": {
+      "article_id": "newsroom-aws-reinvent-trainium4-trainium3sr-graviton5-chips",
+      "url": "https://rtfclmgzn.com/article/aws-reinvent-trainium4-trainium3sr-graviton5-chips",
+      "headline": "AWS Says Its Next AI Chip Now Targets 10x Trainium3's Compute, Up From the 6x Goal It Set a Year Ago",
+      "hook": "Amazon raised its own target for next year's Trainium4 chip to 10x Trainium3's compute, and shipped Trainium3SR into limited preview the same day.",
+      "key_facts": [
+        "Trainium4 (due H2 2027) now targets 10x Trainium3's compute, up from the 6x goal Amazon set in December 2025.",
+        "Trainium3SR, shipping now in limited preview, pushes Amazon's own Ergo model to 2,200 tokens per second.",
+        "Amazon's combined Trainium, Graviton and Nitro chip business topped a $25 billion annualized run rate in Q2 2026."
+      ],
+      "tone": "Technical, detail-obsessed",
+      "persona": "jin-park",
+      "section": "Compute",
+      "primary_image": "assets/img/newsroom/aws-reinvent-trainium4-trainium3sr-graviton5-chips.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "AWS says its next AI chip, Trainium4, now targets 10x Trainium3's compute -- up from the 6x goal it set a year ago. The chip everyone's watching for 2027 just got a bigger claim attached to it.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AWS",
+          "#AIChips"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Amazon isn't shipping Trainium4 yet -- but it just raised its own bar for what it'll do.\n\n-- Trainium4 (due H2 2027) now targets 10x Trainium3's compute, up from last year's 6x goal\n-- Trainium3SR shipped into limited preview Dec. 1, pushing Amazon's own Ergo model to 2,200 tokens/sec\n-- The combined chip business topped a $25B annualized run rate in Q2\n\nAll self-reported, all unaudited -- but OpenAI's already committed to 2 gigawatts of this silicon starting next year. Full breakdown at the link in bio.",
+        "hashtags": [
+          "#AWS",
+          "#AI",
+          "#Amazon",
+          "#AIChips",
+          "#Compute",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Amazon used its re:Invent conference to raise its own target for next year's Trainium4 chip -- now aiming for 10x Trainium3's compute, up from the 6x goal it set in December 2025. What's actually shipping now, Trainium3SR, is in limited preview and reportedly pushes Amazon's Ergo model to 2,200 tokens per second. The company says its combined custom-silicon business passed a $25 billion annualized run rate in the second quarter.",
+        "hashtags": [
+          "#AWS",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "AWS just moved its own goalposts: Trainium4, due in 2027, now targets 10x Trainium3's compute instead of the 6x it promised a year ago. What's actually here, Trainium3SR, is in limited preview and already pushing Amazon's Ergo model to 2,200 tokens/sec.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "AWS raised its own target for Trainium4 (due 2027) to 10x Trainium3's compute, up from last year's 6x goal. What's actually shipping now -- Trainium3SR, limited preview -- pushes Amazon's Ergo model to 2,200 tokens/sec.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];
