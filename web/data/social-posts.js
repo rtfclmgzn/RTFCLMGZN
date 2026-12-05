@@ -41178,8 +41178,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "OpenAI's revenue ran ~20% below its own Q4 target, per Friday's report -- Nasdaq fell 2.4%. Nvidia fell 7%+ on top of a still-unfiled, two-weeks-overdue 10-Q. Anthropic rose instead, on reported Nasdaq-100 entry later this month.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3ww4eo5h623",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3ww4eo5h623",
+        "posted_at": "2026-12-05T18:18:23Z"
       }
     ]
   },
@@ -41215,7 +41217,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -41230,7 +41232,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Privacy"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -41265,8 +41269,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Character.AI's Chapter 11 case produced a buyer this week -- Smirks and Pangs Acquisition LLC, ~$32.6M total -- and a bigger fight than the one it was supposed to settle. A 42-state AG coalition says the sale contract doesn't bind the buyer to anything, and wants the Delaware court to say otherwise before it closes.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 05-Dec-26 00:13:53 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A2b8oV8tTgLYqsCXHTKVgWw\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 05-Dec-26 10:18:22 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AqmLi5PvxH9IVeJKuMpm-ER\"}}"
       },
       {
         "platform": "threads",
@@ -41274,7 +41278,9 @@ window.RTFC_SOCIAL_POSTS = [
         "not_before": "2026-12-05T08:41:28Z",
         "copy": "The US fight over Character.AI's data sale covers 21 million American accounts. The app's been downloaded 50M+ times worldwide, more than half from outside the US -- and no government outside the US has filed any public objection to the sale.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 05-Dec-26 10:18:22 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ar-3IV4vWX5OgHDMRSgp4gQ\"}}"
       },
       {
         "platform": "bluesky",
