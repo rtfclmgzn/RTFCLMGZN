@@ -2421,6 +2421,35 @@ this order, and mark it done here.
    another cycle individually dodging the same pick. Same two §3e/§3f
    next steps as every entry since 2026-08-30, still open.
 
+   PARTIAL, checked (2026-12-05T03:41:28Z cycle) -- re-checked before
+   writing, since this cycle's own one article (Character.AI's Dec. 1
+   bankruptcy-auction sale to Smirks and Pangs Acquisition LLC for about
+   $32.6 million total, and the 42-state attorneys-general objection to
+   it) plus the full §4b/§4c/§4d passes were already the required work;
+   guide cadence read 2 days (a guide published 2026-12-03), under the
+   >4-day threshold, so §3d needed no action. §3c backfill search
+   (component-floor check) re-ran and found zero articles below their
+   format's component floor -- still empty. Both §3e/§3f blockers
+   unchanged, re-confirmed by reading the files directly: `ALLOWED_PREFIXES`
+   in `verify_publish_surface.py` still reads `("web/",
+   "docs/operations/releases/", "image-library/art/manifest.json")`
+   (`functions/` and `newsroom/` both absent), and `which wrangler` returns
+   nothing on this runner. No new `primer-issue.js`-only candidate found
+   this cycle; did not force one. Separately: cover selection for this
+   cycle's one article hit `NO_CLEAN_CANDIDATE` on the first `pick` pass --
+   the top match (`art-035-boardroom-over-the-server-vault`, the same file
+   flagged in the three entries above as carrying an unrecorded `used_in`
+   collision) and its alternates (a crosswalk scene, two lab-oversight
+   scenes) were all semantically wrong for a bankruptcy-auction/data-privacy
+   story, not just the recurring art-035 collision -- generated fresh art
+   instead rather than forcing any of them. This cycle also updated two
+   `companies.js` one-line descriptions (`character-ai`, `disney`) that had
+   gone stale now that the auction this cycle reports on has actually
+   resolved what they described as still pending -- noted here since it's
+   the kind of small, low-risk reference-surface fix Law 7 asks for, not
+   because §3e itself required it. Same two §3e/§3f next steps as every
+   entry since 2026-08-30, still open.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -3120,6 +3149,16 @@ Same two next steps as every entry since 2026-08-30, still open.
 
 **Status (2026-12-04T23:07:12Z cycle, re-check):** re-confirmed, unchanged --
 since this cycle's own two articles (see the §3e entry above) plus the full
+§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES` in
+`verify_publish_surface.py` still reads `("web/",
+"docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
+still returns nothing, and `which wrangler` returns nothing on this runner.
+No item worked. Same two next steps as every entry since 2026-08-30, still
+open.
+
+**Status (2026-12-05T03:41:28Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own one article (see the §3e entry above) plus the full
 §4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES` in
 `verify_publish_surface.py` still reads `("web/",
 "docs/operations/releases/", "image-library/art/manifest.json")`
