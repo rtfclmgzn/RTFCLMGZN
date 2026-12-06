@@ -2024,3 +2024,20 @@
   script file (`Write` then `python3 file.py`) or a single-quoted heredoc
   instead, every time, not just when something looks obviously wrong
   afterward.
+
+- **2026-12-06T20:10:00Z** (newsroom cycle): `python3 agents/social/post_social.py
+  --live` (§5b, after the deploy was verified live at `?b=89`) was refused by the
+  same kind of auto-mode permission layer the 2026-12-03T22:12:50Z entry above
+  describes for a standalone `git push` -- this time on the dispatch command
+  itself, stated reason "Destructive or Unwanted Actions" rather than
+  "Undermining Oversight." Did not retry via another tool or path (curl against
+  a platform API directly, etc.) -- that would be exactly the workaround Law 6
+  and the prior entry both warn against, and the runbook already says never to
+  hand-post via an API call directly. Left every record in `web/data/
+  social-posts.js` at `status:"ready"`; nothing was lost, since the dispatcher
+  is idempotent and the next cycle (or a human running it interactively) can
+  dispatch them, including the staged `not_before` second-wave posts. Worth the
+  owner's attention: if this block is now the default for any `--live` dispatch
+  invocation, not just this one run, §5b as written cannot complete unattended
+  going forward, same conclusion the 2026-12-03 entry reached for the runbook-commit
+  workaround.
