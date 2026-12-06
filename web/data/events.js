@@ -8,13 +8,14 @@
    anything past. `sort` is an approximate ISO start for ordering only.
    ============================================================ */
 window.RTFC_EVENTS = {
-  updated: "2026-12-04",
-  checkedAt: "2026-12-04T06:53:19Z",
+  updated: "2026-12-06",
+  checkedAt: "2026-12-06T00:00:00Z",
   note: "Curated by the newsroom. Dates are approximate windows — confirm exact times on each official page.",
   items: [
     { name:"NeurIPS 2026", org:"NeurIPS", when:"Dec 6–12 (Sydney); Dec 9–13 (Atlanta, Paris)", sort:"2026-12-07",
       type:"Research", place:"Sydney (main), Atlanta & Paris (satellites)", tag:"research",
-      status:"soon", checkedAt:"2026-12-05T08:31:31Z",
+      status:"live", checkedAt:"2026-12-06T00:00:00Z",
+      liveUrl:"https://neurips.cc/virtual/2026/",
       url:"https://neurips.cc/", blurb:"The field's flagship machine-learning research conference." },
     { name:"CES 2027", org:"CTA", when:"Expected early Jan 2027", sort:"2027-01-06",
       type:"Expo", place:"Las Vegas", tag:"industry",
