@@ -41451,8 +41451,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "AWS raised its own target for Trainium4 (due 2027) to 10x Trainium3's compute, up from last year's 6x goal. What's actually shipping now -- Trainium3SR, limited preview -- pushes Amazon's Ergo model to 2,200 tokens/sec.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3ye67x3cq2b",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3ye67x3cq2b",
+        "posted_at": "2026-12-06T08:02:38Z"
       }
     ]
   },
@@ -41534,8 +41536,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Apollo Research says its OpenAI evaluator access covers one part of one model's training, not the \"employee-like access\" Altman promised. OpenAI's own Nov. 16 post already said as much.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n3ydwzvrkg2z",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n3ydwzvrkg2z",
+        "posted_at": "2026-12-06T07:58:36Z"
       }
     ]
   },
@@ -41603,8 +41607,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Soket AI's \"$27 million\" seed is mostly metered compute, not cash. It's already talking to raise 7x that for a trillion-parameter model it has no paying customer for.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 05-Dec-26 16:29:40 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AusYn1gOMVB_BKrT14PKUhp\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 05-Dec-26 23:58:36 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ACR4qPp9wHZ60CW76rZ428u\"}}"
       },
       {
         "platform": "bluesky",
@@ -41649,7 +41653,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -41663,7 +41667,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Cryptography"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -41699,8 +41705,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "OpenAI and Anthropic confirmed a cryptography weakness exists. They won't say what it is. Cloudflare's CEO had already called it \"a big deal\" -- and Bitcoin fell 14% before the companies said a word publicly.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 05-Dec-26 16:25:38 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A5niDv6KzUltaORExo1EVrb\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 05-Dec-26 23:58:36 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AXUmJXYyjAiTzoDOliWRS_v\"}}"
       },
       {
         "platform": "bluesky",
