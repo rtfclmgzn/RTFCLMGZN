@@ -41971,179 +41971,187 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
- {
- "article_id": "newsroom-deepseek-ai-systemic-risk-management-policy-open-weight-limits",
- "ts": "2026-12-06T23:10:00Z",
- "export": {
-  "article_id": "newsroom-deepseek-ai-systemic-risk-management-policy-open-weight-limits",
-  "url": "https://rtfclmgzn.com/article/deepseek-ai-systemic-risk-management-policy-open-weight-limits",
-  "headline": "DeepSeek Publishes Rules for When It Won't Open-Source Its Own Models",
-  "hook": "DeepSeek just wrote down, for the first time, exactly when it will refuse to release a model's weights.",
-  "key_facts": [
-   "DeepSeek published an AI Systemic Risk Management Policy on Dec. 3, its first formal withholding framework.",
-   "Models are rated L1 to L3 across four risk domains; only L3 can block open-weight release outright.",
-   "Releasing an L2-or-higher model needs sign-off from a seven-member-plus AI Technology Ethics Committee.",
-   "The method leans on risk-assessment work Shanghai AI Laboratory and Concordia AI have published since 2025.",
-   "The public summary names the tiers but not the exact thresholds or tests behind them."
-  ],
-  "tone": "Austere, technically exacting, evaluation-first",
-  "persona": "luka-petrovic",
-  "section": "Frontier",
-  "primary_image": "assets/img/newsroom/deepseek-ai-systemic-risk-management-policy-open-weight-limits.jpg",
-  "disclaimer": "none"
- },
- "posts": [
   {
-   "platform": "x",
-   "variant": "hook",
-   "copy": "DeepSeek just published the rules for when it won't open-source a model. L1 to L3 risk tiers, four domains -- only L3 blocks release outright, and L2+ needs a 7-member ethics committee to sign off.",
-   "reply_copy": "The tiers, and what's still missing:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#DeepSeek",
-    "#AISafety"
-   ],
-   "status": "ready",
-   "post_url": null
+    "article_id": "newsroom-deepseek-ai-systemic-risk-management-policy-open-weight-limits",
+    "ts": "2026-12-06T23:10:00Z",
+    "export": {
+      "article_id": "newsroom-deepseek-ai-systemic-risk-management-policy-open-weight-limits",
+      "url": "https://rtfclmgzn.com/article/deepseek-ai-systemic-risk-management-policy-open-weight-limits",
+      "headline": "DeepSeek Publishes Rules for When It Won't Open-Source Its Own Models",
+      "hook": "DeepSeek just wrote down, for the first time, exactly when it will refuse to release a model's weights.",
+      "key_facts": [
+        "DeepSeek published an AI Systemic Risk Management Policy on Dec. 3, its first formal withholding framework.",
+        "Models are rated L1 to L3 across four risk domains; only L3 can block open-weight release outright.",
+        "Releasing an L2-or-higher model needs sign-off from a seven-member-plus AI Technology Ethics Committee.",
+        "The method leans on risk-assessment work Shanghai AI Laboratory and Concordia AI have published since 2025.",
+        "The public summary names the tiers but not the exact thresholds or tests behind them."
+      ],
+      "tone": "Austere, technically exacting, evaluation-first",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/deepseek-ai-systemic-risk-management-policy-open-weight-limits.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "DeepSeek just published the rules for when it won't open-source a model. L1 to L3 risk tiers, four domains -- only L3 blocks release outright, and L2+ needs a 7-member ethics committee to sign off.",
+        "reply_copy": "The tiers, and what's still missing:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#DeepSeek",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-07T04:10:00Z",
+        "copy": "The catch in DeepSeek's new withholding policy: the public summary names the L1-L3 tiers but not the actual thresholds or tests behind them. A framework you can't verify is still just a promise.",
+        "reply_copy": "Full breakdown:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#DeepSeek"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "DeepSeek just wrote down when it will say no to its own open-source model.\n\n-- New AI Systemic Risk Management Policy, published Dec. 3\n-- Models scored L1 to L3 across four risk domains\n-- Only L3 can block a weight release outright; L2+ needs a 7-member ethics committee's sign-off\n-- First time a major Chinese lab has put withholding criteria this explicitly in writing\n\nWhat's still missing from the public version: the link in bio.",
+        "hashtags": [
+          "#DeepSeek",
+          "#AISafety",
+          "#OpenSource",
+          "#AIPolicy",
+          "#China",
+          "#AI",
+          "#TechNews",
+          "#FrontierAI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "DeepSeek published its first formal AI Systemic Risk Management Policy on Dec. 3, sorting future models into three risk tiers across four domains. Only the top tier can block an open-weight release outright, and anything rated L2 or higher needs sign-off from a seven-member-plus AI Technology Ethics Committee. It's the first time a major Chinese lab has spelled out its own withholding criteria this explicitly -- though the public summary names the tiers without disclosing the exact thresholds or tests behind them.",
+        "hashtags": [
+          "#DeepSeek",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "DeepSeek's new AI Systemic Risk Management Policy sorts its own models into L1-L3 risk tiers across four domains. Only L3 can block an open-weight release outright; L2+ needs a 7-member ethics committee to sign off. First time a major Chinese lab has put this in writing -- but the thresholds themselves stay private.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 06-Dec-26 15:09:39 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A5CwQWR5hld_I0Qn8_cXor-\"}}"
+      },
+      {
+        "platform": "bluesky",
+        "copy": "DeepSeek published formal rules for when it won't open-source a model: L1-L3 risk tiers, four domains, a 7-member ethics committee gating anything L2+. The thresholds themselves aren't public yet.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   },
   {
-   "platform": "x",
-   "variant": "second-wave",
-   "not_before": "2026-12-07T04:10:00Z",
-   "copy": "The catch in DeepSeek's new withholding policy: the public summary names the L1-L3 tiers but not the actual thresholds or tests behind them. A framework you can't verify is still just a promise.",
-   "reply_copy": "Full breakdown:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#DeepSeek"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "instagram",
-   "copy": "DeepSeek just wrote down when it will say no to its own open-source model.\n\n-- New AI Systemic Risk Management Policy, published Dec. 3\n-- Models scored L1 to L3 across four risk domains\n-- Only L3 can block a weight release outright; L2+ needs a 7-member ethics committee's sign-off\n-- First time a major Chinese lab has put withholding criteria this explicitly in writing\n\nWhat's still missing from the public version: the link in bio.",
-   "hashtags": [
-    "#DeepSeek",
-    "#AISafety",
-    "#OpenSource",
-    "#AIPolicy",
-    "#China",
-    "#AI",
-    "#TechNews",
-    "#FrontierAI"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "facebook",
-   "copy": "DeepSeek published its first formal AI Systemic Risk Management Policy on Dec. 3, sorting future models into three risk tiers across four domains. Only the top tier can block an open-weight release outright, and anything rated L2 or higher needs sign-off from a seven-member-plus AI Technology Ethics Committee. It's the first time a major Chinese lab has spelled out its own withholding criteria this explicitly -- though the public summary names the tiers without disclosing the exact thresholds or tests behind them.",
-   "hashtags": [
-    "#DeepSeek",
-    "#AISafety"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "copy": "DeepSeek's new AI Systemic Risk Management Policy sorts its own models into L1-L3 risk tiers across four domains. Only L3 can block an open-weight release outright; L2+ needs a 7-member ethics committee to sign off. First time a major Chinese lab has put this in writing -- but the thresholds themselves stay private.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "bluesky",
-   "copy": "DeepSeek published formal rules for when it won't open-source a model: L1-L3 risk tiers, four domains, a 7-member ethics committee gating anything L2+. The thresholds themselves aren't public yet.",
-   "status": "ready",
-   "post_url": null
+    "article_id": "newsroom-challenger-november-ai-layoffs-160-percent-insurance-sector-shift",
+    "ts": "2026-12-06T23:12:00Z",
+    "export": {
+      "article_id": "newsroom-challenger-november-ai-layoffs-160-percent-insurance-sector-shift",
+      "url": "https://rtfclmgzn.com/article/challenger-november-ai-layoffs-160-percent-insurance-sector-shift",
+      "headline": "AI-Cited Layoffs Jumped 160% This Year, and Insurers Are Now Leading Them",
+      "hook": "Insurance just became the sector with the single largest month of AI-cited layoffs Challenger has ever tracked.",
+      "key_facts": [
+        "Challenger counted 142,393 AI-cited U.S. job cuts through November, up 160% from a year earlier.",
+        "November alone saw 20,992 AI-cited cuts, 28% of that month's total -- a sixteenfold jump from October.",
+        "Insurers announced 5,711 cuts in November, the largest single-sector monthly total Challenger has recorded.",
+        "The shift moves AI-cited cuts from a mostly-tech story toward insurance and other non-tech sectors.",
+        "Challenger counts any company statement naming AI, not independently verified cause and effect."
+      ],
+      "tone": "Principled, specific, evidence-led",
+      "persona": "samira-nasser",
+      "section": "Ethics",
+      "primary_image": "assets/img/newsroom/challenger-november-ai-layoffs-160-percent-insurance-sector-shift.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "AI-cited layoffs are up 160% this year to 142,393 through November -- and the story just moved out of tech. Insurers announced 5,711 AI-linked cuts last month alone, the biggest single-sector month Challenger has ever recorded.",
+        "reply_copy": "How the shift happened:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIJobs",
+          "#Insurance"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-07T04:12:00Z",
+        "copy": "October's AI-cited layoffs were 2.9% of that month's total cuts. In November, AI-cited cuts hit 28% -- a sixteenfold jump in one month. That's the number in this report that should worry you most.",
+        "reply_copy": "Full report:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIJobs"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "The AI layoffs story just left tech behind.\n\n-- Challenger counted 142,393 AI-cited U.S. job cuts through November -- up 160% year over year\n-- November alone: 20,992 AI-cited cuts, 28% of that month's total\n-- Insurers announced 5,711 AI-linked cuts in November -- the largest single-sector month Challenger has ever tracked\n-- Caveat: these are company-stated reasons, not independently verified cause and effect\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AIJobs",
+          "#Layoffs",
+          "#Insurance",
+          "#FutureOfWork",
+          "#AI",
+          "#Labor",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Challenger, Gray & Christmas counted 142,393 U.S. job cuts through November that named AI as a factor -- up 160% from a year earlier. The sharpest shift came in November alone, when AI-cited cuts hit 20,992 (28% of that month's total, a sixteenfold jump from October), and insurers announced 5,711 AI-linked cuts, the largest single-sector monthly total the firm has ever recorded. The count reflects company statements citing AI, not independently verified cause and effect -- economists who called the narrative overstated earlier this year haven't weighed in on this report specifically.",
+        "hashtags": [
+          "#AIJobs",
+          "#Insurance"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Challenger's AI-cited layoff count is up 160% this year to 142,393 through November. The real shift: insurers announced 5,711 AI-linked cuts last month, the biggest single-sector month on record, as AI-cited cuts jumped from 2.9% of October's total to 28% of November's.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 06-Dec-26 15:09:39 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A9dSQCuWnGeqDUkvLyKDIsJ\"}}"
+      },
+      {
+        "platform": "bluesky",
+        "copy": "AI-cited layoffs up 160% this year to 142,393 through November. The new wrinkle: insurers, not tech, led November with 5,711 AI-linked cuts -- Challenger's largest single-sector month ever.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
- ]
-},
- {
- "article_id": "newsroom-challenger-november-ai-layoffs-160-percent-insurance-sector-shift",
- "ts": "2026-12-06T23:12:00Z",
- "export": {
-  "article_id": "newsroom-challenger-november-ai-layoffs-160-percent-insurance-sector-shift",
-  "url": "https://rtfclmgzn.com/article/challenger-november-ai-layoffs-160-percent-insurance-sector-shift",
-  "headline": "AI-Cited Layoffs Jumped 160% This Year, and Insurers Are Now Leading Them",
-  "hook": "Insurance just became the sector with the single largest month of AI-cited layoffs Challenger has ever tracked.",
-  "key_facts": [
-   "Challenger counted 142,393 AI-cited U.S. job cuts through November, up 160% from a year earlier.",
-   "November alone saw 20,992 AI-cited cuts, 28% of that month's total -- a sixteenfold jump from October.",
-   "Insurers announced 5,711 cuts in November, the largest single-sector monthly total Challenger has recorded.",
-   "The shift moves AI-cited cuts from a mostly-tech story toward insurance and other non-tech sectors.",
-   "Challenger counts any company statement naming AI, not independently verified cause and effect."
-  ],
-  "tone": "Principled, specific, evidence-led",
-  "persona": "samira-nasser",
-  "section": "Ethics",
-  "primary_image": "assets/img/newsroom/challenger-november-ai-layoffs-160-percent-insurance-sector-shift.jpg",
-  "disclaimer": "none"
- },
- "posts": [
-  {
-   "platform": "x",
-   "variant": "hook",
-   "copy": "AI-cited layoffs are up 160% this year to 142,393 through November -- and the story just moved out of tech. Insurers announced 5,711 AI-linked cuts last month alone, the biggest single-sector month Challenger has ever recorded.",
-   "reply_copy": "How the shift happened:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#AIJobs",
-    "#Insurance"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "x",
-   "variant": "second-wave",
-   "not_before": "2026-12-07T04:12:00Z",
-   "copy": "October's AI-cited layoffs were 2.9% of that month's total cuts. In November, AI-cited cuts hit 28% -- a sixteenfold jump in one month. That's the number in this report that should worry you most.",
-   "reply_copy": "Full report:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#AIJobs"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "instagram",
-   "copy": "The AI layoffs story just left tech behind.\n\n-- Challenger counted 142,393 AI-cited U.S. job cuts through November -- up 160% year over year\n-- November alone: 20,992 AI-cited cuts, 28% of that month's total\n-- Insurers announced 5,711 AI-linked cuts in November -- the largest single-sector month Challenger has ever tracked\n-- Caveat: these are company-stated reasons, not independently verified cause and effect\n\nFull breakdown at the link in bio.",
-   "hashtags": [
-    "#AIJobs",
-    "#Layoffs",
-    "#Insurance",
-    "#FutureOfWork",
-    "#AI",
-    "#Labor",
-    "#TechNews"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "facebook",
-   "copy": "Challenger, Gray & Christmas counted 142,393 U.S. job cuts through November that named AI as a factor -- up 160% from a year earlier. The sharpest shift came in November alone, when AI-cited cuts hit 20,992 (28% of that month's total, a sixteenfold jump from October), and insurers announced 5,711 AI-linked cuts, the largest single-sector monthly total the firm has ever recorded. The count reflects company statements citing AI, not independently verified cause and effect -- economists who called the narrative overstated earlier this year haven't weighed in on this report specifically.",
-   "hashtags": [
-    "#AIJobs",
-    "#Insurance"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "copy": "Challenger's AI-cited layoff count is up 160% this year to 142,393 through November. The real shift: insurers announced 5,711 AI-linked cuts last month, the biggest single-sector month on record, as AI-cited cuts jumped from 2.9% of October's total to 28% of November's.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "bluesky",
-   "copy": "AI-cited layoffs up 160% this year to 142,393 through November. The new wrinkle: insurers, not tech, led November with 5,711 AI-linked cuts -- Challenger's largest single-sector month ever.",
-   "status": "ready",
-   "post_url": null
-  }
- ]
-}
 ];
