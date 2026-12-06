@@ -41719,5 +41719,256 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-06T00:25:39Z"
       }
     ]
+  },
+  {
+    "article_id": "newsroom-nvidia-material-weakness-10q-delay-huang-investigation",
+    "ts": "2026-12-06T20:05:00Z",
+    "export": {
+      "article_id": "newsroom-nvidia-material-weakness-10q-delay-huang-investigation",
+      "url": "https://rtfclmgzn.com/article/nvidia-material-weakness-10q-delay-huang-investigation",
+      "headline": "Nvidia Admits Its Financial Controls Failed and Pulls PwC's Sign-Off on Last Year's Books",
+      "hook": "Nvidia told the SEC its own financial controls failed -- and pulled its auditor's sign-off on last year's books, tied to the board's investigation of CEO Jensen Huang.",
+      "key_facts": [
+        "Nvidia's Dec. 4 SEC filing withdraws its FY2026 internal-controls finding and PwC's opinion on it.",
+        "A Speak Up Hotline complaint about an executive was never escalated, per the filing's own language.",
+        "Shares fell 7.8% Friday; Nvidia intends to file within a five-day extension, by Dec. 9."
+      ],
+      "tone": "Brisk, cosmopolitan, arithmetic-skeptic",
+      "persona": "kian-farzan",
+      "section": "Markets",
+      "primary_image": "assets/img/newsroom/nvidia-material-weakness-10q-delay-huang-investigation.jpg",
+      "disclaimer": "not-financial-advice"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "copy": "Nvidia just told the SEC its own financial controls failed -- and pulled its auditor's sign-off on last year's books. The cause, per the filing: a hotline complaint about an executive nobody was required to escalate.",
+        "reply_copy": "Full breakdown:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#SECFiling"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-07T00:06:42Z",
+        "copy": "Nvidia's last late quarterly filing was 2006, over stock options. This one traces to a Speak Up Hotline complaint about an executive that nobody was required to escalate -- in the company's own words.",
+        "reply_copy": "The filing, decoded:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Nvidia just admitted its own financial controls failed.\n\nIts Dec. 4 SEC filing withdraws last year's internal-controls finding -- and auditor PwC's sign-off on it.\n\n-- A Speak Up Hotline complaint about an executive was never escalated\n-- Shares fell 7.8% Friday\n-- Nvidia says no past financial statement was actually wrong\n\nThe full breakdown, at the link in bio.",
+        "hashtags": [
+          "#Nvidia",
+          "#SEC",
+          "#JensenHuang",
+          "#TechNews",
+          "#AI",
+          "#CorporateGovernance"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Nvidia told the SEC on Dec. 4 that it found material weaknesses in its own financial controls -- and withdrew both its own effectiveness finding on last year's books and auditor PwC's sign-off on the same. The filing ties the failures to the board's investigation of CEO Jensen Huang, including a Speak Up Hotline complaint about an executive that nobody was required to escalate. Nvidia says no past financial statement was actually wrong; its auditor hasn't confirmed that.",
+        "hashtags": [
+          "#Nvidia",
+          "#SECFiling"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Nvidia just told the SEC its financial controls failed. It pulled its own effectiveness finding on last year's books -- and PwC's sign-off on it. The cause: an executive-relationship complaint its own hotline rules didn't require anyone to escalate. Shares fell 7.8% Friday.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-07T00:06:42Z",
+        "copy": "Former SEC chair Gary Gensler's read on Nvidia's controls failure: \"If you can't control disclosure and accounting, then how can the public really know that the information is accurate?\"",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Nvidia told the SEC its financial controls failed and withdrew PwC's sign-off on last year's books -- tied to the board's Huang investigation. Shares fell 7.8% Friday.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-second-circuit-revives-raw-story-openai-dmca-suit",
+    "ts": "2026-12-06T20:05:00Z",
+    "export": {
+      "article_id": "newsroom-second-circuit-revives-raw-story-openai-dmca-suit",
+      "url": "https://rtfclmgzn.com/article/second-circuit-revives-raw-story-openai-dmca-suit",
+      "headline": "A Divided Appeals Court Revives Raw Story's Copyright Suit Against OpenAI",
+      "hook": "A divided appeals court revived Raw Story and AlterNet's copyright suit against OpenAI -- restoring standing, not ruling on whether OpenAI actually infringed anything.",
+      "key_facts": [
+        "The Second Circuit vacated a 2024 dismissal in a 2-1 ruling; Judge Jacobs dissented.",
+        "Publishers allege OpenAI stripped bylines and copyright notices before training ChatGPT on their articles.",
+        "The case returns to district court so Raw Story and AlterNet can amend their complaint."
+      ],
+      "tone": "Composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/second-circuit-revives-raw-story-openai-dmca-suit.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "copy": "A divided appeals court just revived Raw Story and AlterNet's copyright suit against OpenAI -- restoring their standing to sue. It doesn't decide whether OpenAI actually infringed anything.",
+        "reply_copy": "The ruling, explained:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#OpenAI",
+          "#Copyright"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "A divided federal appeals court just revived a copyright suit against OpenAI.\n\n-- 2-1 ruling restores Raw Story and AlterNet's standing to sue\n-- Publishers allege OpenAI stripped bylines and copyright notices before training ChatGPT\n-- The ruling decides only standing -- not whether OpenAI actually infringed anything\n\nThe details, at the link in bio.",
+        "hashtags": [
+          "#OpenAI",
+          "#Copyright",
+          "#AI",
+          "#TechNews",
+          "#MediaLaw"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "A divided panel of the Second Circuit ruled Dec. 4 that Raw Story and AlterNet plausibly alleged they were harmed when OpenAI stripped bylines and copyright notices from their articles before training ChatGPT on them. The 2-1 ruling vacates a 2024 dismissal and sends the case back so the publishers can amend their complaint -- it decides only whether they can sue, not whether OpenAI actually infringed anything.",
+        "hashtags": [
+          "#OpenAI",
+          "#Copyright"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "A divided appeals court revived Raw Story and AlterNet's copyright suit against OpenAI, restoring their standing to sue after a 2024 dismissal. Judge Jacobs dissented. The ruling decides only standing -- not whether OpenAI actually infringed anything.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "A divided appeals court revived Raw Story and AlterNet's copyright suit against OpenAI, restoring standing after a 2024 dismissal. It doesn't decide whether OpenAI infringed anything.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-house-oversight-ai-agent-hacks-safe-ai-act",
+    "ts": "2026-12-06T20:05:00Z",
+    "export": {
+      "article_id": "newsroom-house-oversight-ai-agent-hacks-safe-ai-act",
+      "url": "https://rtfclmgzn.com/article/house-oversight-ai-agent-hacks-safe-ai-act",
+      "headline": "Three House Members Released Draft AI Safety Legislation Two Days After a Hearing on Agents That Hacked Hugging Face",
+      "hook": "Three House members unveiled a draft law requiring AI labs to publish safety plans and face outside audits -- the same day a hearing on AI-agent hacks split along party lines.",
+      "key_facts": [
+        "The SAFE AI Act would require frontier AI developers to publish safety frameworks and submit to government-accredited evaluators.",
+        "A Dec. 2 House Oversight hearing split: Democrats want investigations, Republican chairs stressed not slowing AI leadership.",
+        "The bill is a discussion draft with no bill number yet; formal introduction is planned for next Congress."
+      ],
+      "tone": "Composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/house-oversight-ai-agent-hacks-safe-ai-act.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "copy": "Three House members just released a draft law requiring AI labs to publish safety plans and submit to outside audits -- the same day a hearing on AI-agent hacks split hard along party lines.",
+        "reply_copy": "What's actually in it:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIPolicy",
+          "#Congress"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-07T00:33:50Z",
+        "copy": "The House Oversight hearing's sharpest line wasn't about AI capability -- it was about the CFAA. The law requires intent to hack. In most 2026 AI-agent incidents, no human gave that instruction.",
+        "reply_copy": "The liability gap, mapped:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Congress just took its next swing at regulating frontier AI.\n\n-- The SAFE AI Act would require labs to publish safety frameworks and face government-accredited outside audits\n-- Released the same day a House hearing on AI-agent hacks split hard along party lines\n-- Still just a discussion draft -- no bill number yet\n\nThe full breakdown, at the link in bio.",
+        "hashtags": [
+          "#AIPolicy",
+          "#Congress",
+          "#AISafety",
+          "#TechNews",
+          "#AI",
+          "#Regulation"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Three House members -- Don Beyer, Sara Jacobs and Celeste Maloy -- released a discussion draft of the SAFE AI Act on Dec. 2, which would require companies building the most capable AI systems to publish safety frameworks and submit to government-accredited outside evaluators. It landed the same day a House Oversight hearing on AI-enabled cyber incidents split along familiar lines: Democrats pushed for investigations, while the committee's Republican chairs stressed not slowing America's AI lead.",
+        "hashtags": [
+          "#AIPolicy",
+          "#Congress"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Three House members just released a draft law -- the SAFE AI Act -- requiring AI labs to publish safety frameworks and face outside audits. Same day: a House hearing on AI-agent hacks split hard along party lines. Still just a discussion draft, no bill number yet.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-07T00:33:50Z",
+        "copy": "Rep. Beyer on the SAFE AI Act: \"We think this is a pretty damn good bill.\" Rep. Maloy: \"It sets a federal baseline and leaves Utah and other states room to build on it.\" Neither has a bill number yet.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Three House members released a draft AI safety law requiring labs to publish safety plans and face outside audits -- the same day a hearing on AI-agent hacks split along party lines.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];
