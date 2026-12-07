@@ -120722,5 +120722,679 @@ window.RTFC_NEWSROOM_ARTICLES = [
  "id": "newsroom-challenger-november-ai-layoffs-160-percent-insurance-sector-shift",
  "image": "assets/img/newsroom/challenger-november-ai-layoffs-160-percent-insurance-sector-shift.jpg",
  "publishedAt": "2026-12-06T22:55:30Z"
+},
+{
+ "slug": "discovery-loop-1-2-billion-seed-jeff-dean",
+ "title": "Jeff Dean's Discovery Loop Raises $1.2 Billion in Seed Funding -- and Still Won't Say What It's Worth",
+ "dek": "Radical Ventures and Khosla Ventures led the round, with Alphabet investing again even though most of the four-month-old company's team just left Google. Two different valuation figures leaked out before the close -- one near $10 billion, one near $50 billion -- and neither made it into Monday's announcement.",
+ "persona": "kian-farzan",
+ "section": "Markets",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether a valuation ever surfaces",
+   "text": "A seed round carries no disclosure requirement, and Discovery Loop's own statement names no price. The next checkable moment is a priced follow-on round or a Form D filing -- not another founder quote about productivity."
+  },
+  {
+   "label": "The first named customer",
+   "text": "Dean says early results are already in front of \"a small group of companies\" that have \"expressed excitement.\" None are named. A named enterprise deployment, not another internal metric, is what would actually confirm the pitch works outside Discovery Loop's own walls."
+  },
+  {
+   "label": "Headcount versus output",
+   "text": "Four founders became 43 people on $1.2 billion in four months, with no shipped product or disclosed customer yet. Whether something ships before the team doubles again is the practical test of \"automating the experimental loop.\""
+  }
+ ],
+ "sources": [
+  {
+   "label": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "outlet": "TechCrunch",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Jeff Dean's Discovery Loop raises $1.2B seed round to accelerate scientific research",
+   "url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
+   "outlet": "SiliconANGLE",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Radical Reads: Jeff Dean on launching Discovery Loop",
+   "url": "https://radical.vc/articles/radical-reads-jeff-dean-on-launching-discovery-loop/",
+   "outlet": "Radical Ventures",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Jeff Dean's AI startup is in talks to raise $1 billion at a $10 billion valuation",
+   "url": "https://dealroom.co/news/144858-jeff-deans-ai-startup-is-in-talks-to-raise-1-billion-at-a-10-billion-val/",
+   "outlet": "Dealroom, citing Business Insider",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Discovery Loop company profile",
+   "url": "https://sacra.com/c/discovery-loop/",
+   "outlet": "Sacra",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Yann LeCun's new startup AMI Labs raises $1.03B to train world models",
+   "url": "https://siliconangle.com/2026/03/10/yann-lecuns-new-startup-ami-labs-raises-1-03b-train-world-models/",
+   "outlet": "SiliconANGLE",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "DeepMind vet's Ineffable Intelligence AI startup raises $1.1 billion",
+   "url": "https://www.pymnts.com/artificial-intelligence-2/2026/deepmind-vets-ineffable-intelligence-ai-startup-raises-1-1-billion/",
+   "outlet": "PYMNTS",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Mira Murati's Thinking Machines Lab is worth $12B in seed round",
+   "url": "https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/",
+   "outlet": "TechCrunch",
+   "kind": "independent_reporting"
+  }
+ ],
+ "tldr": [
+  "Discovery Loop closed a $1.2 billion seed round on Dec. 2, led by Radical Ventures and Khosla Ventures.",
+  "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also invested, plus 200+ named angels.",
+  "The four-month-old company has grown to 43 people with no named product or customer yet.",
+  "Jeff Dean says the team is \"at least 10x\" more productive than peers, by his own unaudited metric.",
+  "Caveat: no valuation was disclosed, despite earlier reports pegging talks near $10 billion and a target near $50 billion."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "Jeff Dean left Google in August with three of his longest-tenured colleagues and a one-line pitch: automate the loop a scientist or engineer runs to test an idea, and progress itself speeds up. Four months later, Discovery Loop has closed a $1.2 billion seed round -- one of the largest seed rounds this publication has on record -- and Dean **still hasn't said what the company is worth**.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+    "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Radical Ventures and Khosla Ventures co-led the round, joined by Lightspeed, Kleiner Perkins, Doerr Capital, and ++Alphabet++ -- [Google](/company/google)'s parent, and the company most of Discovery Loop's founding team just left. More than 200 individual investors also put in money, among them Geoffrey Hinton, Yann LeCun, John Hennessy, Jennifer Doudna, Fei-Fei Li, Raquel Urtasun, and Vint Cerf -- a cap table that reads like a history-of-deep-learning syllabus as much as a seed round.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+    "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/"
+   ]
+  },
+  {
+   "type": "rank",
+   "rank": {
+    "kind": "funding-raise-usd",
+    "highlight": "raise-discovery-loop-seed",
+    "kicker": "Against the record",
+    "limit": 8,
+    "source": "AI funding raises this publication has reported and sourced, normalized to USD billions actually closed."
+   }
+  },
+  {
+   "type": "p",
+   "text": "Dean's own description of the company, posted the week Radical Ventures first announced backing it in August, is narrower than the funding number suggests. Discovery Loop is trying to ==automate \"the experimental loop\"== -- the repeated cycle of hypothesize, test, measure, revise that drives research generally -- starting with machine-learning research and engineering before expanding into other fields. It's structured as a __Public Benefit Corporation__, and Dean's stated near-term plan was to make Discovery Loop its own first customer: build the infrastructure, run it on itself, and use what breaks to improve the product.",
+   "citation_urls": [
+    "https://radical.vc/articles/radical-reads-jeff-dean-on-launching-discovery-loop/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Dean's ambition for that loop reaches further than machine learning. In the August post, he wrote that he believes the approach can help with subproblems in nearly every one of the 14 National Academy of Engineering __Grand Challenges__ -- the field's standard list of generation-spanning problems, from sustainable fusion to reverse-engineering the brain -- provided a team pairs deep ML expertise with large-scale-systems expertise. That's a research-lab-at-every-frontier pitch, not a single-product one, and it's the scale the $1.2 billion is actually being bet on, well before any of those subproblems has a named result attached to it.",
+   "citation_urls": [
+    "https://radical.vc/articles/radical-reads-jeff-dean-on-launching-discovery-loop/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "That infrastructure now includes an in-house version-control system, a distributed file system, a cluster scheduler, and a coding harness that lets Discovery Loop's own agents help improve its internal tools, according to the company. The founding four have grown to 43 people, hired after more than 400 interviews, and Dean says the result is a team ==\"at least 10x as productive per person as what we have seen elsewhere\"== -- a comparison resting on internal metrics the company has not published or opened to outside review.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What Discovery Loop's own numbers cover",
+    "items": [
+     {
+      "value": "$1.2B",
+      "unit": "Seed round",
+      "label": "Capital actually raised, closed Dec. 2",
+      "includes": "Radical Ventures and Khosla Ventures as co-leads, plus Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet, and 200+ individual investors",
+      "excludes": "Any disclosed valuation -- the company stated none"
+     },
+     {
+      "value": "10x",
+      "unit": "Productivity claim",
+      "label": "Dean's own per-person comparison to \"what we have seen elsewhere\"",
+      "includes": "Internal metrics Discovery Loop tracks on itself, currently its only customer",
+      "excludes": "A named baseline, an independent benchmark, or an outside audit"
+     },
+     {
+      "value": "5,000+",
+      "unit": "Automated improvement loops",
+      "label": "Experiments Dean says the system has run",
+      "includes": "A self-reported total as of the funding announcement",
+      "excludes": "What fraction succeeded, or what they actually improved"
+     }
+    ],
+    "source": "Dean's public statements via TechCrunch's Dec. 2 reporting."
+   }
+  },
+  {
+   "type": "p",
+   "text": "Dean says Discovery Loop has already shared early results with ++\"a small group of companies\"++ that have \"expressed excitement about what we're building.\" None are named, and the company has disclosed no product, release date, or price.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "What the round is actually worth is the one number Discovery Loop didn't give either outlet that reported it, and the silence reads louder against what had already leaked out. {{note: A seed round carries no disclosure requirement, so withholding a valuation isn't unusual on its own -- what's unusual is that two specific, different figures were already circulating before this round normalized to neither.}} Business Insider reported in August, while the financing was still being assembled, that Discovery Loop was in talks to raise roughly $1 billion at a valuation near $10 billion -- a figure the same report cautioned could still change. By September, research firm Sacra described the company's own fundraising target as closer to $50 billion, explicitly framing that as a target Discovery Loop was pursuing, not a price any investor had agreed to pay. The $1.2 billion that actually closed carries neither number.",
+   "citation_urls": [
+    "https://dealroom.co/news/144858-jeff-deans-ai-startup-is-in-talks-to-raise-1-billion-at-a-10-billion-val/",
+    "https://sacra.com/c/discovery-loop/"
+   ]
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "items": [
+     {
+      "claim": "Discovery Loop is worth roughly $10 billion",
+      "level": "unverified",
+      "basis": "Reported in August while funding talks were still underway, sourced by Business Insider to people familiar with the discussions -- the same report said the number could still change.",
+      "resolver": "A disclosed valuation in this round or a future one. Neither has named a figure."
+     },
+     {
+      "claim": "Discovery Loop was targeting roughly $50 billion by September",
+      "level": "company",
+      "basis": "Reported by Sacra as the company's own fundraising target at the time, explicitly distinguished from a price any investor had agreed to pay.",
+      "resolver": "Same as above: an actual priced round with a disclosed number."
+     },
+     {
+      "claim": "The team is at least 10x as productive per person as peers elsewhere",
+      "level": "company",
+      "basis": "Jeff Dean's own statement, citing \"various metrics\" Discovery Loop has not named, published, or submitted to outside review.",
+      "resolver": "An independent study of the company's actual output, or a named product shipping on a schedule a reader could check against the claim."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Even unpriced, $1.2 billion sits in large company among this year's run of outsized AI seed rounds. Yann LeCun's AMI Labs raised $1.03 billion in March at a reported valuation between $3.5 billion and $4.5 billion; David Silver's Ineffable Intelligence raised $1.1 billion in April at a disclosed $5.1 billion post-money. Both are smaller than Discovery Loop's new round. The one that still dwarfs it is older: Mira Murati's Thinking Machines Lab closed $2 billion in July 2025 at a $12 billion valuation, led by Andreessen Horowitz -- the number against which Discovery Loop's own, unstated one will inevitably be measured once it finally appears.",
+   "citation_urls": [
+    "https://siliconangle.com/2026/03/10/yann-lecuns-new-startup-ami-labs-raises-1-03b-train-world-models/",
+    "https://www.pymnts.com/artificial-intelligence-2/2026/deepmind-vets-ineffable-intelligence-ai-startup-raises-1-1-billion/",
+    "https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"At least 10x as productive per person as what we have seen elsewhere.\" -- Jeff Dean, on a metric Discovery Loop has not published.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "None of that -- the cap table, the 43 hires, the 5,000 self-reported loops -- answers the question a reader actually wants settled: does automating the experimental loop work on anything besides Discovery Loop itself? Dean's own account says a small group of companies is already finding out. Until one of them is named, or a product ships with a price attached, the $1.2 billion is a bet on a team's past record at Google, not yet evidence about what the team has built since leaving it.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+   ]
+  }
+ ],
+ "id": "newsroom-discovery-loop-1-2-billion-seed-jeff-dean",
+ "image": "assets/img/newsroom/discovery-loop-1-2-billion-seed-jeff-dean.jpg",
+ "publishedAt": "2026-12-07T03:21:19Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "8 sources across 6 independent evidence threads (Dec. 2 funding announcement; Aug. 9 primary investor/founder post; Aug. 13 valuation-talk reporting; Sept. Sacra valuation-target reporting; AMI Labs comparison; Ineffable Intelligence comparison; Thinking Machines Lab comparison), 1 primary (Dean's own Aug. 9 post via Radical Ventures). Checked against the archive: this newsroom's only prior Discovery Loop piece covered the August founding/Hassabis-DeepMind reshuffle -- this is a genuinely new development (the seed round's close) on the same thread, not a re-cover."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny triggers considered: none fire. No health/medical or financial-advice framing (reporting a closed raise as fact, not a trading recommendation), no legal proceeding, no accusatory claim against a named party, and every quote traces to a named person in a linked, dated report. The two unconfirmed valuation figures ($10B talks, $50B target) are explicitly labeled as reported-but-unconfirmed and company-stated-target respectively, never asserted as fact."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the original draft implied the $10B and $50B figures were comparable claims about the same thing (a valuation); revised to state plainly that one was a reported negotiating figure and the other an explicitly-labeled company fundraising target, not a price anyone paid -- the scorecard items now carry that distinction in their own basis fields rather than leaving it implicit in prose."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "rank: highlight id raise-discovery-loop-seed exists in figures.js with slug matching this article. ledger: all three items trace to Dean's own statements as reported by TechCrunch. scorecard: all three claims have a resolver; the two unverified/company-level items are marked accordingly rather than stated as fact. No component carries a top-level text field. No two components sit back to back -- prose separates each, and the piece opens with a paragraph, not a component."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 3 components (rank, ledger, scorecard) against a 2-minimum floor, plus one pull quote. ~1,050 body words, 8 sources across 6 independent threads, 1 primary."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A genuine new development (the seed round's Dec. 2 close) on a thread this newsroom covered once before at the founding stage in August -- chosen because the close itself, plus the undisclosed-valuation angle against two specific prior figures, is new reporting rather than a repeat of the August framing."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-07T03:08:39Z"
+ }
+},
+{
+ "slug": "qwen4-35b-a3b-open-weight-benchmark-dispute",
+ "title": "Alibaba's New Small Open Model Tops Its Size Class on Independent Testing -- Its Own Benchmark Chart Can't Agree on How Big It Is",
+ "dek": "Qwen4-35B-A3B scores 25 on Artificial Analysis's Intelligence Index, the best the firm has measured under 40 billion open-weight parameters. Alibaba's model card and Hugging Face's own metadata disagree on how many of those parameters actually activate per token, and the launch comparison table mixes self-run and independent results without saying which is which.",
+ "persona": "luka-petrovic",
+ "section": "Frontier",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "applyType": "work",
+ "apply": [
+  {
+   "label": "Running it needs about 18-25GB of memory",
+   "text": "Third-party quantized builds (Unsloth, MLQ.ai) fit the model on a 24GB MacBook Air/Pro or a 32GB Windows laptop -- real enough to check Alibaba's locally-runnable claim without taking a benchmark table at face value."
+  },
+  {
+   "label": "Budget hardware off the card, not the config file",
+   "text": "Alibaba's model card says 3 billion active parameters per token; Hugging Face's own metadata says closer to 3.8 billion. Small in absolute terms, but it's the number to recheck before sizing a GPU against a vendor's own claim."
+  },
+  {
+   "label": "Read the comparison table's footnotes, not just the bars",
+   "text": "Alibaba's 12-benchmark chart mixes its own runs with Artificial Analysis and Mercor APEX-Agents results inside one table, unlabeled by source. The model's real standing -- independently confirmed strongest in its class, but behind its own larger sibling on a third of the suite -- only shows up once the two are separated."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Qwen4-35B-A3B stuns: a small, fast, cheap, Apache 2.0 open-weights model that can run locally on standard laptops",
+   "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+   "outlet": "VentureBeat",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Qwen/Qwen4-35B-A3B model card",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "outlet": "Hugging Face",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Qwen4 35B A3B: Intelligence, Performance & Price Analysis",
+   "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+   "outlet": "Artificial Analysis",
+   "kind": "dataset"
+  },
+  {
+   "label": "Alibaba Qwen4-35B-A3B: Open-Weight MoE With 1M Context",
+   "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+   "outlet": "MarkTechPost",
+   "kind": "independent_reporting"
+  }
+ ],
+ "tldr": [
+  "Alibaba released Qwen4-35B-A3B on Dec. 4, its first open-weight model in the Qwen4 generation.",
+  "Independent tester Artificial Analysis scores it 25, the best it has measured under 40B open-weight parameters.",
+  "Alibaba's own launch comparison has the model losing four of twelve benchmarks to its larger sibling.",
+  "The model card and Hugging Face's own metadata disagree on how many parameters actually activate per token.",
+  "Caveat: some of Alibaba's strongest claimed results rely on unsystematic community testing, not a repeatable benchmark."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "Alibaba released Qwen4-35B-A3B on Hugging Face and ModelScope on Dec. 4 -- the first model to ship open weights in the company's fourth-generation Qwen line, a month after the closed Qwen4-Max launched. Independent testing firm Artificial Analysis scores it 25 on its Intelligence Index -- against a peer-class median of 11 -- ==the strongest result the firm has measured for any open-weight model under 40 billion parameters==. Alibaba's own launch comparison, read past the headline bars, tells a less triumphant story.",
+   "citation_urls": [
+    "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+    "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The model is a __mixture-of-experts__ design: 35 billion parameters by Alibaba's count, spread across 256 experts with 8 routed plus 1 shared expert firing per token. Hugging Face's own file browser lists 56.82 billion parameters on disk once a 20-billion-parameter n-gram embedding table and a 2-billion-parameter multi-token-prediction head are counted in -- components Alibaba's headline \"35B\" leaves out. {{note: An n-gram embedding table is a large lookup structure, not a learned reasoning component -- it inflates the on-disk file size without adding reasoning capacity, which is why the \"35B\" and \"57B\" figures aren't actually contradicting each other, just counting different things.}} It ships under Apache 2.0, with a context window Alibaba advertises at 1,048,576 tokens (just over 1 million); Artificial Analysis measured 984K in practice.",
+   "citation_urls": [
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+    "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What Qwen4-35B-A3B's own numbers cover",
+    "items": [
+     {
+      "value": "25",
+      "unit": "Intelligence Index (xhigh)",
+      "label": "Artificial Analysis's independent score",
+      "includes": "AA's own benchmark run, versus a median of 11 for its '4B-40B, Small' open-weights peer class",
+      "excludes": "Any figure Alibaba self-reported"
+     },
+     {
+      "value": "$0.06 / $0.36",
+      "unit": "per million tokens, in / out",
+      "label": "Alibaba's own Qwen Cloud list price",
+      "includes": "Cached input at $0.003/M, a 95% discount",
+      "excludes": "Third-party hosting rates, which vary"
+     },
+     {
+      "value": "984K",
+      "unit": "tokens, measured context",
+      "label": "Artificial Analysis's measured context window",
+      "includes": "AA's own test of usable context",
+      "excludes": "Alibaba's advertised 1,048,576-token figure, which the measurement runs just short of"
+     }
+    ],
+    "source": "Artificial Analysis's model page and Alibaba's Qwen Cloud pricing, as reported by VentureBeat."
+   }
+  },
+  {
+   "type": "p",
+   "text": "Even the number most relevant to anyone actually trying to run the thing -- how many of those parameters activate per token -- **doesn't survive a close read of Alibaba's own materials**.",
+   "citation_urls": [
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+   ]
+  },
+  {
+   "type": "sourcecheck",
+   "sourcecheck": {
+    "items": [
+     {
+      "question": "How many of the model's parameters actually activate per token?",
+      "claims": [
+       {
+        "who": "Alibaba's own model card (prose description)",
+        "kind": "primary",
+        "says": "About 3 billion",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "trusted": true
+       },
+       {
+        "who": "Hugging Face's config metadata, per VentureBeat's reporting",
+        "kind": "reporting",
+        "says": "About 3.8 billion",
+        "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+       }
+      ],
+      "ruling": "Siding with the model card's own prose. It's Alibaba's deliberate, authored description of the architecture it built; the config-file figure most likely counts the shared-expert pathway differently rather than describing a different model. Either way, the gap is small enough that it shouldn't move a hardware budget on its own."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "On Qwen Cloud, Alibaba prices the model at $0.06 per million input tokens and $0.36 per million output, with cached input cut to $0.003 -- a 95% discount. Third-party testing from Unsloth and MLQ.ai puts a usably quantized build at 18 to 25 gigabytes of memory, within reach of a 24GB MacBook or a 32GB Windows laptop, which is the ++locally-runnable++ claim Alibaba is actually selling, separate from any benchmark score.",
+   "citation_urls": [
+    "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The same scoring that puts Qwen4-35B-A3B ahead of its size class also shows its main cost: Artificial Analysis describes it as ==very verbose==. The model generated 175 million output tokens completing AA's Intelligence Index suite -- the most of any model in its size class, against a median of 95.9 million -- which eats directly into the $0.55-per-task price that otherwise looks cheap. It also posts a 79.56% non-hallucination rate, achieved partly by declining to answer rather than guessing, and weak scores on AA's medical long-context reasoning test (5.6%) and its factual-recall suite (18.93%) -- categories Alibaba's own launch comparison doesn't mention at all.",
+   "citation_urls": [
+    "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+    "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "None of this closes the gap to a genuinely frontier model, and Alibaba doesn't claim it does: Qwen4-35B-A3B still trails closed systems including Claude Fable 5.2 (65) and Gemini 4 Neon (62) on the same Intelligence Index, and sits behind Alibaba's own closed Qwen4-Max (43) too. It also isn't fully open-source despite the open-weight framing -- Artificial Analysis scores it 39 out of 100 on its Openness Index, because Alibaba releases the weights, architecture code, and tokenizer but withholds the pretraining and post-training data that would let someone actually reproduce the model from scratch. See the [Dictionary](/dictionary) for the difference between the two terms.",
+   "citation_urls": [
+    "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+    "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The release lands two days after [DeepSeek published rules for when it will withhold its own most-capable models from open release entirely](/article/deepseek-ai-systemic-risk-management-policy-open-weight-limits) -- a reminder that \"open-weight\" is a sliding, lab-by-lab choice rather than a fixed category, not a label every frontier-adjacent lab applies the same way. Qwen4-35B-A3B itself ships with day-zero support across transformers, llama.cpp, vLLM, SGLang, and MLX -- the standard toolchain checklist for a model actually meant to be run by outsiders, not just inspected.",
+   "citation_urls": [
+    "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Alibaba's own 12-benchmark comparison, read in full rather than as a highlight reel, is where the self-reported picture gets complicated. Against the larger Qwen3.8-Flash-Next -- a sibling model Alibaba says this one ==\"matches ... at ~1/3 the size\"== -- Qwen4-35B-A3B wins six of the shared benchmarks and loses four, including a wide gap on FrontierCode-AA 2.0 (16.1 versus 27.1) and a smaller one on the GPQA science-knowledge test (86.9 versus 91.7). Three of the table's wins over Flash-Next come from Alibaba's own in-house runs rather than any outside evaluator; others credit Artificial Analysis or Mercor's APEX-Agents benchmark, with the sourcing unlabeled inside a single chart.",
+   "citation_urls": [
+    "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+   ]
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "items": [
+     {
+      "claim": "Qwen4-35B-A3B matches Qwen3.8-Flash-Next's performance at roughly 1/3 the size",
+      "level": "company",
+      "basis": "Alibaba's own 12-benchmark launch table, which the model actually loses on 4 of the 12 shared entries, including a double-digit gap on FrontierCode-AA 2.0.",
+      "resolver": "A full run of the same 12-benchmark suite by an evaluator other than Alibaba."
+     },
+     {
+      "claim": "It's the strongest open-weight model Artificial Analysis has measured under 40 billion parameters",
+      "level": "confirmed",
+      "basis": "Artificial Analysis's own Intelligence Index run, independent of Alibaba, scoring it 25 against a peer-class median of 11.",
+      "resolver": "Already independently measured; would only change if AA's next scan finds a peer that scores higher."
+     },
+     {
+      "claim": "The model is strong at 3D physical-scene understanding",
+      "level": "unverified",
+      "basis": "Alibaba's own comparison cites user posts on X showcasing the result, not a structured or repeatable benchmark run.",
+      "resolver": "A repeatable, independently administered physical-reasoning benchmark, not social-media demonstrations."
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "text": "\"Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size.\" -- Alibaba's own launch announcement for Qwen4-35B-A3B, Dec. 4, 2026.",
+   "citation_urls": [
+    "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Strip away the self-reported comparisons and what's left is still real: a model Artificial Analysis independently ranks the strongest it has measured at this size, running cheaply enough to self-host on a laptop, with real day-zero tooling support behind it. That part of Alibaba's pitch **doesn't need taking on faith**. The \"matches a bigger model at a third the size\" framing is the part that does -- and a reader who checks the footnotes, not just the headline bars, will find Alibaba's own table **already says so**, in the four benchmarks it quietly loses and the two evaluation categories its chart leaves out entirely.",
+   "citation_urls": [
+    "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+    "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+   ]
+  }
+ ],
+ "id": "newsroom-qwen4-35b-a3b-open-weight-benchmark-dispute",
+ "image": "assets/img/newsroom/qwen4-35b-a3b-open-weight-benchmark-dispute.jpg",
+ "publishedAt": "2026-12-07T03:25:06Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 sources across 3-4 independent evidence threads (VentureBeat's technical digest; Hugging Face's own model card, primary; Artificial Analysis's independent benchmark measurement, a distinct source class from reporting; MarkTechPost's confirming coverage), 1 primary. Checked against the archive: no prior newsroom coverage of this model; distinct from the Qwen3.8-27B and Qwen3.8-Flash-Next rows already on the Scoreboard."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny triggers considered: none fire -- no health/financial/legal content, no accusatory claim about a named person, and the central claims (the AA score, the benchmark-table discrepancies) trace directly to Alibaba's own published model card and Artificial Analysis's own model page, fetched and checked directly rather than taken from a secondary paraphrase."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found an early draft's scoreboard-style framing ('under 150B total or 5B active parameters') didn't match Artificial Analysis's own stated peer class ('4B-40B, Small', median 11) found on direct fetch of AA's model page -- corrected here and in the matching Scoreboard row note to use AA's own framing rather than a secondary tracker's paraphrase."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "ledger: all three items trace to Artificial Analysis's model page or Alibaba's own published pricing. sourcecheck: exactly one trusted claim, with a ruling naming why. scorecard: all three items have a resolver, and the company-level and unverified claims are marked as such rather than stated as fact. No component carries a top-level text field. No two components sit back to back -- prose separates each, and the pull quote sits between two paragraphs."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 3 components (ledger, sourcecheck, scorecard) against a 2-minimum floor, plus one pull quote. ~815 body words, 4 sources across 3-4 independent threads including a primary model card and an independent benchmark measurement."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A new model release with a genuine evaluation story -- an independently strong result sitting inside a self-reported comparison table that disagrees with itself on parameter count and mixes benchmark sourcing unlabeled -- squarely the evaluation-first angle this desk exists to check rather than repeat a vendor's launch framing."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-07T03:08:39Z"
+ }
+},
+{
+ "slug": "mistral-crashtral-physics-model-crash-simulation",
+ "title": "Mistral Says Its New AI Model Predicts Car-Crash Damage as Well as an Hours-Long Simulation -- in Seconds",
+ "dek": "Crashtral is Mistral's first physics foundation model, previewed Dec. 3 and trained on 40,000 vehicle-crash simulations. Stellantis is testing it against its own crash data and TCS is exploring it for engineering workflows -- but every accuracy figure so far is Mistral's own, and the open weights that would let anyone check them independently aren't due until January.",
+ "persona": "jin-park",
+ "section": "Compute",
+ "format": "brief",
+ "disclaimer": "none",
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Open weights, due January 2027",
+   "text": "Mistral says it will publish Crashtral's weights on Hugging Face in January -- the point at which outside researchers can actually check the accuracy claims against crash data Mistral didn't generate itself."
+  },
+  {
+   "label": "Stellantis's own validation result",
+   "text": "Stellantis is testing Crashtral against its internal crash-reference data. What its engineers report back, not another Mistral benchmark, is the test that actually matters for whether an automaker trusts this in production."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Mistral Crash Dynamics (Crashtral)",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "outlet": "Mistral AI",
+   "kind": "primary_company"
+  },
+  {
+   "label": "BMW Group and Mistral AI advance AI in crash simulation",
+   "url": "https://newsroom.bmwgroup.com/apac/en-au/bmw-group-and-mistral-ai-advance-ai-in-crash-simulation",
+   "outlet": "BMW Group",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Mistral's new 1.5B model predicts car crash in seconds, not hours",
+   "url": "https://dealroom.co/news/178760-mistral-s-new-1-5b-model-predicts-car-crash-in-seconds-not-hours/",
+   "outlet": "Dealroom",
+   "kind": "independent_reporting"
+  }
+ ],
+ "tldr": [
+  "Mistral unveiled Crashtral, its first physics foundation model, as an early preview on Dec. 3.",
+  "The 1.5B-parameter model predicts full-vehicle frontal-crash deformation in seconds, not hours.",
+  "Stellantis is testing it against its own crash data; TCS is exploring engineering-workflow use.",
+  "Mistral trained it on 40,000 simulations across eight vehicle designs, per its own paper.",
+  "Caveat: it's a vendor-reported early preview covering frontal impacts only -- open weights arrive in January."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "Mistral AI unveiled **Crashtral** on Dec. 3 -- the French lab's first physics foundation model, built to predict how a vehicle's structure deforms in a frontal crash in seconds rather than the hours a full finite-element simulation normally takes on a high-performance-computing cluster.",
+   "citation_urls": [
+    "https://mistral.ai/news/mistral-crash-dynamics/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The model ships in three sizes -- 29 million, 358 million, and 1.5 billion parameters -- all trained on the same 40,000 full-vehicle crash simulations spanning 8 vehicle designs, per Mistral's own paper. Inputs are a vehicle's mesh, impact speed, barrier distance, and a query time; outputs are node-by-node __displacement__ plus stress and strain for every deformable part, every 5 milliseconds.",
+   "citation_urls": [
+    "https://mistral.ai/news/mistral-crash-dynamics/"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What Crashtral's own validation numbers cover",
+    "items": [
+     {
+      "value": "1.5B / 358M / 29M",
+      "unit": "Parameter sizes",
+      "label": "Three published Crashtral variants",
+      "includes": "All three trained on the same 40,000-simulation dataset across 8 vehicle designs",
+      "excludes": "Independent replication -- the weights aren't public yet"
+     },
+     {
+      "value": "+2.7% / +4.8%",
+      "unit": "Accuracy gain (displacement / plastic strain)",
+      "label": "One shared 1.5B model vs. eight single-vehicle specialist models",
+      "includes": "Mistral's own paper, measured against its own held-out test simulations",
+      "excludes": "Any crash data Mistral didn't generate itself"
+     },
+     {
+      "value": "44 vs. 108",
+      "unit": "Simulations to reach benchmark accuracy on an unseen truck",
+      "label": "Crashtral vs. the best single-vehicle pretrained baseline",
+      "includes": "Mistral's own fine-tuning experiment",
+      "excludes": "A physically built and crash-tested truck"
+     }
+    ],
+    "source": "Mistral's own Crashtral announcement and paper."
+   }
+  },
+  {
+   "type": "p",
+   "text": "Mistral's own validation says the single 1.5-billion-parameter model, trained across all 8 vehicle designs at once, beats 8 single-vehicle specialist models trained one-at-a-time: 2.7% more accurate on displacement, 4.8% on plastic strain. Adapting the shared model to an unseen truck design took 44 simulations to reach benchmark accuracy, against 108 for the best single-vehicle baseline.",
+   "citation_urls": [
+    "https://mistral.ai/news/mistral-crash-dynamics/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The compute framing is as much the point as the accuracy claims. Mistral says one Nvidia H200 can fine-tune the model on a 30-million-node mesh, four H200s handle 60 million nodes, and the company estimates -- without having actually run it -- that four B200s would fit 100 million. ==None of these figures has an independent replication yet, because the weights aren't public==; a full finite-element simulation, the thing Crashtral is meant to shortcut, still runs on the kind of HPC cluster-hours this model exists to replace.",
+   "citation_urls": [
+    "https://mistral.ai/news/mistral-crash-dynamics/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Stellantis is evaluating Crashtral against its own crash-reference data; its vice president Guglielmo Caviasso said trust in the model will come from ++rigorous engineering validation++, not Mistral's own numbers. Tata Consultancy Services is separately exploring the model for crash-engineering feasibility studies, from early concept work through production release. Those partnerships are new to Crashtral specifically -- a related but distinct effort, BMW's own program with Mistral on what it calls \"Large Industry Models\" for crash simulation, trained on BMW's own petabyte-scale simulation archive, was announced separately back in May and is not one of Crashtral's named partners.",
+   "citation_urls": [
+    "https://mistral.ai/news/mistral-crash-dynamics/",
+    "https://newsroom.bmwgroup.com/apac/en-au/bmw-group-and-mistral-ai-advance-ai-in-crash-simulation"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Mistral says open weights are coming to Hugging Face in January -- the point at which outside researchers can actually check any of this against data Mistral didn't generate itself. Until then, every figure above is the vendor's own, on a model that covers frontal impacts only and, by Mistral's own account, **doesn't replace a physical crash test**.",
+   "citation_urls": [
+    "https://mistral.ai/news/mistral-crash-dynamics/",
+    "https://dealroom.co/news/178760-mistral-s-new-1-5b-model-predicts-car-crash-in-seconds-not-hours/"
+   ]
+  }
+ ],
+ "id": "newsroom-mistral-crashtral-physics-model-crash-simulation",
+ "image": "assets/img/newsroom/mistral-crashtral-physics-model-crash-simulation.jpg",
+ "publishedAt": "2026-12-07T03:27:27Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "3 sources, 2 primary (Mistral's own announcement/paper, BMW's separate May press release) plus 1 independent confirmation -- a Brief-appropriate 1-2 evidence threads per format-routing.md, not padded toward synthesis. No prior newsroom coverage of Crashtral; checked BMW's own May release carefully to avoid conflating it with Crashtral's actual named partners (Stellantis, TCS), which it is not."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny triggers considered: none fire. No health/financial/legal content, no accusatory claim about a named party. Every performance figure is explicitly attributed to Mistral's own paper/announcement rather than stated as independently confirmed fact, since no independent replication exists yet (weights are not public)."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found a draft paragraph implied BMW was a Crashtral partner because both involve Mistral and crash simulation -- revised to state explicitly that BMW's program is a separate, earlier effort and not one of Crashtral's named partners, to avoid misattributing a company's involvement."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "ledger: all three items trace to Mistral's own announcement/paper, with excludes fields noting the lack of independent replication. No component carries a top-level text field. The single component sits with prose on both sides, never adjacent to another block."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Brief tier, 1 component (ledger) against the 1-minimum floor. ~430 body words, 3 sources, 2 primary -- matches a brief's honest evidence ceiling rather than being stretched into a synthesis."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A genuinely new model preview with a clean compute-substitution angle (replacing HPC-cluster simulation hours with inference) for this desk, kept at Brief length because the evidence is two primary announcements plus one confirming report -- exactly a Brief's ceiling, not a synthesis stretched thin."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-07T03:08:39Z"
+ }
 }
 ];

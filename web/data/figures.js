@@ -182,6 +182,18 @@ window.RTFC_FIGURES = {
       note:"Up from a reported $200M seed valuation three weeks earlier. Below the $10B+ figure The Information reported in talks two weeks before this round closed." },
     { id:"raise-typesafe-a", kind:"funding-raise-usd", value:0.87,
       label:"TypeSafe AI, Series A", slug:"typesafe-ai-870-million-series-a-7-5-billion-valuation",
-      note:"Led by Andreessen Horowitz, with Sequoia Capital and DCVC also participating." }
+      note:"Led by Andreessen Horowitz, with Sequoia Capital and DCVC also participating." },
+    { id:"raise-discovery-loop-seed", kind:"funding-raise-usd", value:1.2,
+      label:"Discovery Loop, seed round", slug:"discovery-loop-1-2-billion-seed-jeff-dean",
+      note:"Closed Dec. 2, 2026, led by Radical Ventures and Khosla Ventures. No valuation disclosed." },
+    { id:"raise-ami-labs-seed", kind:"funding-raise-usd", value:1.03,
+      label:"AMI Labs (Yann LeCun), seed round", slug:"discovery-loop-1-2-billion-seed-jeff-dean",
+      note:"Closed March 10, 2026 -- cited here as comparison context for the Discovery Loop raise, not this publication's primary story on AMI Labs." },
+    { id:"raise-ineffable-seed", kind:"funding-raise-usd", value:1.1,
+      label:"Ineffable Intelligence (David Silver), seed round", slug:"discovery-loop-1-2-billion-seed-jeff-dean",
+      note:"Closed April 27, 2026, at a $5.1B post-money valuation -- cited here as comparison context for the Discovery Loop raise, not this publication's primary story on Ineffable Intelligence." },
+    { id:"raise-thinking-machines-seed", kind:"funding-raise-usd", value:2.0,
+      label:"Thinking Machines Lab (Mira Murati), seed round", slug:"discovery-loop-1-2-billion-seed-jeff-dean",
+      note:"Closed July 2025 at a $12B valuation, led by Andreessen Horowitz -- cited here as comparison context for the Discovery Loop raise, not this publication's primary story on Thinking Machines Lab." }
   ]
 };

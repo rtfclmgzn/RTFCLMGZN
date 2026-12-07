@@ -187,6 +187,8 @@ window.RTFC_ENTITIES = {
       kind:"open-weights model", access:"open-weights" },
     { re:/\bQwen3\.8-Omni-Flash\b/i, name:"Qwen3.8-Omni-Flash", maker:"Alibaba", makerKey:"alibaba",
       kind:"omni-modal model", access:"closed" },
+    { re:/\bQwen4-35B-A3B\b/i, name:"Qwen4-35B-A3B", maker:"Alibaba", makerKey:"alibaba",
+      kind:"open-weights model", access:"open-weights" },
     { re:/\bQwen\b/i, name:"Qwen", maker:"Alibaba", makerKey:"alibaba",
       kind:"model family", access:"open-weights" },
     { re:/\bERNIE\b/i, name:"ERNIE", maker:"Baidu", makerKey:"baidu",
@@ -207,6 +209,8 @@ window.RTFC_ENTITIES = {
       kind:"1T-parameter open-weights MoE frontier model", access:"open-weights-pending" },
     { re:/\bMistral Large\b/i, name:"Mistral Large", maker:"Mistral AI", makerKey:"mistral",
       kind:"frontier model", access:"partial" },
+    { re:/\bCrashtral\b|\bMistral Crash Dynamics\b/i, name:"Crashtral", maker:"Mistral AI", makerKey:"mistral",
+      kind:"physics foundation model", access:"open-weights-pending" },
 
     // --- Reflection AI ---
     { re:/\bReflection(?:'s| AI's)? Beam\b/i, name:"Beam", maker:"Reflection AI", makerKey:"reflection",
