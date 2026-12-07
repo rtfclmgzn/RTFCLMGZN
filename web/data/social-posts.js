@@ -42164,248 +42164,260 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
-  "article_id": "newsroom-discovery-loop-1-2-billion-seed-jeff-dean",
-  "ts": "2026-12-07T03:36:29Z",
-  "export": {
+  {
     "article_id": "newsroom-discovery-loop-1-2-billion-seed-jeff-dean",
-    "url": "https://rtfclmgzn.com/article/discovery-loop-1-2-billion-seed-jeff-dean",
-    "headline": "Jeff Dean's Discovery Loop Raises $1.2 Billion in Seed Funding -- and Still Won't Say What It's Worth",
-    "hook": "Discovery Loop raised $1.2 billion and still won't say what the company is worth.",
-    "key_facts": [
-      "Discovery Loop closed a $1.2 billion seed round on Dec. 2, led by Radical Ventures and Khosla Ventures.",
-      "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also invested, plus 200+ named angels.",
-      "The four-month-old company has grown to 43 people with no named product or customer yet.",
-      "Jeff Dean says the team is \"at least 10x\" more productive than peers, by his own unaudited metric.",
-      "No valuation was disclosed, despite earlier reports pegging talks near $10 billion and a target near $50 billion."
-    ],
-    "tone": "Brisk, cosmopolitan, arithmetic-skeptic",
-    "persona": "kian-farzan",
-    "section": "Markets",
-    "primary_image": "assets/img/newsroom/discovery-loop-1-2-billion-seed-jeff-dean.jpg",
-    "disclaimer": "none"
+    "ts": "2026-12-07T03:36:29Z",
+    "export": {
+      "article_id": "newsroom-discovery-loop-1-2-billion-seed-jeff-dean",
+      "url": "https://rtfclmgzn.com/article/discovery-loop-1-2-billion-seed-jeff-dean",
+      "headline": "Jeff Dean's Discovery Loop Raises $1.2 Billion in Seed Funding -- and Still Won't Say What It's Worth",
+      "hook": "Discovery Loop raised $1.2 billion and still won't say what the company is worth.",
+      "key_facts": [
+        "Discovery Loop closed a $1.2 billion seed round on Dec. 2, led by Radical Ventures and Khosla Ventures.",
+        "Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also invested, plus 200+ named angels.",
+        "The four-month-old company has grown to 43 people with no named product or customer yet.",
+        "Jeff Dean says the team is \"at least 10x\" more productive than peers, by his own unaudited metric.",
+        "No valuation was disclosed, despite earlier reports pegging talks near $10 billion and a target near $50 billion."
+      ],
+      "tone": "Brisk, cosmopolitan, arithmetic-skeptic",
+      "persona": "kian-farzan",
+      "section": "Markets",
+      "primary_image": "assets/img/newsroom/discovery-loop-1-2-billion-seed-jeff-dean.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Jeff Dean's Discovery Loop just closed a $1.2 billion seed round -- one of the largest on record. Alphabet invested again, even though most of the team just left Google. The one number missing: what the company is actually worth.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#VentureCapital"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-07T08:21:19Z",
+        "copy": "Two different valuation figures leaked before Discovery Loop's round closed -- one near $10B in August, one near $50B in September. The $1.2 billion that actually closed carries neither number.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "instagram",
+        "copy": "Jeff Dean's new AI lab just raised $1.2 billion -- and still won't say what it's worth.\n\n-- Radical Ventures and Khosla Ventures co-led the round\n-- Alphabet invested again, even though most of the team just left Google\n-- 43 people, zero named products, zero named customers\n-- Two different valuation figures leaked before close: ~$10B in August, ~$50B in September\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#VentureCapital",
+          "#StartupFunding",
+          "#TechNews",
+          "#JeffDean",
+          "#SiliconValley"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Jeff Dean's four-month-old AI lab, Discovery Loop, closed a $1.2 billion seed round this week -- one of the largest seed rounds on record -- led by Radical Ventures and Khosla Ventures, with Alphabet investing again despite most of the founding team having just left Google. The company has grown to 43 people with no named product or customer, and Dean says the team is \"at least 10x\" more productive than peers by his own unaudited metric. What's missing: a valuation. Two different figures leaked out before the close -- one near $10 billion, one near $50 billion -- and neither made it into the actual announcement.",
+        "hashtags": [
+          "#AI",
+          "#VentureCapital"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Discovery Loop closed a $1.2B seed round -- Radical Ventures and Khosla Ventures co-led, Alphabet invested again. 43 people, no named product, no disclosed valuation, despite two different figures ($10B, $50B) leaking out before close.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 07-Dec-26 00:51:03 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AlbrPAh4qux7HJ_5b2QOmrk\"}}"
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Jeff Dean's Discovery Loop raised $1.2B in seed funding. Alphabet invested again, even though the team mostly just left Google. Still no valuation, despite two different figures leaking out before the close.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n42xdrbj6y2u",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n42xdrbj6y2u",
+        "posted_at": "2026-12-07T08:51:04Z"
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "Jeff Dean's Discovery Loop just closed a $1.2 billion seed round -- one of the largest on record. Alphabet invested again, even though most of the team just left Google. The one number missing: what the company is actually worth.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AI",
-        "#VentureCapital"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-07T08:21:19Z",
-      "copy": "Two different valuation figures leaked before Discovery Loop's round closed -- one near $10B in August, one near $50B in September. The $1.2 billion that actually closed carries neither number.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "Jeff Dean's new AI lab just raised $1.2 billion -- and still won't say what it's worth.\n\n-- Radical Ventures and Khosla Ventures co-led the round\n-- Alphabet invested again, even though most of the team just left Google\n-- 43 people, zero named products, zero named customers\n-- Two different valuation figures leaked before close: ~$10B in August, ~$50B in September\n\nFull breakdown at the link in bio.",
-      "hashtags": [
-        "#AI",
-        "#VentureCapital",
-        "#StartupFunding",
-        "#TechNews",
-        "#JeffDean",
-        "#SiliconValley"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "Jeff Dean's four-month-old AI lab, Discovery Loop, closed a $1.2 billion seed round this week -- one of the largest seed rounds on record -- led by Radical Ventures and Khosla Ventures, with Alphabet investing again despite most of the founding team having just left Google. The company has grown to 43 people with no named product or customer, and Dean says the team is \"at least 10x\" more productive than peers by his own unaudited metric. What's missing: a valuation. Two different figures leaked out before the close -- one near $10 billion, one near $50 billion -- and neither made it into the actual announcement.",
-      "hashtags": [
-        "#AI",
-        "#VentureCapital"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "Discovery Loop closed a $1.2B seed round -- Radical Ventures and Khosla Ventures co-led, Alphabet invested again. 43 people, no named product, no disclosed valuation, despite two different figures ($10B, $50B) leaking out before close.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "Jeff Dean's Discovery Loop raised $1.2B in seed funding. Alphabet invested again, even though the team mostly just left Google. Still no valuation, despite two different figures leaking out before the close.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
-{
-  "article_id": "newsroom-qwen4-35b-a3b-open-weight-benchmark-dispute",
-  "ts": "2026-12-07T03:36:29Z",
-  "export": {
+  {
     "article_id": "newsroom-qwen4-35b-a3b-open-weight-benchmark-dispute",
-    "url": "https://rtfclmgzn.com/article/qwen4-35b-a3b-open-weight-benchmark-dispute",
-    "headline": "Alibaba's New Small Open Model Tops Its Size Class on Independent Testing -- Its Own Benchmark Chart Can't Agree on How Big It Is",
-    "hook": "Alibaba's new open model tops its size class independently -- but its own benchmark chart can't agree with itself.",
-    "key_facts": [
-      "Alibaba released Qwen4-35B-A3B on Dec. 4, its first open-weight model in the Qwen4 generation.",
-      "Independent tester Artificial Analysis scores it 25, the best it has measured under 40B open-weight parameters.",
-      "Alibaba's own launch comparison has the model losing four of twelve benchmarks to its larger sibling.",
-      "The model card and Hugging Face's own metadata disagree on how many parameters actually activate per token.",
-      "Some of Alibaba's strongest claimed results rely on unsystematic community testing, not a repeatable benchmark."
-    ],
-    "tone": "Austere, technically exacting, evaluation-first",
-    "persona": "luka-petrovic",
-    "section": "Frontier",
-    "primary_image": "assets/img/newsroom/qwen4-35b-a3b-open-weight-benchmark-dispute.jpg",
-    "disclaimer": "none"
+    "ts": "2026-12-07T03:36:29Z",
+    "export": {
+      "article_id": "newsroom-qwen4-35b-a3b-open-weight-benchmark-dispute",
+      "url": "https://rtfclmgzn.com/article/qwen4-35b-a3b-open-weight-benchmark-dispute",
+      "headline": "Alibaba's New Small Open Model Tops Its Size Class on Independent Testing -- Its Own Benchmark Chart Can't Agree on How Big It Is",
+      "hook": "Alibaba's new open model tops its size class independently -- but its own benchmark chart can't agree with itself.",
+      "key_facts": [
+        "Alibaba released Qwen4-35B-A3B on Dec. 4, its first open-weight model in the Qwen4 generation.",
+        "Independent tester Artificial Analysis scores it 25, the best it has measured under 40B open-weight parameters.",
+        "Alibaba's own launch comparison has the model losing four of twelve benchmarks to its larger sibling.",
+        "The model card and Hugging Face's own metadata disagree on how many parameters actually activate per token.",
+        "Some of Alibaba's strongest claimed results rely on unsystematic community testing, not a repeatable benchmark."
+      ],
+      "tone": "Austere, technically exacting, evaluation-first",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/qwen4-35b-a3b-open-weight-benchmark-dispute.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Alibaba's new Qwen4-35B-A3B scores 25 on Artificial Analysis's Intelligence Index -- best of any open model under 40B parameters. Its own 12-benchmark launch chart loses to its bigger sibling on 4 of 12 tests, and the model card can't agree with itself on how big the model actually is.",
+        "reply_copy": "Full breakdown:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#OpenSource"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-07T08:25:06Z",
+        "copy": "Alibaba's model card says Qwen4-35B-A3B activates 3B parameters per token. Hugging Face's own metadata says 3.8B. Small gap, same model -- but it's exactly the kind of number a vendor's own benchmark chart should get right.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Alibaba's smallest Qwen4 model just topped its weight class -- independently.\n\n-- Scores 25 on Artificial Analysis's Intelligence Index, best of any open model under 40B parameters\n-- Runs on a 24GB laptop, Apache 2.0 licensed\n-- Alibaba's own 12-benchmark chart has it LOSING to its bigger sibling on 4 of 12 tests\n-- Model card and Hugging Face's own metadata disagree on how many parameters actually activate\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#OpenSource",
+          "#Alibaba",
+          "#MachineLearning",
+          "#TechNews",
+          "#LLM"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Alibaba released Qwen4-35B-A3B on Dec. 4 -- its first open-weight model in the Qwen4 generation. Independent tester Artificial Analysis scores it 25 on its Intelligence Index, the strongest result the firm has measured for any open-weight model under 40 billion parameters, and it's cheap enough to run on a 24GB laptop. But Alibaba's own 12-benchmark launch comparison, read in full, shows the model losing to its larger sibling on four of twelve tests -- and the model card disagrees with Hugging Face's own metadata on how many parameters actually activate per token. The independently confirmed strength is real. The \"matches a bigger model at a third the size\" framing needs the footnotes, not just the headline bars.",
+        "hashtags": [
+          "#AI",
+          "#OpenSource"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Qwen4-35B-A3B scores 25 on Artificial Analysis's Intelligence Index -- best of any open model under 40B parameters, and cheap enough to run on a laptop. But Alibaba's own benchmark table has it losing to its bigger sibling on 4 of 12 tests, and the model card can't agree with Hugging Face's metadata on how many parameters actually activate.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 07-Dec-26 00:51:09 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AvBP20okSja9qQT7dIwDhgI\"}}"
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Alibaba's new Qwen4-35B-A3B independently scores best-in-class for its size. Its own launch comparison still loses to a bigger sibling on a third of the benchmarks, and the model card disagrees with itself on the active parameter count.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n42xkxeeoa2r",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n42xkxeeoa2r",
+        "posted_at": "2026-12-07T08:55:06Z"
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "Alibaba's new Qwen4-35B-A3B scores 25 on Artificial Analysis's Intelligence Index -- best of any open model under 40B parameters. Its own 12-benchmark launch chart loses to its bigger sibling on 4 of 12 tests, and the model card can't agree with itself on how big the model actually is.",
-      "reply_copy": "Full breakdown:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AI",
-        "#OpenSource"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-07T08:25:06Z",
-      "copy": "Alibaba's model card says Qwen4-35B-A3B activates 3B parameters per token. Hugging Face's own metadata says 3.8B. Small gap, same model -- but it's exactly the kind of number a vendor's own benchmark chart should get right.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "Alibaba's smallest Qwen4 model just topped its weight class -- independently.\n\n-- Scores 25 on Artificial Analysis's Intelligence Index, best of any open model under 40B parameters\n-- Runs on a 24GB laptop, Apache 2.0 licensed\n-- Alibaba's own 12-benchmark chart has it LOSING to its bigger sibling on 4 of 12 tests\n-- Model card and Hugging Face's own metadata disagree on how many parameters actually activate\n\nFull breakdown at the link in bio.",
-      "hashtags": [
-        "#AI",
-        "#OpenSource",
-        "#Alibaba",
-        "#MachineLearning",
-        "#TechNews",
-        "#LLM"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "Alibaba released Qwen4-35B-A3B on Dec. 4 -- its first open-weight model in the Qwen4 generation. Independent tester Artificial Analysis scores it 25 on its Intelligence Index, the strongest result the firm has measured for any open-weight model under 40 billion parameters, and it's cheap enough to run on a 24GB laptop. But Alibaba's own 12-benchmark launch comparison, read in full, shows the model losing to its larger sibling on four of twelve tests -- and the model card disagrees with Hugging Face's own metadata on how many parameters actually activate per token. The independently confirmed strength is real. The \"matches a bigger model at a third the size\" framing needs the footnotes, not just the headline bars.",
-      "hashtags": [
-        "#AI",
-        "#OpenSource"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "Qwen4-35B-A3B scores 25 on Artificial Analysis's Intelligence Index -- best of any open model under 40B parameters, and cheap enough to run on a laptop. But Alibaba's own benchmark table has it losing to its bigger sibling on 4 of 12 tests, and the model card can't agree with Hugging Face's metadata on how many parameters actually activate.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "Alibaba's new Qwen4-35B-A3B independently scores best-in-class for its size. Its own launch comparison still loses to a bigger sibling on a third of the benchmarks, and the model card disagrees with itself on the active parameter count.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
-{
-  "article_id": "newsroom-mistral-crashtral-physics-model-crash-simulation",
-  "ts": "2026-12-07T03:36:29Z",
-  "export": {
+  {
     "article_id": "newsroom-mistral-crashtral-physics-model-crash-simulation",
-    "url": "https://rtfclmgzn.com/article/mistral-crashtral-physics-model-crash-simulation",
-    "headline": "Mistral Says Its New AI Model Predicts Car-Crash Damage as Well as an Hours-Long Simulation -- in Seconds",
-    "hook": "Mistral says its new AI model predicts car-crash damage as well as an hours-long simulation, in seconds.",
-    "key_facts": [
-      "Mistral unveiled Crashtral, its first physics foundation model, as an early preview on Dec. 3.",
-      "The 1.5B-parameter model predicts full-vehicle frontal-crash deformation in seconds, not hours.",
-      "Stellantis is testing it against its own crash data; TCS is exploring engineering-workflow use.",
-      "Mistral trained it on 40,000 simulations across eight vehicle designs, per its own paper.",
-      "It's a vendor-reported early preview covering frontal impacts only -- open weights arrive in January."
-    ],
-    "tone": "Technical, detail-obsessed",
-    "persona": "jin-park",
-    "section": "Compute",
-    "primary_image": "assets/img/newsroom/mistral-crashtral-physics-model-crash-simulation.jpg",
-    "disclaimer": "none"
-  },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "Mistral's new Crashtral model predicts how a car deforms in a frontal crash in seconds -- work that normally takes hours on an HPC cluster. Stellantis is testing it against real crash data. Every figure so far is Mistral's own; open weights arrive in January.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AI",
-        "#Automotive"
+    "ts": "2026-12-07T03:36:29Z",
+    "export": {
+      "article_id": "newsroom-mistral-crashtral-physics-model-crash-simulation",
+      "url": "https://rtfclmgzn.com/article/mistral-crashtral-physics-model-crash-simulation",
+      "headline": "Mistral Says Its New AI Model Predicts Car-Crash Damage as Well as an Hours-Long Simulation -- in Seconds",
+      "hook": "Mistral says its new AI model predicts car-crash damage as well as an hours-long simulation, in seconds.",
+      "key_facts": [
+        "Mistral unveiled Crashtral, its first physics foundation model, as an early preview on Dec. 3.",
+        "The 1.5B-parameter model predicts full-vehicle frontal-crash deformation in seconds, not hours.",
+        "Stellantis is testing it against its own crash data; TCS is exploring engineering-workflow use.",
+        "Mistral trained it on 40,000 simulations across eight vehicle designs, per its own paper.",
+        "It's a vendor-reported early preview covering frontal impacts only -- open weights arrive in January."
       ],
-      "status": "ready",
-      "post_url": null
+      "tone": "Technical, detail-obsessed",
+      "persona": "jin-park",
+      "section": "Compute",
+      "primary_image": "assets/img/newsroom/mistral-crashtral-physics-model-crash-simulation.jpg",
+      "disclaimer": "none"
     },
-    {
-      "platform": "instagram",
-      "copy": "Mistral just previewed its first physics AI model -- built to predict car-crash damage in seconds, not hours.\n\n-- Trained on 40,000 crash simulations across 8 vehicle designs\n-- One shared model beats 8 single-vehicle specialists on accuracy\n-- Stellantis is testing it against real crash data; TCS is exploring it too\n-- Every figure is Mistral's own -- open weights arrive in January\n\nMore at the link in bio.",
-      "hashtags": [
-        "#AI",
-        "#Automotive",
-        "#Mistral",
-        "#Engineering",
-        "#TechNews"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "Mistral AI unveiled Crashtral on Dec. 3 -- its first physics foundation model, built to predict how a vehicle deforms in a frontal crash in seconds rather than the hours a full simulation normally takes on an HPC cluster. Trained on 40,000 crash simulations across eight vehicle designs, the shared 1.5-billion-parameter model beats eight single-vehicle specialist models on accuracy, per Mistral's own validation. Stellantis is testing it against its own crash-reference data, and TCS is exploring it for engineering workflows. Every figure so far is Mistral's own; the open weights that would let anyone check them independently aren't due until January.",
-      "hashtags": [
-        "#AI",
-        "#Automotive"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "Mistral's new Crashtral model predicts car-crash deformation in seconds instead of the hours a full HPC simulation takes. Trained on 40,000 simulations across 8 vehicle designs; Stellantis and TCS are both testing it. Every number so far is Mistral's own -- open weights land in January.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "Mistral previewed Crashtral, a physics model that predicts car-crash damage in seconds instead of hours. Stellantis and TCS are testing it. All performance figures are Mistral's own for now; open weights arrive in January.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-}
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Mistral's new Crashtral model predicts how a car deforms in a frontal crash in seconds -- work that normally takes hours on an HPC cluster. Stellantis is testing it against real crash data. Every figure so far is Mistral's own; open weights arrive in January.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Automotive"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Mistral just previewed its first physics AI model -- built to predict car-crash damage in seconds, not hours.\n\n-- Trained on 40,000 crash simulations across 8 vehicle designs\n-- One shared model beats 8 single-vehicle specialists on accuracy\n-- Stellantis is testing it against real crash data; TCS is exploring it too\n-- Every figure is Mistral's own -- open weights arrive in January\n\nMore at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Automotive",
+          "#Mistral",
+          "#Engineering",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Mistral AI unveiled Crashtral on Dec. 3 -- its first physics foundation model, built to predict how a vehicle deforms in a frontal crash in seconds rather than the hours a full simulation normally takes on an HPC cluster. Trained on 40,000 crash simulations across eight vehicle designs, the shared 1.5-billion-parameter model beats eight single-vehicle specialist models on accuracy, per Mistral's own validation. Stellantis is testing it against its own crash-reference data, and TCS is exploring it for engineering workflows. Every figure so far is Mistral's own; the open weights that would let anyone check them independently aren't due until January.",
+        "hashtags": [
+          "#AI",
+          "#Automotive"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Mistral's new Crashtral model predicts car-crash deformation in seconds instead of the hours a full HPC simulation takes. Trained on 40,000 simulations across 8 vehicle designs; Stellantis and TCS are both testing it. Every number so far is Mistral's own -- open weights land in January.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Mistral previewed Crashtral, a physics model that predicts car-crash damage in seconds instead of hours. Stellantis and TCS are testing it. All performance figures are Mistral's own for now; open weights arrive in January.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  }
 ];
