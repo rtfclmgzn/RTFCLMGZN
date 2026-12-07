@@ -42005,7 +42005,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -42044,22 +42044,26 @@ window.RTFC_SOCIAL_POSTS = [
           "#DeepSeek",
           "#AISafety"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122138413023396947",
+        "remote_id": "1238977099292018_122138413023396947",
+        "posted_at": "2026-12-07T00:34:47Z"
       },
       {
         "platform": "threads",
         "copy": "DeepSeek's new AI Systemic Risk Management Policy sorts its own models into L1-L3 risk tiers across four domains. Only L3 can block an open-weight release outright; L2+ needs a 7-member ethics committee to sign off. First time a major Chinese lab has put this in writing -- but the thresholds themselves stay private.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 06-Dec-26 15:09:39 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A5CwQWR5hld_I0Qn8_cXor-\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 06-Dec-26 16:34:52 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AEXMYenh54fgUsCi_M71uPc\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "DeepSeek published formal rules for when it won't open-source a model: L1-L3 risk tiers, four domains, a 7-member ethics committee gating anything L2+. The thresholds themselves aren't public yet.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n423mjacx42z",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n423mjacx42z",
+        "posted_at": "2026-12-07T00:34:53Z"
       }
     ]
   },
@@ -42097,7 +42101,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -42125,8 +42129,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#Labor",
           "#TechNews"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DgoJUItDEZi/",
+        "remote_id": "18650576233002669",
+        "posted_at": "2026-12-07T00:30:29Z"
       },
       {
         "platform": "facebook",
@@ -42135,22 +42141,26 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIJobs",
           "#Insurance"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122138411751396947",
+        "remote_id": "1238977099292018_122138411751396947",
+        "posted_at": "2026-12-07T00:30:43Z"
       },
       {
         "platform": "threads",
         "copy": "Challenger's AI-cited layoff count is up 160% this year to 142,393 through November. The real shift: insurers announced 5,711 AI-linked cuts last month, the biggest single-sector month on record, as AI-cited cuts jumped from 2.9% of October's total to 28% of November's.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 06-Dec-26 15:09:39 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A9dSQCuWnGeqDUkvLyKDIsJ\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 06-Dec-26 16:30:48 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AttGK-DdhlpSPfDAzfMdEki\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "AI-cited layoffs up 160% this year to 142,393 through November. The new wrinkle: insurers, not tech, led November with 5,711 AI-linked cuts -- Challenger's largest single-sector month ever.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n423fbsow42j",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n423fbsow42j",
+        "posted_at": "2026-12-07T00:30:51Z"
       }
     ]
   }
