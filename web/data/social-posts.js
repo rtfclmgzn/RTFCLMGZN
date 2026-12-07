@@ -42198,7 +42198,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -42213,7 +42213,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -42245,8 +42245,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Discovery Loop closed a $1.2B seed round -- Radical Ventures and Khosla Ventures co-led, Alphabet invested again. 43 people, no named product, no disclosed valuation, despite two different figures ($10B, $50B) leaking out before close.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 07-Dec-26 00:51:03 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AlbrPAh4qux7HJ_5b2QOmrk\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 07-Dec-26 15:09:05 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A8B-XhMg8z4pa0uAgWlg7qb\"}}"
       },
       {
         "platform": "bluesky",
@@ -42335,8 +42335,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Qwen4-35B-A3B scores 25 on Artificial Analysis's Intelligence Index -- best of any open model under 40B parameters, and cheap enough to run on a laptop. But Alibaba's own benchmark table has it losing to its bigger sibling on 4 of 12 tests, and the model card can't agree with Hugging Face's metadata on how many parameters actually activate.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 07-Dec-26 00:51:09 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AvBP20okSja9qQT7dIwDhgI\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 07-Dec-26 15:09:05 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A4oFGVPVYm-lt4402x9OLz_\"}}"
       },
       {
         "platform": "bluesky",
@@ -42415,8 +42415,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Mistral previewed Crashtral, a physics model that predicts car-crash damage in seconds instead of hours. Stellantis and TCS are testing it. All performance figures are Mistral's own for now; open weights arrive in January.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n44hbzyblj2y",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n44hbzyblj2y",
+        "posted_at": "2026-12-07T23:09:06Z"
       }
     ]
   }
