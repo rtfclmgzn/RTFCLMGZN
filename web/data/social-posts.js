@@ -43032,7 +43032,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Megaspeed"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -43075,7 +43077,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "DOJ's new superseding indictment adds a third defendant, Shuwei Shao, and names Megaspeed directly for the first time -- as the destination for billions in diverted Nvidia server tech. Neither Nvidia nor Megaspeed itself is charged. Shao and Chang are fugitives; Liaw has pleaded not guilty.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 08-Dec-26 15:41:44 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ak0jr8tFQ5M0882jghakN1s\"}}"
       },
       {
         "platform": "threads",
@@ -43088,8 +43092,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "DOJ's new superseding indictment adds a third defendant and names Megaspeed directly for the first time, over billions in diverted Nvidia server tech. Nvidia and Megaspeed itself still aren't charged.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n46zldyugg2d",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n46zldyugg2d",
+        "posted_at": "2026-12-08T23:41:45Z"
       }
     ]
   },
@@ -43124,7 +43130,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Grok"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -43154,13 +43162,17 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "The New York Times sued Elon Musk's SpaceXSI (formerly xAI) Dec. 7, alleging Grok trained on millions of its articles without permission and reproduces paywalled reporting through live search. It's the Times' 4th AI copyright suit. The ask: damages plus destruction of the trained models.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 08-Dec-26 15:41:50 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AtITwYzn6MLgB16PcbCmwje\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "The New York Times sued Elon Musk's SpaceXSI (formerly xAI) Dec. 7, alleging Grok was trained on millions of its articles without permission. It's the Times' 4th AI copyright suit -- and wants the trained models destroyed.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n46zskfbif23",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n46zskfbif23",
+        "posted_at": "2026-12-08T23:45:47Z"
       }
     ]
   },
