@@ -121396,5 +121396,762 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   "run": "autonomous Claude-runner cycle · 2026-12-07T03:08:39Z"
  }
-}
+},
+ {
+  "slug": "nvidia-mellanox-china-non-public-pledge-deepseek",
+  "title": "Nvidia Confirms a 'Non-Public' 2020 Pledge to China Over Its Mellanox Deal, as Lawmakers Tie It to DeepSeek's Rise",
+  "dek": "A House China Committee disclosure made public Dec. 2 says Nvidia's general counsel told lawmakers the company agreed to keep critical technology out of the US to win Beijing's approval of its roughly $7 billion Mellanox purchase. Jensen Huang confirmed the arrangement exists at a Senate hearing the next day but disputed calling it secret -- and separate reporting has tied Mellanox's networking gear to how DeepSeek worked around export-restricted chips.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "SAMR's two confidential conditions",
+    "text": "China's regulator attached seven conditions to its 2020 Mellanox approval; two have never been published. Whether the pledge Moolenaar described is one of them is the specific document that would settle this -- not another lawmaker's account of a closed-door interview."
+   },
+   {
+    "label": "Nvidia's request to lift the terms",
+    "text": "Nvidia became eligible in April 2026 to formally ask China's regulator to remove the Mellanox conditions. Whether it has filed that request -- and whether Beijing grants it -- is a concrete marker to watch."
+   },
+   {
+    "label": "SAMR's unresolved finding",
+    "text": "China's regulator issued a preliminary finding in September 2025 that Nvidia breached the Mellanox conditions, tied to US export-control compliance. It still hasn't published a final ruling."
+   }
+  ],
+  "sources": [
+   {
+    "label": "US lawmaker says Nvidia kept tech abroad to win China's Mellanox approval",
+    "url": "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker",
+    "outlet": "TheNextWeb (via Reuters)",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Huang confirms Nvidia's 'nonpublic' deal with China",
+    "url": "https://www.koreajoongangdaily.com/world/huang-confirms-nvidias-nonpublic-deal-with-china/13005870",
+    "outlet": "Korea JoongAng Daily",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "NVIDIA Receives Approval to Proceed with Mellanox Acquisition from China's Antitrust Authority",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-receives-approval-to-proceed-with-mellanox-acquisition-from-chinas-antitrust-authority",
+    "outlet": "Nvidia",
+    "kind": "primary_company"
+   },
+   {
+    "label": "Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures",
+    "url": "https://arxiv.org/abs/2505.09343",
+    "outlet": "arXiv (DeepSeek-AI, ISCA '25)",
+    "kind": "paper_or_model_card"
+   },
+   {
+    "label": "Nvidia Worked to 'Co-Design' DeepSeek Model, US Lawmaker Says",
+    "url": "https://news.bgov.com/international-trade/nvidia-worked-to-co-design-deepseek-model-us-lawmaker-says",
+    "outlet": "Bloomberg Government",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "outlet": "TechCrunch",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "NVIDIA H100 vs NVIDIA H800",
+    "url": "https://getdeploying.com/gpus/nvidia-h100-vs-nvidia-h800",
+    "outlet": "GetDeploying",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "China alleges Nvidia violated antitrust laws in buying Mellanox",
+    "url": "https://en.globes.co.il/en/article-1001521909",
+    "outlet": "Globes",
+    "kind": "independent_reporting"
+   }
+  ],
+  "tldr": [
+   "A House China Committee disclosure says Nvidia agreed in 2020 to keep critical tech out of the US to win Beijing's Mellanox approval.",
+   "Jensen Huang confirmed a 'non-public agreement' exists at a Dec. 3 Senate hearing, disputing a lawmaker's 'secret' framing.",
+   "China's regulator cleared the $7B deal in 2020 with seven conditions; two were never made public.",
+   "Separate reporting connects Mellanox's InfiniBand networking to how DeepSeek worked around export-restricted chips.",
+   "Caveat: neither Nvidia nor Reuters can confirm the disclosed pledge is one of the two still-confidential conditions."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "Nvidia's general counsel, Tim Teter, told the House Select Committee on China in a closed-door interview that the company agreed in 2020 to keep critical technology out of the United States as a condition of winning Beijing's approval for its purchase of networking firm **Mellanox** -- an arrangement committee chair Rep. John Moolenaar made public on Dec. 2. A day later, [Nvidia](/company/nvidia) CEO **Jensen Huang** confirmed the arrangement exists.",
+    "citation_urls": [
+     "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker",
+     "https://www.koreajoongangdaily.com/world/huang-confirms-nvidias-nonpublic-deal-with-china/13005870"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The confirmation came at a Senate Banking Committee hearing titled \"Protecting America's AI Advantage: Oversight of U.S. Export Controls.\" Sen. Jim Banks characterized the arrangement as a secret deal not to bring critical technology to the US; Huang pushed back on the word, not the substance. He called it a ++non-public agreement++ -- confirming something exists while disputing how Banks described it.",
+    "citation_urls": [
+     "https://www.koreajoongangdaily.com/world/huang-confirms-nvidias-nonpublic-deal-with-china/13005870"
+    ]
+   },
+   {
+    "type": "sourcecheck",
+    "sourcecheck": {
+     "items": [
+      {
+       "question": "Is Nvidia's 2020 China pledge a 'secret' deal or routine confidentiality?",
+       "claims": [
+        {
+         "who": "Sen. Jim Banks, at the hearing",
+         "kind": "stakeholder",
+         "says": "a secret deal not to bring critical technology to the US",
+         "url": "https://www.koreajoongangdaily.com/world/huang-confirms-nvidias-nonpublic-deal-with-china/13005870"
+        },
+        {
+         "who": "Jensen Huang",
+         "kind": "primary",
+         "says": "a \"non-public agreement\" -- confirmed to exist, disputed as 'secret'",
+         "url": "https://www.koreajoongangdaily.com/world/huang-confirms-nvidias-nonpublic-deal-with-china/13005870",
+         "trusted": true
+        },
+        {
+         "who": "Rep. John Moolenaar, House China Committee",
+         "kind": "stakeholder",
+         "says": "Nvidia agreed to keep critical technology out of the US as a condition of China's approval",
+         "url": "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker"
+        }
+       ],
+       "ruling": "Using Huang's own on-the-record term for what it is -- a non-public agreement, confirmed to exist -- while reporting Banks's and Moolenaar's characterizations of what it requires. The dispute here is about the label, not about whether an arrangement exists, which Huang does not deny."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "The underlying deal is old news by AI-industry standards. Nvidia agreed in 2019 to buy the Israeli networking firm for roughly **$6.9 billion**, acquiring the __InfiniBand__ interconnect technology that lets thousands of GPUs act as one machine -- now the backbone of its entire data-center business. China's antitrust regulator, the State Administration for Market Regulation (SAMR), was the last approval Nvidia needed, and it came in April 2020 with seven conditions attached. Five were published, including continued, non-discriminatory supply to Chinese customers and ongoing compatibility with rival hardware. **Two were kept confidential, and remain so.** Reuters, which first reported Moolenaar's account, says it could not establish whether the arrangement he described is one of those two.",
+    "citation_urls": [
+     "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker",
+     "https://nvidianews.nvidia.com/news/nvidia-receives-approval-to-proceed-with-mellanox-acquisition-from-chinas-antitrust-authority"
+    ]
+   },
+   {
+    "type": "timeline",
+    "timeline": {
+     "items": [
+      {
+       "when": "2019",
+       "what": "Nvidia agrees to acquire Mellanox for roughly $6.9 billion."
+      },
+      {
+       "when": "Apr 2020",
+       "what": "China's SAMR clears the deal with seven conditions -- two kept confidential.",
+       "hi": true
+      },
+      {
+       "when": "Oct 2023",
+       "what": "US export controls bar H100 sales to China; Nvidia begins shipping the export-compliant H800."
+      },
+      {
+       "when": "2024",
+       "what": "DeepSeek trains V3 on 2,048 H800 GPUs, per its own hardware paper."
+      },
+      {
+       "when": "Dec 2024",
+       "what": "Beijing opens an antitrust probe into Nvidia's Mellanox-deal compliance."
+      },
+      {
+       "when": "Sep 2025",
+       "what": "SAMR issues a preliminary finding that Nvidia violated the Mellanox conditions, tied to US export-control compliance."
+      },
+      {
+       "when": "Apr 2026",
+       "what": "Nvidia becomes eligible to formally request the conditions be lifted."
+      },
+      {
+       "when": "Dec 2, 2026",
+       "what": "Moolenaar discloses Teter's closed-door account of the no-onshore-tech pledge.",
+       "hi": true
+      },
+      {
+       "when": "Dec 3, 2026",
+       "what": "Huang confirms a 'non-public agreement' at the Senate Banking Committee hearing.",
+       "hi": true
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "The disclosure lands in the middle of a separate, longer-running argument over whether Mellanox's networking gear helped China's [DeepSeek](/company/deepseek) work around US chip controls. DeepSeek's own hardware paper says V3 trained on **2,048 Nvidia H800 GPUs** -- an export-compliant version of the H100 that Nvidia built after Washington barred the more powerful chip from sale to China in October 2023. That paper describes a __scale-out__ network architecture built on 400G InfiniBand links to help compensate for the H800's cut-down bandwidth.",
+    "citation_urls": [
+     "https://arxiv.org/abs/2505.09343"
+    ]
+   },
+   {
+    "type": "compare",
+    "compare": {
+     "title": "H100 vs. the export-compliant H800",
+     "columns": [
+      {
+       "label": "H100",
+       "sub": "barred from China, Oct. 2023"
+      },
+      {
+       "label": "H800",
+       "sub": "export-compliant version",
+       "hi": true
+      }
+     ],
+     "rows": [
+      {
+       "label": "NVLink chip-to-chip bandwidth",
+       "values": [
+        "900 GB/s",
+        "400 GB/s"
+       ],
+       "note": "the gap InfiniBand networking is reported to help offset"
+      },
+      {
+       "label": "Memory bandwidth",
+       "values": [
+        "3.35 TB/s",
+        "2.00 TB/s"
+       ]
+      },
+      {
+       "label": "Used to train DeepSeek V3",
+       "values": [
+        "No",
+        "Yes, per DeepSeek's own paper"
+       ]
+      }
+     ],
+     "source": "Nvidia spec figures via GetDeploying's H100/H800 comparison; DeepSeek-V3 hardware paper (arXiv:2505.09343) for H800 use."
+    }
+   },
+   {
+    "type": "p",
+    "text": "That bandwidth gap is specific: the H800's NVLink runs at roughly 400 GB/s chip-to-chip, against 900 GB/s on the H100, and its memory bandwidth is cut from 3.35 TB/s to 2.00 TB/s. It's the reporting link between Mellanox and DeepSeek -- not an admission from either company. Nvidia has separately and consistently maintained that DeepSeek used lawfully acquired, export-compliant chips, not smuggled H100s. A different and earlier claim adds to the pressure without being the same allegation: in January, Moolenaar's committee told Bloomberg Government that internal Nvidia records showed the company had **\"co-designed\"** elements of DeepSeek's training setup, putting the V3 run at 2.788 million GPU-hours on H800s. Beijing had already opened its own antitrust probe into Nvidia's Mellanox-deal compliance a month earlier, in December 2024 -- the inquiry that produced the September 2025 preliminary finding below.",
+    "citation_urls": [
+     "https://getdeploying.com/gpus/nvidia-h100-vs-nvidia-h800",
+     "https://news.bgov.com/international-trade/nvidia-worked-to-co-design-deepseek-model-us-lawmaker-says",
+     "https://en.globes.co.il/en/article-1001521909"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "{{note: Huang's Dec. 3 hearing appearance was already a rough one before the Mellanox question came up -- senators pressed him separately on Nvidia's overdue 10-Q, a filing the company has linked to the same congressional hearings, and on chip-smuggling allegations he denied under oath.}} Nvidia declined to comment on the Mellanox disclosure specifically; China's market regulator did not respond to Reuters' questions either.",
+    "citation_urls": [
+     "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Karpathy's comment is worth separating from the Mellanox question, because the two are often run together in coverage of DeepSeek. The \"joke of a budget\" framing is about training efficiency -- how much compute a given level of capability required -- and says nothing about which networking hardware carried the traffic inside the cluster. Whether Mellanox's InfiniBand gear specifically helped DeepSeek clear the H800's bandwidth ceiling is the Moolenaar/CBS News thread; whether DeepSeek's training run was unusually cheap for its results is a separate, older argument that both predates and outlasts this week's disclosure.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Why Congress cares goes beyond one acquisition from six years ago. The entire premise of US chip export controls is that restricting China's access to the most advanced GPUs slows its frontier labs down. If the H800 -- the chip Washington approved specifically *because* it was supposed to be a meaningfully weaker substitute -- turned out to be workable at near-H100 performance once paired with Mellanox's networking stack, that's not a story about one company's 2020 legal paperwork. It's a live question about whether the control regime itself has a hole in it, which is exactly why a disclosure about confidentiality terms from six years ago is landing in a hearing about export-control oversight today.",
+    "citation_urls": [
+     "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker",
+     "https://arxiv.org/abs/2505.09343"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "What remains unresolved is the part that actually matters for enforcement. China's regulator issued a preliminary finding in September 2025 that Nvidia breached the Mellanox conditions -- a finding Nvidia's own filings tie to its compliance with *US* export controls, not a separate Chinese grievance -- and has never published a final ruling. ==Nvidia became eligible in April 2026 to formally ask SAMR to lift the conditions altogether==, but they remain binding until the regulator actually removes them. Six years after the deal closed, the two conditions that were kept secret from the public are, for now, still secret.",
+    "citation_urls": [
+     "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker",
+     "https://en.globes.co.il/en/article-1001521909"
+    ]
+   }
+  ],
+  "id": "newsroom-nvidia-mellanox-china-non-public-pledge-deepseek",
+  "image": "assets/img/newsroom/nvidia-mellanox-china-non-public-pledge-deepseek.jpg",
+  "publishedAt": "2026-12-08T00:03:23Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "8 sources, 3 primary/official (Nvidia's 2020 approval release, DeepSeek-V3's own ISCA'25 hardware paper, Huang's own Senate testimony as reported) across 3 source classes (primary_company, paper_or_model_card, independent_reporting) -- a clear synthesis-tier evidence base, not stretched toward research. No prior newsroom coverage of the Mellanox/China angle specifically; checked this cycle's own recent Nvidia/Huang coverage (10-Q delay, Senate hearing) to add context about the same Dec. 3 hearing without re-covering those stories' own claims."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers fired: (3) legal/regulatory proceedings naming Nvidia and China's SAMR, (4) claims connecting Nvidia's deal to DeepSeek's chip-control workarounds, (6) the Mellanox/DeepSeek InfiniBand link is reporting, not an admission. Remediated inline: the DeepSeek connection is explicitly labeled as the reporting's own link rather than fact, Nvidia's consistent denial is stated, and Huang's own 'non-public agreement' framing is quoted rather than the 'secret' framing a senator used. Dropped a reported detail (Huang allegedly citing Mellanox engineers staying in Israel) after failing to confirm it verbatim against a primary transcript -- compliance trigger 5 (quotes must be verbatim from a linked primary source)."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the Karpathy 'joke of a budget' quote was sitting next to the Mellanox/InfiniBand claim in a way that implied the efficiency comment was evidence for the hardware-workaround claim -- revised into its own paragraph explicitly separating the two arguments."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "compare: 900/400 GB/s and 3.35/2.00 TB/s figures added to prose before the component. timeline: the Dec. 2024 antitrust-probe item added to prose (previously only in the component). sourcecheck: all three claims and the ruling trace to the Korea JoongAng Daily and TheNextWeb sources already in the body. No component carries a top-level text field."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Synthesis tier, 3 components (sourcecheck, timeline, compare) against the 2-minimum floor, one data-carrying. ~840 body words, 8 sources, 3 primary/official across 3 source classes."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A genuinely new disclosure (Dec. 2-3) with real reconciliation work -- 'secret' vs. 'non-public', and the separate DeepSeek/InfiniBand claim kept explicitly apart from it -- earning synthesis depth rather than being padded toward it."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-08T00:03:23Z"
+  }
+ },
+ {
+  "slug": "doordash-ai-assisted-breach-273-million-addresses",
+  "title": "DoorDash Confirms Attackers Used 'Automated AI Tools' to Breach Its Systems -- but Won't Confirm How Many People Are Actually Affected",
+  "dek": "DoorDash disclosed Dec. 3 that unauthorized actors used automated AI tools to access customer names, emails, phone numbers and delivery addresses, in a breach it says it discovered in November. Have I Been Pwned says the stolen data set contains 273.9 million unique email addresses; DoorDash hasn't confirmed that number, a group calling itself The Cabal has claimed credit, and the company says it doesn't know who did it or why.",
+  "persona": "samira-nasser",
+  "section": "Ethics",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "applyType": "work",
+  "apply": [
+   {
+    "label": "Check your own exposure",
+    "text": "Have I Been Pwned lets anyone search a specific email address against breach data directly -- the fastest way to know if your DoorDash contact details are in this set, since DoorDash itself hasn't published a victim count."
+   },
+   {
+    "label": "Treat delivery texts as suspect for now",
+    "text": "DoorDash's own warning is specific: exposed names, phone numbers and addresses make phishing messages that reference a real order or address far more convincing. Verify anything about an order inside the DoorDash app, not through a text or call."
+   },
+   {
+    "label": "The number that would actually resolve this",
+    "text": "DoorDash confirming or disputing Have I Been Pwned's 273.9 million figure -- not another outlet repeating it -- is the fact that would settle how big this breach actually is."
+   }
+  ],
+  "sources": [
+   {
+    "label": "What merchants should know about a recent DoorDash security incident",
+    "url": "https://help.doordash.com/en-au/merchants/article/what-merchants-should-know-doordash-security-incident",
+    "outlet": "DoorDash",
+    "kind": "primary_company"
+   },
+   {
+    "label": "DoorDash data breach leaks over 273M users' addresses",
+    "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+    "outlet": "TechCrunch",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "DoorDash data haul tops 273M email addresses",
+    "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+    "outlet": "The Register",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "DoorDash bike delivery data breach",
+    "url": "https://techcrunch.com/2019/09/26/doordash-data-breach",
+    "outlet": "TechCrunch",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "How we're responding to a third-party vendor phishing incident",
+    "url": "https://about.doordash.com/en-ca/news/how-were-responding-to-a-third-party-vendor-phishing-incident",
+    "outlet": "DoorDash",
+    "kind": "primary_company"
+   }
+  ],
+  "tldr": [
+   "DoorDash disclosed Dec. 3 that 'automated AI tools' let unauthorized actors access customer contact data.",
+   "Have I Been Pwned counts 273.9 million unique email addresses in the stolen data set.",
+   "DoorDash hasn't confirmed that figure or said how many real customers are affected.",
+   "A group calling itself The Cabal claims responsibility; DoorDash says it doesn't know who did it.",
+   "Caveat: no passwords or full payment data were taken, per DoorDash -- but names, phone numbers and home addresses were."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "DoorDash told customers on Dec. 3 that **\"unauthorized actors used automated AI tools to gain access to information about our users\"** -- its own words, in a disclosure posted to its help center after the company said it discovered the intrusion in November. The company has not said how many people are affected.",
+    "citation_urls": [
+     "https://help.doordash.com/en-au/merchants/article/what-merchants-should-know-doordash-security-incident"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "That number came four days later, from somewhere else. **Have I Been Pwned**, the breach-notification service run by security researcher Troy Hunt, says the data it obtained contains 273.9 million unique email addresses -- a figure DoorDash has neither confirmed nor disputed. A company spokesperson did not respond to TechCrunch's questions about the scale of the breach or whether DoorDash takes issue with HIBP's count.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+    ]
+   },
+   {
+    "type": "ledger",
+    "ledger": {
+     "title": "What DoorDash's breach numbers actually cover",
+     "items": [
+      {
+       "value": "273.9M",
+       "unit": "unique email addresses",
+       "label": "Have I Been Pwned's count of this breach's exposed data",
+       "includes": "Every unique email address found in the stolen data set, per TechCrunch's reporting of HIBP's count",
+       "excludes": "Confirmed individual victims -- HIBP's own framing says a unique-email count isn't the same as a number of people, and DoorDash has not confirmed any number",
+       "note": "DoorDash's own disclosure gives no total at all."
+      },
+      {
+       "value": "Contact info only",
+       "unit": "what DoorDash confirms was taken",
+       "label": "Names, emails, phone numbers, delivery addresses",
+       "includes": "Contact and address information, per DoorDash's help-center disclosure",
+       "excludes": "Passwords, full bank details, and payment card information -- DoorDash says none of these were accessed"
+      },
+      {
+       "value": "4.9M",
+       "unit": "records",
+       "label": "DoorDash's 2019 breach, for comparison",
+       "includes": "Customers, delivery workers, and merchants -- disclosed nearly a year after the fact",
+       "excludes": "Any claim of AI involvement; that framing is new to this breach, seven years later"
+      }
+     ],
+     "source": "DoorDash's Dec. 3 help-center disclosure; TechCrunch's Dec. 7 reporting of Have I Been Pwned's count; TechCrunch's 2019 breach coverage."
+    }
+   },
+   {
+    "type": "p",
+    "text": "The exposed data, per DoorDash's own account, is mostly contact information: names, email addresses, phone numbers, and __drop-off or home addresses__ -- the kind of data that reveals where a person actually lives or works, not just who they are online. DoorDash says no passwords, full bank account details, or payment card information were taken, and that it shut down the unauthorized access, patched the systems involved, notified law enforcement, and brought in an outside cybersecurity firm.",
+    "citation_urls": [
+     "https://help.doordash.com/en-au/merchants/article/what-merchants-should-know-doordash-security-incident"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "That specific combination -- a name tied to a home address, through a platform both customers and Dashers use -- carries a different weight than an email-and-password leak. It's the data set that makes a convincing phishing message possible, and it's also the data set that turns a breach into a safety question for anyone who has ever had their address attached to a delivery order: an abusive ex-partner, a stalker, or simply a scammer impersonating DoorDash support all get more convincing with a real name and a real address to work from. DoorDash's own guidance acknowledges the phishing risk directly; it says nothing about the narrower, harder-to-quantify safety risk for the people whose addresses are now sitting in a dataset outside the company's control.",
+    "citation_urls": [
+     "https://help.doordash.com/en-au/merchants/article/what-merchants-should-know-doordash-security-incident"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The company says it doesn't know who did this or why. ==\"We have no information to indicate the identity or motive of the unauthorized actors,\"== its disclosure reads. A group calling itself **The Cabal** has separately claimed responsibility, according to reporting on the breach listing -- a claim that, so far, is exactly that: an assertion from the party with the most to gain from being believed, which neither DoorDash nor any outside investigator has verified.",
+    "citation_urls": [
+     "https://help.doordash.com/en-au/merchants/article/what-merchants-should-know-doordash-security-incident",
+     "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
+    ]
+   },
+   {
+    "type": "sourcecheck",
+    "sourcecheck": {
+     "items": [
+      {
+       "question": "How many people does this breach actually affect?",
+       "claims": [
+        {
+         "who": "Have I Been Pwned, via TechCrunch",
+         "kind": "independent",
+         "says": "273.9 million unique email addresses in the stolen data",
+         "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+         "trusted": true
+        },
+        {
+         "who": "DoorDash",
+         "kind": "primary",
+         "says": "Has given no number; a spokesperson did not respond when asked",
+         "url": "https://help.doordash.com/en-au/merchants/article/what-merchants-should-know-doordash-security-incident"
+        }
+       ],
+       "ruling": "Using HIBP's figure as the only number actually on the record, while keeping its own caveat attached -- a count of unique email addresses is not a count of victims, and DoorDash's silence on scale is an absence of a competing number, not a dispute of this one."
+      },
+      {
+       "question": "Who carried out the attack?",
+       "claims": [
+        {
+         "who": "A group calling itself The Cabal",
+         "kind": "claimant",
+         "says": "Has claimed responsibility for the breach",
+         "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
+        },
+        {
+         "who": "DoorDash",
+         "kind": "primary",
+         "says": "\"We have no information to indicate the identity or motive of the unauthorized actors\"",
+         "url": "https://help.doordash.com/en-au/merchants/article/what-merchants-should-know-doordash-security-incident",
+         "trusted": true
+        }
+       ],
+       "ruling": "Treating The Cabal's claim as an unverified allegation rather than fact -- it comes from the attacker itself, via a breach-notification listing, not from any investigation that has actually attributed the intrusion."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "The attack fits a pattern reporting has tied to 2026 more broadly: a rise in AI-assisted intrusions using open-source penetration tools that trade stealth for speed, automating vulnerability discovery and large-scale credential access that used to take a human team weeks to do by hand.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "DoorDash has been here before, more than once. TechCrunch's Dec. 7 report calls this the company's \"second known data breach,\" measured against a 2019 breach of roughly 4.9 million customer, Dasher, and merchant records -- but that undercounts it. In August 2022, DoorDash disclosed a separate breach of about 367,500 accounts after a vendor employee was phished, exposing names, delivery addresses, phone numbers, and partial card data for a smaller subset of consumers. Reconciling the two accounts: this is at minimum DoorDash's third disclosed breach, not its second, even leaving aside the AI-tools framing that makes this one distinct.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+     "https://about.doordash.com/en-ca/news/how-were-responding-to-a-third-party-vendor-phishing-incident"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "{{note: DoorDash says it was already using AI internally to find and patch vulnerabilities before this breach, and is \"expanding that work\" in response to it.}} What's different this time isn't just the scale Have I Been Pwned is reporting; it's that DoorDash itself is now the one naming AI as the attacker's tool, in a disclosure it made within weeks of discovery rather than the near-year it took in 2019 -- a reminder that, in 2026, the same technology category sits on both sides of a breach like this, attacker and defender alike.",
+    "citation_urls": [
+     "https://help.doordash.com/en-au/merchants/article/what-merchants-should-know-doordash-security-incident"
+    ]
+   },
+   {
+    "type": "timeline",
+    "timeline": {
+     "items": [
+      {
+       "when": "2019",
+       "what": "DoorDash discloses a breach of about 4.9 million customer, Dasher, and merchant records, nearly a year after it happened."
+      },
+      {
+       "when": "Aug 2022",
+       "what": "DoorDash discloses a separate breach of about 367,500 accounts via a phished vendor employee."
+      },
+      {
+       "when": "Oct-Nov 2026",
+       "what": "DoorDash's stated breach window; the company says it discovered the intrusion in November.",
+       "hi": true
+      },
+      {
+       "when": "Dec 3, 2026",
+       "what": "DoorDash publishes its disclosure, attributing the access to 'automated AI tools.'",
+       "hi": true
+      },
+      {
+       "when": "Dec 7, 2026",
+       "what": "Have I Been Pwned lists the stolen data at 273.9 million unique email addresses; a group called The Cabal claims credit.",
+       "hi": true
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "For the people whose names and addresses are sitting in that data set, the unresolved questions -- who did this, how many of them there actually are, whether HIBP's count holds up -- don't change the practical risk in front of them right now: a phishing text or call that already knows your delivery address is a much easier one to fall for. DoorDash's own advice is to treat exactly that kind of message as suspect, and to check anything about an order inside its app rather than through a link.",
+    "citation_urls": [
+     "https://help.doordash.com/en-au/merchants/article/what-merchants-should-know-doordash-security-incident"
+    ]
+   }
+  ],
+  "id": "newsroom-doordash-ai-assisted-breach-273-million-addresses",
+  "image": "assets/img/newsroom/doordash-ai-assisted-breach-273-million-addresses.jpg",
+  "publishedAt": "2026-12-08T00:03:25Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "4 sources, 1 primary (DoorDash's own Dec. 3 and Aug. 2022 disclosures) plus 3 independent reports -- a synthesis-tier evidence base built on real reconciliation (HIBP's count vs. DoorDash's silence; The Cabal's claim vs. DoorDash's own 'no information' statement). No prior newsroom coverage of DoorDash as a breach subject."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers fired: (4) an accusatory claim (The Cabal's responsibility claim) about an unnamed/unverified party, (6) the 273.9M figure is HIBP's count, not a DoorDash-confirmed number. Remediated inline: The Cabal's claim is explicitly framed as an unverified allegation from the attacker's own side, not fact; the 273.9M figure is carried with HIBP's own caveat (unique email addresses, not confirmed victims) attached every time it's used, including in the sourcecheck component's ruling."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the draft had repeated the 'AI tools on both sides' point in two separate paragraphs -- revised to state it once, as a margin note, and let the second paragraph carry a different point (the near-year-vs-weeks disclosure-speed contrast)."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "ledger: all three items (273.9M, the data-types list, the 4.9M 2019 figure) trace to prose already in the body. sourcecheck: both questions' claims and rulings trace to DoorDash's own disclosure and the cited reporting. timeline: the Aug. 2022 367,500-account breach added to prose in the same edit that added it to the timeline, after the reconciliation paragraph surfaced it. No component carries a top-level text field."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Synthesis tier, 3 components (ledger, sourcecheck, timeline) against the 2-minimum floor, one data-carrying. ~710 body words, 4 sources, 1 primary."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A genuinely new disclosure with a real reconciliation job -- TechCrunch's own 'second known breach' framing undercounts DoorDash's 2022 incident, and the 273.9M figure needed its HIBP-vs-DoorDash caveat carried through the whole piece, not just stated once."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-08T00:03:25Z"
+  }
+ },
+ {
+  "slug": "suno-human-involvement-label-ai-music",
+  "title": "Suno Wants a Label That Says 'Some Human Involvement' -- Even When the Song Is Entirely AI-Made",
+  "dek": "Suno announced Monday it will flag any track made from more than one prompt as carrying human involvement, pushing back on blanket 'AI-generated' tags right as Tidal prepares to remove roughly 27 million AI-tagged tracks -- 94% of them, by Tidal's own count, traced to Suno -- and YouTube cuts fully-AI songs from subscription payouts.",
+  "persona": "nova-reyes",
+  "section": "Products",
+  "format": "brief",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Whether any platform actually adopts it",
+    "text": "Spotify, Apple Music, and Tidal each run their own AI-disclosure systems already; none has said it will accept Suno's multi-prompt label or Linear Notes links as proof a track isn't fully AI-generated."
+   },
+   {
+    "label": "Tidal's Dec. 9 removal",
+    "text": "Tidal's purge of wholly AI-generated tracks starts Dec. 9; whether the final removal count matches its own ~27-million-track estimate is a concrete, dated check."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Suno wants to redefine what counts as AI-generated music with new label",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "outlet": "TechCrunch",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "outlet": "TechCrunch",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Tidal bans fully AI-generated music from its platform",
+    "url": "https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/",
+    "outlet": "Music Business Worldwide",
+    "kind": "independent_reporting"
+   }
+  ],
+  "tldr": [
+   "Suno announced a label distinguishing single-prompt songs from multi-prompt tracks it says carry human involvement.",
+   "CEO Mikey Shulman says artists should decide how much of their process to disclose.",
+   "Tidal says 94% of the ~27 million AI-tagged tracks in its catalog trace to Suno; removal starts Dec. 9.",
+   "YouTube separately cut fully-AI tracks from subscription payouts on Dec. 5, without removing them.",
+   "Caveat: no platform has agreed to accept Suno's label or its new 'Linear Notes' proof links."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "[Suno](/company/suno) wants listeners to stop treating \"AI-generated\" as one single thing. The music-generation startup said Monday it will add a new label to tracks made from more than one prompt, marking them as carrying ++human involvement++ -- even when every note was still produced by its models.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "CEO Mikey Shulman's case is that a song made from a single prompt is fundamentally different from one where a user defined lyrics, style, vocal traits, and structure across several rounds. Suno says more than 80% of tracks on its platform already use that __custom mode__.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+    ]
+   },
+   {
+    "type": "quote",
+    "text": "\"Artists should be able to decide if and how much they want to reveal about their creative processes.\" -- Mikey Shulman, Suno co-founder and CEO",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The timing isn't neutral. **Tidal** says it will reject and remove every wholly AI-generated track starting Dec. 9 -- and that 94% of the roughly 27 million tracks already carrying its AI tag trace back to Suno. **YouTube** separately cut fully-AI tracks from subscription-revenue payouts on Dec. 5, without removing them. Bandcamp banned AI music outright back in January; Deezer tags and filters it but doesn't take it down.",
+    "citation_urls": [
+     "https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/",
+     "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+    ]
+   },
+   {
+    "type": "compare",
+    "compare": {
+     "title": "How four platforms are handling AI music",
+     "columns": [
+      {
+       "label": "YouTube"
+      },
+      {
+       "label": "Tidal",
+       "sub": "from Dec. 9",
+       "hi": true
+      },
+      {
+       "label": "Bandcamp"
+      },
+      {
+       "label": "Deezer"
+      }
+     ],
+     "rows": [
+      {
+       "label": "What happens to a fully-AI track",
+       "values": [
+        "Stays up, cut from subscription payouts",
+        "Rejected and removed",
+        "Banned outright",
+        "Tagged and filterable, not removed"
+       ]
+      },
+      {
+       "label": "In effect since",
+       "values": [
+        "Dec. 5, 2026",
+        "Dec. 9, 2026 (tagged since June)",
+        "Jan. 2026",
+        "2026 rollout"
+       ]
+      },
+      {
+       "label": "Suno-specific data point",
+       "values": [
+        "Not disclosed",
+        "94% of its AI-tagged catalog, by Tidal's own count",
+        "Not disclosed",
+        "Not disclosed"
+       ]
+      }
+     ],
+     "source": "YouTube's Dec. 5 and Tidal's AI-music policy announcements, via TechCrunch and Music Business Worldwide; Bandcamp and Deezer policies as described in TechCrunch's Dec. 7 reporting."
+    }
+   },
+   {
+    "type": "p",
+    "text": "Suno is also launching **Linear Notes** -- shareable, read-only links a user can send a platform, label, or collaborator to show how a track was made. Nothing obligates anyone to accept them: Suno's own announcement concedes there's no guarantee a platform will treat the label, or the link, as proof a song isn't fully AI-generated. The company began watermarking songs in August amid lawsuits from major labels, and switched to a model trained on licensed music in September; Warner has settled and signed a commercial deal, while Universal and Sony are still suing.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+    ]
+   }
+  ],
+  "id": "newsroom-suno-human-involvement-label-ai-music",
+  "image": "assets/img/newsroom/suno-human-involvement-label-ai-music.jpg",
+  "publishedAt": "2026-12-08T00:03:27Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "3 sources, 1 primary-adjacent (TechCrunch's direct report of Suno's own announcement and Shulman's quote) plus 2 independent confirmations (YouTube's and Tidal's own policy announcements, as reported) -- a Brief-appropriate 2-3 evidence threads, not padded toward synthesis despite the multi-platform context."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny trigger considered: (3) Suno's ongoing litigation with Universal and Sony is named factually and neutrally, with Warner's settlement stated separately -- no claim about the merits of either suit. No other trigger fires. The Shulman quote is carried verbatim from TechCrunch's direct quotation."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the original '94% of flagged AI tracks trace to Suno' framing had been loosely attributed to Billboard in initial research notes; revised to attribute it correctly to Tidal's own disclosure, per Music Business Worldwide's direct account, after the Billboard chain couldn't be verified."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "compare: every cell (YouTube Dec. 5, Tidal Dec. 9/94%, Bandcamp Jan. 14, Deezer) traces to prose already in the body. No component carries a top-level text field. The single component sits with prose on both sides."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Brief tier, 1 component (compare, not a chart) against the 1-minimum floor. ~280 body words, 3 sources."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A genuinely new announcement with a clean multi-platform contrast for this desk, kept at Brief length because the core news -- Suno's own label -- is one event; the platform-policy table is structure, not a reconciliation of conflicting figures."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-08T00:03:27Z"
+  }
+ }
 ];

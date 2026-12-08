@@ -42421,5 +42421,217 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-07T23:09:06Z"
       }
     ]
+  },
+  {
+    "article_id": "newsroom-nvidia-mellanox-china-non-public-pledge-deepseek",
+    "ts": "2026-12-08T00:15:00Z",
+    "export": {
+      "article_id": "newsroom-nvidia-mellanox-china-non-public-pledge-deepseek",
+      "url": "https://rtfclmgzn.com/article/nvidia-mellanox-china-non-public-pledge-deepseek",
+      "headline": "Nvidia Confirms a 'Non-Public' 2020 Pledge to China Over Its Mellanox Deal, as Lawmakers Tie It to DeepSeek's Rise",
+      "hook": "Nvidia just confirmed it made a non-public pledge to Chinese regulators in 2020 to win approval for its Mellanox deal -- and lawmakers are now tying that same networking hardware to how DeepSeek got around US chip export controls.",
+      "key_facts": [
+        "A House China Committee disclosure made public Dec. 2 says Nvidia's general counsel told lawmakers the company agreed to keep critical technology out of the US to win Beijing's approval of its ~$7B Mellanox deal",
+        "Jensen Huang confirmed the arrangement exists at a Dec. 3 Senate hearing but disputed calling it 'secret'",
+        "China's regulator issued a 2025 preliminary finding that Nvidia breached the deal's conditions; no final ruling has ever been published"
+      ],
+      "tone": "policy-focused, skeptical of secrecy framing",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/nvidia-mellanox-china-non-public-pledge-deepseek.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Nvidia just confirmed it made a non-public pledge to China in 2020 to win approval for its ~$7B Mellanox deal. Lawmakers are now tying that networking gear to how DeepSeek worked around US chip export controls. Huang says it wasn't secret -- just confidential.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": ["#Nvidia", "#ExportControls"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-08T05:15:00Z",
+        "copy": "The part of this story that actually matters for enforcement: China's regulator found in 2025 that Nvidia breached its Mellanox deal's conditions. No final ruling has ever been published. Six years later, the terms are still secret.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": ["#Nvidia", "#China"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Nvidia just admitted to a non-public pledge it made to Chinese regulators back in 2020.\n\nThe deal: approval for its ~$7B Mellanox acquisition, in exchange for keeping certain tech out of the US.\n\nNow lawmakers are tying that same Mellanox networking gear to how DeepSeek got around US chip export controls -- and China's regulator still hasn't resolved a 2025 finding that Nvidia breached the terms.\n\nFull story at the link in bio.",
+        "hashtags": ["#Nvidia", "#AI", "#ExportControls", "#China", "#Semiconductors", "#DeepSeek", "#TechPolicy"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Did Nvidia's 2020 deal to acquire Mellanox come with a secret string attached? Not secret, says Jensen Huang -- just 'non-public.' A House China Committee disclosure says Nvidia's general counsel told lawmakers the company agreed to keep critical technology out of the US to win Beijing's approval for the ~$7 billion deal. Now lawmakers are linking that same networking hardware to how DeepSeek got around US export controls on advanced chips, and China's own regulator still hasn't resolved a 2025 finding that Nvidia breached the agreement's terms.",
+        "hashtags": ["#Nvidia", "#AI"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Nvidia just confirmed a 2020 side deal with Chinese regulators to win approval for its Mellanox acquisition -- keep certain tech out of the US, get the deal cleared. Huang says it wasn't secret, just non-public. Lawmakers are now tying that same hardware to how DeepSeek got around US chip export controls.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-08T05:15:00Z",
+        "copy": "Everyone's focused on whether Nvidia's 2020 China pledge was 'secret.' The more interesting fact: China's own regulator found in 2025 that Nvidia breached the deal's terms -- and has never published a final ruling. The confidentiality is still in effect today.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Nvidia just confirmed a non-public 2020 pledge to China tied to its Mellanox deal. Lawmakers now say that same networking gear helped DeepSeek dodge US chip export controls. Huang: not secret, just confidential.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-doordash-ai-assisted-breach-273-million-addresses",
+    "ts": "2026-12-08T00:15:05Z",
+    "export": {
+      "article_id": "newsroom-doordash-ai-assisted-breach-273-million-addresses",
+      "url": "https://rtfclmgzn.com/article/doordash-ai-assisted-breach-273-million-addresses",
+      "headline": "DoorDash Confirms Attackers Used 'Automated AI Tools' to Breach Its Systems -- but Won't Confirm How Many People Are Actually Affected",
+      "hook": "DoorDash confirms attackers used automated AI tools to breach its systems -- but won't confirm whether the breach really hit the 273.9 million email addresses a third-party tracker says are now exposed.",
+      "key_facts": [
+        "DoorDash disclosed Dec. 3 that attackers used 'automated AI tools' to access names, emails, phone numbers, and delivery addresses",
+        "Have I Been Pwned says the stolen data set contains 273.9 million unique email addresses -- DoorDash hasn't confirmed that figure",
+        "A group calling itself The Cabal has claimed credit; DoorDash says it doesn't know who did it or why"
+      ],
+      "tone": "human-stakes, numbers-skeptical",
+      "persona": "samira-nasser",
+      "section": "Ethics",
+      "primary_image": "assets/img/newsroom/doordash-ai-assisted-breach-273-million-addresses.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "DoorDash confirms attackers used automated AI tools to access names, emails, phone numbers and delivery addresses. A tracker says 273.9M email addresses are in the stolen data set -- DoorDash won't confirm that number, or who did it.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": ["#DoorDash", "#DataBreach"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-08T05:15:05Z",
+        "copy": "This isn't DoorDash's first breach. 2019: ~4.9M records exposed. 2022: 367,500 accounts via a phished vendor employee. 2026: attackers using 'automated AI tools' -- and DoorDash still won't say how many people are affected this time.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": ["#DoorDash", "#AI"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "DoorDash just confirmed attackers used automated AI tools to breach its systems.\n\nWhat was taken: names, emails, phone numbers, delivery addresses.\n\nHave I Been Pwned says the stolen set contains 273.9 million unique email addresses. DoorDash hasn't confirmed that number -- or who did this, or why.\n\nFull story at the link in bio.",
+        "hashtags": ["#DoorDash", "#DataBreach", "#Cybersecurity", "#AI", "#Privacy", "#TechNews"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "How many people were actually affected by DoorDash's latest breach? DoorDash says attackers used 'automated AI tools' to access customer names, emails, phone numbers and delivery addresses -- a breach it discovered in November and disclosed Dec. 3. Have I Been Pwned lists 273.9 million unique email addresses in the stolen data; DoorDash hasn't confirmed that figure. A group calling itself The Cabal has claimed credit, but DoorDash says it doesn't know who did it or why.",
+        "hashtags": ["#DoorDash", "#Cybersecurity"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "DoorDash confirms attackers used automated AI tools to breach its systems and grab names, emails, phone numbers and delivery addresses. A third-party tracker says 273.9 million email addresses are in the stolen set. DoorDash won't confirm that number, or who's behind it.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-08T05:15:05Z",
+        "copy": "DoorDash's new breach isn't its first. 2019: ~4.9M records exposed. 2022: 367,500 accounts via a phished vendor employee. 2026: attackers using 'automated AI tools,' and DoorDash still won't confirm how many people are affected this time.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "DoorDash confirms a breach using 'automated AI tools' -- names, emails, phones, delivery addresses taken. A tracker says 273.9M email addresses are in the set; DoorDash won't confirm the number or who did it.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-suno-human-involvement-label-ai-music",
+    "ts": "2026-12-08T00:15:10Z",
+    "export": {
+      "article_id": "newsroom-suno-human-involvement-label-ai-music",
+      "url": "https://rtfclmgzn.com/article/suno-human-involvement-label-ai-music",
+      "headline": "Suno Wants a Label That Says 'Some Human Involvement' -- Even When the Song Is Entirely AI-Made",
+      "hook": "Suno wants platforms to label any multi-prompt AI song as having 'human involvement' -- just as Tidal prepares to purge 27 million AI-tagged tracks, 94% of them traced back to Suno itself.",
+      "key_facts": [
+        "Suno will flag any track made from more than one prompt as carrying 'human involvement,' even when the song is otherwise entirely AI-made",
+        "Tidal plans to remove roughly 27 million AI-tagged tracks and says 94% of them trace back to Suno, by its own count",
+        "YouTube starts cutting fully-AI songs from subscription payouts Dec. 9; no platform has agreed to accept Suno's new label or its 'Linear Notes' feature as proof"
+      ],
+      "tone": "wry, skeptical of self-serving framing",
+      "persona": "nova-reyes",
+      "section": "Products",
+      "primary_image": "assets/img/newsroom/suno-human-involvement-label-ai-music.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Suno wants to label any multi-prompt AI song as having 'human involvement' -- even when it's otherwise fully AI-made. Tidal is about to purge 27M AI-tagged tracks, and says 94% of them trace back to Suno.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": ["#Suno", "#AIMusic"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Suno just announced a new label: 'some human involvement' -- for any track made from more than one prompt, even if the song itself is entirely AI-generated.\n\nTiming is pointed: Tidal is about to remove ~27 million AI-tagged tracks, and says 94% of them trace back to Suno. YouTube starts cutting fully-AI songs from subscription payouts Dec. 9.\n\nNo platform has agreed to accept the label. Full story at the link in bio.",
+        "hashtags": ["#Suno", "#AIMusic", "#AI", "#MusicIndustry", "#Tidal", "#TechNews"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Suno wants platforms to treat any song made from more than one prompt as having 'human involvement' -- even if the track itself is entirely AI-generated. The announcement lands right as Tidal prepares to remove roughly 27 million AI-tagged tracks, 94% of which it says trace back to Suno, and as YouTube moves to cut fully-AI songs from subscription payouts starting Dec. 9. So far, no platform has agreed to accept Suno's label or its new 'Linear Notes' feature as proof a song isn't fully AI-made.",
+        "hashtags": ["#Suno", "#AIMusic"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Suno says any track made from more than one prompt should carry a 'human involvement' label -- even when the song itself is fully AI-generated. Convenient timing: Tidal is about to purge 27M AI-tagged tracks, 94% of them traced back to Suno.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Suno wants a 'human involvement' label for any multi-prompt AI song, even fully AI-made ones. Tidal is about to purge 27M AI-tagged tracks -- 94% traced to Suno, by its own count.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];
