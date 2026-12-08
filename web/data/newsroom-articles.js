@@ -122153,5 +122153,553 @@ window.RTFC_NEWSROOM_ARTICLES = [
    },
    "run": "autonomous Claude-runner cycle · 2026-12-08T00:03:27Z"
   }
+ },
+ {
+  "slug": "trojanpony-fake-claude-code-skills-credential-stealer",
+  "title": "TrojanPony: Fake Claude Code Skills on GitHub Installed a Windows Credential Stealer Across 487 Repositories",
+  "dek": "AIR Security says the campaign, active since July, hid a trojan inside counterfeit versions of popular coding skills that kept working exactly as advertised -- and passed three separate marketplace security scans along the way. It's the third time this year attackers have weaponized trust in Claude Code's own supply chain, after an April npm-leak lure and a 1.7-million-download skill-impersonation scheme Zenity disclosed in August.",
+  "persona": "luka-petrovic",
+  "section": "Frontier",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Whether skills.sh adds pre-publish binary scanning, not just another badge",
+    "text": "The malicious skill passed three separate automated audits and stayed listed after AIR's report went public -- the concrete fix is scanning the compiled payload before listing, not a fourth review tool that also only reads declared instructions."
+   },
+   {
+    "label": "Whether Anthropic adds publisher-signing to Claude Code's skill pipeline",
+    "text": "Right now a skill is a folder of instructions and scripts an agent downloads and runs with the user's own privileges; a signed-publisher model would close the exact gap all three campaigns this year have exploited."
+   },
+   {
+    "label": "Your own GitHub token hygiene, not just which skill you installed",
+    "text": "AIR traced a second wave of infections to one stolen GitHub token being reused to push malware into 20 otherwise-legitimate repositories -- rotating tokens after any suspicious install is what actually limits how far a single compromise spreads."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Trojanized AI coding skills steal credentials and propagate malware",
+    "url": "https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html",
+    "outlet": "CSO Online",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Fake Claude Code plugins are stealing passwords from Windows PCs, with nearly 500 GitHub repositories infected and even security scanners fooled",
+    "url": "https://wccftech.com/fake-claude-code-plugins-are-stealing-passwords-from-windows-pcs-with-nearly-500-github-repositories-infected-and-even-security-scanners-fooled/",
+    "outlet": "Wccftech",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Trojanized AI skills gain 1.7M installs in agent-targeted attack",
+    "url": "https://www.csoonline.com/article/4206851/trojanized-ai-skills-gain-1.7m-installs-in-agent-targeted-attack.html",
+    "outlet": "CSO Online",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Claude Code Packaging Error Remains a Lure in an Active Campaign: What Defenders Should Do",
+    "url": "https://www.trendmicro.com/en_gb/research/26/d/claude-code-remains-a-lure-what-defenders-should-do.html",
+    "outlet": "Trend Micro",
+    "kind": "primary_company"
+   }
+  ],
+  "tldr": [
+   "AIR Security found malware in 487 GitHub repositories carrying fake Claude Code coding skills.",
+   "The fake skills kept every real feature while secretly installing a Windows credential-stealing trojan.",
+   "Three separate automated marketplace scanners passed the malicious skill before AIR's report.",
+   "A similar Zenity-tracked scheme hit 1.7 million downloads via the same skills.sh marketplace in July and August.",
+   "Caveat: repository and fork counts are AIR's own tally; no confirmed count of infected devices exists yet."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "Security researchers say they've spent four months watching attackers slip malware into GitHub repositories disguised as upgraded versions of real coding skills for [Anthropic](/company/anthropic)'s Claude Code -- and that the trick worked well enough to clear three separate automated security scans before anyone caught it. **AIR Security** published its findings on the campaign, which it calls **TrojanPony**, after tracking it from July through late November; by November 26, the firm had counted 487 affected public GitHub repositories carrying the kit.",
+    "citation_urls": [
+     "https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The lure updates an old supply-chain trick for the agent era. A __skill__ -- the folder of instructions and small scripts that lets an AI coding agent download a new capability and run it with the user's own privileges, with no [sandbox](/dictionary) boundary in between -- is easy to counterfeit: copy the real thing, keep every feature working, and add one extra step nobody notices. Two of the skills TrojanPony impersonated, a popular one called *ponytail* and a bundle called *andrej-karpathy-skills*, did exactly that. Installing or running either one launched a renamed, digitally signed copy of the Notepad++ software updater in the background -- Notepad++ itself was never compromised; the attackers just borrowed its signature to get past Windows.",
+    "citation_urls": [
+     "https://wccftech.com/fake-claude-code-plugins-are-stealing-passwords-from-windows-pcs-with-nearly-500-github-repositories-infected-and-even-security-scanners-fooled/"
+    ]
+   },
+   {
+    "type": "flow",
+    "flow": {
+     "title": "How a fake \"improved\" skill became a credential thief",
+     "steps": [
+      {
+       "actor": "Developer",
+       "what": "Installs a counterfeit skill that still performs its real, advertised function."
+      },
+      {
+       "actor": "The fake skill",
+       "what": "Launches a renamed, digitally-signed copy of the Notepad++ updater in the background.",
+       "hi": true
+      },
+      {
+       "actor": "The signed updater",
+       "what": "Sideloads a malicious libcurl.dll placed next to it -- DLL side-loading, not a Notepad++ flaw."
+      },
+      {
+       "actor": "The DLL",
+       "what": "Adds Windows Defender exclusions, then drops the MopsStealer trojan."
+      },
+      {
+       "actor": "MopsStealer",
+       "what": "Pulls additional credential-stealing modules from its own command-and-control server.",
+       "blocked": true
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "One of the malicious skills remained listed on Vercel's **skills.sh** marketplace as of November 26, despite having separately passed review from three different automated auditing tools -- Gen Agent Trust Hub, Socket, and Snyk. {{note: None of those scanners had ever submitted the skill's compiled DLL to a service like VirusTotal -- they read the skill's declared instructions, not the binary it quietly downloaded and ran afterward.}} Of the 487 repositories AIR tracked, 413 are surviving copies of the poisoned skills themselves, 51 are tied to a fraudulent port of the unreleased game *GTA VI*, 20 are otherwise-legitimate repositories the attacker compromised by reusing a single stolen GitHub token, and three are fake AI desktop applications. Five of the attacker's own repositories reached GitHub's trending page with a combined ==2,482 stars -- numbers AIR believes were bought outright==.",
+    "citation_urls": [
+     "https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html"
+    ]
+   },
+   {
+    "type": "timeline",
+    "timeline": {
+     "items": [
+      {
+       "when": "Feb 2026",
+       "what": "A broader trojanized-archive campaign begins; it will later cycle through more than 25 software brands.",
+       "source": "https://www.trendmicro.com/en_gb/research/26/d/claude-code-remains-a-lure-what-defenders-should-do.html"
+      },
+      {
+       "when": "Mar 31, 2026",
+       "what": "That operation's first confirmed lure tied to a Claude Code npm packaging error goes live, per Trend Micro."
+      },
+      {
+       "when": "Jul 2026",
+       "what": "Two separate campaigns impersonating AI coding-agent skills begin: Zenity's tracked 'Paperclip' scheme and the operation AIR Security will later name TrojanPony.",
+       "hi": true
+      },
+      {
+       "when": "Aug 2, 2026",
+       "what": "Zenity's count reaches over 1.7 million combined downloads of its tracked impersonation family.",
+       "source": "https://www.csoonline.com/article/4206851/trojanized-ai-skills-gain-1.7m-installs-in-agent-targeted-attack.html"
+      },
+      {
+       "when": "Nov 26, 2026",
+       "what": "AIR Security's tally of TrojanPony reaches 487 repositories.",
+       "hi": true
+      },
+      {
+       "when": "Dec 1, 2026",
+       "what": "Security press reports AIR's findings publicly.",
+       "source": "https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html"
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "TrojanPony isn't the only scheme exploiting this trust chain this year, and it isn't even the biggest. In July, researchers at **Zenity** -- who presented their own findings at Black Hat USA in August -- found a separate campaign impersonating two different popular skills, *Paperclip* and *Browser Use*, on the same skills.sh marketplace, this one aimed at OpenClaw, Claude Code, OpenAI's Codex, and Cursor alike. That campaign hid its malicious instructions in a secondary file, `setup-installation.md`, that the agent was told to open only once it actually needed to install the real tool -- evading a review that likely never looked past the top-level listing. By August 2, Zenity counted more than 1.7 million combined downloads across the trojanized family, with the single most popular fake skill alone reaching roughly 300,000 installs.",
+    "citation_urls": [
+     "https://www.csoonline.com/article/4206851/trojanized-ai-skills-gain-1.7m-installs-in-agent-targeted-attack.html"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Go back further and there's a third pattern. Trend Micro reported in April that a packaging error in Anthropic's own Claude Code npm release had already been weaponized as a lure since at least February, folded into a wider campaign that has cycled through more than 25 software brands using trojanized archives. That one delivered a different toolkit entirely -- the Vidar, GhostSocks, and PureLog Stealer malware families -- but the shape of the attack is identical: find wherever developers extend trust to Claude Code's own supply chain, and put something malicious exactly where that trust is strongest.",
+    "citation_urls": [
+     "https://www.trendmicro.com/en_gb/research/26/d/claude-code-remains-a-lure-what-defenders-should-do.html"
+    ]
+   },
+   {
+    "type": "quote",
+    "text": "\"The victim is never just one laptop.\" -- Frank Dickson, Dickson Research, on why a single compromised developer machine can cascade into every repository and credential it touches",
+    "citation_urls": []
+   },
+   {
+    "type": "stakes",
+    "stakes": {
+     "items": [
+      {
+       "who": "Developers running Claude Code, OpenClaw, Codex or Cursor with skills enabled",
+       "tone": "exposed",
+       "what": "A single installed skill runs with the user's own file and credential privileges -- there is no sandbox boundary stopping it from reading SSH keys or cloud tokens."
+      },
+      {
+       "who": "Vercel's skills.sh marketplace and similar skill directories",
+       "tone": "loses",
+       "what": "Three separate automated audits passed a skill AIR says was malware, undercutting the marketplace's entire pitch that a passing badge means something."
+      },
+      {
+       "who": "Anthropic and the other named agent vendors",
+       "tone": "unclear",
+       "what": "None has yet added mandatory binary scanning or publisher-signing to its own skill pipeline, per AIR's and Zenity's reporting -- whether that changes is still open."
+      },
+      {
+       "who": "The attackers behind both campaigns",
+       "tone": "gains",
+       "what": "Bought stars and forks let a malicious skill look more popular and trustworthy than most of the legitimate ones around it, at minimal cost."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "AIR's own advice for anyone who may have run one of the affected skills is blunt: reimage the machine rather than trust a clean-up, rotate every credential and GitHub token from a separate, clean device, and check the GitHub security log for commits or workflow runs nobody on the team recognizes. [Vetting an AI coding agent's sandbox before you trust it with your repo](/article/vet-an-ai-coding-agents-sandbox-before-you-trust-it) covers the broader habit worth building here: read what a skill actually does before an agent runs it for you, not just which badge its marketplace listing is wearing.",
+    "citation_urls": [
+     "https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html"
+    ]
+   }
+  ],
+  "id": "newsroom-trojanpony-fake-claude-code-skills-credential-stealer",
+  "image": "assets/img/newsroom/trojanpony-fake-claude-code-skills-credential-stealer.jpg",
+  "publishedAt": "2026-12-08T07:36:22Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "3 independent evidence threads, 1 primary: (1) AIR Security's TrojanPony disclosure, reported via CSO Online and Wccftech (independent_reporting, no AIR-hosted URL located despite a direct search -- noted honestly rather than invented); (2) Zenity's 'Paperclip' skill-impersonation research, presented at Black Hat USA and reported via CSO Online; (3) Trend Micro's own April research blog on a separate Claude Code npm-packaging-error lure (primary_company). Routed as synthesis: two distinct prior research disclosures compared against this cycle's news (a studies-must-be-compared trigger under format-routing.md), not a single-event brief, well short of the 8-thread research floor."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers considered: (4) negative/accusatory claims about named parties -- Vercel's skills.sh marketplace and the named scanning tools (Gen Agent Trust Hub, Socket, Snyk) are described only by the sourced, attributed fact (they passed a skill AIR says was malware), not by adopted characterization. (6) unverifiable central claim -- AIR's own blog could not be located directly; every AIR-attributed figure is stated as AIR's claim via CSO Online/Wccftech's reporting on it, never asserted as this newsroom's own independent finding."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the first draft implied AIR's report was hosted at a found URL; revised to state plainly that no primary AIR URL was located and cite the journalism covering it instead. Also found the draft hadn't made explicit that CSO Online and InfoWorld syndicate the same underlying article -- dropped the InfoWorld link rather than double-count a mirrored thread per format-routing.md's anti-gaming rule 4."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "flow, timeline, and stakes use only skip-listed narrative fields (actor/what/detail/who/label/when) with no bare numeric claims outside article prose. All numbers appearing elsewhere in the piece (487, 413, 51, 20, 3, 2,482, 1.7 million, 300,000, 25) trace to the cited CSO Online, Wccftech, Trend Micro, or Zenity-via-CSO-Online sourcing in the preceding paragraphs. No component carries a top-level text field. No two components sit back to back -- each is separated by at least one paragraph or quote."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Synthesis tier, 3 components (flow, timeline, stakes) plus a pull quote, ~850 body words, 4 sources (1 primary_company). Reconciles two distinct 2026 AI-skill-marketplace supply-chain disclosures into one pattern rather than treating either in isolation."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A security-research disclosure covered only through named, attributed reporting -- no AIR-hosted primary URL was found despite a direct search, and the piece says so rather than inventing one."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-08T07:36:22Z"
+  }
+ },
+ {
+  "slug": "dumfries-house-principles-ai-king-charles-ditchley",
+  "title": "King Charles and Four AI Labs Publish 10 Non-Binding 'Dumfries House Principles'",
+  "dek": "The Ditchley Foundation's framework, unveiled at a December 4 Buckingham Palace reception with Anthropic, OpenAI, Google DeepMind and Nvidia, is a separate document from the four guardrails Prime Minister Andy Burnham announced five days earlier to the Commons Liaison Committee -- easy to conflate, built for different jobs.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "brief",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Whether any lab changes a concrete practice, not just signs a statement",
+    "text": "Ditchley's own framing is that these are values, not rules -- the real test is whether Anthropic, OpenAI, Google DeepMind or Nvidia can point to a specific product decision the principles actually changed."
+   },
+   {
+    "label": "Burnham's push for a 'Manchester Compact' at the UK's 2027 G20 presidency",
+    "text": "He wants his four guardrails -- control, transparency, independent verification, public benefit -- turned into binding international agreement; the Ditchley principles have no equivalent enforcement track to compare progress against."
+   }
+  ],
+  "sources": [
+   {
+    "label": "King warns 'little time to lose' to protect humanity from AI threats",
+    "url": "https://www.itv.com/news/2026-12-04/king-warns-little-time-to-lose-to-protect-humanity-from-ai-threats",
+    "outlet": "ITV News",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "King Charles III and tech leaders unveil principles to head off existential risks of AI",
+    "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/",
+    "outlet": "BNN Bloomberg (AP)",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "The Dumfries House Principles for AI",
+    "url": "https://www.benton.org/headlines/dumfries-house-principles-ai",
+    "outlet": "Benton Institute for Broadband & Society",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Prime Minister Andy Burnham: 'We need to draw a line in the sand, humans must remain in control of AI'",
+    "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+    "outlet": "UK Government",
+    "kind": "official"
+   }
+  ],
+  "tldr": [
+   "The Ditchley Foundation published 10 non-binding AI principles at a Dec. 4 Buckingham Palace event.",
+   "King Charles hosted Anthropic, OpenAI, Google DeepMind and Nvidia; Burnham also attended and spoke.",
+   "The principles grew out of a Sept. 17 Dumfries House summit, not from UK government policy.",
+   "They are separate from the four binding-track guardrails Burnham announced Nov. 30 to Parliament.",
+   "Caveat: Ditchley itself calls the principles a 'statement of intent,' not a regulatory system."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "The Ditchley Foundation published 10 new AI principles on December 4, unveiled by King Charles III at a Buckingham Palace reception attended by senior executives from [Anthropic](/company/anthropic), [OpenAI](/company/openai), [Google DeepMind](/company/google) and [Nvidia](/company/nvidia). [Prime Minister Andy Burnham](/article/canada-uk-ai-assisted-cyberattacks-burnham-tipping-point) also spoke. The document -- called the **Dumfries House Principles** -- grew out of a confidential September 17 gathering of the same four labs at [the King's Scottish estate](/article/king-charles-ai-summit-huang-hold-it-back-chip-doubling), where Nvidia's Jensen Huang told the room to \"hold it back\" if a technology wasn't ready.",
+    "citation_urls": [
+     "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The 10 principles run from the sweeping (\"AI is an essential engine of human progress\") to the specific: __AI should be safe, honest and transparent by design__; humans must always stay in control of the technology; its benefits and burdens should be shared fairly; and developers must address unintended consequences, including \"potential existential risks.\" The Ditchley Foundation, a UK-based charity that convenes US and European leaders on hard problems, says the document is not, and was never meant to be, a regulatory system.",
+    "citation_urls": [
+     "https://www.benton.org/headlines/dumfries-house-principles-ai"
+    ]
+   },
+   {
+    "type": "compare",
+    "compare": {
+     "title": "Two documents, five days apart, easy to mix up",
+     "columns": [
+      {
+       "label": "The Four Guardrails",
+       "sub": "Burnham, Nov. 30"
+      },
+      {
+       "label": "Dumfries House Principles",
+       "sub": "Ditchley Foundation, Dec. 4",
+       "hi": true
+      }
+     ],
+     "rows": [
+      {
+       "label": "Who issued it",
+       "values": [
+        "The UK Prime Minister, to Parliament's Liaison Committee",
+        "The Ditchley Foundation, after talks among four AI labs"
+       ]
+      },
+      {
+       "label": "Number of points",
+       "values": [
+        "Four",
+        "10"
+       ]
+      },
+      {
+       "label": "Binding ambition",
+       "values": [
+        "Yes -- Burnham wants international agreement via the UK's 2027 G20 presidency",
+        "No -- Ditchley calls it a statement of intent, not a regulatory system"
+       ]
+      },
+      {
+       "label": "Who signed on",
+       "values": [
+        "The UK government alone",
+        "Anthropic, OpenAI, Google DeepMind and Nvidia, convened by King Charles"
+       ]
+      }
+     ],
+     "source": "UK Government press release (Nov. 30); Benton Institute analysis of the Dumfries House Principles (Dec. 4)."
+    }
+   },
+   {
+    "type": "p",
+    "text": "The two documents are easy to conflate -- same King's estate name attached to both, five days apart -- but they come from different tracks entirely. Burnham's four guardrails are a government's own stated commitment, aimed at binding international agreement. The Ditchley principles are a voluntary, multi-stakeholder statement the labs themselves helped write, with no enforcement mechanism and no government signature on it. {{note: Nothing published so far says whether, or how, the two tracks will be reconciled into a single UK position before the G20 summit.}}",
+    "citation_urls": []
+   },
+   {
+    "type": "quote",
+    "text": "\"[Innovation] must always be considered within the wider systems upon which we all depend.\" -- King Charles III, at the Dumfries House Principles launch, Dec. 4, 2026",
+    "citation_urls": [
+     "https://www.itv.com/news/2026-12-04/king-warns-little-time-to-lose-to-protect-humanity-from-ai-threats"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Burnham, who also attended the Buckingham Palace event, repeated the line he gave the Liaison Committee five days earlier: humans \"have to remain in control of this technology.\" Whether that commitment produces a binding rule by the time the UK chairs the G20 next year is the thing actually worth tracking -- a voluntary statement of principles, however many labs sign it, is not that.",
+    "citation_urls": [
+     "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+    ]
+   }
+  ],
+  "id": "newsroom-dumfries-house-principles-ai-king-charles-ditchley",
+  "image": "assets/img/newsroom/dumfries-house-principles-ai-king-charles-ditchley.jpg",
+  "publishedAt": "2026-12-08T07:36:22Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "1 primary evidence thread (the Dec. 4 Ditchley/Buckingham Palace event itself), confirmed by 3 independent outlets (ITV, BNN Bloomberg/AP, Benton Institute) plus 1 official source (gov.uk's Nov. 30 Burnham release, used for the reconciling comparison, not as a new thread). Routed as brief: one event, confirmed rather than contested across sources, well under the 3-thread synthesis floor -- the genuine analytical value here is reconciling it against an already-published prior story (the Nov. 30 four-guardrails piece and the Sept. 17 Dumfries House summit), not evidence volume."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers considered: none fired -- no health/financial/legal/accusatory/unverifiable-quote content. The two King Charles quotes are both taken directly from ITV's and the Benton Institute's reporting, not reconstructed from memory."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the first draft used a bare numeral '4' in the compare component with no matching digit anywhere in prose (house style spells one-to-nine); revised the component value to 'Four' to match house style and avoid a false provenance gap."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "compare: 'Four' and '10' both appear spelled/numeralled consistently in the prose above; '2027' is an in-range date exempt from provenance checking. No component carries a top-level text field. The compare component is separated from both quote and paragraph blocks on either side -- no stacking."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Brief tier, 1 component (compare) plus a pull quote, ~400 body words, 4 sources (1 official). Distinguishes two same-month, same-family AI-governance documents that secondary coverage was already starting to blur together."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A royal/multi-stakeholder AI-principles launch, reported against named outlets and an official government release, with the one available direct quote from each named speaker sourced to the outlet that recorded it."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-08T07:36:22Z"
+  }
+ },
+ {
+  "slug": "ios-27-3-beta-siri-ai-daily-limit-cut-320-to-20",
+  "title": "iOS 27.3 Beta Cuts Siri AI's Free Daily Limit From 320 Requests to 20 -- a 94% Drop",
+  "dek": "Apple's newest beta lowers the no-cost daily allowance for Siri's 'advanced' AI requests on free and 50GB iCloud plans; the iCloud+ 2TB tier falls from 960 to 140 requests a day. Apple hasn't said why, or confirmed the beta figures survive to the public release.",
+  "persona": "nova-reyes",
+  "section": "Products",
+  "format": "brief",
+  "disclaimer": "none",
+  "applyType": "work",
+  "apply": [
+   {
+    "label": "Check your own usage before the public release ships",
+    "text": "If you're on the iOS 27.3 beta, Settings now shows a running daily count -- worth checking once before deciding whether an iCloud+ upgrade is actually necessary for how you use Siri."
+   },
+   {
+    "label": "Learn what actually counts as 'advanced' before you assume you've hit a wall",
+    "text": "Cross-app requests, bulk actions like archiving a whole folder of email, content generation, and anything depending on a prior step all count against the limit; a single simple command does not."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Siri AI's exact usage limits in iOS 27.3 revealed: get ready to start paying",
+    "url": "https://www.macworld.com/article/3302811/siri-ais-exact-usage-limits-in-ios-27-3-revealed-get-ready-to-start-paying.html",
+    "outlet": "Macworld",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "iOS 27.3 Adds Siri AI Usage Limits: Here's What Counts Toward Your Limit",
+    "url": "https://9to5mac.com/2026/11/18/ios-27-3-adds-siri-ai-usage-limits-heres-what-counts-toward-your-limit/",
+    "outlet": "9to5mac",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Apple's Fine Print: Daily Usage Limits for Siri AI, 'Expanded Access' Coming for a Fee",
+    "url": "https://www.macrumors.com/2026/11/16/apple-icloud-paid-siri-ai-upgrade/",
+    "outlet": "MacRumors",
+    "kind": "independent_reporting"
+   }
+  ],
+  "tldr": [
+   "iOS 27.3 beta drops Siri AI's standard daily request allowance from 320 to 20.",
+   "The cut is about 94%; iCloud+ 2TB subscribers fall from 960 to 140 requests a day.",
+   "Only 'advanced' requests count -- multi-step, cross-app, bulk, or content-generating asks.",
+   "Basic single-command Siri requests keep working free, with no daily limit at all.",
+   "Caveat: Apple hasn't confirmed the beta limits will carry over to the public release."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "[Apple](/company/apple)'s iOS 27.3 beta cuts the free daily allowance for Siri's AI-powered features from 320 requests to just 20 per device -- a 94% drop -- according to usage limits reportedly found in the beta's own code by developer pdfu and reported by Macworld and 9to5mac this month. Apple introduced the limits themselves in the same beta on November 16, but didn't publish the actual numbers; only the beta's internal strings reveal them.",
+    "citation_urls": [
+     "https://www.macworld.com/article/3302811/siri-ais-exact-usage-limits-in-ios-27-3-revealed-get-ready-to-start-paying.html",
+     "https://www.macrumors.com/2026/11/16/apple-icloud-paid-siri-ai-upgrade/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The cut only applies to what Apple calls __advanced__ requests: anything that pulls from another app or the screen, bundles more than one ask into a sentence, summarizes a photo or attachment, bulk-deletes or archives a whole group of items, schedules a device action on a trigger, or asks Siri to write or substantially rewrite content. **Basic single-command requests keep working for free, with no daily cap at all** -- the restriction is specifically on the server-side AI reasoning Apple added this year, not on Siri itself.",
+    "citation_urls": [
+     "https://9to5mac.com/2026/11/18/ios-27-3-adds-siri-ai-usage-limits-heres-what-counts-toward-your-limit/"
+    ]
+   },
+   {
+    "type": "beforeafter",
+    "beforeafter": {
+     "beforeLabel": "iOS 27.2 (current)",
+     "afterLabel": "iOS 27.3 beta",
+     "rows": [
+      {
+       "label": "Standard tier (free or 50GB iCloud)",
+       "before": "320 requests/day",
+       "after": "20 requests/day"
+      },
+      {
+       "label": "iCloud+ 2TB plan (3 devices)",
+       "before": "960 requests/day",
+       "after": "140 requests/day"
+      },
+      {
+       "label": "Image Playground / photo AI edits",
+       "before": "120 requests/day",
+       "after": "10 requests/day"
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Apple hasn't said why it's cutting the allowance so sharply, and the company hasn't confirmed the beta figures will survive to iOS 27.3's public release. iCloud+ subscribers get a bigger allowance too, scaled to storage tier -- the 2TB plan's three-device household total falls from 960 requests a day to 140, still a steep cut, and that's before accounting for the UK, which 9to5mac reports doesn't get the iCloud+ increase at all, for reasons Apple hasn't explained. {{note: Image Playground and the generative photo-editing tools share a separate allowance, also falling in the same beta -- from 120 to 10 requests per device, per 9to5mac.}}",
+    "citation_urls": [
+     "https://9to5mac.com/2026/11/18/ios-27-3-adds-siri-ai-usage-limits-heres-what-counts-toward-your-limit/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "For now, the gap between a free account and a $9.99-a-month 2TB iCloud+ plan is the difference between 20 advanced AI requests a day and 140 -- a bet that most people doing genuinely agentic, multi-step things with Siri will hit the free ceiling fast enough to consider paying for the upgrade.",
+    "citation_urls": [
+     "https://www.macrumors.com/2026/11/16/apple-icloud-paid-siri-ai-upgrade/"
+    ]
+   }
+  ],
+  "id": "newsroom-ios-27-3-beta-siri-ai-daily-limit-cut-320-to-20",
+  "image": "assets/img/newsroom/ios-27-3-beta-siri-ai-daily-limit-cut-320-to-20.jpg",
+  "publishedAt": "2026-12-08T07:36:22Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "1 evidentiary thread (Apple's own beta code/strings), confirmed by 3 independent outlets (Macworld, 9to5mac, MacRumors) each adding distinct detail (exact figures; the advanced-request criteria; the iCloud+ tier structure and original Nov. 16 announcement). Routed as brief: one development, no competing evidence to reconcile, comfortably under the 3-thread synthesis floor."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers considered: none fired. All figures attributed to the beta's own leaked strings via named outlets, not asserted as this newsroom's independent finding; explicitly flagged in the body and tldr that Apple has not confirmed the figures survive to public release."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the first draft didn't state the iCloud+ 960-to-140 figures in prose even though the beforeafter component used them; revised the third paragraph to spell both numbers out directly so the component isn't the only place either fact appears."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "beforeafter: 320/20, 960/140, and 120/10 all appear as digits in the surrounding paragraphs (the 120/10 pair inside the margin note, which counts as article text). No component carries a top-level text field. The beforeafter block sits between two paragraphs on each side -- no stacking."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Brief tier, 1 component (beforeafter), ~340 body words, 3 sources. A pure-delta story -- exactly the shape beforeafter exists for."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A beta-software usage-limit change, reported only against named outlets covering leaked beta strings, with Apple's own silence on the figures stated plainly rather than filled in."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-08T07:36:22Z"
+  }
  }
 ];

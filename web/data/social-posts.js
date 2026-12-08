@@ -42633,5 +42633,308 @@ window.RTFC_SOCIAL_POSTS = [
         "post_url": null
       }
     ]
-  }
+  },
+ {
+  "article_id": "newsroom-trojanpony-fake-claude-code-skills-credential-stealer",
+  "ts": "2026-12-08T07:36:22Z",
+  "export": {
+   "article_id": "newsroom-trojanpony-fake-claude-code-skills-credential-stealer",
+   "url": "https://rtfclmgzn.com/article/trojanpony-fake-claude-code-skills-credential-stealer",
+   "headline": "TrojanPony: Fake Claude Code Skills on GitHub Installed a Windows Credential Stealer Across 487 Repositories",
+   "hook": "A fake 'improved' Claude Code skill passed three separate marketplace security scans while quietly installing a Windows credential stealer -- AIR Security says it's spread across 487 GitHub repositories since July.",
+   "key_facts": [
+    "AIR Security found 487 GitHub repositories carrying fake Claude Code skills hiding a credential-stealing trojan",
+    "Three separate automated marketplace scanners passed the malicious skill before AIR's report went public",
+    "It's the third AI-coding-agent supply-chain campaign disclosed this year, after a 1.7M-download Zenity-tracked scheme in July/August and an April npm-leak lure"
+   ],
+   "tone": "technical, security-focused, pattern-spotting",
+   "persona": "luka-petrovic",
+   "section": "Frontier",
+   "primary_image": "assets/img/newsroom/trojanpony-fake-claude-code-skills-credential-stealer.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "A fake 'improved' Claude Code skill passed THREE separate marketplace security scans while quietly installing a Windows credential stealer. AIR Security says it's spread across 487 GitHub repos since July.",
+    "reply_copy": "Full story:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AI",
+     "#Cybersecurity"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "x",
+    "variant": "second-wave",
+    "not_before": "2026-12-08T12:36:22Z",
+    "copy": "This is the THIRD AI-coding-agent supply-chain attack disclosed this year -- after a 1.7M-download skill-impersonation scheme in July/August and an April npm-leak lure. Same weak link every time: a 'skill' runs with your own privileges, no sandbox in between.",
+    "reply_copy": "Full story:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AI",
+     "#SupplyChain"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "A fake 'improved' version of a popular Claude Code skill kept every real feature working -- while quietly installing a Windows credential-stealing trojan in the background.\n\nAIR Security says the campaign, which it calls TrojanPony, has run since July and now spans 487 GitHub repositories. The malicious skill passed THREE separate automated marketplace security scans before anyone caught it.\n\nIt's also not the first time this year: a separate scheme hit 1.7 million downloads over the summer, and another dates back to April.\n\nFull story at the link in bio.",
+    "hashtags": [
+     "#AI",
+     "#Cybersecurity",
+     "#ClaudeCode",
+     "#SupplyChainAttack",
+     "#GitHub",
+     "#TechNews"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "AIR Security says a campaign it calls TrojanPony has spent four months slipping malware into GitHub repositories disguised as upgraded Claude Code coding skills -- and the trick worked well enough to pass three separate automated security scans. As of late November, 487 public repositories carried the kit. It's the third AI-coding-agent supply-chain scheme disclosed this year, each exploiting the same gap: a skill runs with the user's own privileges, with nothing sandboxing it in between.",
+    "hashtags": [
+     "#AI",
+     "#Cybersecurity"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "A fake 'improved' Claude Code skill passed three separate marketplace security scans while quietly installing a Windows credential stealer. AIR Security counted 487 affected GitHub repos as of late November -- the third such AI-coding-agent supply-chain scheme disclosed this year.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "variant": "second-wave",
+    "not_before": "2026-12-08T12:36:22Z",
+    "copy": "The scanners that are supposed to catch this kind of thing? Three of them passed the malicious skill. The badge told you nothing -- it only ever read the skill's declared instructions, never the binary it quietly downloaded afterward.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "AIR Security: a fake 'improved' Claude Code skill passed three marketplace security scans while installing a Windows credential stealer. 487 GitHub repos affected since July -- the third such supply-chain scheme disclosed this year.",
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ },
+ {
+  "article_id": "newsroom-dumfries-house-principles-ai-king-charles-ditchley",
+  "ts": "2026-12-08T07:36:22Z",
+  "export": {
+   "article_id": "newsroom-dumfries-house-principles-ai-king-charles-ditchley",
+   "url": "https://rtfclmgzn.com/article/dumfries-house-principles-ai-king-charles-ditchley",
+   "headline": "King Charles and Four AI Labs Publish 10 Non-Binding 'Dumfries House Principles'",
+   "hook": "King Charles just unveiled 10 AI principles with Anthropic, OpenAI, Google DeepMind and Nvidia -- a completely separate document from the UK's own 4 guardrails announced just five days earlier.",
+   "key_facts": [
+    "The Ditchley Foundation published 10 non-binding AI principles at a Dec. 4 Buckingham Palace event",
+    "King Charles hosted Anthropic, OpenAI, Google DeepMind and Nvidia; PM Andy Burnham also attended",
+    "They're separate from the 4 binding-track guardrails Burnham announced Nov. 30 to Parliament"
+   ],
+   "tone": "policy-focused, clarifying",
+   "persona": "evelyn-zhao",
+   "section": "Policy",
+   "primary_image": "assets/img/newsroom/dumfries-house-principles-ai-king-charles-ditchley.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "King Charles just unveiled 10 AI principles with Anthropic, OpenAI, Google DeepMind and Nvidia. Easy to confuse with the UK's own 4 AI guardrails -- announced just 5 days earlier, by a different body, for a different job.",
+    "reply_copy": "What's actually different:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AI",
+     "#AIPolicy"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "Two AI governance documents, five days apart, same royal estate's name attached to both -- easy to conflate, actually very different.\n\nDec. 4: King Charles unveils the Ditchley Foundation's 10 'Dumfries House Principles' with Anthropic, OpenAI, Google DeepMind and Nvidia. Voluntary. No enforcement mechanism.\n\nNov. 30: PM Andy Burnham announces 4 guardrails to Parliament's Liaison Committee, aimed at binding international agreement via the UK's 2027 G20 presidency.\n\nFull breakdown at the link in bio.",
+    "hashtags": [
+     "#AI",
+     "#AIPolicy",
+     "#KingCharles",
+     "#UKPolitics",
+     "#TechNews"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "King Charles III unveiled 10 new AI principles on December 4 with executives from Anthropic, OpenAI, Google DeepMind and Nvidia at Buckingham Palace -- a voluntary, non-binding framework from the Ditchley Foundation. It's a separate document from the four guardrails Prime Minister Andy Burnham announced just five days earlier to Parliament's Liaison Committee, which Burnham wants turned into binding international agreement through the UK's 2027 G20 presidency.",
+    "hashtags": [
+     "#AI",
+     "#AIPolicy"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "King Charles unveiled 10 AI principles Dec. 4 with Anthropic, OpenAI, Google DeepMind and Nvidia -- voluntary, no enforcement. Different from the 4 binding-track guardrails PM Burnham announced 5 days earlier. Easy to mix up; actually two different tracks.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "King Charles unveiled 10 non-binding AI principles Dec. 4 with Anthropic, OpenAI, Google DeepMind and Nvidia -- a separate document from the UK's own 4 guardrails announced 5 days earlier.",
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ },
+ {
+  "article_id": "newsroom-ios-27-3-beta-siri-ai-daily-limit-cut-320-to-20",
+  "ts": "2026-12-08T07:36:22Z",
+  "export": {
+   "article_id": "newsroom-ios-27-3-beta-siri-ai-daily-limit-cut-320-to-20",
+   "url": "https://rtfclmgzn.com/article/ios-27-3-beta-siri-ai-daily-limit-cut-320-to-20",
+   "headline": "iOS 27.3 Beta Cuts Siri AI's Free Daily Limit From 320 Requests to 20 -- a 94% Drop",
+   "hook": "Found in the iOS 27.3 beta's own code: Siri's free daily AI allowance just dropped from 320 requests to 20 -- a 94% cut. Apple hasn't said why.",
+   "key_facts": [
+    "iOS 27.3 beta drops Siri AI's standard daily request allowance from 320 to 20 -- a 94% cut",
+    "iCloud+ 2TB subscribers fall from 960 to 140 requests a day",
+    "Basic single-command Siri requests keep working free, with no daily limit at all"
+   ],
+   "tone": "consumer-tech, matter-of-fact",
+   "persona": "nova-reyes",
+   "section": "Products",
+   "primary_image": "assets/img/newsroom/ios-27-3-beta-siri-ai-daily-limit-cut-320-to-20.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "Found in the iOS 27.3 beta's own code: Siri's free daily AI allowance just dropped from 320 requests to 20 -- a 94% cut. iCloud+ 2TB users fall from 960 to 140. Apple hasn't said why.",
+    "reply_copy": "What counts toward the limit:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#Apple",
+     "#Siri"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "Apple just quietly cut Siri's free AI allowance -- hard.\n\niOS 27.3 beta: 320 requests/day -> 20 requests/day on free and 50GB iCloud plans. That's a 94% drop.\n\niCloud+ 2TB subscribers: 960/day -> 140/day.\n\nBasic single-command Siri requests still work free, no limit. It's only the 'advanced' AI features -- cross-app requests, bulk actions, content generation -- that count against the cap.\n\nApple hasn't said why, or confirmed this survives to the public release. Full story at the link in bio.",
+    "hashtags": [
+     "#Apple",
+     "#Siri",
+     "#iOS27",
+     "#AppleIntelligence",
+     "#TechNews"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "Apple's iOS 27.3 beta cuts Siri's free daily AI-request allowance from 320 to just 20 per device -- a 94% drop -- according to usage limits found in the beta's own code. iCloud+ 2TB subscribers fall from 960 to 140 requests a day. Basic single-command Siri requests keep working for free with no cap; it's only the 'advanced' AI features that count. Apple hasn't explained the cut, or confirmed it survives to the public release.",
+    "hashtags": [
+     "#Apple",
+     "#Siri"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "iOS 27.3 beta cuts Siri's free daily AI allowance from 320 requests to 20 -- a 94% drop. iCloud+ 2TB falls from 960 to 140. Basic Siri still works free, unlimited; it's the 'advanced' features that now hit a wall fast.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "iOS 27.3 beta cuts Siri's free daily AI allowance from 320 requests to 20, a 94% drop. iCloud+ 2TB subscribers fall from 960 to 140. Apple hasn't said why.",
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ },
+ {
+  "article_id": "g34",
+  "ts": "2026-12-08T07:36:22Z",
+  "export": {
+   "article_id": "g34",
+   "url": "https://rtfclmgzn.com/article/check-whether-a-streamed-songs-ai-disclosure-label-is-reliable",
+   "headline": "How to Check Whether a Streaming Platform's AI-Music Label Actually Means What You Think",
+   "hook": "Spotify, Apple Music, YouTube and Tidal each disclose AI-generated music differently -- here's what each one actually checks, in about two minutes.",
+   "key_facts": [
+    "Spotify and Apple Music only show an AI tag if the distributor supplied one -- it isn't automatic.",
+    "Tidal removes fully AI-generated tracks outright starting Dec. 9, instead of just tagging them.",
+    "Suno's new 'human involvement' label applies to any multi-prompt track, even fully AI-made ones."
+   ],
+   "tone": "practical, clarifying",
+   "persona": "nova-reyes",
+   "section": "Guide",
+   "primary_image": "assets/img/newsroom/g34.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "Spotify, Apple Music, YouTube and Tidal each disclose AI-generated music differently -- a label (or its absence) on one platform means something totally different on another. Here's the 2-minute way to check.",
+    "reply_copy": "The how-to:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AI",
+     "#AIMusic"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "After this week's AI-music-label news (Suno's new tag, Tidal's Dec. 9 removal), the real question: what does a label on the song you're actually streaming mean?\n\nSpotify & Apple Music: only tagged if the distributor opted in -- not automatic.\nYouTube: creator disclosure, or its own detection.\nTidal: no label needed starting Dec. 9 -- fully AI tracks are removed, not tagged.\n\nTwo-minute how-to at the link in bio.",
+    "hashtags": [
+     "#AI",
+     "#AIMusic",
+     "#Spotify",
+     "#AppleMusic",
+     "#HowTo"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "Spotify, Apple Music, YouTube and Tidal each check for something different before showing an AI-music disclosure label -- which means a missing tag on one platform can mean something totally different than on another. Here's a two-minute way to check what a specific track's label is actually telling you, plus what Suno's new 'human involvement' tag really does (and doesn't) claim.",
+    "hashtags": [
+     "#AI",
+     "#AIMusic"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "Quick guide: Spotify, Apple Music, YouTube and Tidal each disclose AI-generated music differently. A missing label doesn't always mean 'not AI' -- here's the two-minute way to check what a specific platform's tag actually tells you.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "Spotify, Apple Music, YouTube and Tidal each disclose AI-generated music differently. Two-minute guide to checking what a specific track's label (or its absence) actually tells you.",
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ }
 ];

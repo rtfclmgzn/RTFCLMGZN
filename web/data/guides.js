@@ -9215,5 +9215,173 @@ window.RTFC_GUIDES = [
    }
   ],
   "corrections": []
+ },
+ {
+  "id": "g34",
+  "slug": "check-whether-a-streamed-songs-ai-disclosure-label-is-reliable",
+  "image": "assets/img/newsroom/g34.jpg",
+  "title": "How to Check Whether a Streaming Platform's AI-Music Label Actually Means What You Think",
+  "dek": "Spotify, Apple Music, YouTube and Tidal each disclose AI-generated music differently -- and after Suno's new 'some human involvement' label and Tidal's Dec. 9 removal of its AI-tagged catalog, a missing or present tag on any one platform tells you less than you'd assume. Here's what each platform actually checks, and a two-minute way to look for yourself.",
+  "persona": "nova-reyes",
+  "section": "Guide",
+  "format": "guide",
+  "publishedAt": "2026-12-08T07:36:22Z",
+  "readMins": 3,
+  "sample": false,
+  "disclaimer": "none",
+  "tldr": [
+   "Spotify, Apple Music, YouTube and Tidal each define and enforce 'AI-generated' differently.",
+   "A missing label can mean 'not AI' or just 'the distributor never filled in that field.'",
+   "Tidal removes fully AI-generated tracks outright starting Dec. 9; Spotify and Apple Music only tag them.",
+   "Suno's new label flags any multi-prompt track as 'human involvement,' even fully AI-made ones.",
+   "Caveat: no platform lets you see a track's actual prompt history -- only the label it chose to apply."
+  ],
+  "applyType": "work",
+  "apply": [
+   {
+    "label": "Check the track or video's own page, not your playlist view",
+    "text": "Apple Music and Spotify both show an AI-disclosure tag directly on the track or album page when a distributor has supplied one -- look there first, before assuming silence means 'not AI.'"
+   },
+   {
+    "label": "Treat a 'human involvement' label as a claim about process, not a measurement",
+    "text": "Suno's own label applies to any track made from more than one prompt, even if every prompt was typed by the same person into the same tool -- it describes process, not how much of the result is AI-generated."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Tidal bans fully AI-generated music from its platform",
+    "url": "https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/",
+    "outlet": "Music Business Worldwide",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Disclosing use of GenAI content",
+    "url": "https://support.google.com/youtube/answer/14328491?hl=en",
+    "outlet": "YouTube Help",
+    "kind": "official"
+   },
+   {
+    "label": "Apple Music can now flag AI content, but only if distributors elect to label it",
+    "url": "https://engadget.com/entertainment/music/apple-music-can-now-flag-ai-content-but-only-if-distributors-elect-to-label-it-121521873.html",
+    "outlet": "Engadget",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Spotify updates AI policy to label tracks, cut down on spam",
+    "url": "https://techcrunch.com/2025/09/25/spotify-updates-ai-policy-to-label-tracks-cut-down-on-spam/",
+    "outlet": "TechCrunch",
+    "kind": "independent_reporting"
+   }
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "Three platforms moved on AI-music disclosure within days of each other this week: [Suno announced a new label](/article/suno-human-involvement-label-ai-music) distinguishing tracks it says carry \"some human involvement\" from ones made with a single prompt, Tidal confirmed it will remove its AI-tagged catalog starting **December 9**, and YouTube continues cutting fully AI-generated songs from subscription payouts. None of that tells you, as a listener, what a label on the specific song playing right now actually means -- because Spotify, Apple Music, YouTube and Tidal each check for something different before they'll show one.",
+    "citation_urls": [
+     "https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "That's the real problem with treating any single platform's tag as an answer: __AI disclosure__ isn't one system with one standard -- it's four separate policies that happen to use similar-looking labels.",
+    "citation_urls": []
+   },
+   {
+    "type": "compare",
+    "compare": {
+     "title": "Four platforms, four different questions",
+     "columns": [
+      {
+       "label": "Spotify"
+      },
+      {
+       "label": "Apple Music"
+      },
+      {
+       "label": "YouTube"
+      },
+      {
+       "label": "Tidal",
+       "hi": true
+      }
+     ],
+     "rows": [
+      {
+       "label": "What triggers a label at all",
+       "values": [
+        "Distributor self-reports AI vocals, instrumentation, or production",
+        "Distributor elects to apply the tag -- it isn't automatic",
+        "Creator disclosure, or YouTube's own detection of realistic AI content",
+        "No label needed -- fully AI tracks are removed, not tagged"
+       ]
+      },
+      {
+       "label": "What happens to a fully AI-generated track",
+       "values": [
+        "Stays up, tagged",
+        "Stays up, tagged if the distributor labeled it",
+        "Stays up, labeled; may lose some recommendation reach",
+        "Removed outright, starting Dec. 9"
+       ]
+      },
+      {
+       "label": "Can silence (no label) mean 'not AI'?",
+       "values": [
+        "No -- the distributor may have simply skipped the self-report",
+        "No -- labeling is opt-in for distributors, not guaranteed",
+        "Partly -- YouTube's own detection catches some undisclosed cases",
+        "Closer to yes, once the Dec. 9 removal is complete"
+       ]
+      }
+     ],
+     "source": "Music Business Worldwide (Tidal); YouTube Help Center (official); Engadget (Apple Music); TechCrunch (Spotify)."
+    }
+   },
+   {
+    "type": "p",
+    "text": "Knowing which column you're in is step zero. Here's the two-minute version for whichever platform you're actually using right now.",
+    "citation_urls": []
+   },
+   {
+    "type": "procedure",
+    "procedure": {
+     "kicker": "DO IT",
+     "title": "Check what a specific track's label is actually telling you",
+     "sub": "About two minutes, on whichever platform you're already using.",
+     "est": "2 min",
+     "level": "Beginner",
+     "track": true,
+     "prereqs": [
+      "The streaming app or site you already use -- Spotify, Apple Music, YouTube, or Tidal."
+     ],
+     "steps": [
+      {
+       "do": "Open the track or video's own page, not a playlist or list view.",
+       "detail": "On Spotify or Apple Music, tap into the track's own page; on YouTube, look just below the video player. Disclosure tags live there, not in a list.",
+       "verify": "You see either an explicit AI-disclosure tag or badge, or nothing at all -- note which.",
+       "ifnot": "If there's no dedicated track or credits page at all, that platform likely has no disclosure system yet for that content type -- treat an absent label as 'unknown,' not 'not AI.'"
+      },
+      {
+       "do": "If there's no visible tag, check the platform's own AI-music policy page directly.",
+       "detail": "Spotify and Apple Music both rely on the distributor supplying the tag, so a real AI track can carry no label simply because nobody filled in that field.",
+       "verify": "You can now say whether silence means 'verified not AI' or just 'undisclosed' on that specific platform.",
+       "ifnot": "If the policy page doesn't say how labeling is triggered, assume it's creator- or distributor-reported and treat an absent tag as inconclusive."
+      },
+      {
+       "do": "Weigh a label like Suno's 'human involvement' tag as a claim about process, not a measurement of how much is AI.",
+       "detail": "Suno's label applies to any track made from more than one prompt -- including tracks that are entirely AI-generated end to end, just assembled across a few prompts by the same person.",
+       "verify": "You can state, in one sentence, what the specific label you found actually checks -- not just whether a badge is present.",
+       "ifnot": "If you can't state what the label actually checks, don't treat its presence or absence as settling the question."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "None of this requires becoming an expert in any one platform's policy. The actual skill is knowing, for whichever platform is in front of you, whether a label -- or its absence -- was ever built to answer the question you're asking. Suno's own new label is a useful reminder that even a present tag can describe something narrower than \"how much of this is AI,\" however it reads at a glance.",
+    "citation_urls": []
+   }
+  ],
+  "corrections": []
  }
 ];
