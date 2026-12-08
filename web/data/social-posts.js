@@ -43000,5 +43000,239 @@ window.RTFC_SOCIAL_POSTS = [
         "post_url": null
       }
     ]
+  },
+  {
+    "article_id": "newsroom-megaspeed-superseding-indictment-shao-liaw-chang",
+    "ts": "2026-12-08T22:03:18Z",
+    "export": {
+      "article_id": "newsroom-megaspeed-superseding-indictment-shao-liaw-chang",
+      "url": "https://rtfclmgzn.com/article/megaspeed-superseding-indictment-shao-liaw-chang",
+      "headline": "DOJ Adds a Third Defendant and Names Megaspeed Directly in Superseding Nvidia-Diversion Indictment",
+      "hook": "DOJ's new superseding indictment adds a third defendant and for the first time names Megaspeed directly as the destination for billions in diverted Nvidia server tech -- but neither Nvidia nor Megaspeed itself is charged.",
+      "key_facts": [
+        "A Dec. 8 superseding indictment adds Shuwei Shao and names Megaspeed outright for the first time",
+        "Shao and Chang are fugitives; Liaw, a sitting Super Micro board member, pleaded not guilty",
+        "The three face a combined 30-year maximum; Nvidia and Megaspeed itself aren't charged"
+      ],
+      "tone": "measured, legally precise",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/megaspeed-superseding-indictment-shao-liaw-chang.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "DOJ's new superseding indictment adds a third defendant -- and for the first time names Megaspeed directly -- in the case over billions in diverted Nvidia server tech. Still not charged: Nvidia, Megaspeed itself, or Jensen Huang.",
+        "reply_copy": "What's actually in the filing:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#Megaspeed"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-09T03:03:18Z",
+        "copy": "Two things this indictment doesn't say, despite the headlines: it doesn't charge Megaspeed, and it doesn't say Jensen Huang knew. Nvidia's own compliance hold is why Megaspeed was never onboarded -- that's the control working, not failing.",
+        "reply_copy": "The full breakdown:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "A federal indictment just got more specific -- and still stops short of what some headlines suggest.\n\nDec. 8: DOJ's superseding indictment adds a third defendant, Shuwei Shao, and for the first time names Megaspeed by name as the destination for billions in diverted Nvidia server tech.\n\nShao and Chang are fugitives. Liaw, a sitting Super Micro board member, has pleaded not guilty. All three face a combined 30-year maximum.\n\nWhat the filing doesn't do: charge Nvidia, charge Megaspeed itself, or say what Jensen Huang knew. Full story at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Nvidia",
+          "#Megaspeed",
+          "#AIPolicy",
+          "#TechNews",
+          "#China"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Federal prosecutors in Manhattan unsealed a superseding indictment Dec. 8 that adds a third defendant, Shuwei Shao, and for the first time names Megaspeed directly as the destination for billions of dollars in Nvidia server technology allegedly diverted to China. Shao and co-defendant Ruei-Tsang Chang are fugitives; Yih-Shyan Liaw, a sitting Super Micro Computer board member, has pleaded not guilty. The three face a combined 30-year maximum. Neither Nvidia nor Megaspeed itself is charged, and Nvidia's own compliance hold is what kept Megaspeed from ever being formally onboarded as a customer.",
+        "hashtags": [
+          "#Nvidia",
+          "#Megaspeed"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "DOJ's new superseding indictment adds a third defendant, Shuwei Shao, and names Megaspeed directly for the first time -- as the destination for billions in diverted Nvidia server tech. Neither Nvidia nor Megaspeed itself is charged. Shao and Chang are fugitives; Liaw has pleaded not guilty.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-09T03:03:18Z",
+        "copy": "Worth separating what this indictment actually says from what the headlines imply: no charge against Megaspeed, no charge against Nvidia, and no finding on what Jensen Huang knew. The compliance hold that kept Megaspeed un-onboarded is in the filing too -- as the control working.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "DOJ's new superseding indictment adds a third defendant and names Megaspeed directly for the first time, over billions in diverted Nvidia server tech. Nvidia and Megaspeed itself still aren't charged.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-nyt-sues-spacexsi-grok-training-copyright",
+    "ts": "2026-12-08T22:03:18Z",
+    "export": {
+      "article_id": "newsroom-nyt-sues-spacexsi-grok-training-copyright",
+      "url": "https://rtfclmgzn.com/article/nyt-sues-spacexsi-grok-training-copyright",
+      "headline": "The New York Times Sues Elon Musk's SpaceXSI Over Grok's Training Data",
+      "hook": "The New York Times just sued Elon Musk's SpaceXSI, alleging Grok was trained on millions of its articles without permission -- and wants the court to order the trained models destroyed.",
+      "key_facts": [
+        "The Times filed suit Dec. 7 in the Northern District of California",
+        "It's the Times' fourth AI copyright suit, after OpenAI, Microsoft and Perplexity",
+        "The suit asks the court to destroy any Grok model or training set built on its work"
+      ],
+      "tone": "newsy, matter-of-fact",
+      "persona": "kian-farzan",
+      "section": "Markets",
+      "primary_image": "assets/img/newsroom/nyt-sues-spacexsi-grok-training-copyright.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "The New York Times just sued Elon Musk's SpaceXSI, alleging Grok was trained on millions of its articles without permission -- and wants the court to order the trained models destroyed. It's the Times' 4th AI copyright suit, after OpenAI, Microsoft and Perplexity.",
+        "reply_copy": "What the suit actually asks for:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#NYT",
+          "#Grok"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "The New York Times just filed its fourth AI copyright suit -- and its first against Elon Musk's company.\n\nThe complaint, filed Dec. 7 in the Northern District of California, alleges SpaceX Super Intelligence (formerly xAI) trained Grok on millions of Times articles without permission, and that Grok's live-search feature separately reproduces paywalled Times reporting in real time.\n\nThe ask: damages, a permanent injunction, and an order to destroy any Grok model or training set built on the Times' work. SpaceXSI hadn't responded as of publication. Full story at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#NYT",
+          "#Grok",
+          "#Copyright",
+          "#ElonMusk",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "The New York Times sued Elon Musk's SpaceX Super Intelligence (formerly xAI) on Dec. 7 in federal court in Northern California, alleging Grok was trained on millions of Times articles without permission and that its live-search feature reproduces paywalled Times reporting. It's the Times' fourth AI copyright suit, after OpenAI, Microsoft and Perplexity. The Times wants damages, a permanent injunction, and an order to destroy any infringing Grok model or training set. SpaceXSI had not responded publicly as of publication.",
+        "hashtags": [
+          "#NYT",
+          "#Grok"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "The New York Times sued Elon Musk's SpaceXSI (formerly xAI) Dec. 7, alleging Grok trained on millions of its articles without permission and reproduces paywalled reporting through live search. It's the Times' 4th AI copyright suit. The ask: damages plus destruction of the trained models.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "The New York Times sued Elon Musk's SpaceXSI (formerly xAI) Dec. 7, alleging Grok was trained on millions of its articles without permission. It's the Times' 4th AI copyright suit -- and wants the trained models destroyed.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-anthropic-bans-claude-cryptography-research",
+    "ts": "2026-12-08T22:03:18Z",
+    "export": {
+      "article_id": "newsroom-anthropic-bans-claude-cryptography-research",
+      "url": "https://rtfclmgzn.com/article/anthropic-bans-claude-cryptography-research",
+      "headline": "Anthropic Bars Claude From Helping Break Widely Used Encryption, Even for Vetted Security Researchers",
+      "hook": "Anthropic just barred Claude from helping break widely used encryption -- a restriction that applies even to its own vetted security researchers.",
+      "key_facts": [
+        "The Dec. 8 policy update covers Claude Opus 5.5, Fable 5.2, and Mythos 5.2",
+        "It blocks new attacks on standard and post-quantum cryptography, for everyone, no exceptions",
+        "Anthropic expects it to affect fewer than 0.006% of Opus sessions"
+      ],
+      "tone": "straightforward, policy-focused",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/anthropic-bans-claude-cryptography-research.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Anthropic just barred Claude from helping break widely used encryption -- a restriction that applies even to its own vetted security researchers. It follows last week's joint statement with OpenAI confirming an unreleased model had found a real cryptography weakness.",
+        "reply_copy": "What's actually blocked (and what isn't):",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Anthropic",
+          "#Claude"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Anthropic just drew a hard line around Claude and cryptography.\n\nA Dec. 8 Usage Policy update bars Claude Opus 5.5, Fable 5.2 and Mythos 5.2 from research aimed at breaking standard cryptography or its post-quantum replacements -- for everyone, including Anthropic's own vetted Cyber Verification Program researchers.\n\nStill allowed: adding encryption to an app, fixing a weak cipher, ordinary bug-hunting. Anthropic expects the safeguard to affect fewer than 0.006% of Opus sessions -- and admits it may misfire on legitimate math research too. Full story at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Anthropic",
+          "#Claude",
+          "#Cybersecurity",
+          "#Cryptography",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Anthropic updated its Usage Policy on Dec. 8 to bar Claude Opus 5.5, Fable 5.2 and Mythos 5.2 from research aimed at breaking standard cryptography or its post-quantum replacements -- a restriction that applies even to the vetted security researchers in its Cyber Verification Program. Anthropic expects the safeguard to affect fewer than 0.006% of Opus sessions and says it may also flag legitimate math research by mistake. It's the first concrete policy change since last week's joint statement with OpenAI confirming an unreleased model had found a real cryptography weakness neither company will describe.",
+        "hashtags": [
+          "#Anthropic",
+          "#Claude"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Anthropic's Dec. 8 Usage Policy update bars Claude Opus 5.5, Fable 5.2 and Mythos 5.2 from research that breaks standard or post-quantum cryptography -- for everyone, including its own vetted security researchers. Expected to affect under 0.006% of Opus sessions; Anthropic admits it may also flag legitimate math research.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Anthropic's Dec. 8 policy update bars Claude from research aimed at breaking widely used encryption -- a restriction that applies even to its own vetted security researchers. Expected to affect under 0.006% of Opus sessions.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];

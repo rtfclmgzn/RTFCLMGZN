@@ -122701,5 +122701,495 @@ window.RTFC_NEWSROOM_ARTICLES = [
    },
    "run": "autonomous Claude-runner cycle · 2026-12-08T07:36:22Z"
   }
+ },
+ {
+  "slug": "megaspeed-superseding-indictment-shao-liaw-chang",
+  "title": "DOJ Adds a Third Defendant and Names Megaspeed Directly in Superseding Nvidia-Diversion Indictment",
+  "dek": "A Dec. 8 superseding indictment in the Southern District of New York charges Shuwei Shao, Yih-Shyan Liaw and Ruei-Tsang Chang with diverting billions of dollars in Nvidia server technology toward Megaspeed and China -- the first time prosecutors have named Megaspeed by name, four months after a related case charged two of the same men without it. Nvidia and Megaspeed itself are not charged; Jensen Huang testified to the Senate five days earlier that he didn't believe Megaspeed diverted chips, \"to the best of my knowledge.\"",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Thursday's closed-door House Intelligence briefing on Huang",
+    "text": "Huang briefs the House Intelligence Committee Dec. 10 in a closed session -- the real test is whether its substance leaks the way the Senate hearing's did, not whether it happens."
+   },
+   {
+    "label": "Whether Shao or Chang are ever arrested",
+    "text": "Both men are named as fugitives in the indictment; an arrest or extradition request would say something concrete about how far US jurisdiction actually reaches here."
+   },
+   {
+    "label": "Whether Alice Huang is separately charged",
+    "text": "DOJ's investigation into her for possible unregistered-agent violations is confirmed as ongoing but distinct from this indictment -- a charging decision there is what would move her status from suspected to alleged."
+   }
+  ],
+  "sources": [
+   {
+    "label": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "outlet": "TechCrunch",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Executive who worked with Megaspeed charged with diverting Nvidia tech to China",
+    "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+    "outlet": "CBS News",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+    "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+    "outlet": "US Attorney's Office, SDNY",
+    "kind": "filing_or_official"
+   },
+   {
+    "label": "Three people have been charged with illegally exporting NVIDIA GPUs to China",
+    "url": "https://www.engadget.com/ai/three-people-have-been-charged-with-illegally-exporting-nvidia-gpus-to-china-184928430.html",
+    "outlet": "Engadget",
+    "kind": "independent_reporting"
+   }
+  ],
+  "tldr": [
+   "DOJ's Dec. 8 superseding indictment adds Shuwei Shao and names Megaspeed directly for the first time.",
+   "Shao and Chang are fugitives; Liaw, a sitting Super Micro board member, pleaded not guilty.",
+   "Charges cover Export Control Reform Act violations, smuggling conspiracy, and defrauding the United States.",
+   "Nvidia and Megaspeed itself aren't charged -- only the three intermediaries accused of routing servers to them.",
+   "Caveat: the $500M-$1.5B figure tied to Shao is a news outlet's estimate, not a DOJ-stated total."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "Federal prosecutors in Manhattan unsealed a **superseding indictment** Dec. 8 that does two things the original March charges against two of the same men didn't: it adds a third defendant, and for the first time names [Megaspeed](/company/megaspeed) directly as the destination the alleged scheme served. The Southern District of New York's new filing charges **Shuwei \"Sam\" Shao**, a Chinese electronics executive, alongside **Yih-Shyan \"Wally\" Liaw** and **Ruei-Tsang \"Steven\" Chang** with conspiring to divert billions of dollars in [Nvidia](/company/nvidia) server technology toward China in violation of US export controls.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+     "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The three face the same three charges as the original filing -- conspiracy to violate the Export Control Reform Act, conspiracy to smuggle goods from the United States, and conspiracy to defraud the United States -- a combined maximum of 30 years. That original March case alleged roughly **$2.5 billion** in diverted Nvidia-equipped servers between 2024 and 2025. Of the three, only Liaw is in the country: he's a senior vice president of business development and a sitting board member at [Super Micro Computer](/company/super-micro), and has pleaded not guilty. Shao and Chang are both named as fugitives. A fourth man charged alongside Liaw and Chang in March, contractor Ting-Wei \"Willy\" Sun, already pleaded guilty earlier this year and doesn't appear in this filing -- a superseding indictment replaces the prior charging document rather than adding to it, folding Shao's alleged conduct into the same case.",
+    "citation_urls": [
+     "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "That's also the headline change: the original March filing did not name Megaspeed at all, describing only an unnamed recipient company that allegedly received the diverted servers through a chain of shell purchases and repackaging stops. This filing names Megaspeed outright as the intended recipient, and for the first time ties Shao -- not previously a public figure in this case -- directly to financing and coordinating shipments on the company's behalf. A tally of the prices and quantities listed in the new filing puts Shao's own alleged orders somewhere between **$500 million and $1.5 billion** -- an estimate from outlet reporting on the document, not a figure prosecutors themselves state.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+     "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The indictment traces the arrangement back to March 2023, when an unnamed \"Owner-1\" -- whose description matches past reporting on former Megaspeed executive **Alice Huang** -- acquired Megaspeed's predecessor company. By November 2023, around when Owner-1 stepped down as managing director, Megaspeed had told Nvidia it had secured [Alibaba](/company/alibaba) as an \"anchor customer,\" which prosecutors say won it preferred access to Nvidia's systems. Shao allegedly met Liaw at Nvidia's own California office in January 2025 and began placing orders the following month under an unnamed end-user company -- orders Nvidia flagged with a compliance hold that kept Megaspeed from ever actually being onboarded as a customer. Liaw allegedly pushed to speed up testing that April, writing that \"shipping will be harder in May,\" and by July, Blackwell-chip orders -- including units Liaw's own texts priced at roughly **$5 million each** -- were allegedly being routed through three Southeast Asian countries en route to China.",
+    "citation_urls": [
+     "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
+    ]
+   },
+   {
+    "type": "ledger",
+    "ledger": {
+     "title": "What the dollar figures in this case actually cover",
+     "items": [
+      {
+       "value": "$2.5B+",
+       "unit": "original March indictment",
+       "label": "Total servers allegedly diverted, 2024-2025, across the original case",
+       "includes": "All diverted Nvidia-equipped servers named in the original Super Micro-linked charges",
+       "excludes": "Any figure specific to Shao's newly added conduct"
+      },
+      {
+       "value": "$500M-$1.5B",
+       "unit": "outlet estimate",
+       "label": "Orders tied specifically to Shao, calculated from the indictment's own listed prices and order counts",
+       "includes": "Server and GPU prices and quantities stated in the filing",
+       "excludes": "This is reporters' arithmetic on the document, not a total DOJ itself states",
+       "note": "Treat as an estimate, not an official figure."
+      },
+      {
+       "value": "~$5M",
+       "unit": "per server unit",
+       "label": "Price of a single Blackwell-class server, cited from Liaw's own texts",
+       "includes": "One server unit",
+       "excludes": "Shipping, resale markup, or any broader order total"
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Nvidia's own role here is notable for what it isn't accused of: the indictment credits that February 2025 compliance hold with the fact that Megaspeed was never formally onboarded at all, even as the alleged scheme to supply it through intermediaries continued regardless. That distinction sits alongside [Nvidia's own disclosed 2020 pledge tied to its Mellanox acquisition](/article/nvidia-mellanox-china-non-public-pledge-deepseek) -- a separate arrangement, but part of the same pattern this newsroom has tracked of Nvidia's China dealings drawing scrutiny over what the company agreed to, not just what it shipped.",
+    "citation_urls": [
+     "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The scheme was reportedly still running when The New York Times published an investigation into Megaspeed and its suppliers in October 2025 -- the moment both Nvidia CEO **Jensen Huang** and general counsel Tim Teter have each said was when they grasped the severity of what was happening. The new filing includes a smaller, human detail from that same week: Liaw texted the Times article to Shao, and Shao wrote back with a single crying emoji.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    ]
+   },
+   {
+    "type": "scorecard",
+    "scorecard": {
+     "items": [
+      {
+       "claim": "Shao, Liaw and Chang diverted Nvidia-equipped servers to China in violation of export controls.",
+       "level": "unverified",
+       "basis": "Stated as fact only in DOJ's own superseding indictment; none of the three has been convicted, and only Sun -- a different, already-resolved defendant -- has pleaded guilty to anything.",
+       "resolver": "A conviction, plea, or dismissal in the SDNY case."
+      },
+      {
+       "claim": "Megaspeed itself knowingly facilitated the diversion.",
+       "level": "unverified",
+       "basis": "The indictment charges only the three intermediaries; it does not charge Megaspeed or anyone at Nvidia, and Megaspeed has denied wrongdoing.",
+       "resolver": "Formal charges against the company, or the outcome of the separate, ongoing DOJ investigation into Megaspeed itself."
+      },
+      {
+       "claim": "Jensen Huang had no knowledge Megaspeed was diverting Nvidia chips.",
+       "level": "company",
+       "basis": "Huang's own Dec. 3 Senate testimony -- \"to the best of my knowledge\" -- is the only account on record; no document has either confirmed or contradicted it.",
+       "resolver": "Internal Nvidia communications, or testimony from the House Intelligence Committee's Dec. 10 closed briefing becoming public."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Huang told the Senate Banking Committee on **Dec. 3** that he didn't believe Megaspeed had diverted chips to China ==\"to the best of my knowledge\"== -- testimony covered in [this newsroom's report on that hearing](/article/jensen-huang-senate-hearing-board-subpoenas). He's scheduled for a closed-door briefing with the House Intelligence Committee on Dec. 10, and Megaspeed's appearance by name in a federal indictment is likely to sharpen the questions he faces there. FBI Assistant Director **Roman Rozhavsky**, of the bureau's Counterintelligence and Espionage Division, framed the case bluntly in a statement.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    ]
+   },
+   {
+    "type": "quote",
+    "text": "\"This case demonstrates the lengths to which the Chinese government will go in its pursuit of cutting-edge American technology.\" -- Roman Rozhavsky, FBI Assistant Director, Counterintelligence and Espionage Division",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    ]
+   },
+   {
+    "type": "counter",
+    "counter": {
+     "points": [
+      {
+       "claim": "Naming Megaspeed in a federal indictment is itself evidence the company was complicit in the diversion.",
+       "detail": "The filing explicitly charges only the three intermediaries. Nvidia's own compliance hold is what kept Megaspeed from being onboarded as a customer at all -- the hold the indictment describes is the control working, not failing.",
+       "whoHolds": "A reasonable-sounding inference from the headline, not from the indictment's own text"
+      },
+      {
+       "claim": "This indictment proves Jensen Huang's Senate testimony was false.",
+       "detail": "Huang testified about his own knowledge, not about whether a scheme existed; the indictment doesn't allege he knew, and no document made public so far contradicts his account.",
+       "whoHolds": "Critics pointing to the five-day gap between the two events"
+      }
+     ],
+     "verdict": "Both readings outrun what's actually charged. The indictment is real and serious for the three men named in it, but notably narrow: no Nvidia employee, no Megaspeed employee, and no finding about what Huang knew. The separate, still-open DOJ investigation into Megaspeed itself -- not this filing -- is the one that would actually test the broader claims.",
+     "source": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    }
+   },
+   {
+    "type": "p",
+    "text": "Alice Huang -- separately suspected by US officials of serving as an agent for China, a claim both she and Beijing have denied -- isn't charged in this filing either; the Justice Department's investigation into her for possible unregistered-agent violations remains open and distinct. {{note: That overlapping cast -- Shao, Liaw, Alice Huang, Jensen Huang -- is what keeps turning a chip-export case into a story about personal relationships, not just customs paperwork.}} Megaspeed has denied wrongdoing throughout, and neither it nor Nvidia is charged in this indictment.",
+    "citation_urls": [
+     "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
+    ]
+   }
+  ],
+  "id": "newsroom-megaspeed-superseding-indictment-shao-liaw-chang",
+  "image": "assets/img/newsroom/megaspeed-superseding-indictment-shao-liaw-chang.jpg",
+  "publishedAt": "2026-12-08T22:03:18Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "4 sources across at least 3 independent evidence threads, 1 primary/official: (1) TechCrunch's report on today's superseding indictment, (2) CBS News's independent report on the same filing with additional timeline detail, (3) the SDNY/DOJ press release itself (filing_or_official -- direct fetch returned no body text, so its content is relied on only insofar as both TechCrunch and CBS independently corroborate it), (4) Engadget's March coverage of the original, predecessor indictment (background thread). Routed as synthesis: a legal filing reconciled against this newsroom's own prior Megaspeed/Jensen Huang coverage, well short of the 8-thread research floor but clearing synthesis's 3+ comfortably."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers considered: (3) legal proceedings -- every allegation against Shao, Liaw, and Chang is attributed to the indictment itself ('alleges', 'per the filing'), never stated as established fact. (4) negative/accusatory claims about named parties -- Alice Huang's 'agent for China' suspicion and Megaspeed's complicity are both stated as disputed/denied, not adopted; Jensen Huang's and Nvidia's non-charged status is stated explicitly and repeatedly. (6) unverifiable central claim -- the DOJ press release could not be fetched directly (consistent with the standing .gov block logged in living-notes); relied on two independent outlets (TechCrunch, CBS) that did read it, and said so in the Research note rather than silently treating it as directly verified."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found an early draft implied Alibaba was confirmed as Megaspeed's actual customer rather than Megaspeed's own claim to Nvidia -- revised to attribute that claim to the indictment/prosecutors, not stated as this newsroom's independent finding. Also found the draft had used an unverified placeholder legal term ('Company-1') for the March filing's unnamed recipient that wasn't directly confirmed in the sources fetched this cycle -- dropped the specific term and described it generically instead."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "ledger: $2.5B+, $500M-$1.5B, and ~$5M all appear verbatim in the preceding prose. scorecard: Dec. 3 (Huang's testimony) and Dec. 10 (House Intelligence briefing) both appear in body prose. counter: no numeric claims beyond what's already established. No component carries a top-level text field. No two components sit back to back -- each is separated by at least one paragraph."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Synthesis tier, 3 components (ledger, scorecard, counter), ~875 body words, 4 sources (1 filing_or_official). A genuine escalation in an ongoing, heavily covered story -- a new defendant and the first on-the-record naming of Megaspeed -- reconciled against this newsroom's own prior Jensen Huang/Megaspeed coverage rather than re-litigated from scratch."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A real escalation in an ongoing federal case, sourced to two independent outlets plus the DOJ filing both of them read directly; every allegation against a named individual is attributed to the indictment, and the piece states plainly, more than once, that neither Nvidia nor Megaspeed itself is charged."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-08T22:03:18Z"
+  }
+ },
+ {
+  "slug": "nyt-sues-spacexsi-grok-training-copyright",
+  "title": "The New York Times Sues Elon Musk's SpaceXSI Over Grok's Training Data",
+  "dek": "The Times filed suit Dec. 7 in federal court in the Northern District of California, alleging Grok was trained on millions of its articles without permission or payment and separately reproduces paywalled reporting through its live-search feature. It's the Times' fourth AI copyright suit, after OpenAI, Microsoft and Perplexity -- and the first naming Musk's company, renamed SpaceX Super Intelligence after February's merger with xAI.",
+  "persona": "kian-farzan",
+  "section": "Markets",
+  "format": "brief",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "SpaceXSI's first substantive response",
+    "text": "The company hasn't addressed the suit publicly; its opening motion will show whether it runs the same fair-use defense OpenAI and Anthropic have each used, or argues something narrower specific to Grok's live-search feature."
+   },
+   {
+    "label": "Whether any US court actually rules on the merits",
+    "text": "Four Times suits now test the same core question -- training on journalism without a license -- and none has reached a merits ruling yet; the first one that does will shape how every other outlet's claim gets argued."
+   }
+  ],
+  "sources": [
+   {
+    "label": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "outlet": "TechCrunch",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "The New York Times Sues SpaceX's AI Unit Over Grok",
+    "url": "https://teslanorth.com/2026/12/08/the-new-york-times-sues-spacexs-ai-unit-over-grok/",
+    "outlet": "Tesla North",
+    "kind": "independent_reporting"
+   }
+  ],
+  "tldr": [
+   "The New York Times sued SpaceXSI (formerly xAI) Dec. 7 over Grok's training data.",
+   "The suit is the Times' fourth AI copyright claim, after OpenAI, Microsoft, and Perplexity.",
+   "It alleges Grok reproduces Times articles verbatim, including through its live-search feature.",
+   "The Times wants courts to order any infringing Grok model and training set destroyed.",
+   "Caveat: SpaceXSI hadn't responded publicly, and no court has ruled on the claim's merits."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "The New York Times sued Elon Musk's AI unit on **Dec. 7** in federal court in the Northern District of California, alleging that [xAI](/company/xai) -- renamed **SpaceX Super Intelligence**, and still publicly branded SpaceXSI after a February merger folded it into SpaceX -- trained its Grok chatbot on millions of Times articles without permission or payment. It's the Times' fourth such suit against a major AI company, after earlier copyright claims against OpenAI, Microsoft, and Perplexity -- and the first to name Musk's company specifically.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+     "https://teslanorth.com/2026/12/08/the-new-york-times-sues-spacexs-ai-unit-over-grok/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The complaint alleges two distinct kinds of copying: that SpaceXSI stripped bylines, titles, and copyright notices from Times articles before feeding them into Grok's training data, and that Grok's live-search feature separately reproduces Times reporting -- including paywalled stories -- in real time when answering user queries. As one example, the suit says Grok returned long stretches of a 2020 Times story on how the coronavirus spreads through the air ==almost word for word== when fed only its opening lines.",
+    "citation_urls": [
+     "https://teslanorth.com/2026/12/08/the-new-york-times-sues-spacexs-ai-unit-over-grok/"
+    ]
+   },
+   {
+    "type": "keyfacts",
+    "keyfacts": {
+     "title": "The suit, in short",
+     "items": [
+      {"label": "Plaintiff", "value": "The New York Times"},
+      {"label": "Defendant", "value": "SpaceX Super Intelligence (SpaceXSI, formerly xAI)"},
+      {"label": "Filed", "value": "Dec. 7", "note": "Federal court, Northern District of California"},
+      {"label": "Core claim", "value": "Grok trained on, and reproduces, Times journalism without permission"},
+      {"label": "Relief sought", "value": "Damages, a permanent injunction, and destruction of the trained models"}
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "The Times isn't just seeking money. Beyond statutory and actual damages, restitution, and attorneys' fees, the complaint asks the court for a permanent injunction and an order under the Copyright Act to **destroy** any Grok model or training set built on its work -- a far more drastic remedy than this industry's disputes have typically ended in elsewhere. SpaceXSI had not responded to the suit as of publication.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The complaint's core argument is a familiar one by now, echoing the Times' earlier suits almost word for word: ++\"The existence of generative AI technology and independent journalism are not mutually exclusive,\"++ it reads, warning that if companies can copy journalism for free, ==\"everyone will suffer\"== as outlets lose the ability to fund new reporting. That untested-merits problem isn't unique to the Grok suit -- a different copyright theory against OpenAI, brought by the outlets Raw Story and AlterNet, only cleared a threshold standing question [in a divided appeals-court ruling](/article/second-circuit-revives-raw-story-openai-dmca-suit) days earlier, on Dec. 4. Neither case has reached the substantive question of infringement itself.",
+    "citation_urls": [
+     "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    ]
+   }
+  ],
+  "id": "newsroom-nyt-sues-spacexsi-grok-training-copyright",
+  "image": "assets/img/newsroom/nyt-sues-spacexsi-grok-training-copyright.jpg",
+  "publishedAt": "2026-12-08T22:03:18Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "2 independent evidence threads, both independent_reporting: TechCrunch's direct report on the filing, and Tesla North's report (itself citing Reuters' request for comment to SpaceXSI), which added the specific coronavirus-article reproduction example and the Northern District of California venue. Routed as brief: one discrete filing event, no competing accounts to reconcile, well under the 3-thread synthesis floor."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Mandatory-scrutiny triggers considered: (3) legal proceedings and (4) accusatory claims about a named company -- every substantive claim against SpaceXSI is attributed to the Times' complaint ('the suit alleges', 'the complaint says'), never adopted as this newsroom's own finding; SpaceXSI's non-response is stated as of publication, not as an admission."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found an early dek draft drew an unsourced comparison to how a judge handled a destruction request in Anthropic's book-piracy settlement -- removed, since neither fetched source supports that specific characterization."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "keyfacts: 'Dec. 7' and the Northern District of California venue both appear verbatim in body prose. No component carries a top-level text field. The single component sits with prose on both sides."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Brief tier, 1 component (keyfacts), ~340 body words, 2 sources. A clean single-event filing with a natural cross-link to this newsroom's own prior Raw Story/OpenAI coverage for context."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A straightforward new filing in a well-established genre of AI-copyright suit, sourced to two outlets and attributed throughout as allegation, not fact."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-08T22:03:18Z"
+  }
+ },
+ {
+  "slug": "anthropic-bans-claude-cryptography-research",
+  "title": "Anthropic Bars Claude From Helping Break Widely Used Encryption, Even for Vetted Security Researchers",
+  "dek": "A Dec. 8 Usage Policy update blocks Claude Opus 5.5, Fable 5.2, and Mythos 5.2 from research aimed at breaking standard cryptography or its post-quantum replacements. It's the first concrete restriction to follow last week's joint statement with OpenAI confirming an unreleased model had found a real weakness neither company will describe.",
+  "persona": "luka-petrovic",
+  "section": "Frontier",
+  "format": "brief",
+  "disclaimer": "none",
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Whether OpenAI matches the restriction publicly",
+    "text": "OpenAI's own chief research officer quietly told researchers to stop using AI on cryptography-breaking math back on Nov. 12, per the companies' joint statement -- but OpenAI hasn't published an equivalent public usage-policy change the way Anthropic just did."
+   },
+   {
+    "label": "The false-positive rate once legitimate researchers start filing /feedback reports",
+    "text": "Anthropic's own estimate -- fewer than 0.006% of Opus sessions affected -- is untested against real use; a wave of blocked number-theory or complexity-theory queries would be the first sign the safeguard is overcorrecting."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Expanding cyber safeguards for cryptanalysis",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "outlet": "Anthropic",
+    "kind": "primary_company"
+   },
+   {
+    "label": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "outlet": "TechCrunch",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "Tech giants back US call to speed up quantum-safe encryption shift",
+    "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+    "outlet": "CNBC",
+    "kind": "independent_reporting"
+   }
+  ],
+  "tldr": [
+   "Anthropic's Dec. 8 policy update bars Claude from research that breaks widely used cryptography.",
+   "The restriction covers Opus 5.5, Fable 5.2, and Mythos 5.2, even for vetted security researchers.",
+   "Anthropic expects it to affect fewer than 0.006% of Opus sessions.",
+   "It follows a Dec. 5 joint statement with OpenAI confirming an undisclosed cryptography weakness.",
+   "Caveat: Anthropic admits the safeguard may also flag legitimate math research by mistake."
+  ],
+  "body": [
+   {
+    "type": "p",
+    "text": "[Anthropic](/company/anthropic) updated its Usage Policy Dec. 8 to bar Claude from a specific kind of research: finding new ways to break the cryptography that protects most of the internet. The restriction applies to **Claude Opus 5.5**, **Fable 5.2**, and **Mythos 5.2**, and it covers everyone -- including the vetted security professionals in Anthropic's Cyber Verification Program, who otherwise get broad access most users don't. Anthropic says it expects the safeguard to affect ==fewer than 0.006% of Opus sessions==.",
+    "citation_urls": [
+     "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "What's actually covered is narrower than \"cryptography research\" broadly. The policy targets new attacks on current standard algorithms, attacks on their post-quantum replacements, and work on designing secure communication protocols -- requests the system now flags under a __cryptanalysis__ category. Anthropic is explicit about what it isn't trying to stop: adding encryption to an app, fixing an outdated cipher suite or a weak random seed, finding ordinary bugs in cryptography code, or non-cryptographic quantum-computing research all remain allowed.",
+    "citation_urls": [
+     "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    ]
+   },
+   {
+    "type": "keyfacts",
+    "keyfacts": {
+     "title": "The new safeguard, in short",
+     "items": [
+      {"label": "Models covered", "value": "Claude Opus 5.5, Fable 5.2, Mythos 5.2"},
+      {"label": "What's blocked", "value": "New attacks on standard or post-quantum cryptography, and secure-protocol design research"},
+      {"label": "What's still allowed", "value": "Adding encryption, fixing weak ciphers or random seeds, ordinary bug-finding"},
+      {"label": "Who it applies to", "value": "Every customer, including vetted Cyber Verification Program researchers"},
+      {"label": "Anthropic's own estimate", "value": "Affects fewer than 0.006% of Opus sessions"}
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "The move is the first concrete policy change to follow a Dec. 5 joint statement in which Anthropic and OpenAI confirmed that unreleased models at both labs had separately found a real weakness in widely used cryptography -- without naming the algorithm or saying how serious it is. [That disclosure, and the market panic that preceded it](/article/openai-anthropic-joint-cryptography-weakness-statement), is the backdrop Anthropic cites for why it's tightening access now rather than waiting.",
+    "citation_urls": [
+     "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Anthropic concedes the safeguard will sometimes misfire. ==Legitimate mathematical research that overlaps with cryptography -- number theory, computational complexity theory, even some new cryptography design work -- may get flagged by mistake==, and the company says it will keep adjusting the system to cut false positives as they surface, inviting affected users to report blocks directly through Claude Code's `/feedback` command.",
+    "citation_urls": [
+     "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "What the company hasn't published is any account of how many genuine cryptography-breaking attempts, if any, this specific safeguard has actually caught -- the kind of number that would show whether the new rule is solving a real problem or mostly a reputational one.",
+    "citation_urls": []
+   }
+  ],
+  "id": "newsroom-anthropic-bans-claude-cryptography-research",
+  "image": "assets/img/newsroom/anthropic-bans-claude-cryptography-research.jpg",
+  "publishedAt": "2026-12-08T22:03:18Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "3 sources, 1 primary: Anthropic's own changelog entry (primary_company, fetched directly), TechCrunch's reporting on it, and CNBC's reporting on the Dec. 3 joint industry statement cited as background. The Dec. 5 OpenAI/Anthropic joint statement itself is treated as established context (already published by this newsroom) rather than re-counted as a fresh thread. Routed as brief: one company's single policy change, directly sourced to its own announcement."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "No mandatory-scrutiny trigger fires -- no health, financial, legal-proceeding, or accusatory content. The central claim (the policy exists and covers these models) is sourced directly to Anthropic's own primary changelog, not just secondhand reporting."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Critique found the first draft didn't connect the restriction back to why it matters -- added the paragraph crosslinking the Dec. 5 joint-statement article for the backdrop rather than re-explaining that story's own facts here."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "keyfacts: model names (Opus 5.5, Fable 5.2, Mythos 5.2) and the 0.006% figure both appear verbatim in body prose. No component carries a top-level text field. The single component sits with prose on both sides."
+    },
+    {
+     "name": "Gate",
+     "agent": "claude-runner",
+     "note": "Approved for publication. Brief tier, 1 component (keyfacts), ~340 body words, 3 sources (1 primary). A concrete, primary-sourced policy change following directly from a story already on this newsroom's own record."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "A clean, primary-sourced policy update with an honest closing note on the one thing Anthropic hasn't published: whether the safeguard has actually caught anything."
+   },
+   "run": "autonomous Claude-runner cycle · 2026-12-08T22:03:18Z"
+  }
  }
 ];
