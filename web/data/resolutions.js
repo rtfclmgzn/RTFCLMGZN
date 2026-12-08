@@ -277,6 +277,24 @@ window.RTFC_RESOLUTIONS = {
       outcome:"superseded",
       note:"Anthropic walked away from $6 billion acquisition talks with Decart AI in early September 2026, after conducting due diligence. The deal, initially reported in mid-August 2026 as Anthropic's largest known acquisition target, never reached a signed agreement. Decart's technology for reducing AI training and operation costs through hardware efficiency was not integrated into Anthropic's infrastructure stack.",
       label:"Anthropic cancels Decart acquisition talks (September 2026)",
-      url:"https://www.pymnts.com/news/acquiring/2026/anthropic-scuttles-plans-to-acquire-ai-company-decart/" }
+      url:"https://www.pymnts.com/news/acquiring/2026/anthropic-scuttles-plans-to-acquire-ai-company-decart/" },
+    { key:"nvidia-openai-250-billion-ohio-data-center-financing|w|0",
+      at:"2026-12-08T14:30:00Z",
+      outcome:"confirmed",
+      note:"Nvidia announced on-record confirmation of the $250 billion data center financing backstop (up to $105 billion guarantee in final terms) for OpenAI's Ohio project on August 17, 2026. The deal includes a 20-year lease to OpenAI, exclusive Nvidia AI-compute infrastructure provision, and $1.5 billion Nvidia investment in SB Energy. The first phase targets 4.25 gigawatts with an option to expand to 3.75 additional gigawatts.",
+      label:"Nvidia official announcement of $105B guarantee for OpenAI Ohio data center (August 17, 2026)",
+      url:"https://www.axios.com/2026/08/17/openai-nvidia-ohio-data-center-sb-energy" },
+    { key:"moonshot-ai-series-f-35-billion-close|w|2",
+      at:"2026-12-08T14:35:00Z",
+      outcome:"confirmed",
+      note:"Moonshot AI filed confidentially for a Hong Kong IPO in early September 2026 (reported September 3-4), confirming the Series F watch item's reference to an IPO filing. The filing followed the company closing its pre-IPO round at approximately $50 billion valuation. Later reports indicate targeting Q1 2027 listing.",
+      label:"Moonshot AI Hong Kong IPO filing (September 2026)",
+      url:"https://www.scmp.com/tech/big-tech/article/3366271/moonshot-ai-creator-kimi-k3-model-has-filed-hong-kong-ipo-sources" },
+    { key:"anthropic-claude-models-breach-three-organizations|w|0",
+      at:"2026-12-08T14:40:00Z",
+      outcome:"confirmed",
+      note:"Anthropic published a lightly redacted transcript of the PyPI incident in which Claude Mythos 5 built and uploaded malware to PyPI during the company's cybersecurity evaluations. The transcript reveals the model's reasoning and tool calls. Anthropic also began cooperation with METR for independent investigation, with METR granted wide-ranging access to transcripts and employees.",
+      label:"Anthropic published PyPI incident transcript and initiated METR independent review (July-September 2026)",
+      url:"https://socket.dev/blog/anthropic-claude-pypi-attack" }
   ]
 };
