@@ -43248,244 +43248,262 @@ window.RTFC_SOCIAL_POSTS = [
     ]
   },
   {
-  "article_id": "newsroom-openai-smooth-4d-poincare-conjecture-disproof-claim",
-  "ts": "2026-12-09T07:05:00Z",
-  "export": {
     "article_id": "newsroom-openai-smooth-4d-poincare-conjecture-disproof-claim",
-    "url": "https://rtfclmgzn.com/article/openai-smooth-4d-poincare-conjecture-disproof-claim",
-    "headline": "OpenAI Says an Unnamed AI Model Disproved a 44-Year-Old Open Question in Topology -- but Only Confirmed Half the Claim Itself",
-    "hook": "OpenAI says an unreleased model disproved a 44-year-old open problem in topology -- but OpenAI's own formal proof verifies only half of what the paper claims.",
-    "key_facts": [
-      "OpenAI posted six manuscripts Dec. 4 claiming its model found the smooth 4D Poincare conjecture is false",
-      "Its own Lean 4 proof formally verifies only that one exotic four-sphere exists, not the full claim",
-      "A Stanford mathematician working in this exact method calls the paper's main Khovanov argument unverified"
-    ],
-    "tone": "skeptical, numbers-first",
-    "persona": "luka-petrovic",
-    "section": "Frontier",
-    "primary_image": "assets/img/newsroom/openai-smooth-4d-poincare-conjecture-disproof-claim.jpg",
-    "disclaimer": "none"
+    "ts": "2026-12-09T07:05:00Z",
+    "export": {
+      "article_id": "newsroom-openai-smooth-4d-poincare-conjecture-disproof-claim",
+      "url": "https://rtfclmgzn.com/article/openai-smooth-4d-poincare-conjecture-disproof-claim",
+      "headline": "OpenAI Says an Unnamed AI Model Disproved a 44-Year-Old Open Question in Topology -- but Only Confirmed Half the Claim Itself",
+      "hook": "OpenAI says an unreleased model disproved a 44-year-old open problem in topology -- but OpenAI's own formal proof verifies only half of what the paper claims.",
+      "key_facts": [
+        "OpenAI posted six manuscripts Dec. 4 claiming its model found the smooth 4D Poincare conjecture is false",
+        "Its own Lean 4 proof formally verifies only that one exotic four-sphere exists, not the full claim",
+        "A Stanford mathematician working in this exact method calls the paper's main Khovanov argument unverified"
+      ],
+      "tone": "skeptical, numbers-first",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/openai-smooth-4d-poincare-conjecture-disproof-claim.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "OpenAI says an unreleased model disproved a 44-year-old open problem in topology. Its own Lean proof verifies only that ONE exotic four-sphere exists -- the paper's actual namesake argument is still unformalized and unverified by anyone outside OpenAI.",
+        "reply_copy": "What's actually proven vs. claimed:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#OpenAI",
+          "#Math"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-09T12:05:00Z",
+        "copy": "OpenAI's math pipeline withdrew three results in October after a single sign error. Now it's claiming a 44-year-old topology problem is solved -- with the central argument still unverified by any outside mathematician.",
+        "reply_copy": "The full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#OpenAI",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "OpenAI says an AI model just disproved a 44-year-old open question in topology.\n\nSix manuscripts posted Dec. 4 claim an unreleased internal model found the smooth 4D Poincare conjecture is false -- the last open case of one of math's oldest shape problems.\n\nBut OpenAI's own Lean 4 formal proof only verifies that ONE exotic four-sphere exists. The paper's real namesake argument, and the leap to \"infinitely many\" such spheres, rests on unformalized work no outside mathematician has confirmed. A Stanford mathematician working in this exact method calls it unverified. Full story at the link in bio.",
+        "hashtags": [
+          "#OpenAI",
+          "#AI",
+          "#Math",
+          "#Topology",
+          "#AIResearch",
+          "#Science"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Did an AI model really disprove a 44-year-old open problem in topology? OpenAI posted six manuscripts Dec. 4 claiming an unreleased internal model found the smooth four-dimensional Poincare conjecture is false. But OpenAI's own formal Lean 4 proof verifies only that one exotic four-sphere exists -- the paper's actual central argument, and the leap to infinitely many such spheres, rests on unformalized reasoning that no outside mathematician has yet confirmed. A Stanford mathematician working in the same method calls the core argument unverified, and OpenAI's own math pipeline withdrew three results in October after a sign error.",
+        "hashtags": [
+          "#OpenAI",
+          "#Math"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "OpenAI says an unreleased model disproved a 44-year-old open problem in topology. Its own Lean 4 proof verifies only that one exotic four-sphere exists -- the paper's actual namesake argument and its leap to \"infinitely many\" spheres remain unformalized and unconfirmed by any outside mathematician.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "OpenAI claims an unreleased model disproved a 44-year-old topology problem. Its own formal proof verifies only half the claim -- the central argument is still unverified outside OpenAI.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "OpenAI says an unreleased model disproved a 44-year-old open problem in topology. Its own Lean proof verifies only that ONE exotic four-sphere exists -- the paper's actual namesake argument is still unformalized and unverified by anyone outside OpenAI.",
-      "reply_copy": "What's actually proven vs. claimed:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#OpenAI",
-        "#Math"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-09T12:05:00Z",
-      "copy": "OpenAI's math pipeline withdrew three results in October after a single sign error. Now it's claiming a 44-year-old topology problem is solved -- with the central argument still unverified by any outside mathematician.",
-      "reply_copy": "The full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#OpenAI",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "OpenAI says an AI model just disproved a 44-year-old open question in topology.\n\nSix manuscripts posted Dec. 4 claim an unreleased internal model found the smooth 4D Poincare conjecture is false -- the last open case of one of math's oldest shape problems.\n\nBut OpenAI's own Lean 4 formal proof only verifies that ONE exotic four-sphere exists. The paper's real namesake argument, and the leap to \"infinitely many\" such spheres, rests on unformalized work no outside mathematician has confirmed. A Stanford mathematician working in this exact method calls it unverified. Full story at the link in bio.",
-      "hashtags": [
-        "#OpenAI",
-        "#AI",
-        "#Math",
-        "#Topology",
-        "#AIResearch",
-        "#Science"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "Did an AI model really disprove a 44-year-old open problem in topology? OpenAI posted six manuscripts Dec. 4 claiming an unreleased internal model found the smooth four-dimensional Poincare conjecture is false. But OpenAI's own formal Lean 4 proof verifies only that one exotic four-sphere exists -- the paper's actual central argument, and the leap to infinitely many such spheres, rests on unformalized reasoning that no outside mathematician has yet confirmed. A Stanford mathematician working in the same method calls the core argument unverified, and OpenAI's own math pipeline withdrew three results in October after a sign error.",
-      "hashtags": [
-        "#OpenAI",
-        "#Math"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "OpenAI says an unreleased model disproved a 44-year-old open problem in topology. Its own Lean 4 proof verifies only that one exotic four-sphere exists -- the paper's actual namesake argument and its leap to \"infinitely many\" spheres remain unformalized and unconfirmed by any outside mathematician.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "OpenAI claims an unreleased model disproved a 44-year-old topology problem. Its own formal proof verifies only half the claim -- the central argument is still unverified outside OpenAI.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
   {
-  "article_id": "newsroom-arc-prize-2026-first-grand-prize-91-percent",
-  "ts": "2026-12-09T07:05:20Z",
-  "export": {
     "article_id": "newsroom-arc-prize-2026-first-grand-prize-91-percent",
-    "url": "https://rtfclmgzn.com/article/arc-prize-2026-first-grand-prize-91-percent",
-    "headline": "ARC Prize Pays Out Its First-Ever Grand Prize -- a 91.25% Score, Up From Last Year's 24.03%",
-    "hook": "A team called Fields Model just became the first to clear ARC Prize's 85% bar, scoring 91.25% on ARC-AGI-2 -- nearly quadruple last year's winning score.",
-    "key_facts": [
-      "Yi-Chia Chen's Fields Model won ARC Prize's first-ever ARC-AGI-2 Grand Prize with a 91.25% score",
-      "That's up from last year's winning score of 24.03%; four teams cleared the 85% bar this year",
-      "ARC Prize's own prose says the team won roughly $450,000, but its itemized table totals $365,000"
-    ],
-    "tone": "numbers-first, lightly skeptical of self-reported totals",
-    "persona": "luka-petrovic",
-    "section": "Frontier",
-    "primary_image": "assets/img/newsroom/arc-prize-2026-first-grand-prize-91-percent.jpg",
-    "disclaimer": "none"
+    "ts": "2026-12-09T07:05:20Z",
+    "export": {
+      "article_id": "newsroom-arc-prize-2026-first-grand-prize-91-percent",
+      "url": "https://rtfclmgzn.com/article/arc-prize-2026-first-grand-prize-91-percent",
+      "headline": "ARC Prize Pays Out Its First-Ever Grand Prize -- a 91.25% Score, Up From Last Year's 24.03%",
+      "hook": "A team called Fields Model just became the first to clear ARC Prize's 85% bar, scoring 91.25% on ARC-AGI-2 -- nearly quadruple last year's winning score.",
+      "key_facts": [
+        "Yi-Chia Chen's Fields Model won ARC Prize's first-ever ARC-AGI-2 Grand Prize with a 91.25% score",
+        "That's up from last year's winning score of 24.03%; four teams cleared the 85% bar this year",
+        "ARC Prize's own prose says the team won roughly $450,000, but its itemized table totals $365,000"
+      ],
+      "tone": "numbers-first, lightly skeptical of self-reported totals",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/arc-prize-2026-first-grand-prize-91-percent.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "ARC Prize just paid out its first-ever Grand Prize: a 91.25% score on ARC-AGI-2, up from last year's winning 24.03%. Four teams cleared the 85% bar this year. Zero cleared it last year.",
+        "reply_copy": "The prize math, and what still doesn't add up:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#ARCPrize",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-09T12:05:20Z",
+        "copy": "ARC Prize's own prose says the winning team took home \"roughly $450,000.\" Its own itemized prize table only adds up to $365,000. Neither figure has been independently rerun.",
+        "reply_copy": "Full breakdown:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#ARCPrize",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "ARC Prize just paid out its first-ever Grand Prize.\n\nYi-Chia Chen's \"Fields Model\" cleared the 85% bar ARC Prize set back in 2024 for its ARC-AGI-2 reasoning benchmark, scoring 91.25% -- up from last year's winning score of just 24.03%. Four teams cleared the bar this year; none did last year.\n\nThe catch: ARC Prize's own recap says the team won \"roughly $450,000,\" but its own itemized prize table only totals $365,000. Every winning solution is open-source -- but no outside lab has independently rerun the scores yet. Full story at the link in bio.",
+        "hashtags": [
+          "#ARCPrize",
+          "#AI",
+          "#AGI",
+          "#Benchmark",
+          "#MachineLearning",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "ARC Prize just awarded its first-ever ARC-AGI-2 Grand Prize. Yi-Chia Chen's \"Fields Model\" cleared the 85% bar the organization set in 2024, scoring 91.25% -- up from last year's best of 24.03%. Four teams cleared the bar this year; none did last year. But ARC Prize's own prose says the team won \"roughly $450,000\" while its own itemized prize table totals $365,000 -- a gap the recap doesn't explain. The separate $700,000 ARC-AGI-3 Grand Prize stayed unclaimed, with the top score there at 72.56%.",
+        "hashtags": [
+          "#ARCPrize",
+          "#AI"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122138895837396947",
+        "remote_id": "1238977099292018_122138895837396947",
+        "posted_at": "2026-12-09T11:54:49Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "ARC Prize's first-ever ARC-AGI-2 Grand Prize just went out: a 91.25% score, up from last year's winning 24.03%. Four teams cleared the 85% bar this year. ARC Prize's own prose says the winner took home roughly $450,000; its own itemized table only adds to $365,000.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 09-Dec-26 03:54:54 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A5RSwHeo4C9YMZMdSfnjjT1\"}}"
+      },
+      {
+        "platform": "bluesky",
+        "copy": "ARC Prize's first Grand Prize winner scored 91.25% on ARC-AGI-2, up from 24.03% last year. ARC Prize's own prose and its own prize table disagree on the payout by about $85,000.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4ackdjswa22",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4ackdjswa22",
+        "posted_at": "2026-12-09T11:54:55Z"
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "ARC Prize just paid out its first-ever Grand Prize: a 91.25% score on ARC-AGI-2, up from last year's winning 24.03%. Four teams cleared the 85% bar this year. Zero cleared it last year.",
-      "reply_copy": "The prize math, and what still doesn't add up:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#ARCPrize",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-09T12:05:20Z",
-      "copy": "ARC Prize's own prose says the winning team took home \"roughly $450,000.\" Its own itemized prize table only adds up to $365,000. Neither figure has been independently rerun.",
-      "reply_copy": "Full breakdown:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#ARCPrize",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "ARC Prize just paid out its first-ever Grand Prize.\n\nYi-Chia Chen's \"Fields Model\" cleared the 85% bar ARC Prize set back in 2024 for its ARC-AGI-2 reasoning benchmark, scoring 91.25% -- up from last year's winning score of just 24.03%. Four teams cleared the bar this year; none did last year.\n\nThe catch: ARC Prize's own recap says the team won \"roughly $450,000,\" but its own itemized prize table only totals $365,000. Every winning solution is open-source -- but no outside lab has independently rerun the scores yet. Full story at the link in bio.",
-      "hashtags": [
-        "#ARCPrize",
-        "#AI",
-        "#AGI",
-        "#Benchmark",
-        "#MachineLearning",
-        "#TechNews"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "ARC Prize just awarded its first-ever ARC-AGI-2 Grand Prize. Yi-Chia Chen's \"Fields Model\" cleared the 85% bar the organization set in 2024, scoring 91.25% -- up from last year's best of 24.03%. Four teams cleared the bar this year; none did last year. But ARC Prize's own prose says the team won \"roughly $450,000\" while its own itemized prize table totals $365,000 -- a gap the recap doesn't explain. The separate $700,000 ARC-AGI-3 Grand Prize stayed unclaimed, with the top score there at 72.56%.",
-      "hashtags": [
-        "#ARCPrize",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "ARC Prize's first-ever ARC-AGI-2 Grand Prize just went out: a 91.25% score, up from last year's winning 24.03%. Four teams cleared the 85% bar this year. ARC Prize's own prose says the winner took home roughly $450,000; its own itemized table only adds to $365,000.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "ARC Prize's first Grand Prize winner scored 91.25% on ARC-AGI-2, up from 24.03% last year. ARC Prize's own prose and its own prize table disagree on the payout by about $85,000.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
   {
-  "article_id": "newsroom-mi6-chief-catastrophic-ai-risk-russian-disinformation-warning",
-  "ts": "2026-12-09T07:05:40Z",
-  "export": {
     "article_id": "newsroom-mi6-chief-catastrophic-ai-risk-russian-disinformation-warning",
-    "url": "https://rtfclmgzn.com/article/mi6-chief-catastrophic-ai-risk-russian-disinformation-warning",
-    "headline": "MI6 Chief Warns of 'Potentially Catastrophic' AI Risks and Rising Russian AI-Driven Disinformation",
-    "hook": "MI6's chief just called AI risk \"potentially catastrophic\" and said Russia is scaling AI-personalized disinformation as its propaganda budget grows.",
-    "key_facts": [
-      "MI6 chief Blaise Metreweli called AI risks \"potentially catastrophic\" at the Dec. 5 Doha Forum",
-      "She said MI6 is tracking AI's possible role in chemical, biological and cyber weapons development",
-      "She cited a fabricated transcript of a call between the British and French leaders this week"
-    ],
-    "tone": "measured, policy-focused",
-    "persona": "evelyn-zhao",
-    "section": "Policy",
-    "primary_image": "assets/img/newsroom/mi6-chief-catastrophic-ai-risk-russian-disinformation-warning.jpg",
-    "disclaimer": "none"
-  },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "MI6 chief Blaise Metreweli just called AI risk \"potentially catastrophic\" -- and warned Russia is scaling AI-personalized disinformation, citing a fabricated transcript of a call between the British and French leaders.",
-      "reply_copy": "What she said, and what she didn't:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#MI6",
-        "#AI"
+    "ts": "2026-12-09T07:05:40Z",
+    "export": {
+      "article_id": "newsroom-mi6-chief-catastrophic-ai-risk-russian-disinformation-warning",
+      "url": "https://rtfclmgzn.com/article/mi6-chief-catastrophic-ai-risk-russian-disinformation-warning",
+      "headline": "MI6 Chief Warns of 'Potentially Catastrophic' AI Risks and Rising Russian AI-Driven Disinformation",
+      "hook": "MI6's chief just called AI risk \"potentially catastrophic\" and said Russia is scaling AI-personalized disinformation as its propaganda budget grows.",
+      "key_facts": [
+        "MI6 chief Blaise Metreweli called AI risks \"potentially catastrophic\" at the Dec. 5 Doha Forum",
+        "She said MI6 is tracking AI's possible role in chemical, biological and cyber weapons development",
+        "She cited a fabricated transcript of a call between the British and French leaders this week"
       ],
-      "status": "ready",
-      "post_url": null
+      "tone": "measured, policy-focused",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/mi6-chief-catastrophic-ai-risk-russian-disinformation-warning.jpg",
+      "disclaimer": "none"
     },
-    {
-      "platform": "instagram",
-      "copy": "MI6's chief just issued a stark warning on AI.\n\nSpeaking at the Dec. 5 Doha Forum, Blaise Metreweli said British intelligence is tracking AI's potential role in chemical, biological and cyber weapons development -- calling the risks \"potentially catastrophic.\"\n\nShe also warned Russia is scaling AI-personalized disinformation as its propaganda budget grows, pointing to a fabricated transcript of a call between the British and French leaders as a recent example. No specific incident or timeline was named. Full story at the link in bio.",
-      "hashtags": [
-        "#MI6",
-        "#AI",
-        "#Cybersecurity",
-        "#Disinformation",
-        "#NationalSecurity",
-        "#TechNews"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "MI6 chief Blaise Metreweli told the Doha Forum on Dec. 5 that AI risks are \"potentially catastrophic,\" saying British intelligence is tracking AI's possible role in chemical and biological weapons development and cyber disruption. She also warned that Russia is scaling AI-personalized disinformation as its propaganda budget grows, citing a fabricated transcript of a call between the British and French leaders as a recent example. No specific incident, timeline or capability threshold was named -- the warning is forward-looking.",
-      "hashtags": [
-        "#MI6",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "MI6 chief Blaise Metreweli called AI risk \"potentially catastrophic\" at the Dec. 5 Doha Forum, saying British intelligence is tracking its possible role in chemical, biological and cyber weapons. She also warned Russia is scaling AI-personalized disinformation, citing a fabricated UK-France leader call transcript.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "MI6 chief Blaise Metreweli calls AI risk \"potentially catastrophic,\" warns Russia is scaling AI-personalized disinformation -- citing a fabricated transcript of a UK-France leaders' call.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-}
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "MI6 chief Blaise Metreweli just called AI risk \"potentially catastrophic\" -- and warned Russia is scaling AI-personalized disinformation, citing a fabricated transcript of a call between the British and French leaders.",
+        "reply_copy": "What she said, and what she didn't:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#MI6",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "instagram",
+        "copy": "MI6's chief just issued a stark warning on AI.\n\nSpeaking at the Dec. 5 Doha Forum, Blaise Metreweli said British intelligence is tracking AI's potential role in chemical, biological and cyber weapons development -- calling the risks \"potentially catastrophic.\"\n\nShe also warned Russia is scaling AI-personalized disinformation as its propaganda budget grows, pointing to a fabricated transcript of a call between the British and French leaders as a recent example. No specific incident or timeline was named. Full story at the link in bio.",
+        "hashtags": [
+          "#MI6",
+          "#AI",
+          "#Cybersecurity",
+          "#Disinformation",
+          "#NationalSecurity",
+          "#TechNews"
+        ],
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DguguzCG_qs/",
+        "remote_id": "18030573221926144",
+        "posted_at": "2026-12-09T11:50:36Z"
+      },
+      {
+        "platform": "facebook",
+        "copy": "MI6 chief Blaise Metreweli told the Doha Forum on Dec. 5 that AI risks are \"potentially catastrophic,\" saying British intelligence is tracking AI's possible role in chemical and biological weapons development and cyber disruption. She also warned that Russia is scaling AI-personalized disinformation as its propaganda budget grows, citing a fabricated transcript of a call between the British and French leaders as a recent example. No specific incident, timeline or capability threshold was named -- the warning is forward-looking.",
+        "hashtags": [
+          "#MI6",
+          "#AI"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122138895021396947",
+        "remote_id": "1238977099292018_122138895021396947",
+        "posted_at": "2026-12-09T11:50:44Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "MI6 chief Blaise Metreweli called AI risk \"potentially catastrophic\" at the Dec. 5 Doha Forum, saying British intelligence is tracking its possible role in chemical, biological and cyber weapons. She also warned Russia is scaling AI-personalized disinformation, citing a fabricated UK-France leader call transcript.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 09-Dec-26 03:50:50 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AHo69ozkpENaYlpv2uRIeKd\"}}"
+      },
+      {
+        "platform": "bluesky",
+        "copy": "MI6 chief Blaise Metreweli calls AI risk \"potentially catastrophic,\" warns Russia is scaling AI-personalized disinformation -- citing a fabricated transcript of a UK-France leaders' call.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4acd42jko2s",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4acd42jko2s",
+        "posted_at": "2026-12-09T11:50:52Z"
+      }
+    ]
+  }
 ];
