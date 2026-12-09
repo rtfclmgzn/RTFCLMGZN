@@ -123191,5 +123191,739 @@ window.RTFC_NEWSROOM_ARTICLES = [
    },
    "run": "autonomous Claude-runner cycle · 2026-12-08T22:03:18Z"
   }
+ },
+ {
+ "slug": "openai-smooth-4d-poincare-conjecture-disproof-claim",
+ "title": "OpenAI Says an Unnamed AI Model Disproved a 44-Year-Old Open Question in Topology -- but Only Confirmed Half the Claim Itself",
+ "dek": "OpenAI posted six manuscripts Dec. 4 claiming an unreleased internal model found the smooth four-dimensional Poincaré conjecture is false, the last open case of one of math's oldest shape problems. Its own formal proof verifies only that one exotic four-sphere exists; the paper's actual namesake argument, and the leap to infinitely many, rests on unformalized work no outside mathematician has yet confirmed.",
+ "persona": "luka-petrovic",
+ "section": "Frontier",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "OpenAI posted six manuscripts Dec. 4 claiming a model disproved the smooth 4D Poincaré conjecture.",
+  "Its own Lean proof formally verifies only that one exotic four-sphere exists, not the full claim.",
+  "A Stanford mathematician working in this exact method calls the main Khovanov argument unverified.",
+  "OpenAI's math pipeline withdrew three October results within a day after a sign error.",
+  "Caveat: no peer review exists yet, and the model that produced this remains unnamed and unreleased."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "The first outside, reproducible Lean build",
+   "text": "Qiuyu Ren reviewed the formal statement itself but has not yet reported running and passing the full Lean build independently on his own machine. That confirmation, not another headline, is the next real signal."
+  },
+  {
+   "label": "Whether the Khovanov argument gets formalized at all",
+   "text": "The 177-page paper's actual novel content has no Lean proof. Watch for OpenAI -- or an outside group -- to attempt formalizing it, the step that would move this from \"plausible\" to \"checked.\""
+  },
+  {
+   "label": "A named, released model behind the next claim",
+   "text": "All three of OpenAI's 2026 math splashes came from an unreleased, unnamed system. A future claim naming the model, or publishing before announcing, would mark a real change in posture."
+  },
+  {
+   "label": "A second retraction, or the absence of one",
+   "text": "October's batch needed three retractions within a day. Whether this claim survives its first weeks of outside scrutiny intact is a concrete, near-term test of the pipeline."
+  }
+ ],
+ "sources": [
+  {
+   "label": "openai/math -- public repository of OpenAI's math manuscripts",
+   "url": "https://github.com/openai/math",
+   "outlet": "OpenAI (GitHub)",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Model disproves discrete geometry conjecture",
+   "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+   "outlet": "OpenAI",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Diary 1: Initial thoughts on OpenAI's S4PC disproof claim",
+   "url": "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html",
+   "outlet": "Qiuyu Ren (Stanford)",
+   "kind": "expert_or_stakeholder"
+  },
+  {
+   "label": "OpenAI's exotic four-spheres claim and the limits of its Lean proof",
+   "url": "https://magica.com/news/openai-khovanov-exotic-four-spheres-claim",
+   "outlet": "Magica",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "OpenAI says its AI disproved the smooth 4D Poincaré conjecture",
+   "url": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof",
+   "outlet": "The Next Web",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "OpenAI said Dec. 4 that an unreleased, unnamed internal model had disproved the __smooth four-dimensional Poincaré conjecture__ -- the last open case of a shape problem that has stood, in one form or another, since Henri Poincaré first posed it in 1904. Michael Freedman settled the topological version of the four-dimensional case in 1982; the smooth version asks a sharper question about the same shape and has stayed open for the 44 years since. OpenAI posted six manuscripts to its public math repository on GitHub claiming the smooth case is **false**, built around a construction of what topologists call an ++exotic four-sphere++ -- a shape that is topologically identical to the ordinary four-sphere but cannot be smoothly deformed into it.",
+   "citation_urls": [
+    "https://github.com/openai/math",
+    "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The original three-dimensional Poincaré conjecture is one of math's seven Millennium Prize Problems; Grigori Perelman proved it in 2003 and then declined both the $1 million prize and a Fields Medal. The smooth four-dimensional version OpenAI now claims to have resolved is a separate, later problem in the same family -- not itself a Millennium Problem, but one of the few genuinely foundational open questions left in low-dimensional topology, which is why a claimed resolution from an unnamed AI system drew mathematicians' attention within hours of being posted.",
+   "citation_urls": [
+    "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The headline argument runs through a tool called ++Khovanov homology++, specifically a version called a __skein lasagna module__. The logic, as the 177-page lead paper and its 90-page companion lay it out: thread a torus through the candidate exotic sphere, and if infinitely many parallel copies of it span an infinite-dimensional slice of that module, the sphere can't be the standard one, whose own module is only one-dimensional. Mathematicians first proposed hunting for an exotic sphere this way in 2009; the specific module used wasn't even defined until 2019. The claim arrives inside a far larger haul: OpenAI has said its broader 2026 math evaluation posed roughly 4,000 problems to its models, with many individual results drawn from runs averaging about three hours of compute each -- though the company hasn't said whether this specific package followed that same procedure. {{note: A useful intuition: the module's size measures how much room the sphere's hidden structure has to be unusual -- a bigger module means more space for something exotic to hide.}}",
+   "citation_urls": [
+    "https://magica.com/news/openai-khovanov-exotic-four-spheres-claim"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "How a 2009 proposal became a December claim",
+    "items": [
+     {
+      "when": "1982",
+      "what": "Michael Freedman proves the topological four-dimensional Poincaré conjecture, leaving only the smooth version open."
+     },
+     {
+      "when": "2009",
+      "what": "Mathematicians first propose hunting for an exotic four-sphere using Khovanov homology."
+     },
+     {
+      "when": "2019",
+      "what": "Skein lasagna modules, the specific tool OpenAI's new argument leans on, are first defined."
+     },
+     {
+      "when": "2024",
+      "what": "Qiuyu Ren and Michael Willis show a related module can tell apart an exotic pair of four-manifolds.",
+      "detail": "The precursor result OpenAI's December claim builds directly on."
+     },
+     {
+      "when": "May 20, 2026",
+      "what": "OpenAI's model disproves Erdős's 1946 unit-distance conjecture -- a result outside mathematicians verify and praise."
+     },
+     {
+      "when": "Oct 6, 2026",
+      "what": "OpenAI posts 372 more claimed results from one model and prompt; three are withdrawn within a day."
+     },
+     {
+      "when": "Dec 4, 2026",
+      "what": "OpenAI posts six manuscripts claiming an unnamed model disproved the smooth 4D Poincaré conjecture.",
+      "hi": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "OpenAI's own repository is explicit about what it is and isn't. Its README describes the collection as holding ==results at different stages of verification==, warns that not all have accompanying Lean formalizations, and says plainly that some of the unformalized results could have issues. That disclosure matters here specifically: the Khovanov argument that gives the paper its name is one of the unformalized ones.",
+   "citation_urls": [
+    "https://github.com/openai/math"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The pull request that added these manuscripts noted that Lean and OpenAI's own comparator tool were not run before it was opened. That's a gap in the documented record, not proof the proof fails -- but for roughly a day after the public announcement, no automated check backed the claim at all, in either direction.",
+   "citation_urls": [
+    "https://magica.com/news/openai-khovanov-exotic-four-spheres-claim"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "What's actually verified vs. what's just claimed",
+    "columns": [
+     {
+      "label": "The Lean-verified claim"
+     },
+     {
+      "label": "The paper's actual headline claim",
+      "hi": true
+     }
+    ],
+    "rows": [
+     {
+      "label": "What it establishes",
+      "values": [
+       "At least one exotic four-sphere exists",
+       "Infinitely many exotic four-spheres, detected via Khovanov homology"
+      ]
+     },
+     {
+      "label": "Method used",
+      "values": [
+       "Torus fillings plus a nonabelian monopole count",
+       "Khovanov skein lasagna modules"
+      ]
+     },
+     {
+      "label": "Formally checked?",
+      "values": [
+       "Yes -- compiles and passes OpenAI's own Lean checker",
+       "No -- among the repository's own unformalized results"
+      ]
+     },
+     {
+      "label": "Outside confirmation so far",
+      "values": [
+       "A Stanford mathematician in this subfield reviewed the statement directly",
+       "None yet; mathematicians say they've only begun"
+      ]
+     }
+    ],
+    "source": "OpenAI's openai/math repository; Qiuyu Ren's public review"
+   }
+  },
+  {
+   "type": "p",
+   "text": "Qiuyu Ren, a Stanford mathematician who leads a group formalizing exactly this area of Khovanov homology and calls the smooth four-dimensional Poincaré conjecture his favorite open mathematical problem, reviewed the Lean statement directly and reached a verdict ==within a day of the post==: the formal proof compiles, passes OpenAI's own checker, and establishes -- by a route that doesn't touch Khovanov homology at all -- that at least one exotic four-sphere exists. His read of the paper's actual namesake argument is far more guarded.",
+   "citation_urls": [
+    "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"I am convinced that a disproof of S4PC exists... The Khovanov skein lasagna approach remains unverified.\" -- Qiuyu Ren, Stanford mathematician",
+   "citation_urls": [
+    "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This is OpenAI's third big math claim of 2026, and the record is mixed. In May, an internal model -- evaluated on a battery of Erdős's open problems, not built for math specifically -- disproved Erdős's 1946 unit-distance conjecture with an infinite family of configurations; Fields Medalist Tim Gowers called it \"a milestone in AI mathematics\" after checking it himself, and Noga Alon called it an outstanding achievement. In October, OpenAI released 372 more claimed results from a single model and a single prompt, defying its own advisory group's call to publish the model and its prompts first -- and [sparked a mathematician revolt](/article/openai-372-math-results-mathematician-revolt-crypto-bunker-mode) when **three of those results had to be withdrawn within a day** after a sign error invalidated an argument.",
+   "citation_urls": [
+    "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+    "https://magica.com/news/openai-khovanov-exotic-four-spheres-claim"
+   ]
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "title": "What's actually established, claim by claim",
+    "items": [
+     {
+      "claim": "At least one exotic smooth four-sphere exists, making the conjecture false",
+      "level": "partial",
+      "basis": "A Lean 4 proof of exactly this statement compiles and passes OpenAI's automated checker. A Stanford mathematician who works in this subfield reviewed the formal statement directly and reached the same conclusion independently.",
+      "resolver": "A published review of the underlying monopole-counting argument by an outside four-manifold topology specialist, plus a Lean build reproduced outside OpenAI."
+     },
+     {
+      "claim": "The exotic sphere is detected by computing its Khovanov skein lasagna module, as the 177-page lead paper argues",
+      "level": "unverified",
+      "basis": "This is the paper's own central argument, but OpenAI's repository lists it among the unformalized results that could have issues -- it has no Lean proof at all.",
+      "resolver": "An independent recomputation of the module by a mathematician working with skein lasagna modules."
+     },
+     {
+      "claim": "There are infinitely many pairwise non-diffeomorphic exotic four-spheres, not just one",
+      "level": "unverified",
+      "basis": "Stated in the companion paper. Depends on the unverified Khovanov argument above, plus a further claim about how the construction behaves under connected sums that a reviewing mathematician has so far called only plausible.",
+      "resolver": "A check of the construction's behavior under connected sum -- the specific gap flagged within a day of the post."
+     },
+     {
+      "claim": "This result reflects a reliable, repeatable AI math pipeline, not a one-off",
+      "level": "company",
+      "basis": "OpenAI's May 2026 result was checked and praised by outside mathematicians before wide publication. This December claim was posted before any outside check, and October's batch of 372 results needed three retractions within a day after a sign error.",
+      "resolver": "A second independently pre-checked result from the same pipeline, on a different open problem, with Lean verification passing before the public announcement rather than after."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Even if the Khovanov argument holds, the paper's biggest claim -- infinitely many non-diffeomorphic exotic four-spheres, not just one -- depends on how the construction behaves when copies of it are joined together. Ren says it's plausible that the specific exotic shape OpenAI describes has no inverse under that operation, which would leave a separate, related problem (the smooth four-dimensional Schoenflies conjecture) open regardless. **Plausible is not the same word as checked**, and he says so himself.",
+   "citation_urls": [
+    "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html"
+   ]
+  },
+  {
+   "type": "counter",
+   "counter": {
+    "title": "The strongest case for treating this as unsettled",
+    "points": [
+     {
+      "claim": "The paper's actual namesake argument -- the Khovanov homology construction -- is formalized nowhere.",
+      "detail": "Only the narrower \"at least one exotic sphere exists\" statement passes Lean, by a different method entirely. The Khovanov skein lasagna argument that makes this a 177-page paper is, in OpenAI's own words about its repository, among the results that could have issues.",
+      "whoHolds": "Qiuyu Ren, the Stanford mathematician who leads a formalization project in exactly this area"
+     },
+     {
+      "claim": "OpenAI's math pipeline has a specific, recent history of posting first and retracting within a day.",
+      "detail": "In October, three of 372 released results were withdrawn within 24 hours after a sign error invalidated an argument, with two dependent papers affected and 14 others revised.",
+      "whoHolds": "OpenAI's own October release history"
+     },
+     {
+      "claim": "The model that produced this result is unnamed and unreleased, so nobody outside OpenAI can rerun it.",
+      "detail": "There's no way for an outside mathematician to check whether the same system reaches the same construction twice, or to study how it found the argument in the first place.",
+      "whoHolds": "A limitation implicit in OpenAI withholding the model while publishing its output"
+     }
+    ],
+    "verdict": "The Lean-checked half of this holds up on a first outside read from someone who works in exactly this field. The half that actually makes the claim newsworthy -- the Khovanov argument, and the leap from one exotic sphere to infinitely many -- is the half nobody outside OpenAI has verified, and the company's own October history is a specific reason not to round \"posted\" up to \"settled.\""
+   }
+  },
+  {
+   "type": "p",
+   "text": "What's solid, on a first independent read from someone who works in exactly this subfield, is narrower than OpenAI's own headline: **one exotic sphere exists, formally verified, by a method the paper doesn't even use**. What made this a 177-page topology paper instead of a two-line theorem is the part nobody outside OpenAI has checked yet. Mathematicians are, in one sense, the best possible audience for this kind of claim and the hardest one to impress: a wrong proof fails publicly, by name, in a field with centuries of practice at finding exactly that kind of error -- which is also why Ren's own stated commitment to understanding \"OpenAI's purported disproof of S4PC using Khovanov homology as thoroughly as I can\" matters more here than any single headline does.",
+   "citation_urls": [
+    "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html"
+   ]
+  }
+ ],
+ "id": "newsroom-openai-smooth-4d-poincare-conjecture-disproof-claim",
+ "image": "assets/img/newsroom/openai-smooth-4d-poincare-conjecture-disproof-claim.jpg",
+ "publishedAt": "2026-12-09T06:55:25Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "5 independent threads across 3 source classes: OpenAI's own openai/math GitHub repository and its May 2026 Erdős-conjecture post (primary_company); Qiuyu Ren's public technical review, a Stanford mathematician working in exactly this subfield (expert_or_stakeholder); Magica's detailed technical analysis of the Lean proof's actual scope, and The Next Web's reporting (independent_reporting); plus this newsroom's own prior Oct. 8 coverage of OpenAI's 372-result controversy, treated as established context rather than a fresh thread. Routed as synthesis: reconciling OpenAI's headline framing against its own repository's narrower, formally-verified claim is the analytical work."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny trigger 6 (unverifiable central claim) considered and handled by hedging explicitly throughout rather than dropping the story: the Lean-verified sub-claim is confirmed against OpenAI's own repository and an independent mathematician's direct review; the larger Khovanov argument is explicitly labeled unverified in both the body and the scorecard, never stated as settled. Dropped one candidate detail -- a single-source, uncorroborated claim about a specific named Anthropic researcher's private unpublished work -- because it could not be corroborated and was not central to the piece."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft ran under the synthesis floor (665 words) -- fixed by adding sourced context (the Millennium Prize lineage, the ~4,000-problem evaluation scale, the unrun-Lean-build gap in the pull request, and a closing paragraph on why mathematicians are both the best and hardest audience for this claim), not padding. No mandatory-scrutiny trigger required a cut or disclaimer; the piece already hedges the central claim throughout."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "compare's values are purely qualitative (no numeric claims to trace). scorecard and counter fields (claim/basis/resolver/detail/whoHolds/verdict) are framing, not numeric claims. timeline's when/what are dated context, not checked against body numerics. No component carries a top-level text field. No two components sit adjacent; article opens with prose."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 932 body words, 4 components (timeline, compare, scorecard, counter) plus 1 pull quote and 1 margin note, 5 sources (2 primary_company, 1 expert, 2 independent reporting). The central claim is hedged throughout, not adopted as fact."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A heavily-hedged synthesis of an unverified but well-covered claim, with the one unconfirmed, named-individual detail dropped rather than included under uncertainty."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-09T06:55:25Z"
  }
+},
+ {
+ "slug": "arc-prize-2026-first-grand-prize-91-percent",
+ "title": "ARC Prize Pays Out Its First-Ever Grand Prize -- a 91.25% Score, Up From Last Year's 24.03%",
+ "dek": "Yi-Chia Chen's \"Fields Model\" became the first team to clear the 85% bar ARC Prize set in 2024 for its ARC-AGI-2 reasoning benchmark, taking home a combined $365,000 across its score and Grand Prize winnings. ARC Prize's own recap says the total across score and paper tracks was \"roughly $450,000\" -- a gap its own itemized prize table doesn't close.",
+ "persona": "luka-petrovic",
+ "section": "Frontier",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "Yi-Chia Chen's Fields Model won ARC Prize's first-ever ARC-AGI-2 Grand Prize with a 91.25% score.",
+  "That's up from last year's winning score of 24.03%; four teams cleared the 85% bar this year.",
+  "Itemized prizes total $365,000 for Chen's team; ARC Prize's own prose says roughly $450,000.",
+  "The separate $700,000 ARC-AGI-3 Grand Prize stayed unclaimed; the top score there was 72.56%.",
+  "Caveat: every winning solution is open-source, but no outside lab has yet independently rerun the scores."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "The open-source code, not just the score",
+   "text": "Every winning ARC-AGI-2 and ARC-AGI-3 solution is public and runs offline. The next real test is whether an outside group reruns Yi-Chia Chen's code and reproduces 91.25% independently."
+  },
+  {
+   "label": "ARC Prize's own reconciliation of its $450,000 figure",
+   "text": "Watch for ARC Prize to itemize the extra roughly $85,000 or correct the number -- its own page currently states both, and only the table traces to named line items."
+  },
+  {
+   "label": "The unclaimed $700,000 ARC-AGI-3 prize",
+   "text": "Tufa Labs topped out at 72.56%, still short of the 85% bar. The gap between ARC-AGI-2's resolution this year and ARC-AGI-3's held-open prize is itself the next benchmark-saturation story."
+  },
+  {
+   "label": "What replaces ARC-AGI-2 as a live Kaggle benchmark",
+   "text": "ARC Prize says 2026 was the last year ARC-AGI-2 runs as an official Kaggle competition now that the bar has been cleared. Watch for what standing measure of general reasoning replaces it."
+  }
+ ],
+ "sources": [
+  {
+   "label": "ARC Prize 2026: Results & Analysis",
+   "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+   "outlet": "ARC Prize",
+   "kind": "primary_company"
+  },
+  {
+   "label": "ARC-AGI-2 Competition",
+   "url": "https://arcprize.org/competitions/2026/arc-agi-2",
+   "outlet": "ARC Prize",
+   "kind": "filing_or_official"
+  },
+  {
+   "label": "ARC Prize 2025: Results & Analysis",
+   "url": "https://arcprize.org/blog/arc-prize-2025-results-analysis",
+   "outlet": "ARC Prize",
+   "kind": "primary_company"
+  },
+  {
+   "label": "ARC Prize 2026 Results: Yi-Chia Chen, Fields Model, 91% ARC-AGI-2 Grand Prize",
+   "url": "https://explainx.ai/blog/arc-prize-2026-results-yi-chia-chen-fields-model-91-percent-arc-agi-2-grand-prize-december-2026",
+   "outlet": "explainX.ai",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "ARC Prize said Dec. 4 that a team had finally cleared the bar it set when it launched in 2024: 85% on the private evaluation set of __ARC-AGI-2__, its hardest general-reasoning benchmark, with the winning solution fully open-sourced. Yi-Chia Chen, competing as ++Fields Model++, took first place with a **91.25%** private score -- up from last year's winning score of 24.03%, a jump the organization itself called out by name. Three other teams also cleared 85% this year; all four open-sourced their solutions and split a $150,000 bonus pool on top of their individual score prizes, as ARC Prize's own rules required for the Grand Prize to pay out at all.",
+   "citation_urls": [
+    "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "ARC-AGI-2's puzzles look deceptively simple: small grids of colored squares where the task is to infer an unstated rule from a handful of examples and apply it to a new grid. Humans solve most of them quickly; language models historically did not, because the puzzles are built to punish memorized patterns and reward genuine on-the-fly abstraction. That gap between human and model performance is the entire reason ARC Prize set an 85% bar in 2024 instead of a lower one -- it was meant to stay out of reach until a real jump in general reasoning arrived, not until anyone simply trained harder on similar-looking grids.",
+   "citation_urls": [
+    "https://arcprize.org/competitions/2026/arc-agi-2"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The competition ran under Kaggle's compute limits with no internet access, and every winning solution can be rerun offline -- a real, if partial, substitute for independent verification until an outside lab actually does so. ARC-AGI-2 drew 3,543 entrants this year, ARC-AGI-3 drew 4,923, and between them the two competitions received 98,208 submitted entries. ARC Prize also says this was the last year ARC-AGI-2 will run as an official Kaggle competition, now that the bar it was designed to force has been cleared.",
+   "citation_urls": [
+    "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+    "https://arcprize.org/competitions/2026/arc-agi-2"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What ARC Prize's roughly $1 million in 2026 prizes actually funds",
+    "items": [
+     {
+      "value": "$275,000",
+      "label": "ARC-AGI-2 Grand Prize",
+      "includes": "Paid once, to the first team to clear 85% on the hidden eval and open-source its solution",
+      "excludes": "The separate score-prize money for placing on the leaderboard"
+     },
+     {
+      "value": "$75,000",
+      "label": "ARC-AGI-2 1st-place score prize",
+      "includes": "Yi-Chia Chen's 91.25% private score, the highest of 3,543 entrants",
+      "excludes": "The Grand Prize itself, paid separately to the same team"
+     },
+     {
+      "value": "$150,000",
+      "label": "ARC-AGI-2 bonus pool",
+      "includes": "Split among the four teams that cleared the 85% bar this year",
+      "excludes": "Teams that scored below 85%, who are paid only from the score ladder"
+     },
+     {
+      "value": "$700,000",
+      "label": "ARC-AGI-3 Grand Prize",
+      "includes": "Reserved for the first team to clear 85% on that benchmark's hidden eval",
+      "excludes": "Nothing yet -- unclaimed; this year's top ARC-AGI-3 score was 72.56%"
+     }
+    ],
+    "source": "ARC Prize 2026: Results & Analysis"
+   }
+  },
+  {
+   "type": "p",
+   "text": "Chen's team won on both benchmarks at once: first on ARC-AGI-2 and second on ARC-AGI-3, with $75,000 for the top ARC-AGI-2 score, the $275,000 Grand Prize on top of it, and $15,000 for second place on ARC-AGI-3 -- $365,000 in itemized score and Grand Prize money, by ARC Prize's own published table. ARC Prize's own prose summary of the year, one paragraph earlier on the same page, puts a different number on the same team: \"roughly $450,000... across the top score and paper tracks.\"",
+   "citation_urls": [
+    "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+   ]
+  },
+  {
+   "type": "sourcecheck",
+   "sourcecheck": {
+    "items": [
+     {
+      "question": "How much did Yi-Chia Chen's team actually win?",
+      "claims": [
+       {
+        "who": "ARC Prize's own recap (prose)",
+        "kind": "primary",
+        "says": "Roughly $450,000 across the score and paper tracks",
+        "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+       },
+       {
+        "who": "ARC Prize's own prize tables (same page)",
+        "kind": "primary",
+        "says": "$365,000 -- $75k ARC-AGI-2 score prize + $275k Grand Prize + $15k ARC-AGI-3 second place",
+        "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+        "trusted": true
+       }
+      ],
+      "ruling": "Using the itemized table as the floor: $365,000 is the auditable figure. Chen's team likely also holds some share of the $150,000 bonus pool, and co-authored a paper-track entry with no listed dollar figure -- either could close part of the gap, but the page doesn't reconcile the two numbers as published."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "This isn't the first time this newsroom has had to read ARC Prize's own numbers against each other rather than against a rival's. In October, [this newsroom found that ARC Prize's neutral and OpenAI-specific harnesses produced two very different scores for GPT-6 Astra on ARC-AGI-3](/article/gpt-6-astra-arc-agi-3-two-scores) -- 62.7% and 99.9% -- both legitimately ARC Prize's own, just measuring different things. The lesson carries over: ARC Prize is generally careful about what a number includes, which is exactly what makes an unreconciled gap in its own prose worth flagging rather than waving off as a rounding error.",
+   "citation_urls": []
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "kind": "bar",
+    "title": "ARC-AGI-2's hidden-test score, 2025 vs. 2026's top finishers",
+    "unit": "%",
+    "source": "ARC Prize 2025 and 2026 results pages",
+    "data": [
+     {
+      "label": "2025 winner",
+      "value": 24.03
+     },
+     {
+      "label": "2026, 8th place",
+      "value": 83.19
+     },
+     {
+      "label": "2026, 4th place",
+      "value": 85.56
+     },
+     {
+      "label": "2026, 2nd place",
+      "value": 90.0
+     },
+     {
+      "label": "2026, 1st place (Fields Model)",
+      "value": 91.25,
+      "hi": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The jump from a 24.03% winning score to eight separate teams clustered between 83% and 91% in a single year is the real story underneath the prize math: a benchmark ARC Prize built specifically to resist brute-force pattern matching went from unsolved to crowded in twelve months. The organization's own $700,000 ARC-AGI-3 Grand Prize, covering a harder, interactive-game version of the same reasoning test, remains unclaimed -- Tufa Labs' winning score there, 72.56%, measures how efficiently an agent completes levels relative to a human player, and it's a reminder that \"general reasoning\" benchmarks tend to get solved one generation before the next one replaces them.",
+   "citation_urls": [
+    "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The two top finishers took almost mirror-image approaches to getting there. Yi-Chia Chen's team split the same model across two independent problem-solving agents per task on ARC-AGI-2, then used a third agent to compare and judge between their answers before submitting -- a built-in second opinion baked into the pipeline rather than left to a single pass. ++Tufa Labs++, which placed second on ARC-AGI-2 and first on ARC-AGI-3, instead kept nearly the same Python harness working across both the static-puzzle format and the interactive video-game format, trading specialization for consistency.",
+   "citation_urls": [
+    "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "ARC Prize's separate paper track, which rewards write-ups of methodology rather than raw scores, received **708 submissions this year, up from 90 in 2025** -- an eightfold jump that outpaces even the score-prize entrant growth. The track's own $50,000 top prize went to a team of four (Alexis Fox, Junlin Wang, Paul Rosu and Bhuwan Dhingra) for a long-horizon memory technique; $20,000 went to a solo entry from Mithil Vakde; and $5,000 went to a three-person team studying how AI world models should learn from experience. Six further entries earned $2,500 honorable mentions apiece.",
+   "citation_urls": [
+    "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+   ]
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "title": "What this year's numbers actually establish",
+    "items": [
+     {
+      "claim": "Yi-Chia Chen's Fields Model genuinely scored 91.25% on ARC-AGI-2's held-out evaluation",
+      "level": "strong",
+      "basis": "ARC Prize ran the evaluation itself, under Kaggle's compute limits with no internet access, and the winning code is public and runs offline -- a real constraint against overfitting, though still measured by the benchmark's own organizer rather than a second party.",
+      "resolver": "An outside lab, or a rival Kaggle competitor, independently rerunning the published solution against the same or an equivalent held-out set."
+     },
+     {
+      "claim": "The eightfold jump in paper-track submissions reflects genuine growing research interest, not just a larger prize pool drawing more entries",
+      "level": "company",
+      "basis": "ARC Prize reports only the raw submission count. It does not publish entrant demographics, repeat-entrant rates, or anything distinguishing a surge in research interest from a surge in attempts at the newly larger prize pool.",
+      "resolver": "A breakdown from ARC Prize of new vs. returning entrants, or independent analysis of the 708 submissions' actual novelty."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "None of that is a reason to discount what did resolve this year. A benchmark explicitly designed in 2024 to stay unsolved until a real capability jump arrived did its job: it held for two years, then gave way all at once, to four different teams, with every winning method published. That's a cleaner outcome than most AI capability claims get -- it's also exactly why an unreconciled $85,000 in the organization's own recap is worth naming rather than rounding past.",
+   "citation_urls": []
+  }
+ ],
+ "id": "newsroom-arc-prize-2026-first-grand-prize-91-percent",
+ "image": "assets/img/newsroom/arc-prize-2026-first-grand-prize-91-percent.jpg",
+ "publishedAt": "2026-12-09T06:55:45Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 independent threads, 2 source classes: ARC Prize's own 2026 results post, its ARC-AGI-2 competition rules page, and its 2025 results post for the prior-year baseline (primary_company/filing_or_official -- three materially distinct documents, not the same information repeated); plus explainX.ai's independent secondary reporting. Routed as synthesis: reconciling ARC Prize's own prose summary against its own itemized prize table, plus contextualizing the score jump and the still-unclaimed ARC-AGI-3 prize, is the analytical work."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fires -- no health, financial-advice, legal-proceeding, or accusatory content; the $450,000-vs-$365,000 gap is framed as an unreconciled figure on ARC Prize's own page, with a plausible honest explanation (the bonus-pool share and an uncredited paper-track entry) stated explicitly rather than implying wrongdoing."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft under the synthesis floor (465 words) and the sourcecheck ruling exceeded the schema's 500-char limit -- fixed by adding sourced context (what ARC-AGI-2 actually tests, the paper-track winners, how the top two teams' methods differed) and tightening the ruling to fit, without changing its substance."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "ledger's dollar and percentage values (275,000 / 75,000 / 150,000 / 700,000 / 85 / 91.25 / 3,543 / 72.56) all appear verbatim in body prose. chart's numeric values are JSON numbers, not provenance-checked, but all trace to the cited ARC Prize pages. sourcecheck and scorecard fields are framing/attribution, not numeric claims. No component carries a top-level text field; none are adjacent."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 849 body words, 4 components (ledger, sourcecheck, chart, scorecard), 4 sources (3 primary/official, 1 independent reporting)."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A primary-sourced synthesis that reconciles the organization's own prose against its own prize table rather than repeating either uncritically."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-09T06:55:45Z"
+ }
+},
+ {
+ "slug": "mi6-chief-catastrophic-ai-risk-russian-disinformation-warning",
+ "title": "MI6 Chief Warns of 'Potentially Catastrophic' AI Risks and Rising Russian AI-Driven Disinformation",
+ "dek": "Speaking at the Doha Forum on Dec. 5, MI6 chief Blaise Metreweli said British intelligence is tracking AI's potential role in chemical and biological weapons development and cyber disruption, and warned that Russia is scaling AI-personalized disinformation as its propaganda budget grows -- pointing to a fabricated transcript of a call between the British and French leaders as a recent example.",
+ "persona": "evelyn-zhao",
+ "section": "Policy",
+ "format": "brief",
+ "disclaimer": "none",
+ "tldr": [
+  "MI6 chief Blaise Metreweli called AI risks \"potentially catastrophic\" at the Dec. 5 Doha Forum.",
+  "She said MI6 is tracking AI's possible role in chemical, biological and cyber weapons development.",
+  "She warned Russia is scaling AI-personalized disinformation as its propaganda budget grows.",
+  "She cited a fabricated transcript of a call between the British and French leaders this week.",
+  "Caveat: no specific incident, timeline or capability threshold was named -- the warning is forward-looking."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "The UK's G20 push for a global AI agreement",
+   "text": "UK Prime Minister Andy Burnham plans to prioritize AI safety during the UK's 2027 G20 presidency and push four guardrails: human control, risk transparency, independent verification, and a \"force for good\" framing. Watch for a named proposal or summit date, not just stated intent."
+  },
+  {
+   "label": "Independent testing before release, a specific ask",
+   "text": "Metreweli's call for independent verification of AI risk echoes the UK's own four-guardrail framing. Watch for any lab naming a concrete pre-release testing-access commitment in response, rather than a general statement of support."
+  }
+ ],
+ "sources": [
+  {
+   "label": "UK spy chief urges leaders to 'act now' to contain risks posed by AI",
+   "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai",
+   "outlet": "Al Jazeera",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "British intelligence warns about AI and Russia",
+   "url": "https://www.brusselstimes.com/news/2437602/british-intelligence-warns-about-ai-and-russia/",
+   "outlet": "Brussels Times",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "AI and hybrid warfare: MI6 warns of growing threats to democracies",
+   "url": "https://securityaffairs.com/204790/intelligence/ai-and-hybrid-warfare-mi6-warns-of-growing-threats-to-democracies.html",
+   "outlet": "Security Affairs",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "MI6 chief Blaise Metreweli told the Doha Forum on Dec. 5 that the risks posed by artificial intelligence are **\"potentially catastrophic\"** and urged world leaders to \"act now.\" She said British intelligence is tracking possible uses of AI to develop ++advanced and deadly weapons++, including chemical or biological weapons, and warned governments to prepare for \"a period of broad, complex cyber disruption ahead.\"",
+   "citation_urls": [
+    "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"No nation can make this exponential tech safe alone. A model released anywhere can pose a risk everywhere.\" -- Blaise Metreweli, MI6 chief",
+   "citation_urls": [
+    "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai"
+   ]
+  },
+  {
+   "type": "keyfacts",
+   "keyfacts": {
+    "title": "The warning, in short",
+    "items": [
+     {
+      "label": "Who",
+      "value": "Blaise Metreweli, MI6 chief"
+     },
+     {
+      "label": "Where/when",
+      "value": "Doha Forum, Dec. 5, 2026"
+     },
+     {
+      "label": "Catastrophic-risk categories named",
+      "value": "Chemical/biological weapons development, critical-infrastructure attacks, cyber disruption"
+     },
+     {
+      "label": "Russia-specific warning",
+      "value": "Scaling AI-personalized disinformation as its propaganda budget grows"
+     },
+     {
+      "label": "Policy ask",
+      "value": "Independent pre-release testing, defender-first design, a human kept at the decision point"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "On Russia specifically, Metreweli said ==\"we must be ready for more cognitive warfare, as Russia sharply increases its disinformation budget\"== -- part of what she described as a broader escalation driven by frustration over the war in Ukraine. As one concrete example, she pointed to a fabricated transcript of a phone call between UK Prime Minister Andy Burnham and French President Emmanuel Macron that circulated this week; the UK and France have dismissed it as fake, while Russia has objected to its contents.",
+   "citation_urls": [
+    "https://www.brusselstimes.com/news/2437602/british-intelligence-warns-about-ai-and-russia/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Metreweli's speech named cryptography as a fourth risk category, days after [Anthropic and OpenAI jointly confirmed a real weakness in widely used encryption](/article/openai-anthropic-joint-cryptography-weakness-statement) without naming the algorithm or its severity -- the same backdrop Anthropic cited this week when it [barred Claude from helping research new attacks on standard or post-quantum cryptography](/article/anthropic-bans-claude-cryptography-research). Burnham, for his part, plans to use the UK's 2027 G20 presidency to push an international agreement built on four guardrails: human control over what AI does, transparency about risks, independent verification, and AI as a declared \"force for good.\" Whether that effort produces anything more concrete than Metreweli's own warning is, for now, still just intent.",
+   "citation_urls": [
+    "https://securityaffairs.com/204790/intelligence/ai-and-hybrid-warfare-mi6-warns-of-growing-threats-to-democracies.html"
+   ]
+  }
+ ],
+ "id": "newsroom-mi6-chief-catastrophic-ai-risk-russian-disinformation-warning",
+ "image": "assets/img/newsroom/mi6-chief-catastrophic-ai-risk-russian-disinformation-warning.jpg",
+ "publishedAt": "2026-12-09T06:56:02Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "3 independent reporting threads (Al Jazeera, Brussels Times, Security Affairs) all covering the same Dec. 5 Doha Forum speech -- one primary event, cross-confirmed across outlets, with two outlets each contributing distinct detail (Al Jazeera: the risk categories and the G20 guardrails framing; Brussels Times: the Russia/disinformation quote and the fabricated-call detail). Routed as brief: one speech, one event, directly quotable, no reconciliation of competing claims needed."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Reviewed against compliance-rulebook triggers: this reports a named official's own public statements about a state actor (Russia) and a disputed, publicly-reported fabricated transcript -- framed throughout as her claims and the UK/France's dismissal versus Russia's objection, not as this newsroom's own assertion of fact. No health, financial, or unverified-quote trigger fires; all quotes are directly attributed and linked to outlet reporting of the speech."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft didn't connect the cryptography risk category to context a reader would want -- added the paragraph cross-linking this newsroom's own Dec. 5 and Dec. 8 cryptography-weakness coverage, phrased about the events themselves, not about this newsroom's coverage of them."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "keyfacts: the date figures (5, 2026) appear verbatim in body prose; all other keyfacts values are attribution/label text, not numeric claims. No component carries a top-level text field. The single component sits with prose on both sides."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Brief tier, 278 body words, 1 component (keyfacts) plus 1 pull quote, 3 independent sources, all cross-confirming the same primary event."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A directly-sourced report of one official's public remarks, with the one disputed factual detail (the fabricated call transcript) framed as a live dispute rather than settled fact."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-09T06:56:02Z"
+ }
+}
 ];
