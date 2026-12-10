@@ -43610,7 +43610,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIChips"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -43633,20 +43635,26 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI",
           "#Broadcom"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122139011577396947",
+        "remote_id": "1238977099292018_122139011577396947",
+        "posted_at": "2026-12-10T03:31:49Z"
       },
       {
         "platform": "threads",
         "copy": "Broadcom's AI chip revenue hit $22.3B last quarter, up 245% year over year -- and the company is guiding to $26B for the current quarter. Shares rose after a four-month slide.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 09-Dec-26 19:31:54 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AlnnAd-wtWwHU8TTgKFLmkc\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "Broadcom: $22.3B in AI chip revenue last quarter (+245% YoY), guiding to $26B for the current quarter. Shares rose after a four-month slide.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4bwvuu4pi2s",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4bwvuu4pi2s",
+        "posted_at": "2026-12-10T03:31:57Z"
       }
     ]
   },
@@ -43681,7 +43689,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#PublicOpinion"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -43708,8 +43718,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#DataCenters",
           "#Polling"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DgwL9hwGJrj/",
+        "remote_id": "17914968381310363",
+        "posted_at": "2026-12-10T03:27:35Z"
       },
       {
         "platform": "facebook",
@@ -43718,14 +43730,18 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI",
           "#PublicOpinion"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122139011409396947",
+        "remote_id": "1238977099292018_122139011409396947",
+        "posted_at": "2026-12-10T03:27:45Z"
       },
       {
         "platform": "threads",
         "copy": "Four different 2026 polls, four different questions, one shared direction: Americans are adopting AI faster than ever and souring on it faster than ever -- led by the age group using it the most.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 09-Dec-26 19:27:50 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A8ecjviCLnWKrLZnivPa3Io\"}}"
       },
       {
         "platform": "threads",
@@ -43738,8 +43754,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Four 2026 polls (Pew, AP-NORC, Gallup, ABC/Post/Ipsos) all show the same thing: Americans are using AI more and trusting it less, led by under-30s. 72% oppose a new data center in their own community.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4bwomd7em2r",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4bwomd7em2r",
+        "posted_at": "2026-12-10T03:27:53Z"
       }
     ]
   }
