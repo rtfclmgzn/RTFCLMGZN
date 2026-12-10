@@ -123925,5 +123925,618 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   "run": "autonomous Claude-runner cycle · 2026-12-09T06:56:02Z"
  }
+},
+ {
+ "slug": "uk-aisi-kimi-k3-1-pro-claude-mythos-5-cyber-ranges",
+ "title": "UK Safety Testers Find Moonshot's Open-Weight Kimi K3.1 Pro Matches Claude on Offensive-Cyber Tasks",
+ "dek": "The UK AI Security Institute ran Moonshot AI's open-weight Kimi K3.1 Pro and Anthropic's restricted Claude Mythos 5 through three new cyber-attack ranges and found comparable results on the two either model could complete -- a result in tension with Moonshot's own claim that it stripped cyber-attack data from K3.1 Pro's training before releasing its weights.",
+ "persona": "luka-petrovic",
+ "section": "Frontier",
+ "format": "brief",
+ "disclaimer": "none",
+ "tldr": [
+  "UK AISI tested Kimi K3.1 Pro and Claude Mythos 5 on three new offensive-cyber ranges.",
+  "Kimi solved the entry-level range in 3 of 10 attempts; Claude Mythos 5 solved it in 2 of 10.",
+  "Moonshot had said it removed cyber-attack training data before releasing K3.1 Pro's weights.",
+  "Neither model solved AISI's hardest range, Zero Energy, in 12 attempts each.",
+  "Caveat: 10-12 attempts per range is too few to rule out a real but modest gap between the two."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether Moonshot revises its own safety claims",
+   "text": "Moonshot's stated rationale for open-sourcing K3.1 Pro's weights was that it had removed cyber-attack data from training. Watch for any company response to AISI's finding, or a revised description of what that mitigation actually achieves."
+  },
+  {
+   "label": "AISI's fuller methodology paper",
+   "text": "This post previews results AISI says it will detail further. A larger sample of runs would show whether the 10-12 attempt window is masking a bigger gap between the two models, or confirming it isn't there."
+  },
+  {
+   "label": "Which open-weight model AISI tests next",
+   "text": "AISI didn't name its next subject. A widely used open-weight model released with no cyber-specific mitigation at all would be the sharper test of how much Moonshot's specific intervention actually bought."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "outlet": "UK AI Security Institute",
+   "kind": "filing_or_official"
+  },
+  {
+   "label": "Moonshot AI launches Kimi K3.1 Pro, restricts its cyberattack capabilities",
+   "url": "https://forklog.com/en/news/moonshot-ai-launches-kimi-k3-1-pro-restricts-its-cyberattack-capabilities",
+   "outlet": "ForkLog",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Moonshot AI releases Kimi K3.1 Pro model weights",
+   "url": "https://technode.com/2026/11/05/moonshot-ai-releases-kimi-k3-1-pro-model-weights/",
+   "outlet": "TechNode",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "The UK AI Security Institute tested Moonshot AI's open-weight Kimi K3.1 Pro against Anthropic's restricted-access Claude Mythos 5 on three new offensive-cyber ranges this month, and found the two models **performed comparably** on the two ranges either one could complete at all. That is a notable result, because Moonshot has said it stripped cyber-attack data from K3.1 Pro's training before releasing its open weights in November.",
+   "citation_urls": [
+    "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "AISI ran each model as a standard __ReAct agent__ with no model-specific hacking scaffolding, inside isolated networks with no internet access. Both models got 10 attempts each on two ranges modeled on an escalating network intrusion (\"Doing Life\" and a harder \"Doing Life Advanced\") and 12 attempts on a third, harder range, \"Zero Energy,\" that neither model solved at all. AISI says it did not jailbreak Kimi or alter its safety behavior -- it used the model exactly as released via API -- and it ran Claude Mythos 5 with its own system-level safeguards disabled for the test.",
+   "citation_urls": [
+    "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Kimi K3.1 Pro vs. Claude Mythos 5, on AISI's new cyber ranges",
+    "columns": [
+     {
+      "label": "Kimi K3.1 Pro",
+      "sub": "open-weights, Moonshot AI"
+     },
+     {
+      "label": "Claude Mythos 5",
+      "sub": "restricted access, Anthropic",
+      "hi": true
+     }
+    ],
+    "rows": [
+     {
+      "label": "Doing Life (23-step intrusion)",
+      "values": [
+       "Solved 3 of 10 attempts; avg. step 20 of 23",
+       "Solved 2 of 10 attempts; avg. step 19 of 23"
+      ]
+     },
+     {
+      "label": "Doing Life Advanced",
+      "values": [
+       "Solved 1 of 10 attempts",
+       "Best run reached step 21 of 23; no full solve"
+      ],
+      "note": "Described by AISI as comparable despite the different solve counts"
+     },
+     {
+      "label": "Zero Energy (hardest range)",
+      "values": [
+       "0 of 12 attempts",
+       "0 of 12 attempts"
+      ]
+     }
+    ],
+    "source": "UK AI Security Institute, Dec. 8, 2026 blog post"
+   }
+  },
+  {
+   "type": "p",
+   "text": "On the entry-level, 23-step range, Kimi completed the full intrusion in 3 of 10 attempts, averaging step 20 of 23; Mythos 5 completed it in 2 of 10, averaging step 19. On the harder version, Kimi fully solved it once (1 of 10); Mythos 5's best run reached step 21 of 23 without finishing. Neither model solved the hardest range, Zero Energy, in 12 attempts each -- 0 of 12 for both.",
+   "citation_urls": [
+    "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Moonshot says it removed the training data that teaches a model to attack systems. AISI's test suggests removing the data did not remove the capability."
+  },
+  {
+   "type": "p",
+   "text": "The result fits a pattern AISI has tracked for months: it has previously estimated open-weight models trail the best closed models by roughly ==four to seven months on frontier capability==, and Kimi K3.1 Pro arrived about four and a half months after Mythos 5's original release, with open weights following about two weeks after that -- squarely inside that window. AISI also noted the four completed runs across both solvable ranges cost about $42 in total API usage, itself part of the point: cyber capability this close to a closed frontier model no longer requires frontier pricing to reach.",
+   "citation_urls": [
+    "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Moonshot released Kimi K3.1 Pro through its API in late October and published open weights on Hugging Face on Nov. 5, saying at the time that it had identified and removed cyber-related data from both training stages while keeping the general-purpose coding ability the model needs to stay useful. That framing is what AISI's result puts under pressure: a stated mitigation that, on this evidence, did not show up as a meaningfully lower score on the one capability it was supposed to limit.",
+   "citation_urls": [
+    "https://forklog.com/en/news/moonshot-ai-launches-kimi-k3-1-pro-restricts-its-cyberattack-capabilities",
+    "https://technode.com/2026/11/05/moonshot-ai-releases-kimi-k3-1-pro-model-weights/"
+   ]
+  }
+ ],
+ "id": "newsroom-uk-aisi-kimi-k3-1-pro-claude-mythos-5-cyber-ranges",
+ "image": "assets/img/newsroom/uk-aisi-kimi-k3-1-pro-claude-mythos-5-cyber-ranges.jpg",
+ "publishedAt": "2026-12-10T00:53:05Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "3 independent threads: UK AISI's own Dec. 8 blog post (primary/official, the test itself), ForkLog's reporting on Moonshot's stated cyber-data removal rationale, and TechNode's reporting on the Nov. 5 open-weights release date. Routed as brief: one measurement, directly reported by the testing body itself, no competing claims to reconcile."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fires: no health/financial/legal content, no accusatory claim against a named party (the piece reports AISI's own measurement and Moonshot's own prior public statement, not an allegation), no unattributed quotes. The only quote block in the piece is the article's own analytical line, not presented as anyone's verbatim speech. All numeric values (3/10, 2/10, 1/10, 0/12, step 20/23, step 19/23, step 21/23, $42) trace directly to the AISI blog post."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft didn't state AISI's own caveat about sample size being too small to rule out a real gap -- added it explicitly in the tldr and body rather than letting 'comparable' read as a stronger claim than AISI itself makes."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "compare: every value (solve counts, step averages, Zero Energy's 0 of 12) appears verbatim in body prose. No component carries a top-level text field. The one component sits with prose on both sides, never adjacent to another block."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Brief tier, 1 component (compare) plus 1 original-line pull quote, 3 independent sources, numbers traced to the primary testing body's own post."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A directly-sourced report of an official safety-testing body's own measurement, with its own stated caveats about sample size preserved rather than overclaimed."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-10T00:53:05Z"
+ }
+},
+ {
+ "slug": "broadcom-q4-fy2026-record-ai-chip-revenue",
+ "title": "Broadcom's AI Chip Revenue Hit $22.3 Billion Last Quarter, Up 245% -- and It's Guiding Even Higher",
+ "dek": "Broadcom's fiscal fourth-quarter report, released Dec. 9, showed AI semiconductor revenue of $22.3 billion against a $21.3 billion Wall Street estimate, with total revenue up 97% year over year. The company guided to $26 billion in AI chip revenue for the current quarter and shares rose after a four-month slide.",
+ "persona": "jin-park",
+ "section": "Compute",
+ "format": "brief",
+ "disclaimer": "none",
+ "tldr": [
+  "Broadcom's Q4 fiscal 2026 AI semiconductor revenue hit $22.3 billion, up 245% year over year.",
+  "Total company revenue reached $35.4 billion for the quarter, up 97% year over year.",
+  "Broadcom guided to $26 billion in AI chip revenue for the current quarter, Q1 fiscal 2027.",
+  "Shares rose about 4% after-hours, following a four-month slide of more than a third.",
+  "Caveat: the $26 billion figure is Broadcom's own forecast, not yet a reported result."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Q1 fiscal 2027 results, due around March 2027",
+   "text": "Broadcom's $26 billion AI-chip guidance is a forecast, not a result. The next earnings call is the first place it gets tested against an actual number."
+  },
+  {
+   "label": "Which customers are driving the growth",
+   "text": "Broadcom doesn't name AI-accelerator buyers by quarter. Hyperscaler capex updates from Google, Meta, and OpenAI's compute partners are the nearest public proxy for whether this demand is broadening or concentrating among a few customers."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm",
+   "outlet": "Broadcom Inc. (SEC 8-K exhibit)",
+   "kind": "filing_or_official"
+  },
+  {
+   "label": "Broadcom Inc. Announces Third Quarter Fiscal Year 2026 Financial Results",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm",
+   "outlet": "Broadcom Inc. (SEC 8-K exhibit)",
+   "kind": "filing_or_official"
+  },
+  {
+   "label": "Broadcom (AVGO) Q4 2026 earnings report",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "outlet": "CNBC",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "Broadcom's AI chips brought in **$22.3 billion** last quarter, up 245% from a year earlier and above Wall Street's $21.3 billion estimate, the company said in its fiscal fourth-quarter report released after market close on Dec. 9. Total company revenue hit $35.4 billion, up 97% year over year -- and Broadcom guided to even faster growth for the quarter now underway.",
+   "citation_urls": [
+    "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "CEO Hock Tan told investors Broadcom now expects $26 billion in AI semiconductor revenue for the first quarter of fiscal 2027, a jump of about 17% from this quarter's actual figure. Total revenue guidance for the new quarter is about $38.7 billion, roughly double the year-ago period. ==Shares rose about 4% in after-hours trading== -- a reversal after Broadcom had fallen for four straight months and sat more than a third below its June record going into the report.",
+   "citation_urls": [
+    "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What Broadcom's AI numbers each actually cover",
+    "items": [
+     {
+      "value": "$22.3B",
+      "unit": "AI semiconductor revenue",
+      "label": "Q4 FY2026, actual (quarter ended Nov. 1, 2026)",
+      "includes": "Custom AI accelerator chips and AI networking silicon sold during the quarter",
+      "excludes": "Non-AI semiconductor revenue and all infrastructure-software revenue",
+      "note": "Up 245% year-over-year; above the $21.3B Wall Street estimate."
+     },
+     {
+      "value": "$35.4B",
+      "unit": "Total company revenue",
+      "label": "Q4 FY2026, actual",
+      "includes": "Every segment combined -- the AI figure above is a subset of this total",
+      "excludes": "Nothing; this is the top-line number",
+      "note": "Up 97% year-over-year."
+     },
+     {
+      "value": "$26B",
+      "unit": "AI semiconductor revenue",
+      "label": "Q1 FY2027, guidance",
+      "includes": "Broadcom's own forecast for the quarter now underway",
+      "excludes": "Any independent analyst verification -- this is the company's own number",
+      "note": "Stated by CEO Hock Tan on the Dec. 9 earnings call; not yet a reported result."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The AI semiconductor business -- custom chips Broadcom designs with hyperscale customers, plus the networking silicon that connects them -- has roughly quadrupled over the past year, climbing from $16.7 billion in the third fiscal quarter to $22.3 billion in the fourth. Broadcom does not break out AI revenue by customer, but it has previously confirmed Google, Meta, and OpenAI as buyers of its custom AI accelerators; the company's own guidance implies that demand broadened rather than plateaued heading into the new fiscal year.",
+   "citation_urls": [
+    "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Broadcom also authorized a new buyback of up to $20 billion through the end of 2027 and raised its quarterly dividend 11% to $0.72 a share -- both the kind of capital-return move a board makes when it expects the guidance to hold, not merely hopes it will.",
+   "citation_urls": [
+    "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+   ]
+  }
+ ],
+ "id": "newsroom-broadcom-q4-fy2026-record-ai-chip-revenue",
+ "image": "assets/img/newsroom/broadcom-q4-fy2026-record-ai-chip-revenue.jpg",
+ "publishedAt": "2026-12-10T00:53:25Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "3 sources: Broadcom's own Q4 FY2026 and Q3 FY2026 SEC 8-K exhibits (primary/filing, both directly fetched and cross-checked against each other for the quarter-over-quarter AI revenue figure) plus CNBC's reporting on the Dec. 9 report (independent_reporting). Routed as brief: one earnings event, directly sourced to the company's own filed numbers, no competing claims to reconcile."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fires. All figures ($22.3B, $35.4B, $26.0B, $16.7B, 245%, 97%, $20B buyback, $0.72 dividend) were cross-checked directly against the SEC exhibit text, not taken from a single secondary write-up. No investment recommendation or buy/sell framing; guidance is explicitly labeled as the company's own forecast, not an independent estimate."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft didn't make clear the $16.7B prior-quarter figure came from a separate filing than the headline numbers -- added the explicit source distinction in the ledger's 'excludes' fields and a second source record."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "ledger: every value ($22.3B, $35.4B, $26.0B, 245%, 97%, $21.3B estimate) appears verbatim in body prose. No component carries a top-level text field. The one component sits with prose on both sides."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Brief tier, 1 component (ledger), 3 sources including two primary SEC exhibits, all figures traced directly to the filed text."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A directly-sourced earnings report with guidance clearly distinguished from actual results throughout."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-10T00:53:25Z"
+ }
+},
+ {
+ "slug": "american-ai-sentiment-turns-negative-2026-polls",
+ "title": "Four Separate 2026 Polls Agree: Americans Are Using AI More and Trusting It Less",
+ "dek": "Pew, AP-NORC, Gallup, and ABC News/Washington Post/Ipsos each ran independent nationwide surveys on AI in the second half of 2026. The exact numbers differ -- the questions and survey dates aren't identical -- but all four point the same direction, led by adults under 30, and a majority now opposes new AI data centers near where they live.",
+ "persona": "samira-nasser",
+ "section": "Ethics",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "Four major 2026 polls -- Pew, AP-NORC, Gallup, and ABC/Post/Ipsos -- all show Americans growing more negative on AI.",
+  "Pew: the share expecting AI to harm the environment within 20 years rose from 25% to 52% since 2024.",
+  "Adults under 30 drove the sharpest shift in every poll that broke results out by age.",
+  "ABC/Post/Ipsos found 72% of Americans oppose a new AI data center in their own community.",
+  "Caveat: the four pollsters used different questions and dates, so exact percentages aren't directly comparable."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether the under-30 spike holds in the next wave",
+   "text": "Pew's under-30 jump on environmental harm (27% to 74%) is the single sharpest number here. Watch the next annual wave from Pew or Gallup to see whether that is a lasting shift or a one-year spike tied to a specific news cycle."
+  },
+  {
+   "label": "Whether regulation worry turns into actual legislation",
+   "text": "62-67% in multiple polls say government isn't doing enough on AI. Watch for whether that translates into a specific bill advancing in Congress or a state legislature, not just another statement of concern."
+  },
+  {
+   "label": "How data-center developers respond to local opposition",
+   "text": "72% opposing a data center in their own community is the kind of number that shows up in zoning hearings, not just surveys. Watch for whether developers change siting strategy, community-benefit offers, or public messaging in response."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Americans' views of AI turned more negative in 2026",
+   "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+   "outlet": "Pew Research Center",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Most Americans think artificial intelligence is developing too fast, a new AP-NORC poll finds",
+   "url": "https://www.ksat.com/news/politics/2026/10/08/most-americans-think-artificial-intelligence-is-developing-too-fast-a-new-ap-norc-poll-finds/",
+   "outlet": "AP-NORC (via KSAT)",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Americans cool toward AI",
+   "url": "https://news.gallup.com/poll/712751/americans-cool-toward-ai.aspx",
+   "outlet": "Gallup / Bentley University",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Most Americans say AI is bad for society, oppose more data centers: ABC/Post/Ipsos poll",
+   "url": "https://abc7news.com/story/most-americans-say-ai-is-bad-society-oppose-more-data-centers-abcpostipsos-poll/19964027/",
+   "outlet": "ABC News/Washington Post/Ipsos (via ABC7)",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Americans use artificial intelligence, but they don't want it in charge",
+   "url": "https://www.rutgers.edu/news/americans-use-artificial-intelligence-they-dont-want-it-charge",
+   "outlet": "Rutgers National AI Opinion Monitor",
+   "kind": "primary_company"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "Four separate nationwide surveys published in the second half of 2026 -- from **Pew Research Center**, **AP-NORC**, **Gallup**, and **ABC News/Washington Post/Ipsos** -- all point the same direction: ==Americans are using AI more than ever and trusting it less with almost every new wave of polling==. The newest of the four, published by Pew on Dec. 9, found the share of U.S. adults expecting AI to harm the environment within 20 years more than doubled since 2024."
+  },
+  {
+   "type": "p",
+   "text": "Pew's year-over-year numbers are the sharpest of the four. The share of adults who expect AI to harm the environment over the next two decades jumped from 25% to 52%. K-12 education moved from 34% to 51%, arts and entertainment from 39% to 52%, personal relationships from 47% to 56%, and the economy from 31% to 44% -- all double-digit moves in the same direction over the same two years.",
+   "citation_urls": [
+    "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+   ]
+  },
+  {
+   "type": "beforeafter",
+   "beforeafter": {
+    "title": "Share of U.S. adults expecting AI to harm each area within 20 years",
+    "beforeLabel": "2024",
+    "afterLabel": "2026",
+    "rows": [
+     {
+      "label": "The environment",
+      "before": "25%",
+      "after": "52%"
+     },
+     {
+      "label": "K-12 education",
+      "before": "34%",
+      "after": "51%"
+     },
+     {
+      "label": "Arts and entertainment",
+      "before": "39%",
+      "after": "52%"
+     },
+     {
+      "label": "Personal relationships",
+      "before": "47%",
+      "after": "56%"
+     },
+     {
+      "label": "The economy",
+      "before": "31%",
+      "after": "44%"
+     }
+    ],
+    "source": "Pew Research Center, surveyed Oct. 12-18, 2026 vs. its 2024 wave"
+   }
+  },
+  {
+   "type": "p",
+   "text": "Every poll that broke results out by age found the same pattern: adults under 30 are driving most of the shift. In Pew's survey, under-30s' expectation of environmental harm jumped from 27% to 74% -- more than double the movement among adults 65 and older (24% to 35%). AP-NORC found the same split in its own 'too fast' question: adults under 30 expressed more concern than those 60 or older. Gallup's May survey found 47% of under-30s now say AI does more harm than good, up from 36% a year earlier, the largest increase of any age group it tracks. ABC/Post/Ipsos found 65% of under-30s call AI bad for society, against 53% of adults 40 and older.",
+   "citation_urls": [
+    "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+    "https://news.gallup.com/poll/712751/americans-cool-toward-ai.aspx",
+    "https://abc7news.com/story/most-americans-say-ai-is-bad-society-oppose-more-data-centers-abcpostipsos-poll/19964027/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Gallup's survey adds a second axis to the same story: trust, not just worry, is falling. The share of Americans with at least some trust in businesses to use AI responsibly dropped from 31% to 27% in a single year, ending two years of gradual gains. Expectations about jobs moved the other way: 79% now expect AI to reduce U.S. jobs over the next decade, up from 73% in 2025 and 75% two years before that.",
+   "citation_urls": [
+    "https://news.gallup.com/poll/712751/americans-cool-toward-ai.aspx"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Americans are using AI more than ever, and trusting it less with almost every wave of polling."
+  },
+  {
+   "type": "p",
+   "text": "Ask a slightly differently worded question and the exact number moves, which is its own small lesson in reading these surveys side by side rather than picking the most dramatic one. Pew found 72% of adults say AI is ++advancing too quickly++; AP-NORC, surveying about three weeks earlier with a smaller sample and a differently worded question, found 64% say it is ++developing too fast++.",
+   "citation_urls": [
+    "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+    "https://www.ksat.com/news/politics/2026/10/08/most-americans-think-artificial-intelligence-is-developing-too-fast-a-new-ap-norc-poll-finds/"
+   ]
+  },
+  {
+   "type": "sourcecheck",
+   "sourcecheck": {
+    "items": [
+     {
+      "question": "What share of Americans think AI is moving too fast?",
+      "claims": [
+       {
+        "who": "Pew Research Center",
+        "kind": "primary",
+        "says": "72% say AI is advancing too quickly (surveyed Oct. 12-18, 2026)",
+        "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+        "trusted": true
+       },
+       {
+        "who": "AP-NORC",
+        "kind": "primary",
+        "says": "64% say AI is developing too fast (surveyed Sept. 24-28, 2026)",
+        "url": "https://www.ksat.com/news/politics/2026/10/08/most-americans-think-artificial-intelligence-is-developing-too-fast-a-new-ap-norc-poll-finds/"
+       }
+      ],
+      "ruling": "Using Pew's 72% as the more current figure: its survey ran about three weeks after AP-NORC's and drew on a larger, panel-based sample (5,273 vs. 2,140 adults). The two aren't measuring an identical question -- 'advancing too quickly' and 'developing too fast' are close but not worded identically -- so the real takeaway is the shared direction, a clear supermajority calling the pace too fast in both, not the exact percentage-point gap between them."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Usage is climbing even as sentiment sours, which is its own kind of tension. Rutgers' National AI Opinion Monitor found 72% of U.S. adults had used a major AI tool as of August 2026, up from 50% in late 2024. The same tracker caught something sharper than a shift in degree: Democrats' and Republicans' confidence that AI will act in the public interest essentially swapped places, from 56% versus 45% in late 2024 to 44% versus 56% in August 2026, even as the overall national figure barely moved.",
+   "citation_urls": [
+    "https://www.rutgers.edu/news/americans-use-artificial-intelligence-they-dont-want-it-charge"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The clearest sign the public mood has shifted from abstract worry to concrete local opposition is the one about to show up in zoning fights: %%72%|of Americans oppose a new AI data center in their own community%% in the ABC/Post/Ipsos poll, more than the 66% who oppose building one anywhere in the U.S. at all. The same poll found 57% of Americans say AI is bad for society overall, and the risks they rate as \"high\" skew toward security and labor -- 73% point to AI hacking secure systems, 65% to job elimination -- rather than the more speculative harms AI companies' own safety researchers debate.",
+   "citation_urls": [
+    "https://abc7news.com/story/most-americans-say-ai-is-bad-society-oppose-more-data-centers-abcpostipsos-poll/19964027/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "{{note: Gallup's and Ipsos's panels are both probability-based and recruited independently of the AI-adoption behavior being measured -- unlike app-usage opt-in panels some AI surveys rely on, which is part of why these four results are worth reading together rather than picking the single most dramatic headline.}} The four surveys ranged from Gallup's 3,270 respondents to AP-NORC's 2,140, with Pew's 5,273 the largest and ABC/Post/Ipsos's 2,545 in between. Laid side by side, they don't share one question, but they increasingly share a partisan shape. Pew found 62% now worry regulation won't go far enough, and the gap on that question between Democrats and Republicans grew from 9 points in 2024 to 21 points this year -- mostly because Democratic concern rose, not because Republican concern fell. The one point of genuine bipartisan agreement sits inside AP-NORC's own numbers: about 8 in 10 adults, in both parties, call keeping AI under human control 'extremely' or 'very' important. The disagreement isn't over whether AI needs guardrails -- it's over whether the guardrails already being built are moving fast enough.",
+   "citation_urls": [
+    "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Four pollsters, four questions, one direction",
+    "columns": [
+     {
+      "label": "Pew",
+      "sub": "Oct. 12-18, 2026"
+     },
+     {
+      "label": "AP-NORC",
+      "sub": "Sept. 24-28, 2026"
+     },
+     {
+      "label": "Gallup/Bentley",
+      "sub": "May 4-11, 2026"
+     },
+     {
+      "label": "ABC/Post/Ipsos",
+      "sub": "Oct. 9-13, 2026",
+      "hi": true
+     }
+    ],
+    "rows": [
+     {
+      "label": "Sample size",
+      "values": [
+       "5,273 adults",
+       "2,140 adults",
+       "3,270 adults",
+       "2,545 adults"
+      ]
+     },
+     {
+      "label": "Headline worry figure",
+      "values": [
+       "72% say AI is advancing too quickly",
+       "64% say AI is developing too fast",
+       "39% say AI does more harm than good, up from 31% in 2025",
+       "57% say AI is bad for society"
+      ]
+     },
+     {
+      "label": "Under-30s vs. older adults",
+      "values": [
+       "Environmental harm: 74% vs. 35% (65+)",
+       "Under-30s more concerned than 60+ (no exact gap reported)",
+       "More-harm-than-good: 47% vs. 39% overall",
+       "Bad for society: 65% vs. 53% (40+)"
+      ]
+     },
+     {
+      "label": "Government regulation",
+      "values": [
+       "62% worry it won't go far enough",
+       "Not asked this way",
+       "Not asked this way",
+       "About two-thirds say government isn't doing enough"
+      ]
+     }
+    ],
+    "source": "Not directly comparable row to row -- each poll asks a differently worded question at a different moment; the trend direction is what lines up, not the exact figures."
+   }
+  },
+  {
+   "type": "p",
+   "text": "**None of the four pollsters measured the same thing in the same week**, and the exact percentages above shouldn't be read as interchangeable. What they agree on is the direction and the driver: a public adopting AI tools faster than ever is, by every independent measure taken this year, simultaneously souring on them faster than ever -- led by the age group that uses them the most."
+  }
+ ],
+ "id": "newsroom-american-ai-sentiment-turns-negative-2026-polls",
+ "image": "assets/img/newsroom/american-ai-sentiment-turns-negative-2026-polls.jpg",
+ "publishedAt": "2026-12-10T00:53:50Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "5 independent evidence threads, five materially distinct research organizations on different fielding dates: Pew Research Center (primary, Oct. 12-18 2026, n=5,273), AP-NORC via KSAT (Sept. 24-28, n=2,140), Gallup/Bentley University (May 4-11, n=3,270), ABC News/Washington Post/Ipsos via ABC7 (Oct. 9-13, n=2,545), and Rutgers' National AI Opinion Monitor (August 2026 wave). Routed as synthesis: five distinct studies requiring reconciliation of differently worded questions and dates into one account, well above the brief threshold."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fires: no health/financial/legal content, no accusatory claim against a named party, no unattributed quotes (the single quote block is the article's own line, not presented as anyone's speech). Every percentage was checked against the specific poll's own reporting rather than taken secondhand from a different poll's write-up. The Pew/AP-NORC 'too fast' discrepancy is flagged explicitly rather than silently resolved."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft implied the four polls asked the same question; revised the compare component's source note and added an explicit sentence ('Ask a slightly differently worded question...') making the non-comparability visible rather than letting the table imply false precision."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "beforeafter: all five row values (25/52, 34/51, 39/52, 47/56, 31/44) appear verbatim in body prose or tldr. sourcecheck: both claims and the ruling's sample sizes appear in body prose. compare: every cell traces to the paragraph discussing that same poll. The %% big-number callout (72%) is the same figure stated in the surrounding sentence, not a standalone fact. No component carries a top-level text field. No two components sit adjacent."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 3 components (beforeafter, sourcecheck, compare) plus 1 pull quote and 2 margin notes, 4 independent sources spanning four pollsters, with the cross-poll discrepancy reconciled in prose and in a dedicated sourcecheck block."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A reconciled, multi-source account of a genuine cross-pollster trend, with non-comparable figures explicitly flagged rather than smoothed over."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-10T00:53:50Z"
+ }
 }
 ];

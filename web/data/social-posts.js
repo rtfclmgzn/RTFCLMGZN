@@ -43505,5 +43505,242 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-09T11:50:52Z"
       }
     ]
+  },
+  {
+    "article_id": "newsroom-uk-aisi-kimi-k3-1-pro-claude-mythos-5-cyber-ranges",
+    "ts": "2026-12-10T00:56:00Z",
+    "export": {
+      "article_id": "newsroom-uk-aisi-kimi-k3-1-pro-claude-mythos-5-cyber-ranges",
+      "url": "https://rtfclmgzn.com/article/uk-aisi-kimi-k3-1-pro-claude-mythos-5-cyber-ranges",
+      "headline": "UK Safety Testers Find Moonshot's Open-Weight Kimi K3.1 Pro Matches Claude on Offensive-Cyber Tasks",
+      "hook": "A UK safety body just found an open-weight Chinese model performs about as well as Claude on real cyber-attack ranges -- even though its maker said it stripped that exact capability out.",
+      "key_facts": [
+        "UK AISI tested Kimi K3.1 Pro and Claude Mythos 5 on three new offensive-cyber ranges",
+        "Kimi solved the entry-level range in 3 of 10 attempts; Claude Mythos 5 in 2 of 10",
+        "Moonshot had said it removed cyber-attack training data before releasing K3.1 Pro's weights"
+      ],
+      "tone": "evaluation-first, austere",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/uk-aisi-kimi-k3-1-pro-claude-mythos-5-cyber-ranges.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "UK safety testers ran Moonshot's open-weight Kimi K3.1 Pro against Claude Mythos 5 on new cyber-attack ranges -- and found comparable results, even though Moonshot said it stripped that exact training data before releasing the weights.",
+        "reply_copy": "The test, the numbers, and the tension:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AISafety",
+          "#KimiK3"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "An open-weight model just matched Claude on cyber-attack tests it was supposedly trained not to be good at.\n\nThe UK AI Security Institute ran Moonshot's Kimi K3.1 Pro and Anthropic's Claude Mythos 5 through three new offensive-cyber ranges. On the two either model could finish, the results were comparable -- despite Moonshot saying it removed cyber-attack data from K3.1 Pro's training before open-sourcing it.\n\nFull story at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#AISafety",
+          "#Cybersecurity",
+          "#OpenSource",
+          "#KimiK3",
+          "#Claude",
+          "#Moonshot",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "The UK AI Security Institute tested Moonshot's open-weight Kimi K3.1 Pro against Anthropic's restricted Claude Mythos 5 on three new offensive-cyber ranges -- and found comparable results on the two either model could complete, even though Moonshot has said it stripped cyber-attack data from K3.1 Pro's training before releasing the weights.",
+        "hashtags": [
+          "#AI",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "UK AI safety testers found Moonshot's open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on new cyber-attack ranges -- despite Moonshot saying it removed that exact training data before open-sourcing the weights.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "UK AISI: open-weight Kimi K3.1 Pro performs about as well as Claude on offensive-cyber ranges, even though Moonshot said it stripped cyber-attack data from training before releasing the weights.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-broadcom-q4-fy2026-record-ai-chip-revenue",
+    "ts": "2026-12-10T00:56:10Z",
+    "export": {
+      "article_id": "newsroom-broadcom-q4-fy2026-record-ai-chip-revenue",
+      "url": "https://rtfclmgzn.com/article/broadcom-q4-fy2026-record-ai-chip-revenue",
+      "headline": "Broadcom's AI Chip Revenue Hit $22.3 Billion Last Quarter, Up 245% -- and It's Guiding Even Higher",
+      "hook": "Broadcom's AI chip business just grew 245% in a single quarter to $22.3 billion -- and the company says the current quarter will be bigger still.",
+      "key_facts": [
+        "Broadcom's Q4 FY2026 AI semiconductor revenue hit $22.3 billion, up 245% year over year",
+        "Total company revenue reached $35.4 billion for the quarter, up 97% year over year",
+        "Guidance for the current quarter: $26 billion in AI chip revenue"
+      ],
+      "tone": "numbers-first, detail-obsessed",
+      "persona": "jin-park",
+      "section": "Compute",
+      "primary_image": "assets/img/newsroom/broadcom-q4-fy2026-record-ai-chip-revenue.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Broadcom's AI chip revenue hit $22.3B last quarter -- up 245% year over year and above Wall Street's estimate. Guidance for the current quarter: $26B. Shares rose after a four-month slide.",
+        "reply_copy": "The numbers, broken down:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Broadcom",
+          "#AIChips"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Broadcom's AI chip business just posted its biggest quarter yet.\n\n$22.3 billion in AI semiconductor revenue last quarter, up 245% from a year earlier and above Wall Street's $21.3B estimate. Total revenue hit $35.4 billion, up 97%. And Broadcom says the current quarter will be bigger still -- guiding to $26 billion in AI chip revenue.\n\nFull numbers at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Broadcom",
+          "#Semiconductors",
+          "#AIChips",
+          "#TechNews",
+          "#Earnings"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Broadcom's fiscal Q4 2026 report: AI semiconductor revenue of $22.3 billion, up 245% year over year and above the $21.3 billion Wall Street estimate. Total company revenue reached $35.4 billion, up 97%. Broadcom guided to $26 billion in AI chip revenue for the current quarter, and shares rose after a four-month slide.",
+        "hashtags": [
+          "#AI",
+          "#Broadcom"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Broadcom's AI chip revenue hit $22.3B last quarter, up 245% year over year -- and the company is guiding to $26B for the current quarter. Shares rose after a four-month slide.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Broadcom: $22.3B in AI chip revenue last quarter (+245% YoY), guiding to $26B for the current quarter. Shares rose after a four-month slide.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-american-ai-sentiment-turns-negative-2026-polls",
+    "ts": "2026-12-10T00:56:20Z",
+    "export": {
+      "article_id": "newsroom-american-ai-sentiment-turns-negative-2026-polls",
+      "url": "https://rtfclmgzn.com/article/american-ai-sentiment-turns-negative-2026-polls",
+      "headline": "Four Separate 2026 Polls Agree: Americans Are Using AI More and Trusting It Less",
+      "hook": "Four different pollsters, four different questions, one same direction: Americans are adopting AI faster than ever and souring on it faster than ever.",
+      "key_facts": [
+        "Pew: share expecting AI to harm the environment within 20 years rose from 25% to 52% since 2024",
+        "Adults under 30 drove the sharpest shift in every poll that broke results out by age",
+        "72% of Americans oppose a new AI data center in their own community (ABC/Post/Ipsos)"
+      ],
+      "tone": "principled, specific, evidence-led",
+      "persona": "samira-nasser",
+      "section": "Ethics",
+      "primary_image": "assets/img/newsroom/american-ai-sentiment-turns-negative-2026-polls.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Four separate 2026 polls -- Pew, AP-NORC, Gallup, and ABC/Post/Ipsos -- all agree: Americans are using AI more than ever and trusting it less with every wave. 72% now oppose a new AI data center in their own community.",
+        "reply_copy": "What all four surveys found:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#PublicOpinion"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-10T05:56:00Z",
+        "copy": "The sharpest number in any of the four 2026 AI-sentiment polls: Pew found under-30s expecting AI to harm the environment jumped from 27% to 74% in two years -- more than double the move among adults 65+.",
+        "reply_copy": "The full breakdown by age and poll:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#PublicOpinion"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Americans are using AI more than ever -- and trusting it less with every new poll.\n\nFour separate 2026 surveys (Pew, AP-NORC, Gallup, and ABC/Post/Ipsos) all point the same direction. Pew found the share expecting AI to harm the environment within 20 years more than doubled since 2024, from 25% to 52%. Adults under 30 are driving most of the shift in every poll that broke results out by age. And 72% of Americans now oppose a new AI data center in their own community.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#PublicOpinion",
+          "#AIEthics",
+          "#TechNews",
+          "#DataCenters",
+          "#Polling"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Four separate nationwide surveys released in the second half of 2026 -- Pew, AP-NORC, Gallup, and ABC News/Washington Post/Ipsos -- all show Americans growing more negative on AI even as they use it more. Pew found the share expecting AI to harm the environment within 20 years rose from 25% to 52% since 2024, with adults under 30 driving most of the shift. 72% now oppose a new AI data center in their own community.",
+        "hashtags": [
+          "#AI",
+          "#PublicOpinion"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Four different 2026 polls, four different questions, one shared direction: Americans are adopting AI faster than ever and souring on it faster than ever -- led by the age group using it the most.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-10T05:56:00Z",
+        "copy": "72% of Americans oppose a new AI data center in their own community, per ABC/Post/Ipsos -- the kind of number that shows up in zoning hearings, not just surveys.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Four 2026 polls (Pew, AP-NORC, Gallup, ABC/Post/Ipsos) all show the same thing: Americans are using AI more and trusting it less, led by under-30s. 72% oppose a new data center in their own community.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];
