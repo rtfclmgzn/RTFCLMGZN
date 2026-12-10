@@ -43760,8 +43760,7 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-10T03:27:53Z"
       }
     ]
-  }
-,
+  },
   {
     "article_id": "newsroom-nscale-monarch-construction-pause-anyscale-scrapped",
     "ts": "2026-12-10T06:45:00Z",
@@ -43886,7 +43885,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Ethics"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -43929,7 +43930,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "A newly unsealed court filing details ChatGPT's exchanges with the Tumbler Ridge shooter in the months before the attack. OpenAI disputes it's legally responsible and has moved to dismiss the suits.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 10-Dec-26 10:46:24 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AVS_W7KSu7dBD7T-cQhR2Mh\"}}"
       },
       {
         "platform": "threads",
@@ -43942,8 +43945,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "A newly unsealed court filing details what ChatGPT allegedly told the Tumbler Ridge shooter in the months before the attack. More than 40 related suits now target OpenAI, which disputes it bears legal responsibility and has moved to dismiss them.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4dka4aijo2a",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4dka4aijo2a",
+        "posted_at": "2026-12-10T18:50:21Z"
       }
     ]
   },
@@ -43978,7 +43983,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Policy"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -44006,13 +44013,17 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "AP: attacks hit at least 17 states' unemployment systems over six days, pushing 7 offline. One anonymous official calls it AI-enabled -- that part remains unconfirmed.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 10-Dec-26 10:46:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AbFilpRJd_x2Ifv0nyDerRM\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "AP: attacks hit at least 17 states' unemployment systems over six days, pushing 7 offline. One anonymous official calls it AI-enabled -- AP could not independently confirm the attackers or their methods.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4djyvx4hr2s",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4djyvx4hr2s",
+        "posted_at": "2026-12-10T18:46:19Z"
       }
     ]
   }
