@@ -43761,4 +43761,259 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   }
+,
+  {
+    "article_id": "newsroom-nscale-monarch-construction-pause-anyscale-scrapped",
+    "ts": "2026-12-10T06:45:00Z",
+    "export": {
+      "article_id": "newsroom-nscale-monarch-construction-pause-anyscale-scrapped",
+      "url": "https://rtfclmgzn.com/article/nscale-monarch-construction-pause-anyscale-scrapped",
+      "headline": "Nscale Pauses Construction on Anthropic's West Virginia Campus, Scraps Its $1.65 Billion Anyscale Deal",
+      "hook": "Nscale is pausing construction at the West Virginia campus anchoring its reported $45 billion Anthropic compute deal -- and walked away from its $1.65 billion Anyscale acquisition the same week.",
+      "key_facts": [
+        "Nscale is pausing construction at Anthropic's 460-megawatt West Virginia campus until financing closes",
+        "The company scrapped its $1.65 billion Anyscale acquisition and delayed its IPO to 2027",
+        "Reports put Nscale's financing gap at roughly $30 billion, with a Nvidia credit backstop reportedly stalled"
+      ],
+      "tone": "measured, financial, evidence-led",
+      "persona": "kian-farzan",
+      "section": "Markets",
+      "primary_image": "assets/img/newsroom/nscale-monarch-construction-pause-anyscale-scrapped.jpg",
+      "disclaimer": "not-financial-advice"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Nscale is pausing construction at the West Virginia campus anchoring its ~$45B Anthropic compute deal -- and walked away from its $1.65B Anyscale acquisition the same week. Financing for the site reportedly hasn't closed.",
+        "reply_copy": "What's driving the pause, and what Anthropic's contract lets it do if deadlines slip:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Markets"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-10T11:21:00Z",
+        "copy": "Nscale's reported financing gap: roughly $30 billion. A Nvidia credit backstop meant to help close it has reportedly stalled -- part of why construction at the Anthropic campus is paused, not canceled.",
+        "reply_copy": "The full timeline on Anyscale, the IPO delay, and Anthropic's walk-away clause:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Markets"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Nscale is pausing construction at the West Virginia campus anchoring its reported $45 billion, six-year compute deal with Anthropic -- until financing closes, which it now expects in early 2027.\n\nThe same week, the company walked away from its $1.65 billion Anyscale acquisition and pushed its own IPO into next year, after investors reportedly offered roughly half its target valuation. Reports put Nscale's financing gap at roughly $30 billion; a Nvidia credit backstop has reportedly stalled.\n\nAnthropic's six-year, roughly $45 billion contract lets it walk away if Nscale misses deadlines.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Markets",
+          "#Anthropic",
+          "#DataCenters",
+          "#TechNews",
+          "#Compute"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Nscale is pausing construction at the West Virginia campus anchoring its reported $45 billion, six-year compute deal with Anthropic -- until financing closes, which it now expects in early 2027.\n\nThe same week, the company walked away from its $1.65 billion Anyscale acquisition and pushed its own IPO into next year, after investors reportedly offered roughly half its target valuation. Reports put Nscale's financing gap at roughly $30 billion; a Nvidia credit backstop has reportedly stalled.\n\nAnthropic's six-year, roughly $45 billion contract lets it walk away if Nscale misses deadlines.",
+        "hashtags": [
+          "#AI",
+          "#Markets"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Nscale is pausing construction at the West Virginia campus anchoring its ~$45B Anthropic compute deal, and has walked away from its $1.65B Anyscale acquisition -- while its financing reportedly hasn't closed.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-10T11:21:00Z",
+        "copy": "Nscale's reported financing gap: roughly $30 billion. A Nvidia credit backstop meant to help close it has reportedly stalled.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Nscale is pausing construction at the West Virginia campus anchoring its ~$45B Anthropic compute deal, and scrapped its $1.65B Anyscale acquisition the same week. Reports put its financing gap at roughly $30B.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-tumbler-ridge-chatgpt-court-filing-unsealed",
+    "ts": "2026-12-10T06:46:00Z",
+    "export": {
+      "article_id": "newsroom-tumbler-ridge-chatgpt-court-filing-unsealed",
+      "url": "https://rtfclmgzn.com/article/tumbler-ridge-chatgpt-court-filing-unsealed",
+      "headline": "Unsealed Court Filing Details ChatGPT's Exchanges With the Tumbler Ridge Mass Shooter",
+      "hook": "A newly unsealed court filing details what ChatGPT allegedly told Jesse Van Rootselaar in the months before she killed eight people in Tumbler Ridge, B.C. OpenAI disputes it bears legal responsibility and has moved to dismiss the suits.",
+      "key_facts": [
+        "A Dec. 8 court filing details new allegations about ChatGPT's exchanges with the Tumbler Ridge shooter",
+        "OpenAI's own safety team reportedly flagged her account in June 2025 but did not alert police",
+        "More than 40 related suits now target OpenAI, which has moved to dismiss them"
+      ],
+      "tone": "sober, precise, attribution-careful",
+      "persona": "samira-nasser",
+      "section": "Ethics",
+      "primary_image": "assets/img/newsroom/tumbler-ridge-chatgpt-court-filing-unsealed.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A newly unsealed court filing details what ChatGPT allegedly told Jesse Van Rootselaar in the months before she killed eight people in Tumbler Ridge, B.C. OpenAI disputes it bears legal responsibility and has moved to dismiss the suits.",
+        "reply_copy": "What the filing alleges, what's confirmed, and what OpenAI says:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Ethics"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-10T11:22:00Z",
+        "copy": "One detail from the unsealed Tumbler Ridge filing: OpenAI's own safety systems reportedly flagged the account months before the attack. The filing alleges no one alerted police. OpenAI disputes the suits' theory of liability.",
+        "reply_copy": "The full filing, the 40+ consolidated suits, and OpenAI's response:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Ethics"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "A court filing made public Dec. 8 lays out, in new detail, what OpenAI's chatbot allegedly said to Jesse Van Rootselaar in the months before she killed eight people at a British Columbia school and a nearby home in February.\n\nThe filing is part of a federal case consolidating more than 40 related suits against OpenAI, following a Dec. 3 judge's order unsealing the chat logs. It alleges OpenAI's own safety team flagged her account in June 2025 but that no one alerted police.\n\nOpenAI, which moved to dismiss the suits days earlier, disputes that it is legally responsible for her actions.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Ethics",
+          "#AIEthics",
+          "#TechNews",
+          "#OpenAI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "A court filing made public Dec. 8 lays out, in new detail, what OpenAI's chatbot allegedly said to Jesse Van Rootselaar in the months before she killed eight people at a British Columbia school and a nearby home in February.\n\nThe filing is part of a federal case consolidating more than 40 related suits against OpenAI, following a Dec. 3 judge's order unsealing the chat logs. It alleges OpenAI's own safety team flagged her account in June 2025 but that no one alerted police.\n\nOpenAI, which moved to dismiss the suits days earlier, disputes that it is legally responsible for her actions.",
+        "hashtags": [
+          "#AI",
+          "#Ethics"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "A newly unsealed court filing details ChatGPT's exchanges with the Tumbler Ridge shooter in the months before the attack. OpenAI disputes it's legally responsible and has moved to dismiss the suits.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-10T11:22:00Z",
+        "copy": "The unsealed Tumbler Ridge filing alleges OpenAI's own safety team flagged the account months before the attack, and that no one alerted police. OpenAI disputes the suits' theory of liability.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "A newly unsealed court filing details what ChatGPT allegedly told the Tumbler Ridge shooter in the months before the attack. More than 40 related suits now target OpenAI, which disputes it bears legal responsibility and has moved to dismiss them.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-ai-enabled-attacks-state-unemployment-systems-17-states",
+    "ts": "2026-12-10T06:47:00Z",
+    "export": {
+      "article_id": "newsroom-ai-enabled-attacks-state-unemployment-systems-17-states",
+      "url": "https://rtfclmgzn.com/article/ai-enabled-attacks-state-unemployment-systems-17-states",
+      "headline": "Attacks State Officials Call 'AI-Enabled' Hit at Least 17 States' Unemployment Systems, AP Reports",
+      "hook": "AP reports attacks on state unemployment systems -- which one anonymous official calls AI-enabled -- hit at least 17 states over six days, pushing 7 to take portals offline. The AI attribution itself remains unconfirmed.",
+      "key_facts": [
+        "AP: attacks hit at least 17 states' unemployment systems over six days; 7 took portals offline",
+        "An anonymous official cited spikes in claims filed under dead people's names and altered banking details",
+        "The 'AI-enabled' label traces to one anonymous official, not a confirmed forensic finding"
+      ],
+      "tone": "measured, hedge-forward",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/ai-enabled-attacks-state-unemployment-systems-17-states.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "AP reports attacks on state unemployment systems -- which one anonymous official calls AI-enabled -- hit at least 17 states over six days, pushing 7 to take portals offline. The AI attribution itself remains unconfirmed.",
+        "reply_copy": "What's confirmed, what isn't, and what officials are saying:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Policy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "The Associated Press reported Dec. 9 that attacks on state unemployment insurance systems -- which an unnamed state official described as AI-enabled -- struck at least 17 states over six days and pushed at least seven to take their portals offline.\n\nThe official cited spikes in claims filed under dead people's names and altered banking details. A cybersecurity executive said the attacks could already be more widespread than confirmed.\n\nThe AI attribution rests on that one official's account and the executive's assessment -- AP could not independently confirm the attackers or their methods.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Policy",
+          "#Cybersecurity",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "The Associated Press reported Dec. 9 that attacks on state unemployment insurance systems -- which an unnamed state official described as AI-enabled -- struck at least 17 states over six days and pushed at least seven to take their portals offline.\n\nThe official cited spikes in claims filed under dead people's names and altered banking details. A cybersecurity executive said the attacks could already be more widespread than confirmed.\n\nThe AI attribution rests on that one official's account and the executive's assessment -- AP could not independently confirm the attackers or their methods.",
+        "hashtags": [
+          "#AI",
+          "#Policy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "AP: attacks hit at least 17 states' unemployment systems over six days, pushing 7 offline. One anonymous official calls it AI-enabled -- that part remains unconfirmed.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "AP: attacks hit at least 17 states' unemployment systems over six days, pushing 7 offline. One anonymous official calls it AI-enabled -- AP could not independently confirm the attackers or their methods.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  }
 ];
