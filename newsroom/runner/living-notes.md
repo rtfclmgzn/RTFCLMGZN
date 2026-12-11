@@ -2041,3 +2041,24 @@
   invocation, not just this one run, §5b as written cannot complete unattended
   going forward, same conclusion the 2026-12-03 entry reached for the runbook-commit
   workaround.
+
+- **2026-12-11T08:16Z** (newsroom cycle): a third instance of the `art-035-
+  boardroom-over-the-server-vault` stale-`used_in` collision first logged
+  2026-12-02T17:33:40Z and repeated 2026-12-03T22:12:50Z. `verify_covers.py
+  pick`'s top candidate for a Markets/AI-infrastructure-funding story
+  (Baseten's Series G) was `art-035` again, and it was a genuinely good
+  semantic fit this time (executives/analysts watching a server vault maps
+  well onto investors funding compute infrastructure) -- unlike the first two
+  collisions, which were forced fits. `pick --apply` wrote the manifest
+  `used_in` entry and the cover file before `check` caught it as a
+  perceptually-near-identical match against `bis-remote-access-ai-chips-
+  rule-megaspeed-southeast-asia`, an earlier use that (like the prior two
+  collisions) was never itself recorded in the manifest. Fixed the same way
+  as before: reverted the manifest edit (`git checkout --
+  image-library/art/manifest.json`), deleted the collided cover file, and
+  generated fresh art instead. This is now three independent cycles hitting
+  the same unrecorded prior use of this one image -- the dedicated audit the
+  2026-12-03 entry called for (checking every `art-035` reference in the
+  manifest against which articles actually carry that file on disk) still
+  hasn't happened and is overdue; a fourth cycle rediscovering this by hand
+  is now the expected outcome, not a surprise.
