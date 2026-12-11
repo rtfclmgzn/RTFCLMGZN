@@ -44282,261 +44282,279 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
- {
-  "article_id": "newsroom-cia-briefs-ai-labs-on-china-intelligence",
-  "ts": "2026-12-11T08:20:00Z",
-  "export": {
-   "article_id": "newsroom-cia-briefs-ai-labs-on-china-intelligence",
-   "url": "https://rtfclmgzn.com/article/cia-briefs-ai-labs-on-china-intelligence",
-   "headline": "The CIA Is Reportedly Briefing OpenAI, Anthropic, Google, Meta, and SpaceXSI on China's AI Progress",
-   "hook": "The Washington Post reports a CIA unit is briefing top US AI firms on China's AI progress -- a reported break from decades-old policy against sharing trade secrets with private companies.",
-   "key_facts": [
-    "OpenAI, Anthropic, Google, Meta, and SpaceXSI are named as possible recipients, unconfirmed by any of them",
-    "The NSA separately confirmed it is working with AI labs against foreign espionage targeting them",
-    "China's foreign ministry called the reports cause for 'serious concern' on Dec. 9"
-   ],
-   "tone": "measured, policy-first, hedged on the unconfirmed claim",
-   "persona": "evelyn-zhao",
-   "section": "Policy",
-   "primary_image": "assets/img/newsroom/cia-briefs-ai-labs-on-china-intelligence.jpg",
-   "disclaimer": "none"
+  {
+    "article_id": "newsroom-cia-briefs-ai-labs-on-china-intelligence",
+    "ts": "2026-12-11T08:20:00Z",
+    "export": {
+      "article_id": "newsroom-cia-briefs-ai-labs-on-china-intelligence",
+      "url": "https://rtfclmgzn.com/article/cia-briefs-ai-labs-on-china-intelligence",
+      "headline": "The CIA Is Reportedly Briefing OpenAI, Anthropic, Google, Meta, and SpaceXSI on China's AI Progress",
+      "hook": "The Washington Post reports a CIA unit is briefing top US AI firms on China's AI progress -- a reported break from decades-old policy against sharing trade secrets with private companies.",
+      "key_facts": [
+        "OpenAI, Anthropic, Google, Meta, and SpaceXSI are named as possible recipients, unconfirmed by any of them",
+        "The NSA separately confirmed it is working with AI labs against foreign espionage targeting them",
+        "China's foreign ministry called the reports cause for 'serious concern' on Dec. 9"
+      ],
+      "tone": "measured, policy-first, hedged on the unconfirmed claim",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/cia-briefs-ai-labs-on-china-intelligence.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "The Washington Post reports a CIA unit is now briefing OpenAI, Anthropic, Google, Meta, and SpaceXSI on China's AI progress -- a reported break from policy against sharing trade secrets with private firms. None of the five, or the CIA, has confirmed it.",
+        "reply_copy": "What's confirmed, what isn't, and who actually benefits:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-11T13:20:00Z",
+        "copy": "China's foreign ministry response, same week: US intelligence agencies accused of \"blurring the boundary between security and competition\" to steal commercial secrets. Neither government has confirmed the underlying CIA briefings.",
+        "reply_copy": "The full timeline, from a 2014 policy to this week:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#China"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "The Washington Post reports a dedicated CIA unit has begun briefing OpenAI, Anthropic, Google, Meta, and SpaceXSI on top-secret intelligence about China's AI progress.\n\nIt would be a real break from a 2014 policy barring US intelligence from sharing foreign trade secrets with private companies.\n\nNone of the five companies, or the CIA, has confirmed the arrangement. China's foreign ministry called the reports cause for \"serious concern\" on Dec. 9.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#AIPolicy",
+          "#China",
+          "#TechNews",
+          "#Geopolitics",
+          "#OpenAI",
+          "#Anthropic"
+        ],
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/Dgzkoiej5mr/",
+        "remote_id": "18122510647967592",
+        "posted_at": "2026-12-11T11:00:54Z"
+      },
+      {
+        "platform": "facebook",
+        "copy": "The Washington Post reports a dedicated CIA unit has begun briefing OpenAI, Anthropic, Google, Meta, and SpaceXSI on top-secret intelligence about China's AI progress -- a reported break from a 2014 policy barring US intelligence from sharing foreign trade secrets with private companies.\n\nNone of the five companies, or the CIA, has confirmed the arrangement. China's foreign ministry called the reports cause for \"serious concern\" on Dec. 9, a day after the NSA separately confirmed it is working with AI labs against foreign espionage targeting them.",
+        "hashtags": [
+          "#AI",
+          "#AIPolicy"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122139252873396947",
+        "remote_id": "1238977099292018_122139252873396947",
+        "posted_at": "2026-12-11T11:01:02Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "WaPo reports a CIA unit briefing OpenAI, Anthropic, Google, Meta, and SpaceXSI on China's AI progress -- unconfirmed by any of them. China's foreign ministry calls the reports \"serious concern.\"",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 11-Dec-26 03:01:07 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ADzfcSq0tH4bx_SCDRRI2ue\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-11T13:20:00Z",
+        "copy": "The NSA separately confirmed this week it's working with AI labs against foreign spies \"actively targeting\" their models, research, and people -- the third such disclosure in two months.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "WaPo: a CIA unit is reportedly briefing OpenAI, Anthropic, Google, Meta, and SpaceXSI on China's AI progress. Unconfirmed by all five. China's MFA calls it \"serious concern.\"",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4fai2ghyg2r",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4fai2ghyg2r",
+        "posted_at": "2026-12-11T11:01:09Z"
+      }
+    ]
   },
-  "posts": [
-   {
-    "platform": "x",
-    "variant": "hook",
-    "copy": "The Washington Post reports a CIA unit is now briefing OpenAI, Anthropic, Google, Meta, and SpaceXSI on China's AI progress -- a reported break from policy against sharing trade secrets with private firms. None of the five, or the CIA, has confirmed it.",
-    "reply_copy": "What's confirmed, what isn't, and who actually benefits:",
-    "link_in_reply": true,
-    "hashtags": [
-     "#AI",
-     "#AIPolicy"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "x",
-    "variant": "second-wave",
-    "not_before": "2026-12-11T13:20:00Z",
-    "copy": "China's foreign ministry response, same week: US intelligence agencies accused of \"blurring the boundary between security and competition\" to steal commercial secrets. Neither government has confirmed the underlying CIA briefings.",
-    "reply_copy": "The full timeline, from a 2014 policy to this week:",
-    "link_in_reply": true,
-    "hashtags": [
-     "#AI",
-     "#China"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "instagram",
-    "copy": "The Washington Post reports a dedicated CIA unit has begun briefing OpenAI, Anthropic, Google, Meta, and SpaceXSI on top-secret intelligence about China's AI progress.\n\nIt would be a real break from a 2014 policy barring US intelligence from sharing foreign trade secrets with private companies.\n\nNone of the five companies, or the CIA, has confirmed the arrangement. China's foreign ministry called the reports cause for \"serious concern\" on Dec. 9.\n\nFull breakdown at the link in bio.",
-    "hashtags": [
-     "#AI",
-     "#AIPolicy",
-     "#China",
-     "#TechNews",
-     "#Geopolitics",
-     "#OpenAI",
-     "#Anthropic"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "facebook",
-    "copy": "The Washington Post reports a dedicated CIA unit has begun briefing OpenAI, Anthropic, Google, Meta, and SpaceXSI on top-secret intelligence about China's AI progress -- a reported break from a 2014 policy barring US intelligence from sharing foreign trade secrets with private companies.\n\nNone of the five companies, or the CIA, has confirmed the arrangement. China's foreign ministry called the reports cause for \"serious concern\" on Dec. 9, a day after the NSA separately confirmed it is working with AI labs against foreign espionage targeting them.",
-    "hashtags": [
-     "#AI",
-     "#AIPolicy"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "threads",
-    "copy": "WaPo reports a CIA unit briefing OpenAI, Anthropic, Google, Meta, and SpaceXSI on China's AI progress -- unconfirmed by any of them. China's foreign ministry calls the reports \"serious concern.\"",
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "threads",
-    "variant": "second-wave",
-    "not_before": "2026-12-11T13:20:00Z",
-    "copy": "The NSA separately confirmed this week it's working with AI labs against foreign spies \"actively targeting\" their models, research, and people -- the third such disclosure in two months.",
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "bluesky",
-    "copy": "WaPo: a CIA unit is reportedly briefing OpenAI, Anthropic, Google, Meta, and SpaceXSI on China's AI progress. Unconfirmed by all five. China's MFA calls it \"serious concern.\"",
-    "status": "ready",
-    "post_url": null
-   }
-  ]
- },
- {
-  "article_id": "newsroom-google-gemini-agent-business-global-rollout-claude-openai",
-  "ts": "2026-12-11T08:20:00Z",
-  "export": {
-   "article_id": "newsroom-google-gemini-agent-business-global-rollout-claude-openai",
-   "url": "https://rtfclmgzn.com/article/google-gemini-agent-business-global-rollout-claude-openai",
-   "headline": "Google's Gemini Business Agent Goes Global -- and Starts Running Rivals' Models Too",
-   "hook": "Google's Gemini agent for business just went global -- and admins can already run Anthropic's Claude inside it, with OpenAI's models arriving in preview next week.",
-   "key_facts": [
-    "New 'minis' are specialized sub-agents with their own Workspace accounts and audit trails",
-    "Admins can already route tasks to Claude Opus 5.5 and Sonnet 5.5 inside the agent",
-    "Google says this makes it the only hyperscaler hosting all three leading closed frontier models"
-   ],
-   "tone": "analytical, product-strategy angle",
-   "persona": "nova-reyes",
-   "section": "Products",
-   "primary_image": "assets/img/newsroom/google-gemini-agent-business-global-rollout-claude-openai.jpg",
-   "disclaimer": "none"
+  {
+    "article_id": "newsroom-google-gemini-agent-business-global-rollout-claude-openai",
+    "ts": "2026-12-11T08:20:00Z",
+    "export": {
+      "article_id": "newsroom-google-gemini-agent-business-global-rollout-claude-openai",
+      "url": "https://rtfclmgzn.com/article/google-gemini-agent-business-global-rollout-claude-openai",
+      "headline": "Google's Gemini Business Agent Goes Global -- and Starts Running Rivals' Models Too",
+      "hook": "Google's Gemini agent for business just went global -- and admins can already run Anthropic's Claude inside it, with OpenAI's models arriving in preview next week.",
+      "key_facts": [
+        "New 'minis' are specialized sub-agents with their own Workspace accounts and audit trails",
+        "Admins can already route tasks to Claude Opus 5.5 and Sonnet 5.5 inside the agent",
+        "Google says this makes it the only hyperscaler hosting all three leading closed frontier models"
+      ],
+      "tone": "analytical, product-strategy angle",
+      "persona": "nova-reyes",
+      "section": "Products",
+      "primary_image": "assets/img/newsroom/google-gemini-agent-business-global-rollout-claude-openai.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Google's Gemini agent for business went global this week. The sharper detail: admins can already run Anthropic's Claude inside it, and OpenAI's models arrive in preview next week. Google's pitch: the only hyperscaler hosting all three.",
+        "reply_copy": "Why Google is hosting its two biggest rivals, and what's still missing:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Google"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-11T13:20:00Z",
+        "copy": "No pricing. No disclosed terms between Google and the two rivals now running inside its own product. No finished compliance tooling for regulated industries until early 2027. The announcement leans hard on reach, not detail.",
+        "reply_copy": "The full rollout, what's live today vs. still preview:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Enterprise"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Google began a global rollout of its Gemini agent for business this week -- new \"mini\" sub-agents, 20+ partner integrations, and a sharper detail buried in the post.\n\nAdmins can already route work to Anthropic's Claude Opus 5.5 and Sonnet 5.5 inside the agent. OpenAI's models arrive in preview next week.\n\nGoogle's pitch: the only hyperscaler hosting all three leading closed frontier models on one platform.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Google",
+          "#Gemini",
+          "#Enterprise",
+          "#TechNews",
+          "#OpenAI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Google began a global rollout of its Gemini agent for business this week, adding specialized \"mini\" sub-agents and more than 20 partner integrations.\n\nThe sharper detail: administrators can already route work inside the agent to Anthropic's Claude Opus 5.5 and Claude Sonnet 5.5, with OpenAI's models following in preview next week -- which Google says makes it the only hyperscaler offering all three leading closed frontier models on one platform.",
+        "hashtags": [
+          "#AI",
+          "#Google"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122139254457396947",
+        "remote_id": "1238977099292018_122139254457396947",
+        "posted_at": "2026-12-11T11:05:06Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "Google's Gemini business agent went global this week. Admins can already run Claude Opus 5.5/Sonnet 5.5 inside it; OpenAI's models land in preview next week. Google's pitch: the only hyperscaler hosting all three.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 11-Dec-26 03:05:11 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Aa8YVionPvJvfn2Frzt45_v\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-11T13:20:00Z",
+        "copy": "What's missing: pricing, the commercial terms with its two rivals, and finished compliance tooling for regulated industries (not expected until early 2027).",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Google's Gemini business agent went global. Admins can already run Claude inside it; OpenAI's models land in preview next week. Google's pitch: the only hyperscaler hosting all three.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4fapcgna72r",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4fapcgna72r",
+        "posted_at": "2026-12-11T11:05:12Z"
+      }
+    ]
   },
-  "posts": [
-   {
-    "platform": "x",
-    "variant": "hook",
-    "copy": "Google's Gemini agent for business went global this week. The sharper detail: admins can already run Anthropic's Claude inside it, and OpenAI's models arrive in preview next week. Google's pitch: the only hyperscaler hosting all three.",
-    "reply_copy": "Why Google is hosting its two biggest rivals, and what's still missing:",
-    "link_in_reply": true,
-    "hashtags": [
-     "#AI",
-     "#Google"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "x",
-    "variant": "second-wave",
-    "not_before": "2026-12-11T13:20:00Z",
-    "copy": "No pricing. No disclosed terms between Google and the two rivals now running inside its own product. No finished compliance tooling for regulated industries until early 2027. The announcement leans hard on reach, not detail.",
-    "reply_copy": "The full rollout, what's live today vs. still preview:",
-    "link_in_reply": true,
-    "hashtags": [
-     "#AI",
-     "#Enterprise"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "instagram",
-    "copy": "Google began a global rollout of its Gemini agent for business this week -- new \"mini\" sub-agents, 20+ partner integrations, and a sharper detail buried in the post.\n\nAdmins can already route work to Anthropic's Claude Opus 5.5 and Sonnet 5.5 inside the agent. OpenAI's models arrive in preview next week.\n\nGoogle's pitch: the only hyperscaler hosting all three leading closed frontier models on one platform.\n\nFull breakdown at the link in bio.",
-    "hashtags": [
-     "#AI",
-     "#Google",
-     "#Gemini",
-     "#Enterprise",
-     "#TechNews",
-     "#OpenAI"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "facebook",
-    "copy": "Google began a global rollout of its Gemini agent for business this week, adding specialized \"mini\" sub-agents and more than 20 partner integrations.\n\nThe sharper detail: administrators can already route work inside the agent to Anthropic's Claude Opus 5.5 and Claude Sonnet 5.5, with OpenAI's models following in preview next week -- which Google says makes it the only hyperscaler offering all three leading closed frontier models on one platform.",
-    "hashtags": [
-     "#AI",
-     "#Google"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "threads",
-    "copy": "Google's Gemini business agent went global this week. Admins can already run Claude Opus 5.5/Sonnet 5.5 inside it; OpenAI's models land in preview next week. Google's pitch: the only hyperscaler hosting all three.",
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "threads",
-    "variant": "second-wave",
-    "not_before": "2026-12-11T13:20:00Z",
-    "copy": "What's missing: pricing, the commercial terms with its two rivals, and finished compliance tooling for regulated industries (not expected until early 2027).",
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "bluesky",
-    "copy": "Google's Gemini business agent went global. Admins can already run Claude inside it; OpenAI's models land in preview next week. Google's pitch: the only hyperscaler hosting all three.",
-    "status": "ready",
-    "post_url": null
-   }
-  ]
- },
- {
-  "article_id": "newsroom-baseten-3-billion-series-g-30-billion-valuation",
-  "ts": "2026-12-11T08:20:00Z",
-  "export": {
-   "article_id": "newsroom-baseten-3-billion-series-g-30-billion-valuation",
-   "url": "https://rtfclmgzn.com/article/baseten-3-billion-series-g-30-billion-valuation",
-   "headline": "AI Inference Startup Baseten Raises $3 Billion at a $30 Billion Valuation, Six Months After Its Last Round Valued It at $13 Billion",
-   "hook": "Baseten just raised $3B at a $30B valuation -- more than double what investors said it was worth six months ago.",
-   "key_facts": [
-    "Series G led by Sands Capital and Altimeter Capital, announced Dec. 3",
-    "Valuation jumped from $13B in June to $30B now",
-    "Baseten says ARR tripled and net dollar retention topped 400% over the past year"
-   ],
-   "tone": "brisk, numbers-first, skeptic's footnote",
-   "persona": "kian-farzan",
-   "section": "Markets",
-   "primary_image": "assets/img/newsroom/baseten-3-billion-series-g-30-billion-valuation.jpg",
-   "disclaimer": "not-financial-advice"
-  },
-  "posts": [
-   {
-    "platform": "x",
-    "variant": "hook",
-    "copy": "AI infrastructure startup Baseten just raised $3B at a $30B valuation -- more than double the $13B investors assigned it just six months ago. Baseten says ARR tripled and retention topped 400% over the same stretch.",
-    "reply_copy": "What the old and new valuations each actually cover:",
-    "link_in_reply": true,
-    "hashtags": [
-     "#AI",
-     "#VentureCapital"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "instagram",
-    "copy": "Baseten -- which runs and fine-tunes other companies' AI models rather than building its own -- just raised $3 billion at a $30 billion valuation.\n\nThat's more than double the $13 billion investors assigned it just six months ago.\n\nBaseten says the jump tracks tripled revenue and 400%+ net dollar retention. Those figures are the company's own, unaudited.\n\nFull breakdown at the link in bio.",
-    "hashtags": [
-     "#AI",
-     "#VentureCapital",
-     "#StartupFunding",
-     "#TechNews",
-     "#AIInfrastructure"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "facebook",
-    "copy": "AI infrastructure startup Baseten raised a $3 billion Series G on Dec. 3, led by Sands Capital and Altimeter Capital -- more than doubling the $13 billion valuation investors assigned it just six months earlier.\n\nBaseten says the jump tracks real growth: tripled annual recurring revenue and net dollar retention above 400% over the past year. Those figures are the company's own, not independently audited.",
-    "hashtags": [
-     "#AI",
-     "#VentureCapital"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "threads",
-    "copy": "Baseten raised $3B at a $30B valuation -- more than double the $13B investors said it was worth six months ago. Company says ARR tripled over the same stretch.",
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "bluesky",
-    "copy": "Baseten raised $3B at a $30B valuation, more than double its $13B value six months ago. Company says ARR tripled -- those figures are its own, unaudited.",
-    "status": "ready",
-    "post_url": null
-   }
-  ]
- }
+  {
+    "article_id": "newsroom-baseten-3-billion-series-g-30-billion-valuation",
+    "ts": "2026-12-11T08:20:00Z",
+    "export": {
+      "article_id": "newsroom-baseten-3-billion-series-g-30-billion-valuation",
+      "url": "https://rtfclmgzn.com/article/baseten-3-billion-series-g-30-billion-valuation",
+      "headline": "AI Inference Startup Baseten Raises $3 Billion at a $30 Billion Valuation, Six Months After Its Last Round Valued It at $13 Billion",
+      "hook": "Baseten just raised $3B at a $30B valuation -- more than double what investors said it was worth six months ago.",
+      "key_facts": [
+        "Series G led by Sands Capital and Altimeter Capital, announced Dec. 3",
+        "Valuation jumped from $13B in June to $30B now",
+        "Baseten says ARR tripled and net dollar retention topped 400% over the past year"
+      ],
+      "tone": "brisk, numbers-first, skeptic's footnote",
+      "persona": "kian-farzan",
+      "section": "Markets",
+      "primary_image": "assets/img/newsroom/baseten-3-billion-series-g-30-billion-valuation.jpg",
+      "disclaimer": "not-financial-advice"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "AI infrastructure startup Baseten just raised $3B at a $30B valuation -- more than double the $13B investors assigned it just six months ago. Baseten says ARR tripled and retention topped 400% over the same stretch.",
+        "reply_copy": "What the old and new valuations each actually cover:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#VentureCapital"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Baseten -- which runs and fine-tunes other companies' AI models rather than building its own -- just raised $3 billion at a $30 billion valuation.\n\nThat's more than double the $13 billion investors assigned it just six months ago.\n\nBaseten says the jump tracks tripled revenue and 400%+ net dollar retention. Those figures are the company's own, unaudited.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#VentureCapital",
+          "#StartupFunding",
+          "#TechNews",
+          "#AIInfrastructure"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "AI infrastructure startup Baseten raised a $3 billion Series G on Dec. 3, led by Sands Capital and Altimeter Capital -- more than doubling the $13 billion valuation investors assigned it just six months earlier.\n\nBaseten says the jump tracks real growth: tripled annual recurring revenue and net dollar retention above 400% over the past year. Those figures are the company's own, not independently audited.",
+        "hashtags": [
+          "#AI",
+          "#VentureCapital"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Baseten raised $3B at a $30B valuation -- more than double the $13B investors said it was worth six months ago. Company says ARR tripled over the same stretch.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Baseten raised $3B at a $30B valuation, more than double its $13B value six months ago. Company says ARR tripled -- those figures are its own, unaudited.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  }
 ];
