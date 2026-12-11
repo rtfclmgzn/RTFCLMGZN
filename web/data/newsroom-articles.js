@@ -125193,5 +125193,647 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   "run": "autonomous Claude-runner cycle · 2026-12-10T06:21:39Z"
  }
+},
+{
+ "slug": "microsoft-ai-safety-cant-wait-white-paper",
+ "title": "Microsoft Asks Congress for the Power to Halt a 'Too Dangerous' AI Model",
+ "dek": "A Dec. 8 white paper from Microsoft president Brad Smith asks Congress to pass AI safety legislation by mid-2027, including legal authority for the government to delay a frontier model's release, mandatory incident reporting, and \"know your customer\" duties for cloud providers. It is Microsoft's third major public push for federal AI rules since 2023 -- none of which has become law.",
+ "persona": "evelyn-zhao",
+ "section": "Policy",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "Microsoft's Dec. 8 white paper asks Congress to pass AI safety legislation by mid-2027.",
+  "The plan would let government halt or delay release of a model it judges too dangerous.",
+  "It also proposes mandatory incident reporting and cloud-provider \"know your customer\" duties.",
+  "Which agency would get halt authority, and what counts as \"true frontier,\" is left undefined.",
+  "Caveat: Microsoft has made similar legislative asks since 2023 without any federal law passing."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether Congress drafts actual bill text in H1 2027",
+   "text": "A white paper is an ask, not a bill. Watch for a specific sponsor and legislative text, not another round of hearings and essays."
+  },
+  {
+   "label": "Which agency would get halt authority",
+   "text": "Smith's proposal doesn't name one. Watch for whether that lands with Commerce/NIST, a new body, or gets dropped entirely once drafting starts."
+  },
+  {
+   "label": "How a cloud-provider KYC duty would actually work",
+   "text": "Smith's own analogy is to banks, but neither the essay nor the white paper specifies verification standards or penalties. Watch for whether any bill text defines them."
+  }
+ ],
+ "sources": [
+  {
+   "label": "AI safety can't wait: We need bold action now to protect the public",
+   "url": "https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait/",
+   "outlet": "Microsoft (Brad Smith)",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Microsoft president joins industry calls for AI safety guardrails, urges 'legal limits'",
+   "url": "https://www.ajc.com/news/2026/12/microsoft-president-joins-industry-calls-for-ai-safety-guardrails-and-urges-legal-limits/",
+   "outlet": "Associated Press (via Atlanta Journal-Constitution)",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "AI is slipping beyond our control: Microsoft president warns, urges US safeguards",
+   "url": "https://www.aa.com.tr/en/artificial-intelligence/ai-is-slipping-beyond-our-control-microsoft-president-warns-urges-us-safeguards/4151901",
+   "outlet": "Anadolu Agency",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Microsoft Leaders Keep Sounding the Alarm About AI Security",
+   "url": "https://www.ibtimes.com/microsoft-leaders-warn-ai-risks-human-oversight-3810635",
+   "outlet": "International Business Times",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Testimony of Brad Smith, Vice Chair and President, Microsoft Corporation",
+   "url": "https://www.judiciary.senate.gov/download/2023-09-12-pm-testimony-smith?download=1",
+   "outlet": "U.S. Senate Judiciary Committee",
+   "kind": "filing_or_official"
+  },
+  {
+   "label": "Microsoft's Brad Smith says AI has fewer safety rules than milk -- days after the White House briefly cut Britain off from frontier models",
+   "url": "/article/microsoft-brad-smith-global-ai-rules-uk-aisi-access",
+   "outlet": "RTFCLMGZN",
+   "kind": "historical_context"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "[Microsoft](/company/microsoft) president Brad Smith published a policy white paper on Dec. 8 titled \"AI Safety Can't Wait,\" asking the U.S. Congress to pass **comprehensive, bipartisan AI safety legislation in the first half of 2027** -- including explicit legal authority for the government to halt or delay the release of a frontier AI model it judges too dangerous, and to require safety fixes before it ships.",
+   "citation_urls": [
+    "https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "\"AI must remain under human control,\" Smith wrote, opening the essay with a line meant to set the stakes. ==The loss of human control, he argued, \"is no longer a theoretical risk, but a practical problem\"== -- and in a Washington, D.C. speech the same day, he put it more bluntly: AI, he said, \"is slipping beyond our control.\" Smith pointed to a rise in AI-assisted cyberattacks as his immediate justification, arguing that AI agents now hand individuals hacking capabilities once limited to nation-states, and drew a comparison to hospitals, nuclear plants and pathogen labs -- fields, he said, with strict legal limits that haven't stopped the underlying research.",
+   "citation_urls": [
+    "https://www.aa.com.tr/en/artificial-intelligence/ai-is-slipping-beyond-our-control-microsoft-president-warns-urges-us-safeguards/4151901",
+    "https://www.ajc.com/news/2026/12/microsoft-president-joins-industry-calls-for-ai-safety-guardrails-and-urges-legal-limits/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The essay doesn't claim AI has already caused the kind of accident its own closing line warns against. Its case rests instead on a trend line: cyberattacks that once required a nation-state's resources, Smith argues, are now within reach of individuals using AI agents to find and exploit vulnerabilities at a speed no human security team can match defensively. That's a different, narrower claim than \"AI is dangerous\" in the abstract, and it's the one the white paper's most concrete pillar -- the cloud-provider __\"know your customer\"__ duty -- is actually built to address: not a model doing something unintended on its own, but a person deliberately using one as a tool.",
+   "citation_urls": [
+    "https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait/"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "The best time to act is before an accident, not the day after."
+  },
+  {
+   "type": "p",
+   "text": "The white paper lays out five pillars, and the second is the one with teeth: government evaluation of models at the ++true frontier++ -- Microsoft's own term for the handful of most capable systems -- before release, running alongside each company's internal controls rather than replacing them. The scope is deliberately narrow. Smith's proposal exempts startups and open-weight models from that pre-release check entirely, reserving it for the small set of labs building at the capability ceiling.",
+   "citation_urls": [
+    "https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait/"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "Microsoft's five pillars, scoped",
+    "items": [
+     {
+      "value": "First",
+      "unit": "Legal limits on dangerous capabilities",
+      "label": "Bans private parties from building or deploying the most dangerous AI capabilities",
+      "includes": "Explicitly names AI designed to break encryption as an example of what should be off-limits",
+      "excludes": "Any definition of which other capabilities would qualify -- left to future legislation",
+      "note": "Smith frames this as a decision for governments and societies, not frontier developers themselves."
+     },
+     {
+      "value": "Second",
+      "unit": "Pre-release safety evaluation",
+      "label": "Government review of frontier models before they ship, plus halt/delay authority",
+      "includes": "Only models Microsoft calls the \"true frontier\"",
+      "excludes": "Open-weight models and startups, by the proposal's own stated scope",
+      "note": "No agency is named as the one that would hold the halt authority."
+     },
+     {
+      "value": "Third",
+      "unit": "Cloud-provider \"know your customer\" duty",
+      "label": "Cloud providers verify who is buying compute and watch for misuse",
+      "includes": "A bank-style KYC analogy, Smith's own comparison",
+      "excludes": "Any specified verification standard, threshold, or penalty for non-compliance",
+      "note": "This duty would fall on companies at Microsoft's own scale -- Azure, AWS, Google Cloud -- more than on smaller challengers."
+     },
+     {
+      "value": "Fourth",
+      "unit": "Societal resilience",
+      "label": "Incident reporting and response channels for critical AI incidents",
+      "includes": "Mandatory reporting of incidents the legislation would define as \"critical\"",
+      "excludes": "A definition of what qualifies as critical -- again left to the legislation itself",
+      "note": "Modeled on breach-notification law, per the white paper."
+     },
+     {
+      "value": "Fifth",
+      "unit": "International cooperation",
+      "label": "A cross-border AI safety compact and shared KYC practices",
+      "includes": "Analogies to the 1944 Chicago Convention (over 50 nations) and anti-terror-financing rules adopted after Sept. 11, 2001",
+      "excludes": "Any ask of Congress specifically -- this pillar is aimed at other governments, not U.S. legislation",
+      "note": "The only one of the five not part of Smith's domestic legislative request."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "For the international piece, Smith reached for two historical analogies rather than a new framework: the **1944 Chicago Convention**, which more than 50 nations eventually adopted to set common rules for civil aviation, and the anti-terror-financing KYC regime banks adopted after Sept. 11, 2001. ==Both are deliberately chosen as examples of slow-built, broadly adopted international cooperation rather than a single country acting alone== -- which is also, not incidentally, the one pillar of the five that Smith is not asking the U.S. Congress to legislate.",
+   "citation_urls": [
+    "https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The push wasn't Smith's alone that week. Four days earlier, at the Axios AI+ Summit in San Francisco, Microsoft co-founder **Bill Gates** told the audience he'd be \"stunned if there's any week in the next several years\" without a significant AI-linked cyberattack making news, and said he hopes the resulting incidents push the U.S. toward the same kind of international cooperation Smith's fifth pillar describes. {{note: Gates made similar comments in an August memo, writing that AI \"will either be the greatest equalizer ever invented, or the worst source of injustice\" -- the outcome, he said, depends on choices governments and companies haven't made yet.}}",
+   "citation_urls": [
+    "https://www.ibtimes.com/microsoft-leaders-warn-ai-risks-human-oversight-3810635"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "Microsoft's legislative asks, not its first",
+    "items": [
+     {
+      "when": "May 2023",
+      "what": "Smith publishes \"How do we best govern AI?\", proposing a government \"safety brake\" for high-risk AI systems."
+     },
+     {
+      "when": "Sep 12, 2023",
+      "what": "Smith tells the Senate Judiciary Committee that AI companies cannot effectively self-regulate while competing for customers.",
+      "source": "https://www.judiciary.senate.gov/download/2023-09-12-pm-testimony-smith?download=1"
+     },
+     {
+      "when": "Oct 2026",
+      "what": "Smith tells reporters AI has \"fewer safety rules than milk,\" days after the White House briefly cut Britain off from frontier-model access."
+     },
+     {
+      "when": "Dec 4, 2026",
+      "what": "Gates tells the Axios AI+ Summit he expects frequent major AI-linked cyber incidents in the years ahead."
+     },
+     {
+      "when": "Dec 8, 2026",
+      "what": "Smith publishes \"AI Safety Can't Wait,\" asking Congress for legislation by mid-2027.",
+      "hi": true
+     },
+     {
+      "when": "H1 2027",
+      "what": "The window Microsoft is asking Congress to legislate in.",
+      "future": true,
+      "detail": "No sponsor or bill text exists yet; this is Microsoft's own target date, not a legislative schedule."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "None of which is new ground for Smith specifically. Two months before this white paper, [he made a related case in different terms](/article/microsoft-brad-smith-global-ai-rules-uk-aisi-access), telling reporters AI has \"fewer safety rules than milk\" days after the White House briefly cut Britain off from frontier-model access over an export-control dispute. And more than three years before that, he was already asking the Senate for a government \"safety brake.\" Congress has passed no comprehensive federal AI safety law in the time between either of those moments and this one.",
+   "citation_urls": [
+    "https://www.judiciary.senate.gov/download/2023-09-12-pm-testimony-smith?download=1"
+   ]
+  },
+  {
+   "type": "counter",
+   "counter": {
+    "points": [
+     {
+      "claim": "The proposal's scope would regulate Microsoft's own frontier-scale competitors while leaving smaller and open-weight rivals largely untouched.",
+      "detail": "Pillar 2's pre-release evaluation applies only to \"true frontier\" models -- a tier Microsoft itself occupies through its OpenAI partnership and Azure-hosted models. Startups and open-weight labs, the segment most likely to erode an incumbent's position on price, are explicitly carved out.",
+      "whoHolds": "Implicit in the white paper's own stated scope, not a claim Microsoft disputes"
+     },
+     {
+      "claim": "The cloud-provider KYC duty would be enforced by the same small set of hyperscale companies -- Microsoft among them -- that it regulates.",
+      "detail": "Smith's own bank analogy puts compute providers in the position banks occupy under anti-money-laundering law: the compliance apparatus becomes a cost smaller cloud entrants would have to match, while Azure, AWS and Google Cloud already run compliance operations at that scale.",
+      "whoHolds": "Follows directly from the proposal's own structure"
+     }
+    ],
+    "verdict": "Both points are real structural features of the proposal, not reasons to dismiss it -- a rule that happens to suit the company proposing it isn't automatically wrong, and Smith's pre-release-evaluation idea has analogs in aviation and pharma that predate any AI company's self-interest. But the proposal's own choices about scope are worth reading as choices, not neutral facts: a frontier-only, hyperscaler-enforced regime is the version of AI safety regulation that costs Microsoft the least relative to its smaller competitors, and the white paper doesn't address that asymmetry anywhere in its own text.",
+    "source": "Structural reading of Microsoft's own white paper and the AP's reporting on it"
+   }
+  },
+  {
+   "type": "p",
+   "text": "Whether any of it reaches a vote is a separate question from whether Smith is right to ask. A divided Congress has not passed comprehensive federal AI legislation in the three-plus years since Smith's first Senate appearance on the subject -- a period that has also seen competing state-level AI bills, a running federal debate over whether to preempt those state laws, and export-control fights with allies that have nothing to do with domestic safety rules at all. The white paper itself proposes **no sponsor, no agency, and no bill text** -- only a deadline Microsoft set for itself, not one Congress has agreed to. That doesn't make the underlying argument wrong; it does mean the gap between \"AI safety can't wait\" and an actual statute is, on Microsoft's own record, measured in years, not news cycles.",
+   "citation_urls": [
+    "https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait/"
+   ]
+  }
+ ],
+ "id": "newsroom-microsoft-ai-safety-cant-wait-white-paper",
+ "image": "assets/img/newsroom/microsoft-ai-safety-cant-wait-white-paper.jpg",
+ "publishedAt": "2026-12-11T03:19:01Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "5 independent evidence threads: Microsoft's own Dec. 8 blog/white paper (primary_company, fetched directly), AP wire reporting via AJC (independent_reporting), Anadolu Agency's coverage of the same-day DC speech (independent_reporting, distinct quote), IBTimes' reporting tying in Gates' separate Dec. 4 Axios remarks (independent_reporting), and Smith's 2023 Senate Judiciary testimony (filing_or_official, historical_context establishing the multi-year pattern). Routed as synthesis: a corporate policy ask requiring reconciliation of the proposal's stated scope against its own structural incentives, plus historical context no single source provides."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fires: no health/financial/legal-proceeding content, no fabricated or unattributed quote (every quote traced to the specific outlet reporting it), and the counter component's critique is built from the proposal's own stated scope rather than an invented or strawman position, so it does not read as an unverifiable accusation against a named company."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean (the one RTFCLMGZN cross-link is phrased around what Smith said and when, not around \"our coverage\"). Critique found the first draft stated Microsoft's H1 2027 target as if Congress had agreed to a timeline; revised the closing paragraph to make explicit that this is Microsoft's own deadline, not a legislative one."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "ledger: all five pillar descriptions trace to the white paper text summarized in body prose. timeline: all six dated items appear in body prose or are directly sourced. counter: both points are derived from the white paper's own stated scope, not invented positions; verdict does not dismiss either point outright. No component carries a top-level text field. No two components sit adjacent -- prose separates every one."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 3 components (ledger, timeline, counter) plus one pull quote and one margin note, 5 independent sources including one primary and one historical filing, with a structural self-interest critique grounded in the proposal's own text rather than an invented dispute."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A policy-proposal synthesis that reconciles urgency framing against Microsoft's own three-year track record of the same ask, with the incentive critique sourced to the proposal's own structure."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-11T03:19:01Z"
+ }
+},
+{
+ "slug": "google-nano-banana-3-gemini-image-model",
+ "title": "Google Launches Nano Banana 3, Its Third Gemini Image Model This Year",
+ "dek": "Google's Dec. 8 release adds object-level editing, custom styles, and transparent backgrounds to the Gemini app's image tools, restricted to users 18 and older. Google's own announcement makes no resolution claim beyond \"higher-quality outputs\" -- several tech outlets independently reported native 4K/8K upscaling that Google's post does not confirm.",
+ "persona": "nova-reyes",
+ "section": "Products",
+ "format": "brief",
+ "disclaimer": "none",
+ "tldr": [
+  "Google released Nano Banana 3 in the Gemini app on Dec. 8, its newest image-generation model.",
+  "New: object-level select-and-edit, custom styles from references, and transparent-background output.",
+  "Free users get 4 images per batch; AI Pro and Ultra subscribers get 10, restricted to users 18+.",
+  "Every output carries an invisible SynthID watermark plus C2PA Content Credentials.",
+  "Caveat: Google's own post gives no resolution figure; outlet claims of native 8K upscaling are unconfirmed by Google."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether Google ever publishes a resolution spec",
+   "text": "If Google confirms (or denies) the 4K/8K upscaling outlets are reporting, that settles the one figure this release leaves open."
+  },
+  {
+   "label": "Whether editing access reaches the API, not just the app",
+   "text": "Today's rollout is the consumer Gemini app only. A matching Gemini API model ID would signal Google wants developers building on the same editing tools, not just end users."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Try our most advanced image model yet in the Gemini app",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+   "outlet": "Google",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Google's new image model, Nano Banana 3, brings non-destructive editing chops with support for layers",
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "outlet": "TechCrunch",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Nano Banana 3 is here, and it might be Google's best image model yet",
+   "url": "https://9to5google.com/2026/12/08/nano-banana-3-gemini/",
+   "outlet": "9to5Google",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "[Google](/company/google) rolled out **Nano Banana 3** in the Gemini app on Dec. 8 -- its third named Nano Banana image model release this year -- adding a redesigned creation flow built around object-level editing, custom styles, and transparent-background output. Google calls it its \"best image model yet,\" without naming the underlying architecture or a resolution figure.",
+   "citation_urls": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+   ]
+  },
+  {
+   "type": "sourcecheck",
+   "sourcecheck": {
+    "items": [
+     {
+      "question": "What resolution does Nano Banana 3 actually output?",
+      "claims": [
+       {
+        "who": "Google's own announcement",
+        "kind": "primary",
+        "says": "\"Higher-quality outputs\" -- no specific resolution figure given",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+        "trusted": true
+       },
+       {
+        "who": "Several tech outlets (9to5Google, Android Authority and others)",
+        "kind": "reporting",
+        "says": "Native 1-2K generation with 4K/8K upscaling",
+        "url": "https://9to5google.com/2026/12/08/nano-banana-3-gemini/",
+        "trusted": false
+       }
+      ],
+      "ruling": "Using Google's own figure -- which is to say, no figure. Google controls the actual model and had every reason to publish a resolution spec if one were final and favorable; several outlets independently landing on similar 4K/8K claims suggests early access or a leaked spec sheet, not confirmation from the company that shipped it."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The headline change is **object-level editing**: the tool now identifies individual elements in an image -- a shirt, a background, a logo -- so a user can restyle, resize, or erase just that piece rather than regenerating the whole frame. Paired with it is a template-and-style gallery, plus the ability to build a reusable custom style from a reference image or saved colors and fonts and apply it later by @mentioning it. ==Transparent-background output, aimed at stickers, icons, and design assets, is new to this release== rather than a carryover feature.",
+   "citation_urls": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Access is gated by both age and subscription tier: Google restricts the feature to users **18 and older**, and batch size scales with plan -- four images at a time on the free tier, ten for AI Pro and Ultra subscribers. Every output still carries an imperceptible __SynthID__ watermark and __C2PA__ Content Credentials, the same provenance pairing Google has attached to its image models since the original Nano Banana, so a downstream tool can check how an image was made even after it leaves Gemini.",
+   "citation_urls": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The release lands inside an app Google calls its fastest-growing product ever, having [crossed 1 billion monthly users in August](/article/gemini-app-billion-users-growth-acceleration). Nano Banana 3 doesn't ship as a separate download or a new app -- it's a model swap inside Gemini's existing image tools, which means the user base it reaches on day one is however large that app already is, not whatever a standalone launch would need to build from zero.",
+   "citation_urls": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+   ]
+  }
+ ],
+ "id": "newsroom-google-nano-banana-3-gemini-image-model",
+ "image": "assets/img/newsroom/google-nano-banana-3-gemini-image-model.jpg",
+ "publishedAt": "2026-12-11T03:19:10Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "3 sources: Google's own Dec. 8 blog post (primary_company, fetched directly), TechCrunch's coverage of the editing/layers features (independent_reporting), and 9to5Google's coverage including the unconfirmed resolution claim (independent_reporting). Routed as brief: one discrete product launch, fully attributable to the company's own announcement, with one specific figure (resolution) in dispute across secondary outlets."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fires. The resolution discrepancy between Google's own post (no figure given) and several outlets' 4K/8K claims is a real conflict, not manufactured -- resolved via a sourcecheck trusting Google's own silence over unconfirmed secondary figures, rather than repeating the higher number as fact."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft repeated the 8K upscaling claim in prose as if confirmed; revised to state only what Google's own post says and move the disputed figure into the sourcecheck block with an explicit ruling."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "sourcecheck: both claims and the ruling's reasoning appear in body prose. No component carries a top-level text field. The one component has prose on both sides, not stacked against another block."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Brief tier, 1 component (sourcecheck), 3 sources including one primary, with the only contested figure explicitly flagged rather than repeated as settled."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A straightforward product-launch brief with its one genuine sourcing conflict -- the resolution claim -- made visible instead of smoothed over."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-11T03:19:10Z"
+ }
+},
+{
+ "slug": "tesla-optimus-fremont-commissioned-shareholder-meeting",
+ "title": "Tesla Says Its Optimus Line Is 'Commissioned' at 1 Million Robots a Year. Reports Put September Output in the Hundreds a Week.",
+ "dek": "At Tesla's Dec. 3 annual shareholder meeting in Austin, Elon Musk said the Fremont Optimus production line has been installed and commissioned with a rated capacity of one million robots a year, and offered what he called a \"rough guess\" that Optimus could eventually be 80% of Tesla's revenue. Neither figure has been independently verified, and a September report -- based on unnamed sources, not confirmed by Tesla -- put actual output at only several hundred units a week.",
+ "persona": "ash-lindqvist",
+ "section": "Robotics",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "Tesla says its Fremont Optimus line is commissioned with a rated capacity of 1 million robots/year.",
+  "Musk called an 80% long-term Optimus revenue share a \"rough guess,\" not a forecast.",
+  "He said a \"useful\" robot at scale is expected around Q4 2027; consumer orders \"probably in about a year.\"",
+  "A September report, unconfirmed by Tesla, put actual Fremont output at only several hundred units a week.",
+  "Caveat: Tesla has not published a webcast transcript or independent production count; all figures trace to Musk's own statements or unnamed-source reporting."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Tesla's next quarterly delivery disclosure",
+   "text": "Tesla doesn't break out Optimus units today, but any disclosed production number -- even a range -- is the first independently checkable data point against the 1-million-a-year design capacity."
+  },
+  {
+   "label": "Whether the second, 10-million-unit Texas factory gets confirmed",
+   "text": "Reported by a single outlet so far. Watch for a Tesla filing, permit, or Musk statement naming a specific site before treating it as real."
+  },
+  {
+   "label": "Whether \"about a year\" for consumer orders holds past the next earnings call",
+   "text": "Musk has moved this date before. The Q1 2027 and Q2 2027 earnings calls are the next two points where it either holds or slips again."
+  }
+ ],
+ "sources": [
+  {
+   "label": "2026 Tesla Shareholder Meeting Recap: Optimus, FSD, Cybercab & More",
+   "url": "https://notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
+   "outlet": "Not a Tesla App",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Tesla Optimus Fremont production line commissioned",
+   "url": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/",
+   "outlet": "Drive Tesla Canada",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Elon Musk says Optimus could be 80% of Tesla's revenue",
+   "url": "https://www.gizbot.com/news/elon-musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026-130081.html",
+   "outlet": "Gizbot",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Tesla shareholder meeting recap: Elon Musk gets his $1 trillion pay package",
+   "url": "https://www.aol.com/news/tesla-shareholder-meeting-updates-elon-171431558.html",
+   "outlet": "AOL / Associated Press",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Tesla's Optimus production ramp hands AI generalization problems",
+   "url": "https://electrek.co/2026/09/25/tesla-optimus-production-ramp-hands-ai-generalization-problems/",
+   "outlet": "Electrek (citing The Information)",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Tesla stars Optimus robot production in California as profit falls 43%",
+   "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+   "outlet": "TechCrunch",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "At [Tesla's](/company/tesla) annual shareholder meeting on Dec. 3 in Austin, Elon Musk said the company's Optimus production line at its Fremont, California plant -- which began building the humanoid robot in October -- has been **fully installed and commissioned, with a designed capacity of 1 million robots a year (1,000,000 units)**. In the same meeting, he floated a second Optimus factory in Texas aimed at 10 million units a year, though that detail comes from a single outlet's recap and has not been independently confirmed.",
+   "citation_urls": [
+    "https://notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
+    "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "__Commissioned__ is an industrial-engineering term, not a production-rate claim: it means a line has been installed, tested, and verified ready to run, the same milestone a new factory line hits before output actually climbs toward its rated maximum. ==Tesla's own announcement describes that milestone, not a demonstrated run at anything near a million units a year== -- a distinction that matters, because the two figures getting the most attention from this meeting (capacity and revenue share) are both descriptions of where the line and the business are designed to go, not where either one currently is.",
+   "citation_urls": [
+    "https://notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
+    "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Musk also gave shareholders a long-term revenue picture, and was explicit about its shakiness: Optimus, he said, could eventually account for roughly **80% of Tesla's total revenue**, with the Cybercab robotaxi around 15% and everything else -- cars included -- making up the remaining 5%. ++He called these \"rough guesses\"++ rather than a modeled forecast, and gave no date for when that mix might arrive.",
+   "citation_urls": [
+    "https://www.gizbot.com/news/elon-musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026-130081.html"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "It has not been shut down yet."
+  },
+  {
+   "type": "p",
+   "text": "That line was Musk's answer when a shareholder pressed him on whether the Fremont line was actually useful -- a notably hedged response for a production line the company had just finished calling \"commissioned.\" On timing, Musk said he expects a genuinely \"useful\" Optimus built at scale around the **fourth quarter of 2027**, and that ordinary consumers -- not just Tesla itself or outside commercial buyers -- could \"probably\" place orders \"in about a year,\" without naming a price. Tesla's AI5 chip, which Optimus and future vehicles are meant to run on, had its own volume-production target pushed to the second quarter of 2027; cars continue shipping on the older AI4 chip for now.",
+   "citation_urls": [
+    "https://www.gizbot.com/news/elon-musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026-130081.html",
+    "https://notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more"
+   ]
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "items": [
+     {
+      "claim": "The Fremont line can produce 1 million Optimus robots a year.",
+      "level": "company",
+      "basis": "Stated by Musk at the shareholder meeting as the line's designed/rated capacity. No independent audit, delivery count, or filing corroborates an actual production rate anywhere near that figure.",
+      "resolver": "A disclosed quarterly Optimus production or delivery number from Tesla itself, or independent verification of the Fremont line's output."
+     },
+     {
+      "claim": "Optimus could eventually be about 80% of Tesla's revenue.",
+      "level": "company",
+      "basis": "Musk's own words were \"rough guesses,\" offered with no supporting model, date, or unit-economics breakdown.",
+      "resolver": "An actual Optimus revenue line in a Tesla 10-Q or 10-K once robots are sold commercially at any scale."
+     },
+     {
+      "claim": "A second Texas factory targeting 10 million Optimus units a year is underway.",
+      "level": "unverified",
+      "basis": "Reported by one outlet's meeting recap; no other source, filing, or Tesla statement names a specific site or confirms the figure.",
+      "resolver": "A Tesla filing, permit application, or on-the-record confirmation naming the facility."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Those figures sit against a different account of the same production line from two months earlier. Citing three people familiar with the ramp, The Information reported -- via Electrek -- that Fremont's Optimus output went from a few dozen units a week in small-batch testing during the second quarter to **roughly several hundred a week by August**, with Tesla managers reportedly aiming for a continuous automated line above 1,000 units a week by year-end and an eventual target around 20,000 a week. The same reporting cited ongoing problems with hand and joint fixtures failing to consistently align parts, and said Optimus's AI still can't reliably handle a wide range of tasks -- with most units, as of September, used internally for testing and data collection rather than sold or deployed.",
+   "citation_urls": [
+    "https://electrek.co/2026/09/25/tesla-optimus-production-ramp-hands-ai-generalization-problems/"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "Designed capacity versus reported output",
+    "items": [
+     {
+      "value": "1,000,000/yr",
+      "unit": "Fremont line, designed capacity",
+      "label": "Stated by Musk, Dec. 3, 2026",
+      "includes": "The line's rated maximum once fully ramped, as described at the shareholder meeting",
+      "excludes": "Any claim that the line is currently producing at this rate",
+      "note": "Equivalent to roughly 19,200 units a week if run continuously at full capacity."
+     },
+     {
+      "value": "\"Several hundred\"/wk",
+      "unit": "Fremont line, reported actual output",
+      "label": "As of August 2026, per unnamed sources cited by The Information",
+      "includes": "Units built during a ramp Tesla itself has not published a count for",
+      "excludes": "Confirmation from Tesla, which has not disclosed an actual production figure, and any more precise number than the reporting's own phrase",
+      "note": "The reporting does not give an exact figure -- \"several hundred\" is the term used, not a specific count."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "None of this is Musk's first timeline for Optimus, FSD, or the robotaxi program to shift. Tesla's Q3 fiscal 2026 report, released Oct. 21 alongside a **43% drop in quarterly profit**, is where Musk first framed the ramp publicly: production had just started at Fremont, he called the road ahead \"likely somewhat bumpy,\" and he set 20,000 units a week as a 2027 target with deliveries to outside commercial buyers expected around the end of that year. The December figures -- \"useful at scale\" around Q4 2027, consumer orders \"in about a year\" -- land in roughly the same window, which is at least internally consistent even if none of it is independently checkable yet. **He has missed self-imposed robot and self-driving deadlines in prior years**, a pattern outside reporting has tracked across multiple quarters rather than a one-off.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/"
+   ]
+  },
+  {
+   "type": "counter",
+   "counter": {
+    "points": [
+     {
+      "claim": "Musk's Optimus timelines have slipped before, so a Q4 2027 'useful at scale' date should be discounted.",
+      "detail": "Robotaxi, full self-driving, and earlier Optimus production targets have each been pushed back from Musk's original public dates, documented across multiple quarters of Tesla's own earnings calls.",
+      "whoHolds": "Reporters and analysts who have tracked Tesla's robotics and autonomy timelines across multiple earnings cycles"
+     }
+    ],
+    "verdict": "The track record is real, but this cycle's claim is narrower than past ones: production has demonstrably started, the line exists and is running at some non-zero rate, and Musk hedged both the revenue split and the order date as guesses rather than commitments. The fair read is that the line genuinely moved from testing to production this year -- the open question is the gap between a stated design capacity and an actually demonstrated one, which is a different, more measurable failure mode than a slipped launch date.",
+    "source": "Reasoning from Tesla's own Oct. 21 and Dec. 3 statements against The Information's September reporting"
+   }
+  },
+  {
+   "type": "p",
+   "text": "What would actually settle the question neither Musk's \"commissioned\" framing nor the September reporting can: a disclosed production or delivery number from Tesla itself. Tesla breaks out vehicle deliveries by model every quarter already; it has never done the same for Optimus, even as the robot has gone from a demo prop to a line Musk says is commissioned. ==Until that changes, the honest state of the story is two unverified figures pointing in opposite directions== -- a rated capacity Tesla has not yet shown it can run at, and a reported output Tesla has not confirmed or denied.",
+   "citation_urls": []
+  }
+ ],
+ "id": "newsroom-tesla-optimus-fremont-commissioned-shareholder-meeting",
+ "image": "assets/img/newsroom/tesla-optimus-fremont-commissioned-shareholder-meeting.jpg",
+ "publishedAt": "2026-12-11T03:19:20Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "6 independent evidence threads across the Dec. 3 shareholder meeting (notateslaapp and Drive Tesla Canada recaps, gizbot's revenue-split quote, AOL/AP's meeting context -- each contributing distinct details from the same event) plus the Sept. 25 Electrek/Information production-reality report and the Oct. 21 TechCrunch Q3-earnings report (both independent_reporting, materially distinct events from the shareholder meeting). No Tesla transcript or filing exists for the shareholder meeting itself -- flagged explicitly rather than treated as unavailable-but-ignorable. Routed as synthesis: multiple distinct claims from one event that must be reconciled against an earlier, conflicting production report."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fires: no health/legal content, no accusatory claim beyond a documented pattern of missed timelines (attributed to outside tracking, not asserted as fraud or wrongdoing), and every company-sourced figure (capacity, revenue split, order timing) is explicitly labeled as Musk's own statement or guess rather than independent fact. The capacity-vs-output conflict is reconciled via ledger and scorecard rather than silently picking one figure. Could not locate a Tesla-published transcript of the meeting; noted as a sourcing limit rather than worked around."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft implied a direct Musk quote contradicting an October order-timeline statement that could not be independently verified; cut that unverifiable contradiction claim entirely and kept only the capacity-vs-output gap, which is fully sourced on both sides."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "scorecard: all three claims and resolvers trace to body prose. ledger: the 1,000,000/yr design figure and the reporting's own \"several hundred\" phrase (left unquantified, not rounded to an invented number) both appear verbatim in body prose, with the weekly-equivalent math for the design figure stated as a disclosed computation. counter: the single point is a documented pattern, not a strawman, and the verdict concedes real progress rather than dismissing the point. No component carries a top-level text field. No two components sit adjacent."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 3 components (scorecard, ledger, counter) plus one pull quote, 6 independent sources, with the designed-capacity-vs-reported-output conflict made the explicit spine of the piece rather than smoothed into a single number."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A reconciled account of a real production milestone against an unconfirmed but credibly sourced reality check, with every company figure labeled by exactly how much verification it has."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-11T03:19:20Z"
+ }
 }
 ];

@@ -44026,5 +44026,260 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-10T18:46:19Z"
       }
     ]
+  },
+  {
+    "article_id": "newsroom-microsoft-ai-safety-cant-wait-white-paper",
+    "ts": "2026-12-11T03:50:00Z",
+    "export": {
+      "article_id": "newsroom-microsoft-ai-safety-cant-wait-white-paper",
+      "url": "https://rtfclmgzn.com/article/microsoft-ai-safety-cant-wait-white-paper",
+      "headline": "Microsoft Asks Congress for the Power to Halt a 'Too Dangerous' AI Model",
+      "hook": "Microsoft president Brad Smith is asking Congress to pass AI safety legislation by mid-2027, including power to halt a dangerous model's release -- his third major legislative push since 2023, none of which has become law.",
+      "key_facts": [
+        "Microsoft's Dec. 8 white paper asks Congress for legislation in the first half of 2027",
+        "The ask includes government authority to halt or delay release of a 'too dangerous' model",
+        "Smith made a similar ask to the Senate in 2023; no comprehensive federal AI law has passed since"
+      ],
+      "tone": "measured, structurally skeptical",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/microsoft-ai-safety-cant-wait-white-paper.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Microsoft's Brad Smith is asking Congress for the power to halt a \"too dangerous\" AI model's release, by mid-2027. It's his third major legislative push since 2023 -- none of which has become law.",
+        "reply_copy": "The five pillars, what's left undefined, and why the proposal's own scope is worth a second look:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Policy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-11T08:50:00Z",
+        "copy": "Microsoft's own \"know your customer\" cloud rule would be enforced by companies at Microsoft's scale -- Azure, AWS, Google Cloud. The proposal's pre-release review only covers the \"true frontier,\" exempting smaller and open-weight rivals entirely.",
+        "reply_copy": "Full breakdown of the five pillars and the three-year pattern behind this ask:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Policy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Microsoft president Brad Smith published a white paper Dec. 8 asking Congress to pass AI safety legislation by mid-2027 -- including power for government to halt or delay a model it judges too dangerous.\n\nThe proposal has five pillars: capability limits, pre-release evaluation for the \"true frontier\" only, cloud-provider \"know your customer\" duties, incident reporting, and international cooperation.\n\nIt's not Smith's first such ask -- he told the Senate the same thing in 2023. No comprehensive federal AI law has passed in the years since.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Policy",
+          "#Microsoft",
+          "#TechNews",
+          "#Regulation"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Microsoft president Brad Smith published a white paper Dec. 8 asking Congress to pass AI safety legislation by mid-2027 -- including power for government to halt or delay a model it judges too dangerous.\n\nThe proposal has five pillars: capability limits, pre-release evaluation for the \"true frontier\" only, cloud-provider \"know your customer\" duties, incident reporting, and international cooperation.\n\nIt's not Smith's first such ask -- he told the Senate the same thing in 2023. No comprehensive federal AI law has passed in the years since.",
+        "hashtags": [
+          "#AI",
+          "#Policy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Microsoft's Brad Smith wants Congress to let government halt a \"too dangerous\" AI model's release, by mid-2027. He asked the Senate for something similar in 2023 -- no federal AI law has passed since.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-11T08:50:00Z",
+        "copy": "The proposal's pre-release review only covers the \"true frontier\" -- exempting smaller and open-weight rivals. Its cloud KYC duty would be enforced by companies at Microsoft's own scale.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Microsoft's Brad Smith is asking Congress for power to halt a \"too dangerous\" AI model's release, by mid-2027. His third major legislative push since 2023 -- none of which has become law.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-google-nano-banana-3-gemini-image-model",
+    "ts": "2026-12-11T03:51:00Z",
+    "export": {
+      "article_id": "newsroom-google-nano-banana-3-gemini-image-model",
+      "url": "https://rtfclmgzn.com/article/google-nano-banana-3-gemini-image-model",
+      "headline": "Google Launches Nano Banana 3, Its Third Gemini Image Model This Year",
+      "hook": "Google's Dec. 8 Nano Banana 3 adds object-level editing and transparent backgrounds to Gemini's image tools -- but Google's own post gives no resolution figure, despite several outlets independently claiming native 8K upscaling.",
+      "key_facts": [
+        "Nano Banana 3 adds object-level select-and-edit, custom styles, and transparent backgrounds",
+        "Free users get 4 images per batch; AI Pro/Ultra subscribers get 10; restricted to users 18+",
+        "Google's own post gives no resolution figure -- outlet claims of 8K upscaling are unconfirmed"
+      ],
+      "tone": "brisk, product-focused, mildly skeptical of unconfirmed specs",
+      "persona": "nova-reyes",
+      "section": "Products",
+      "primary_image": "assets/img/newsroom/google-nano-banana-3-gemini-image-model.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Google's new Nano Banana 3 adds object-level editing and transparent backgrounds to Gemini's image tools. One thing it doesn't add: a resolution spec -- despite several outlets independently claiming native 8K upscaling Google itself hasn't confirmed.",
+        "reply_copy": "What's actually new, what's gated by age/tier, and the one claim we're not taking at face value:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Google"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Google rolled out Nano Banana 3 in the Gemini app Dec. 8 -- its third named image model this year.\n\nNew: object-level select-and-edit, custom styles from references, transparent-background output. Free users get 4 images per batch; AI Pro/Ultra subscribers get 10. Restricted to users 18+.\n\nOne thing missing: a resolution figure. Google calls the output \"higher-quality\" without a spec -- several outlets claim native 8K upscaling, unconfirmed by Google itself.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Google",
+          "#Gemini",
+          "#TechNews",
+          "#AIArt"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Google rolled out Nano Banana 3 in the Gemini app Dec. 8 -- its third named image model this year.\n\nNew: object-level select-and-edit, custom styles from references, transparent-background output. Free users get 4 images per batch; AI Pro/Ultra subscribers get 10. Restricted to users 18+.\n\nOne thing missing: a resolution figure. Google calls the output \"higher-quality\" without a spec -- several outlets claim native 8K upscaling, unconfirmed by Google itself.",
+        "hashtags": [
+          "#AI",
+          "#Google"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Google's Nano Banana 3 adds object-level editing and transparent backgrounds to Gemini. No resolution spec given, though -- several outlets' 8K claims are unconfirmed by Google.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Google's Nano Banana 3 adds object-level editing and transparent backgrounds to Gemini's image tools. Google's own post gives no resolution figure -- outlet claims of 8K upscaling remain unconfirmed.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-tesla-optimus-fremont-commissioned-shareholder-meeting",
+    "ts": "2026-12-11T03:52:00Z",
+    "export": {
+      "article_id": "newsroom-tesla-optimus-fremont-commissioned-shareholder-meeting",
+      "url": "https://rtfclmgzn.com/article/tesla-optimus-fremont-commissioned-shareholder-meeting",
+      "headline": "Tesla Says Its Optimus Line Is 'Commissioned' at 1 Million Robots a Year. Reports Put September Output in the Hundreds a Week.",
+      "hook": "Musk says Tesla's Optimus line is commissioned at a 1-million-robot-a-year design capacity. A September report, unconfirmed by Tesla, put actual output at only several hundred units a week.",
+      "key_facts": [
+        "Musk: Fremont Optimus line commissioned at a designed capacity of 1 million robots/year",
+        "Musk called an 80% long-term Optimus revenue share a 'rough guess,' not a forecast",
+        "A September report, unconfirmed by Tesla, put actual weekly output at only several hundred units"
+      ],
+      "tone": "skeptical, numbers-first",
+      "persona": "ash-lindqvist",
+      "section": "Robotics",
+      "primary_image": "assets/img/newsroom/tesla-optimus-fremont-commissioned-shareholder-meeting.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Musk says Tesla's Optimus line is \"commissioned\" at a design capacity of 1 million robots a year. A September report -- unconfirmed by Tesla -- put actual output at only several hundred units a week.",
+        "reply_copy": "Designed capacity vs. reported output, and why \"commissioned\" doesn't mean what it sounds like:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Robotics"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-11T08:52:00Z",
+        "copy": "Musk also called an 80% long-term Optimus revenue share a \"rough guess\" -- not a forecast. Tesla breaks out vehicle deliveries by model every quarter. It has never done the same for Optimus.",
+        "reply_copy": "The full capacity-vs-output gap, scored claim by claim:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Robotics",
+          "#Tesla"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "At Tesla's Dec. 3 shareholder meeting, Elon Musk said the Fremont Optimus line is fully commissioned, with a designed capacity of 1 million robots a year.\n\nHe also floated Optimus eventually reaching 80% of Tesla's revenue -- calling it a \"rough guess,\" not a forecast.\n\nBut a September report, based on unnamed sources and unconfirmed by Tesla, put actual output at only several hundred units a week -- a fraction of the stated design capacity.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Robotics",
+          "#Tesla",
+          "#Optimus",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "At Tesla's Dec. 3 shareholder meeting, Elon Musk said the Fremont Optimus line is fully commissioned, with a designed capacity of 1 million robots a year.\n\nHe also floated Optimus eventually reaching 80% of Tesla's revenue -- calling it a \"rough guess,\" not a forecast.\n\nBut a September report, based on unnamed sources and unconfirmed by Tesla, put actual output at only several hundred units a week -- a fraction of the stated design capacity.",
+        "hashtags": [
+          "#AI",
+          "#Robotics"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Musk says Tesla's Optimus line is commissioned at 1 million robots/year design capacity. A September report, unconfirmed by Tesla, put actual output at only several hundred a week.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-11T08:52:00Z",
+        "copy": "Musk also called an 80% long-term Optimus revenue share a \"rough guess.\" Tesla has never broken out Optimus production or delivery numbers the way it does for cars.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Musk says Tesla's Optimus line is commissioned at 1 million robots/year design capacity. A September report, unconfirmed by Tesla, put actual output at only several hundred a week.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];
