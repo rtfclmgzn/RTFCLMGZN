@@ -44556,5 +44556,96 @@ window.RTFC_SOCIAL_POSTS = [
         "post_url": null
       }
     ]
-  }
+  },
+ {
+  "article_id": "newsroom-anthropic-model-7-automated-ai-rd-risk-uncertain",
+  "ts": "2026-12-11T11:41:29Z",
+  "export": {
+   "article_id": "newsroom-anthropic-model-7-automated-ai-rd-risk-uncertain",
+   "url": "https://rtfclmgzn.com/article/anthropic-model-7-automated-ai-rd-risk-uncertain",
+   "headline": "Anthropic Raises Its Risk Rating for AI Automating AI Research, Citing an Unreleased Model",
+   "hook": "Anthropic just told the public it can no longer call the risk from AI speeding up its own research \"low\" -- citing an unreleased internal model, not any incident.",
+   "key_facts": [
+    "Automated-AI-R&D risk rating moved from \"low\" to \"uncertain\"; misalignment moved from \"very low\" to \"low\"",
+    "Anthropic says the real driver is security: no frontier lab can yet stop a top-tier attacker from stealing a model's weights",
+    "Anthropic delayed its next frontier pretraining run from November 2026 to January 2027 and moved 100+ staff into alignment and security roles"
+   ],
+   "tone": "austere, evaluation-first, skeptical of the company's own framing",
+   "persona": "luka-petrovic",
+   "section": "Frontier",
+   "primary_image": "assets/img/newsroom/anthropic-model-7-automated-ai-rd-risk-uncertain.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "Anthropic just told the public it can no longer call the risk from AI speeding up its own research \"low.\" The company moved that rating to \"uncertain,\" citing an unreleased model -- not any incident. The stated reason is security, not what the model did.",
+    "reply_copy": "What actually changed, and why Anthropic says it isn't about the model's behavior:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AI",
+     "#Anthropic",
+     "#AISafety"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "x",
+    "variant": "second-wave",
+    "not_before": "2026-12-11T16:41:00Z",
+    "copy": "The sharper detail in Anthropic's update: it isn't claiming its unreleased Model 7 did anything dangerous. It's saying nobody in the industry, including Anthropic, can yet stop a top-tier attacker from stealing a model's weights -- and that's the actual reason the rating moved.",
+    "hashtags": [
+     "#AI",
+     "#AISafety"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "Anthropic just told the public it can no longer call the risk from AI speeding up its own AI research \"low.\"\n\nIn a Dec. 10 update, the company moved that rating from \"low\" to \"uncertain\" -- and separately moved its misalignment rating from \"very low\" to \"low.\"\n\nNeither change followed from an incident. Both followed from testing an unreleased internal model, Model 7, which Anthropic calls \"substantially more capable\" than anything its last report assessed.\n\nThe real reason, in Anthropic's own words: no frontier AI developer -- including Anthropic -- currently has security strong enough to stop a sophisticated attacker from stealing a model's weights.\n\nAnthropic's response: delay its next frontier training run to January 2027, and move 100+ staff into alignment and security work.\n\nFull breakdown at the link in bio.",
+    "hashtags": [
+     "#AI",
+     "#Anthropic",
+     "#AISafety",
+     "#TechNews",
+     "#ArtificialIntelligence"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "Anthropic told the public Dec. 10 that it can no longer call the risk from AI systems automating AI research \"low.\" The company moved that rating from \"low\" to \"uncertain,\" and separately moved its misalignment rating from \"very low\" to \"low.\"\n\nNeither change followed from a specific incident -- both followed from testing an unreleased internal model, Model 7, which Anthropic itself calls \"substantially more capable\" than anything its last report assessed.\n\nThe company's own stated reason for the bigger change isn't what the model did: it's that no frontier AI developer, Anthropic included, currently has security strong enough to stop a sophisticated attacker from stealing a model's weights.",
+    "hashtags": [
+     "#AI",
+     "#Anthropic"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "Anthropic says it can no longer call the risk from AI automating AI research \"low.\" New rating: \"uncertain,\" citing an unreleased model -- but the stated reason is security (nobody can yet stop weight theft), not anything the model did.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "variant": "second-wave",
+    "not_before": "2026-12-11T16:41:00Z",
+    "copy": "Worth watching: Anthropic's next frontier training run is now delayed to January 2027, and an outside evaluator (METR) has reviewed every prior section of its Risk Report -- whether it reviews this one is the first outside check on Anthropic's own call.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "Anthropic says it can no longer call the risk from AI automating AI research \"low.\" New rating: \"uncertain.\" The stated reason is security -- nobody can yet stop model-weight theft -- not anything the unreleased model actually did.",
+    "status": "ready",
+    "post_url": null
+   }
+  ]
+ }
 ];

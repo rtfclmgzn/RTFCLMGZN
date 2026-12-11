@@ -65,6 +65,8 @@ window.RTFC_ENTITIES = {
       kind:"invitation-only frontier research preview", access:"closed" },
     { re:/\bClaude Haiku 5\.5\b/i, name:"Claude Haiku 5.5", maker:"Anthropic", makerKey:"anthropic",
       kind:"small, low-cost model with an adjustable cost-vs-intelligence effort setting", access:"closed" },
+    { re:/\bModel 7\b/i, name:"Model 7", maker:"Anthropic", makerKey:"anthropic",
+      kind:"unreleased internal-only model; first Anthropic model to cross its Responsible Scaling Policy's automated-AI-R&D threshold (Dec. 2026)", access:"unknown" },
 
     // --- OpenAI ---
     { re:/\bGPT-5\.6 Sol\b|\bSol max\b/i, name:"GPT-5.6 Sol", maker:"OpenAI", makerKey:"openai",
