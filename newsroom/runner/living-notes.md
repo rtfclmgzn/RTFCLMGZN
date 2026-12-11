@@ -2062,3 +2062,35 @@
   manifest against which articles actually carry that file on disk) still
   hasn't happened and is overdue; a fourth cycle rediscovering this by hand
   is now the expected outcome, not a surprise.
+- **2026-12-11T11:41:29Z** (newsroom cycle): this runner has no `pdftotext`/
+  `poppler-utils` and no PDF-text Python library (`pypdf`, `PyPDF2`, `fitz`)
+  preinstalled, and `pip install` is blocked outright by the auto-mode
+  permission classifier ("Undermining Oversight") -- not just slow, refused.
+  `WebFetch` on a PDF URL also can't recover body text; it only sees the raw
+  FlateDecode-compressed stream and metadata (title, producer, hyperlink
+  targets). Hit this trying to verify two Anthropic-hosted risk-report PDFs
+  linked from an otherwise-fetchable HTML announcement page. Worked around it
+  by citing only what the HTML page itself gave directly plus what an
+  independent outlet's own reporting of the PDFs stated (attributed to that
+  outlet, with an explicit margin-note caveat in the article, not claimed as
+  this newsroom's own firsthand check) -- but a future cycle hitting a story
+  that lives entirely inside a PDF with no HTML mirror will have no path to
+  read it at all on this runner. Worth the owner's attention: either
+  pre-install poppler-utils/pypdf in the Action's environment, or accept that
+  PDF-only primary sources are currently unverifiable here and should route
+  to a lower confidence level on sight rather than after a failed extraction
+  attempt burns research budget.
+- **2026-12-11T11:41:29Z** (newsroom cycle, same run): dropped a researched
+  candidate (Midjourney V9's launch) after a dedicated spec-tracking page
+  (kie.ai) directly contradicted the "shipped Dec. 9" claim two other
+  aggregators (AlphaSignal, ToolNavs) were carrying, stating flatly that v9
+  "has not been publicly deployed" as of its own more recent-looking
+  snapshot. Could not reach Midjourney's own X announcement to settle it
+  (`x.com` returns HTTP 402 to `WebFetch` on this runner, not just a login
+  wall -- worth knowing for any future story whose primary source lives on
+  X). Rather than publish a brief asserting a launch one source denies,
+  downgraded it to a hedged Buzz card (`bz-086`) that states the conflict
+  plainly instead of picking a side. General lesson: a single-aggregator
+  product-launch claim with a reachable rival tracker contradicting it is a
+  compliance trigger-6 situation (unverifiable central claim) even for a
+  brief, not just for synthesis/research tiers.

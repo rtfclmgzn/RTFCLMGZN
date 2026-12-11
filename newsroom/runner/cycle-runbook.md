@@ -2625,6 +2625,26 @@ this order, and mark it done here.
    nothing on this runner. Same two §3e/§3f next steps as every entry since
    2026-08-30, still open.
 
+   PARTIAL, checked (2026-12-11T11:41:29Z cycle) -- re-checked before
+   writing, since this cycle's own one article (an Anthropic Risk Report
+   synthesis, Frontier desk -- see this cycle's §6 report) plus the full
+   §4b/§4c/§4d passes were already the required work. Only one article
+   this cycle (two other candidates -- a Midjourney V9 launch brief and a
+   Google-vs-Anthropic OpenRouter-spending brief -- were researched and
+   dropped: the Midjourney launch date is contradicted by a dedicated
+   tracker page saying v9 "has not been publicly deployed," and the
+   OpenRouter spending shift was already 11 days stale). §3c's own
+   candidate search (component-floor check) again found zero articles
+   below their format's floor, consistent with every entry since the
+   archive backfill was declared complete 2026-12-08. No new
+   `primer-issue.js`-only candidate found this cycle. Both structural
+   blockers unchanged, re-confirmed by reading the files directly:
+   `ALLOWED_PREFIXES` in `verify_publish_surface.py` still reads `("web/",
+   "docs/operations/releases/", "image-library/art/manifest.json")`
+   (`functions/` and `newsroom/` both absent), and `which wrangler` returns
+   nothing on this runner. Same two §3e/§3f next steps as every entry since
+   2026-08-30, still open.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -3422,6 +3442,15 @@ as every entry since 2026-08-30, still open.
 since this cycle's own three articles (see the §3e entry above) plus the
 full §4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES`
 in `verify_publish_surface.py` still reads `("web/", "docs/operations/releases/",
+"image-library/art/manifest.json")` (`functions/` and `newsroom/` both
+absent), `find . -iname "issue-001.json"` still returns nothing, and `which
+wrangler` returns nothing on this runner. No item worked. Same two next steps
+as every entry since 2026-08-30, still open.
+
+**Status (2026-12-11T11:41:29Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own one article (see the §3e entry above) plus the full
+§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES` in
+`verify_publish_surface.py` still reads `("web/", "docs/operations/releases/",
 "image-library/art/manifest.json")` (`functions/` and `newsroom/` both
 absent), `find . -iname "issue-001.json"` still returns nothing, and `which
 wrangler` returns nothing on this runner. No item worked. Same two next steps
