@@ -127277,7 +127277,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
  "body": [
   {
    "type": "p",
-   "text": "President Trump signed a national security presidential memorandum Friday ordering federal civilian agencies to **use artificial intelligence \"wherever possible\"** to find and fix the vulnerabilities inside their own networks -- the government's first cybersecurity directive to name AI as a required tool rather than merely a threat to defend against. Hours later, Maryland Gov. Wes Moore ++declared a state of emergency++, one of at least a dozen states still working through a week of attacks on government payroll and unemployment-insurance systems that a federal official has described as AI-enabled. Whether the second event caused the first is less settled than Friday's coverage made it sound.",
+   "text": "President Trump signed a national security presidential memorandum Friday ordering federal civilian agencies to **use artificial intelligence \"wherever possible\"** to find and fix the vulnerabilities inside their own networks -- ==the government's first cybersecurity directive to name AI as a required tool rather than merely a threat to defend against.== Hours later, Maryland Gov. Wes Moore ++declared a state of emergency++, one of at least a dozen states still working through a week of attacks on government payroll and unemployment-insurance systems that a federal official has described as AI-enabled. Whether the second event caused the first is less settled than Friday's coverage made it sound.",
    "citation_urls": [
     "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
     "https://www.nvdaily.com/associated_press_national/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/article_a139ec6a-49c3-54fa-b424-6c9c0e55c0d1.html"
@@ -127344,7 +127344,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   {
    "type": "p",
-   "text": "What actually prompted NSPM-19 depends on which outlet's framing is trusted, and the two readings do not fully agree.",
+   "text": "==What actually prompted NSPM-19 depends on which outlet's framing is trusted, and the two readings do not fully agree.==",
    "citation_urls": []
   },
   {
@@ -127601,7 +127601,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   {
    "type": "p",
-   "text": "That collapse is a function of U.S. export controls, not of Ascend closing the performance gap with Nvidia's top parts -- Huawei wins the China market today largely because the leading alternative is unavailable there, a distinction Xu's own remarks did not address. {{note: TrendForce separately projected China's high-end AI chip market would grow more than 60% in 2026, with domestic suppliers -- Huawei chief among them -- taking about half of it.}}",
+   "text": "==That collapse is a function of U.S. export controls, not of Ascend closing the performance gap with Nvidia's top parts== -- Huawei wins the China market today largely because the leading alternative is unavailable there, a distinction Xu's own remarks did not address. {{note: TrendForce separately projected China's high-end AI chip market would grow more than 60% in 2026, with domestic suppliers -- Huawei chief among them -- taking about half of it.}}",
    "citation_urls": [
     "https://www.tomshardware.com/tech-industry/huawei-expects-12-billion-in-ai-chip-revenue-this-year-as-nvidias-china-market-share-hits-zero"
    ]
