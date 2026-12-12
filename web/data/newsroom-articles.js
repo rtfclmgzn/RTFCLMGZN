@@ -127659,4 +127659,440 @@ window.RTFC_NEWSROOM_ARTICLES = [
   "run": "autonomous Claude-runner cycle · 2026-12-12T08:12:00Z"
  }
 }
+,
+{
+ "slug": "ercot-delays-18-texas-ai-data-center-projects-audit",
+ "title": "Texas Grid Operator Delays 18 AI Data Center Projects After Governor-Ordered Audit, Clears 344 Others",
+ "dek": "ERCOT's first results from an audit Gov. Greg Abbott ordered in August: 18 proposed data-center connections, carrying roughly 11 gigawatts of combined demand, are delayed for further engineering review, while 344 projects representing more than 180 gigawatts cleared outright. Two-thirds of the 429 facilities ERCOT reviewed, 286 of them, had no customer under contract -- the gap the audit was built to find.",
+ "persona": "jin-park",
+ "section": "Compute",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "ERCOT delayed 18 proposed Texas AI data center projects, about 11 gigawatts combined, for further review.",
+  "The same audit cleared 344 projects representing more than 180 gigawatts of demand outright.",
+  "286 of the 429 facilities reviewed, two-thirds, had no customer contract signed yet.",
+  "Citigroup analysts say the disqualifications suggest the queue's project screening \"is just beginning.\"",
+  "Caveat: ERCOT has not named the 18 delayed projects, and most are expected to eventually reconnect after further study, not be denied outright."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "The PUCT filing, control number 59142",
+   "text": "ERCOT's audit report is now before the Public Utility Commission of Texas under that docket; whether the commission opens its own review is the next procedural step."
+  },
+  {
+   "label": "Whether the 18 delayed developers come back with real contracts",
+   "text": "ERCOT's stated gap was site control, equipment orders, customer contracts, and financial guarantees -- closing that gap, not appealing the delay, is what gets a project reconnected."
+  },
+  {
+   "label": "Citigroup's \"screening is just beginning\" read",
+   "text": "The bank flagged site-control and customer-commitment disqualifications as an early signal that later audit rounds could trim more of the queue, not just this first 18."
+  },
+  {
+   "label": "Whether more Texas-adjacent developers pause on their own",
+   "text": "Nscale and Rowan Digital both paused separate projects the same week, for reasons not yet tied to this specific audit -- worth tracking whether that's coincidence or a pattern."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Texas Data Centers Lacking Customers Still Advance After Grid Review",
+   "url": "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm",
+   "outlet": "Insurance Journal (Bloomberg)",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Texas grid delays 18 AI projects, clears most",
+   "url": "https://seekingalpha.com/news/4681487-texas-grid-delays-18-ai-projects-clears-most",
+   "outlet": "Seeking Alpha",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "ERCOT audit process coverage ahead of the Dec. 10 filing",
+   "url": "https://utilitydive.com/news/ercot-texas-puc-data-center-audit/828472",
+   "outlet": "Utility Dive",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Governor Abbott Directs Comprehensive Data Center Audit",
+   "url": "https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit",
+   "outlet": "Office of Texas Governor Greg Abbott",
+   "kind": "primary"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "Texas's grid operator pulled **18 proposed AI data-center developments** out of its interconnection queue on Dec. 10, provisionally shelving roughly ++11 gigawatts++ of combined electricity demand pending further engineering review -- Bloomberg put that figure at about a dozen traditional nuclear reactors' worth. The move is the first concrete result of an audit Gov. Greg Abbott ordered of [ERCOT](/company/ercot)'s interconnection process back on Aug. 3, after the queue of pending large-load requests had swollen to roughly 474 gigawatts -- more than five times the grid's own record peak demand, with about 90% of that total made up of data centers.",
+   "citation_urls": [
+    "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm",
+    "https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The delay was the smaller finding. ERCOT reviewed **429 data-center facilities** seeking grid connections and cleared 344 of them outright -- a group representing more than **180 gigawatts** of demand, including a 73-gigawatt baseload subset the agency says won't need the extra studies most of the rest of the queue still owes. But ==286 of those 429 facilities, two-thirds of everything reviewed, had no signed customer under contract== -- the exact gap Abbott's order was written to surface, since a project with no tenant has no real claim on scarce grid capacity ahead of one that does.",
+   "citation_urls": [
+    "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What each Texas data-center number actually covers",
+    "items": [
+     {
+      "value": "18 projects / ~11 GW",
+      "unit": "Delayed, Dec. 10 ERCOT report",
+      "label": "Flagged for further engineering study, not denied",
+      "includes": "Developments the audit found lacking on at least one of: site control, equipment orders, signed customers, financial guarantees",
+      "excludes": "Any ERCOT statement that these projects are cancelled -- most are expected to eventually requalify"
+     },
+     {
+      "value": "344 projects / 180+ GW",
+      "unit": "Cleared outright, same report",
+      "label": "Passed the audit's verification criteria",
+      "includes": "A 73 GW baseload subset exempt from the additional studies the rest of this group still owes",
+      "excludes": "A signed customer in every case -- clearing the audit and having a tenant are two different tests"
+     },
+     {
+      "value": "286 of 429",
+      "unit": "Facilities with no customer contract",
+      "label": "Share of everything ERCOT reviewed, cleared or delayed",
+      "includes": "Both delayed and cleared projects -- lacking a customer did not by itself disqualify a project",
+      "excludes": "Any public list of which specific facilities these are; ERCOT has not named them"
+     },
+     {
+      "value": "$4 trillion",
+      "unit": "Citigroup estimate",
+      "label": "Total Texas capital spending Citi ties to the full interconnection survey",
+      "includes": "All data-center requests in ERCOT's review, cleared and delayed alike",
+      "excludes": "Any confirmation the capital is actually committed -- Citi's own note calls project screening still-early"
+     }
+    ],
+    "source": "Insurance Journal's Dec. 11 report of ERCOT's audit and Citigroup analyst commentary"
+   }
+  },
+  {
+   "type": "p",
+   "text": "Abbott's August directive gave ERCOT and the Public Utility Commission of Texas a concrete checklist rather than a vague mandate to \"look into it\": each project had to show evidence of land control, placed equipment orders, a contracted customer, and financial guarantees sized to the claimed load. {{note: The same order also made agencies collect data on self-supplied power, water sourcing and cooling technology, and ownership structure -- none of which factored into Dec. 10's pass/fail count, but all of which Abbott's office says future audit rounds will weigh.}} Projects that couldn't produce that paperwork were the ones that landed in the 18-project delay group, not an arbitrary cut.",
+   "citation_urls": [
+    "https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "ERCOT itself said little beyond the numbers: the report went to the Public Utility Commission under __docket control number 59142__, with no projects named and no formal denial issued against any of them. That distinction matters procedurally -- a \"delay\" sends a project back for more engineering work and a later resubmission; a \"denial,\" which Abbott's order says is the consequence for a project that fails the audit outright, is a harder stop. Citigroup analysts Ryan Levine and Amber Zhao read the mix of outcomes as evidence the process is working as designed rather than as a rubber stamp -- even as they put the capital tied to the full interconnection survey, cleared and delayed projects together, at a striking **$4 trillion**.",
+   "citation_urls": [
+    "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"Disqualifications for site control, long-lead-time items, and customer and financial commitments suggest project screening is just beginning,\" Citigroup analysts Ryan Levine and Amber Zhao wrote of the Dec. 10 results, adding that the 73-gigawatt baseload figure that cleared was \"slight stronger than expected.\"",
+   "citation_urls": [
+    "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The Dec. 10 report sits inside a larger process that was already running before Abbott's audit: ERCOT's \"Batch Zero\" review of roughly 300 data centers at 75 megawatts or larger, plus a separate community-impact review for any data center or crypto facility of 25 megawatts and up. An April snapshot -- taken before this latest audit and not directly comparable to Dec. 10's totals -- had already counted about 157 medium-sized data-center and crypto facilities representing roughly 8,800 megawatts, a reminder of how fast the queue was growing even before Abbott ordered anyone to verify it. Jefferies analyst Julien Dumoulin-Smith has separately warned that the state's upcoming legislative session could push the whole timeline out further, and the review is already expected to delay ERCOT's own long-term load forecast and reliability assessment.",
+   "citation_urls": [
+    "https://utilitydive.com/news/ercot-texas-puc-data-center-audit/828472"
+   ]
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "kind": "bar",
+    "title": "Delayed vs. cleared demand in ERCOT's Dec. 10 audit",
+    "unit": "GW",
+    "source": "Insurance Journal's Dec. 11 report of ERCOT's audit results",
+    "data": [
+     {
+      "label": "Delayed (18 projects)",
+      "value": 11,
+      "hi": true,
+      "note": "further engineering study required"
+     },
+     {
+      "label": "Cleared (344 projects)",
+      "value": 180,
+      "note": "includes a 73 GW baseload subset"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The decision landed the same day broader AI-financing jitters were already hitting markets, and Texas wasn't the only place infrastructure plans wobbled: [Nscale](/company/nscale), the British developer building Anthropic's Monarch Compute Campus in West Virginia, paused construction there on Dec. 10 and scrapped a separate acquisition, and Rowan Digital Infrastructure told Bloomberg a day later it was pausing a Texas development of its own. Neither pause has been tied by its company to ERCOT's audit specifically, but the timing puts three separate data-center slowdowns in the same week.",
+   "citation_urls": [
+    "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm"
+   ]
+  },
+  {
+   "type": "stakes",
+   "stakes": {
+    "items": [
+     {
+      "who": "The 18 delayed developers",
+      "tone": "loses",
+      "what": "Face months of additional engineering study before they can rejoin the interconnection queue, with no project named publicly and no fixed reapplication date."
+     },
+     {
+      "who": "The 344 cleared projects, especially the 73 GW baseload group",
+      "tone": "gains",
+      "what": "Proceed toward grid connection with regulatory certainty the delayed group now lacks."
+     },
+     {
+      "who": "ERCOT and Texas ratepayers",
+      "tone": "unclear",
+      "what": "The audit's stated goal is screening out speculative demand before it distorts grid planning -- whether a 4%-of-queue delay rate actually does that, or just delays the same demand by a few months, isn't yet answerable from this one report."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "What the Dec. 10 report does not resolve is the question Abbott's order was ultimately written to answer: how much of that original 474-gigawatt queue is real. Clearing 344 projects while delaying 18 narrows the uncertainty only slightly when two-thirds of everything reviewed, cleared or delayed, still has no customer attached. Citi's own read -- that disqualifications on site control and financing \"suggest project screening is just beginning\" -- points at further audit rounds, not a settled count, as the thing actually worth watching next.",
+   "citation_urls": [
+    "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm"
+   ]
+  }
+ ],
+ "id": "newsroom-ercot-delays-18-texas-ai-data-center-projects-audit",
+ "image": "assets/img/newsroom/ercot-delays-18-texas-ai-data-center-projects-audit.jpg",
+ "publishedAt": "2026-12-12T11:59:24Z",
+ "pipeline": {
+  "stages": [
+   {"name": "Research", "agent": "claude-runner", "note": "4 independent evidence threads: Insurance Journal's Bloomberg-syndicated report (independent_reporting, fetched directly) citing ERCOT's own Dec. 10 audit report and PUCT filing control number 59142; Seeking Alpha's same-day report (independent_reporting) confirming the 18-project/11GW figure; Utility Dive's reporting of the audit process and Batch Zero/community-impact review mechanics (independent_reporting); and the Texas Governor's own Aug. 3 directive (primary) establishing what the audit was ordered to check. Routed as synthesis: one audited regulatory action with multiple same-unit numeric claims needing scoping (18 vs 344 projects, 11GW vs 180GW, a $4T capex estimate), handled via a ledger."},
+   {"name": "Verification", "agent": "claude-runner", "note": "No mandatory-scrutiny trigger fired: no health/financial-advice framing, no litigation, no accusatory claim about a named person, no unverifiable central claim -- every headline figure traces to ERCOT's own audit as reported by Bloomberg/Insurance Journal or to Abbott's own primary directive. disclaimer 'none' is correct."},
+   {"name": "Loop 1 - critique and revise", "agent": "claude-runner", "note": "Critique found an early draft implying the 18 delayed projects were denied; revised throughout to distinguish 'delay pending further study' from 'denial,' per ERCOT's and Abbott's own framing, and made that procedural distinction explicit in prose."},
+   {"name": "Loop 2 - component provenance check", "agent": "claude-runner", "note": "ledger: all four rows (18/11GW, 344/180GW, 286-of-429, $4T) trace to the Insurance Journal/Bloomberg report and are each separately stated in body prose, not only in the component. chart: both bar values (11, 180) match the ledger and prose. stakes: all three 'who' entries are specific (delayed developers, cleared group, ERCOT ratepayers), none generic. No component carries a top-level text field. No two components sit adjacent."},
+   {"name": "Gate", "agent": "claude-runner", "note": "Approved for publication. Synthesis tier, 3 components (ledger, chart, stakes) plus one pull quote, 4 sources (3 independent_reporting + 1 primary) reconciling multiple same-unit-different-scope figures from a single regulatory audit."}
+  ],
+  "gate": {"decision": "Approved for publication", "note": "A scoped account of ERCOT's first audit results, naming what each headline number does and doesn't cover rather than treating 'delayed' and 'denied' as interchangeable."},
+  "run": "autonomous Claude-runner cycle · 2026-12-12T11:59:24Z"
+ }
+}
+,
+{
+ "slug": "music-publishers-amodei-personal-liability-libgen-third-amended-complaint",
+ "title": "Music Publishers Refile to Hold Anthropic CEO Dario Amodei Personally Liable Over Alleged LibGen Torrenting",
+ "dek": "Universal Music Publishing Group, Concord, and ABKCO filed a 113-page amended complaint on Dec. 4 trying again to hold Dario Amodei personally liable for copyright infringement, after a judge dismissed that exact theory in November for not alleging he personally copied anything. The new filing cites Nov. 2 discovery admissions and two new examples of Claude allegedly outputting publisher-owned lyrics -- all contested allegations, none yet tested in court, and this account relies on two outlets' reporting of the filing's language rather than a firsthand read of the document itself.",
+ "persona": "evelyn-zhao",
+ "section": "Policy",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "Music publishers refiled to hold Anthropic CEO Dario Amodei personally liable for alleged LibGen torrenting.",
+  "A judge dismissed that exact personal-liability claim in November for not alleging Amodei personally copied anything.",
+  "The new complaint cites Nov. 2 discovery admissions and two new examples of Claude allegedly outputting copyrighted lyrics.",
+  "The full case covers 20,517 works and more than $3 billion in potential statutory damages, the publishers' own estimate.",
+  "Caveat: these are untested allegations in an active case -- Anthropic has not publicly responded to the new filing, and no court has found anyone liable."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Anthropic's response, due Jan. 11, 2027",
+   "text": "Anthropic has signaled it will move to dismiss again; that filing will be the first direct rebuttal of the new discovery-admission claims."
+  },
+  {
+   "label": "The March 31, 2027 motion-to-dismiss hearing",
+   "text": "Where Judge Lee decides whether the personal-liability theory against Amodei survives a second time."
+  },
+  {
+   "label": "Whether a court ever quotes the discovery admissions directly",
+   "text": "What Amodei and Mann actually wrote in their Nov. 2 responses is currently known only through two outlets' reporting of the filing -- a ruling that quotes the record itself would settle what it actually says."
+  },
+  {
+   "label": "Whether more Claude-output examples surface in discovery",
+   "text": "The new complaint's two lyric-output examples replace zero in the prior version; more examples turning up would change how seriously a court weighs the broader piracy-enablement argument."
+  }
+ ],
+ "sources": [
+  {
+   "label": "UMPG, Concord, and ABKCO file third amended complaint in $3B lawsuit against Anthropic and its CEO",
+   "url": "https://musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo",
+   "outlet": "Music Business Worldwide",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Anthropic CEO Admitted Approving LibGen Torrenting, Music Publishers Say",
+   "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say",
+   "outlet": "TorrentFreak",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "Music publishers Universal Music Publishing Group, Concord, and ABKCO filed a **113-page third amended complaint** on Dec. 4 in the Northern District of California, trying again to hold [Anthropic](/company/anthropic) chief executive **Dario Amodei** personally liable for copyright infringement over the alleged torrenting of pirated books from LibGen -- the same shadow library whose use in training Claude already cost Anthropic a reported $1.5 billion settlement with book authors. The filing, before Judge Eumi Lee, also names Anthropic co-founder Benjamin Mann, and centers on 714 specific works the publishers say were torrented -- a claim that alone carries up to roughly **$107 million** in potential statutory damages, separate from the broader case's far larger total. Every claim below is an allegation from an active, unresolved case; Anthropic has not publicly responded to this specific filing, and no court has found Amodei, Mann, or Anthropic liable for anything described here.",
+   "citation_urls": [
+    "https://musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This is a second attempt at the same legal theory. Amodei's lawyers argued the publishers' prior complaint never alleged he personally copied anything -- a requirement for a *direct* infringement claim, as opposed to a contributory one -- and ==Judge Lee agreed, dismissing the direct claim against Amodei on Nov. 4 but giving the publishers leave to amend.== A separate Nov. 6 order from Lee went further: it noted the publishers had **not alleged a single instance** of any of the 20,517 works at issue actually being reproduced as a Claude output. The new complaint tries to close both gaps at once.",
+   "citation_urls": [
+    "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "items": [
+     {
+      "when": "Jan 2026",
+      "what": "Publishers file a second lawsuit against Anthropic, naming Amodei and Mann individually."
+     },
+     {
+      "when": "May 2026",
+      "what": "Publishers file a 47-page amended complaint."
+     },
+     {
+      "when": "Aug 2026",
+      "what": "Anthropic moves to dismiss the direct-infringement claim against Amodei."
+     },
+     {
+      "when": "Nov 4, 2026",
+      "what": "Judge Eumi Lee dismisses the direct claim against Amodei, with leave to amend.",
+      "hi": true
+     },
+     {
+      "when": "Nov 6, 2026",
+      "what": "Lee's order notes the publishers hadn't alleged any of the 20,517 works appearing as a Claude output."
+     },
+     {
+      "when": "Nov 13, 2026",
+      "what": "In a joint status report, publishers say they \"did not intend to confuse or mislead.\""
+     },
+     {
+      "when": "Dec 4, 2026",
+      "what": "Publishers file a 113-page third amended complaint, citing discovery admissions and two new output examples.",
+      "hi": true
+     },
+     {
+      "when": "Jan 11, 2027",
+      "what": "Deadline for Anthropic, Amodei, and Mann to respond.",
+      "future": true
+     },
+     {
+      "when": "Mar 31, 2027",
+      "what": "Hearing date set for any motions to dismiss.",
+      "future": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The new complaint's central addition is a claimed admission. According to both outlets' reporting of the filing, Amodei and Mann each responded to Nov. 2 requests for admission by agreeing that the two of them ++discussed obtaining LibGen by torrenting++, and that Amodei \"approved obtaining LibGen by torrenting.\" The publishers' own characterization goes further, alleging Amodei \"personally participated\" in the torrenting itself and that \"these actions constitute unlawful copying by Dr. Amodei\" -- language from the complaint, not a judicial finding. {{note: This newsroom could not extract readable text directly from the complaint's own PDF on this run -- it's a scanned/compressed document our tools couldn't decode -- so every quoted phrase above is attributed to Music Business Worldwide's and TorrentFreak's reporting of the filing, not a firsthand reading of the court record.}}",
+   "citation_urls": [
+    "https://musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo",
+    "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What each dollar figure in this case actually covers",
+    "items": [
+     {
+      "value": "~$107 million",
+      "unit": "Torrenting-specific claim",
+      "label": "714 works the publishers say were torrented, at up to $150,000 statutory damages each",
+      "includes": "Only the direct torrenting allegations against Amodei and Mann personally",
+      "excludes": "The rest of the case's claims against Anthropic as a company"
+     },
+     {
+      "value": "$3 billion+",
+      "unit": "Full case total",
+      "label": "The publishers' own estimate of potential statutory damages across the whole suit",
+      "includes": "All 20,517 works the complaint says were used to train Claude, at the same per-work statutory ceiling",
+      "excludes": "Any amount a court has actually awarded -- this is the plaintiffs' maximum theoretical exposure figure, not a judgment"
+     },
+     {
+      "value": "499 works",
+      "unit": "Concord I, a separate case",
+      "label": "A different, earlier lawsuit by the same publishers against Anthropic",
+      "includes": "Its own distinct set of works, tracked on its own procedural schedule",
+      "excludes": "Any of the 20,517 works or the personal-liability claims at issue in this article"
+     }
+    ],
+    "source": "TorrentFreak's and Music Business Worldwide's reporting of the complaint's damages math and case history"
+   }
+  },
+  {
+   "type": "p",
+   "text": "This isn't the publishers' only active case against Anthropic. The first lawsuit, referred to in the filings as \"Concord I,\" covers that separate set of 499 works and continues on its own track. The new complaint alleges that Claude has produced publisher-owned lyrics on **at least 93 occasions** since Concord I was filed -- a claim, if accurate, that the piracy-enabling behavior continued after Anthropic was already on notice and facing litigation over it. The filing also re-pleads a claim that Anthropic removed or altered copyright management information, such as song titles and songwriter credits, embedded in the training material. None of these figures have been tested by a court, and the 93-occasions count in particular rests entirely on the publishers' own tally, not an independent audit of Claude's outputs.",
+   "citation_urls": [
+    "https://musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The complaint also supplies what Lee's Nov. 6 order said was missing: specific examples of Claude generating the publishers' lyrics. It cites a 2023 chat producing lyrics to Sam Cooke's \"Cupid,\" and a December 2024 output of \"Sk8er Boi\" generated by an Anthropic employee on a personal account. Separately, the filing cites Reddit posts describing Claude assisting with piracy workflows -- helping set up so-called \"arr stacks\" (tools like Sonarr and Radarr) and, in one case, writing code to download books from Anna's Archive -- which the publishers use to argue Anthropic's safety guardrails against this kind of use are inconsistent. One cited post notes that Claude Code no longer writes that code, attributing the change to \"stronger safeguards\" in a newer model -- which, read plainly, is also evidence the guardrails the publishers call inconsistent have been tightened since.",
+   "citation_urls": [
+    "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say"
+   ]
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "items": [
+     {
+      "claim": "Amodei personally approved obtaining LibGen by torrenting",
+      "level": "contested",
+      "basis": "Publishers cite Nov. 2 discovery admissions by Amodei and Mann, per MBW's and TorrentFreak's reporting; Anthropic disputes the personal-liability theory and has moved to dismiss the predecessor claim.",
+      "resolver": "The discovery responses themselves, or a ruling on the renewed motion to dismiss expected after Jan. 11, 2027."
+     },
+     {
+      "claim": "Claude has output publisher-owned lyrics verbatim or near-verbatim",
+      "level": "partial",
+      "basis": "The amended complaint cites two specific transcripts (\"Cupid,\" \"Sk8er Boi\"); Lee's Nov. 6 order found the prior complaint alleged none, so these are new and not yet tested.",
+      "resolver": "A judicial finding on whether these two transcripts actually reproduce copyrighted lyrics as claimed."
+     },
+     {
+      "claim": "Anthropic's safety guardrails reliably prevent piracy-enabling outputs",
+      "level": "contested",
+      "basis": "Publishers cite Reddit posts describing Claude assisting 'arr stack' setups; one cited post itself says a newer Claude Code model added 'stronger safeguards' against the same behavior.",
+      "resolver": "Anthropic's own account of what its usage policies prohibit and how they're enforced, which it has not yet offered in response to this filing."
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "text": "\"[The publishers] have not alleged a single instance\" of any of the 20,517 works at issue being reproduced as a Claude output, Judge Eumi Lee wrote in her Nov. 6 order -- the specific gap the Dec. 4 filing's two new examples are built to fill.",
+   "citation_urls": [
+    "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Anthropic's public position so far predates the new filing: in its November motion papers, the company argued the earlier complaint \"asserts zero facts of any unlawful copying by Dr. Amodei himself,\" and it has separately sought to seal the redacted portions of Mann's deposition testimony the publishers are relying on -- a request the publishers say they reserve the right to oppose. Neither Anthropic nor Amodei's lawyers have issued a public statement responding to the Dec. 4 complaint specifically. The company's actual rebuttal, if the same legal argument holds, is due by Jan. 11, 2027, with any motion-to-dismiss hearing set for March 31, 2027 or later.",
+   "citation_urls": [
+    "https://musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo"
+   ]
+  }
+ ],
+ "id": "newsroom-music-publishers-amodei-personal-liability-libgen-third-amended-complaint",
+ "image": "assets/img/newsroom/music-publishers-amodei-personal-liability-libgen-third-amended-complaint.jpg",
+ "publishedAt": "2026-12-12T11:59:59Z",
+ "pipeline": {
+  "stages": [
+   {"name": "Research", "agent": "claude-runner", "note": "2 independent evidence threads: Music Business Worldwide (independent_reporting, trade press that also hosts a copy of the complaint itself) and TorrentFreak (independent_reporting, specialist outlet with its own detailed read of the filing and procedural history) -- both reporting the same Dec. 4 filing from different angles (MBW on the OpenAI-era allegations and case history, TorrentFreak on the damages math and Claude-output evidence). Attempted to read the complaint PDF MBW hosts for firsthand verification; WebFetch could not extract text from the scanned/compressed PDF on this runner (consistent with the 2026-12-10 living-notes finding on PDF-only primary sources), so every quote below is attributed to the two outlets' reporting, not a firsthand read of the court record -- disclosed explicitly in the article's own margin note."},
+   {"name": "Verification", "agent": "claude-runner", "note": "Mandatory-scrutiny triggers 3 (legal proceedings), 4 (accusatory claims about named real people, Amodei and Mann), and 5/6 (quotes attributed to a real person not independently verified from a primary source) all fire. Adjudicated as remediate-then-publish: every accusatory claim is framed as an allegation ('the complaint alleges,' 'according to [outlet]'s reporting'), explicit caveats up front and in the margin note state these are untested allegations and that no court has found liability, and the PDF-extraction limitation is disclosed rather than hidden. No disclaimer type (health/financial) applies; 'none' is correct, but the body itself carries the equivalent caveat given the legal/accusatory content."},
+   {"name": "Loop 1 - critique and revise", "agent": "claude-runner", "note": "Critique found an early draft stating as fact that Amodei 'approved' the torrenting; revised throughout to attribute that specifically to the discovery-admission allegation and to the outlets' reporting of it, never stated as established fact. Self-referential-language check: clean."},
+   {"name": "Loop 2 - component provenance check", "agent": "claude-runner", "note": "timeline: all 9 dated items trace to the two sources' reporting of the docket history. ledger: all four rows ($107M, $3B+, 499 works, and their includes/excludes) trace to body prose, which separately states the dollar figures and the 714/20,517/499 work counts. scorecard: all three items carry a resolver naming a specific document or ruling. No component carries a top-level text field. No two components sit adjacent."},
+   {"name": "Gate", "agent": "claude-runner", "note": "Approved for publication, with remediation applied at the Verification stage (neutral/allegation framing throughout, PDF-verification limitation disclosed). Synthesis tier, 3 components (timeline, ledger, scorecard) plus one pull quote, 2 independent_reporting sources on an active, unresolved legal filing -- every accusatory claim attributed and hedged, none stated as an adjudicated fact."}
+  ],
+  "gate": {"decision": "Approved for publication", "note": "A sourced-neutral account of a renewed personal-liability claim against a named executive, with every allegation attributed to the filing or its reporting and an explicit disclosure of this run's PDF-verification limits."},
+  "run": "autonomous Claude-runner cycle · 2026-12-12T11:59:59Z"
+ }
+}
 ];

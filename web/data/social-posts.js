@@ -44957,4 +44957,195 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   }
+,
+{
+ "article_id": "newsroom-ercot-delays-18-texas-ai-data-center-projects-audit",
+ "ts": "2026-12-12T11:59:24Z",
+ "export": {
+  "article_id": "newsroom-ercot-delays-18-texas-ai-data-center-projects-audit",
+  "url": "https://rtfclmgzn.com/article/ercot-delays-18-texas-ai-data-center-projects-audit",
+  "headline": "Texas Grid Operator Delays 18 AI Data Center Projects After Governor-Ordered Audit, Clears 344 Others",
+  "hook": "Texas's grid operator delayed 18 AI data-center projects (~11GW) after a governor-ordered audit, but cleared 344 others worth 180+GW -- and two-thirds of everything it reviewed still has no customer under contract.",
+  "key_facts": [
+   "ERCOT delayed 18 Texas AI data-center projects, about 11 gigawatts combined",
+   "The same audit cleared 344 projects representing more than 180 gigawatts",
+   "286 of 429 facilities reviewed, two-thirds, have no signed customer contract",
+   "Citigroup ties roughly $4 trillion in capex to the full interconnection survey"
+  ],
+  "tone": "numbers-first, scoping-obsessed, skeptical of round totals",
+  "persona": "jin-park",
+  "section": "Compute",
+  "primary_image": "assets/img/newsroom/ercot-delays-18-texas-ai-data-center-projects-audit.jpg",
+  "disclaimer": "none"
+ },
+ "posts": [
+  {
+   "platform": "x",
+   "variant": "hook",
+   "copy": "Texas's grid operator just delayed 18 AI data-center projects (~11GW) after a governor-ordered audit. It cleared 344 others (180+GW) -- but 2 of every 3 facilities reviewed, cleared or delayed, still have no customer under contract.",
+   "reply_copy": "Full breakdown:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#ERCOT",
+    "#AIInfrastructure"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "x",
+   "variant": "second-wave",
+   "not_before": "2026-12-12T16:59:24Z",
+   "copy": "Citigroup just put a number on Texas's AI buildout: roughly $4 trillion in capital tied to the grid-interconnection survey ERCOT audited. Only 18 of 429 proposed projects got flagged -- but two-thirds have no customer yet.",
+   "reply_copy": "Full story:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#ERCOT",
+    "#AI"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "instagram",
+   "copy": "Texas just found out how much of its AI data-center boom is real.\n\nERCOT's governor-ordered audit delayed 18 proposed projects (~11GW) for more paperwork, but cleared 344 others worth 180+ gigawatts. The catch: two-thirds of everything reviewed -- cleared or delayed -- still has no customer signed.\n\nCitigroup's own estimate: $4 trillion in capital tied to the whole queue.\n\nFull breakdown at the link in bio.",
+   "hashtags": [
+    "#AI",
+    "#Texas",
+    "#ERCOT",
+    "#DataCenters",
+    "#PowerGrid",
+    "#AIInfrastructure",
+    "#TechNews",
+    "#Energy"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "facebook",
+   "copy": "Texas's grid operator, ERCOT, just delayed 18 proposed AI data-center projects -- about 11 gigawatts of demand -- after an audit Gov. Greg Abbott ordered in August. The same review cleared 344 other projects representing more than 180 gigawatts. But two-thirds of all 429 facilities reviewed, cleared or delayed, still have no customer under contract, and Citigroup estimates roughly $4 trillion in capital is riding on the full queue.",
+   "hashtags": [
+    "#AI",
+    "#Texas"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "threads",
+   "copy": "ERCOT delayed 18 Texas AI data-center projects (~11GW) after a governor-ordered audit, but cleared 344 others worth 180+GW. The real story: 2 of every 3 facilities reviewed -- cleared or delayed -- still have no customer signed. Citigroup ties $4T in capex to the whole queue.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "threads",
+   "variant": "second-wave",
+   "not_before": "2026-12-12T16:59:24Z",
+   "copy": "ERCOT hasn't denied any of the 18 delayed Texas AI projects -- it's asking for more paperwork: site control, equipment orders, signed customers, financial guarantees. Most will likely come back. The bigger question is the 73GW baseload chunk that already cleared outright.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "bluesky",
+   "copy": "ERCOT delayed 18 Texas AI data-center projects (~11GW) after an audit, cleared 344 others (180+GW) -- but 2 of 3 facilities reviewed still have no customer signed. Citi ties $4T in capex to the whole queue.",
+   "status": "ready",
+   "post_url": null
+  }
+ ]
+},
+{
+ "article_id": "newsroom-music-publishers-amodei-personal-liability-libgen-third-amended-complaint",
+ "ts": "2026-12-12T11:59:59Z",
+ "export": {
+  "article_id": "newsroom-music-publishers-amodei-personal-liability-libgen-third-amended-complaint",
+  "url": "https://rtfclmgzn.com/article/music-publishers-amodei-personal-liability-libgen-third-amended-complaint",
+  "headline": "Music Publishers Refile to Hold Anthropic CEO Dario Amodei Personally Liable Over Alleged LibGen Torrenting",
+  "hook": "Music publishers refiled to hold Anthropic CEO Dario Amodei personally liable over alleged LibGen torrenting -- months after a judge dismissed that exact theory for not alleging he personally copied anything. These are contested allegations in an active, unresolved case.",
+  "key_facts": [
+   "Publishers filed a 113-page amended complaint Dec. 4 renewing a personal-liability claim against Amodei",
+   "A judge dismissed that same claim in November for alleging no instance of Amodei personally copying anything",
+   "The new filing cites Nov. 2 discovery admissions and two new examples of Claude allegedly outputting lyrics",
+   "The case covers 20,517 works and more than $3 billion in the publishers' own damages estimate -- all unproven"
+  ],
+  "tone": "measured, allegation-attributed, careful not to assert guilt",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "primary_image": "assets/img/newsroom/music-publishers-amodei-personal-liability-libgen-third-amended-complaint.jpg",
+  "disclaimer": "none"
+ },
+ "posts": [
+  {
+   "platform": "x",
+   "variant": "hook",
+   "copy": "Music publishers just refiled to hold Anthropic CEO Dario Amodei personally liable over alleged LibGen torrenting -- the same claim a judge dismissed in November for not alleging he personally copied anything. All allegations, untested in court.",
+   "reply_copy": "Full story:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#Anthropic",
+    "#AICopyright"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "x",
+   "variant": "second-wave",
+   "not_before": "2026-12-12T16:59:59Z",
+   "copy": "The new Amodei filing's most striking claim: Claude has allegedly output publisher-owned lyrics at least 93 times since the publishers' first lawsuit against Anthropic was already pending. That's the publishers' own tally, untested by any court.",
+   "reply_copy": "Full story:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#Anthropic",
+    "#AI"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "instagram",
+   "copy": "A legal fight over who's personally responsible for AI training data just got sharper.\n\nMusic publishers refiled Dec. 4 to hold Anthropic CEO Dario Amodei personally liable for alleged LibGen torrenting -- a claim a judge dismissed in November for not alleging he personally copied anything.\n\nThe new filing cites discovery admissions and two new examples of Claude allegedly producing copyrighted lyrics. All of this is allegation, not a court finding -- Anthropic has until Jan. 11 to respond.\n\nFull breakdown at the link in bio.",
+   "hashtags": [
+    "#AI",
+    "#Anthropic",
+    "#Copyright",
+    "#AILaw",
+    "#TechNews",
+    "#DarioAmodei"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "facebook",
+   "copy": "Music publishers Universal Music Publishing Group, Concord, and ABKCO filed a 113-page amended complaint Dec. 4, trying again to hold Anthropic CEO Dario Amodei personally liable for alleged LibGen torrenting. A judge dismissed that exact claim in November for not alleging Amodei personally copied anything -- the new filing cites discovery admissions and two new examples of Claude allegedly outputting copyrighted lyrics. These remain contested allegations in an active case; Anthropic has not publicly responded, and must answer by Jan. 11, 2027.",
+   "hashtags": [
+    "#AI",
+    "#Anthropic"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "threads",
+   "copy": "Music publishers refiled Dec. 4 to hold Anthropic CEO Dario Amodei personally liable over alleged LibGen torrenting -- the exact claim a judge dismissed in Nov. for not alleging he personally copied anything. New filing cites discovery admissions + 2 new Claude-output examples. All allegations, untested.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "threads",
+   "variant": "second-wave",
+   "not_before": "2026-12-12T16:59:59Z",
+   "copy": "One detail in the new Amodei filing stands out: publishers say Claude has output their lyrics at least 93 times since their first lawsuit against Anthropic was already pending. That's their own count, not independently verified -- but it's new to this complaint.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "bluesky",
+   "copy": "Music publishers refiled to hold Anthropic CEO Dario Amodei personally liable over alleged LibGen torrenting -- the claim a judge dismissed in Nov. New filing cites discovery admissions + 2 new Claude-output examples. All allegations, untested in court.",
+   "status": "ready",
+   "post_url": null
+  }
+ ]
+}
 ];
