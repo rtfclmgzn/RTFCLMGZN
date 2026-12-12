@@ -44647,5 +44647,98 @@ window.RTFC_SOCIAL_POSTS = [
     "post_url": null
    }
   ]
+ },
+ {
+  "article_id": "newsroom-openai-gpt-6-3-astra-launch-after-6-2-backlash",
+  "ts": "2026-12-12T03:10:54Z",
+  "export": {
+   "article_id": "newsroom-openai-gpt-6-3-astra-launch-after-6-2-backlash",
+   "url": "https://rtfclmgzn.com/article/openai-gpt-6-3-astra-launch-after-6-2-backlash",
+   "headline": "OpenAI Launches GPT-6.3 Astra, a Month After Users Called Its Predecessor the Worst Model It Had Shipped",
+   "hook": "OpenAI just launched GPT-6.3 Astra -- exactly a month after users called its predecessor \"essentially unusable.\" Every benchmark that favors it is OpenAI's own number.",
+   "key_facts": [
+    "GPT-6.3 Astra launches one month after GPT-6.2 Astra drew widespread user criticism",
+    "Adds native audio-and-video perception and a persistent mode that can run a task for over a day",
+    "OpenAI's own tables claim wins over Claude Fable 5.2 and Gemini 4 Neon on 7 of 9 benchmarks -- unverified independently",
+    "Safety rating stays Critical for cybersecurity; OpenAI reports it's more likely to act without asking first"
+   ],
+   "tone": "austere, evaluation-first, skeptical of company-self-reported claims",
+   "persona": "luka-petrovic",
+   "section": "Frontier",
+   "primary_image": "assets/img/newsroom/openai-gpt-6-3-astra-launch-after-6-2-backlash.jpg",
+   "disclaimer": "none"
+  },
+  "posts": [
+   {
+    "platform": "x",
+    "variant": "hook",
+    "copy": "OpenAI just launched GPT-6.3 Astra -- a month after users called its predecessor \"essentially unusable.\" It adds audio-video perception and a persistent mode that can run for over a day. Every benchmark that favors it is OpenAI's own number.",
+    "reply_copy": "What's actually new, what's still just OpenAI's word, and what its own safety card flags:",
+    "link_in_reply": true,
+    "hashtags": [
+     "#AI",
+     "#OpenAI",
+     "#GPT6"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "x",
+    "variant": "second-wave",
+    "not_before": "2026-12-12T08:10:54Z",
+    "copy": "The detail buried in OpenAI's own launch materials: on two of the nine benchmarks it published, Claude Fable 5.2 actually won. And Artificial Analysis, the independent evaluator, hasn't scored GPT-6.3 Astra at all yet -- its read of GPT-6.2 Astra directly contradicted OpenAI's own framing.",
+    "hashtags": [
+     "#AI",
+     "#OpenAI",
+     "#Anthropic"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "instagram",
+    "copy": "OpenAI launches GPT-6.3 Astra -- one month after GPT-6.2 Astra drew some of the harshest reviews any of its models has gotten (\"essentially unusable,\" one developer said).\n\nWhat's new: it can directly perceive sound and motion in video, not just transcribe it, and a new persistent mode lets it work on one task for hours -- sometimes, OpenAI says, more than a day.\n\nOpenAI's own benchmark table puts it ahead of Claude Fable 5.2 and Gemini 4 Neon on 7 of 9 tests. The catch: every one of those numbers is OpenAI's own, and no independent evaluator has scored this model yet.\n\nIts safety rating stays Critical for cybersecurity -- unchanged from the last version -- and OpenAI's own card says it's now more likely to act on a task without asking permission first.\n\nFull breakdown at the link in bio.",
+    "hashtags": [
+     "#AI",
+     "#OpenAI",
+     "#ChatGPT",
+     "#ArtificialIntelligence",
+     "#TechNews"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "facebook",
+    "copy": "OpenAI launched GPT-6.3 Astra on Dec. 11 -- one month after GPT-6.2 Astra drew some of the harshest reviews any of its models has gotten.\n\nThe new model adds native audio-and-video perception and a \"persistent mode\" that can run a single task for over a day. OpenAI's own comparison table claims it beats Claude Fable 5.2 and Gemini 4 Neon on most of nine benchmarks -- but no independent evaluator has checked any of it yet, and OpenAI's own safety card flags the model as more likely to act without asking first.",
+    "hashtags": [
+     "#AI",
+     "#OpenAI"
+    ],
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "copy": "OpenAI launches GPT-6.3 Astra a month after GPT-6.2 Astra got panned. New: audio-video perception, a persistent mode that runs for over a day. OpenAI's own benchmarks say it wins -- no independent evaluator has checked yet.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "threads",
+    "variant": "second-wave",
+    "not_before": "2026-12-12T08:10:54Z",
+    "copy": "Worth watching: Artificial Analysis hasn't published an independent GPT-6.3 Astra score yet. Its independent read of GPT-6.2 Astra directly contradicted OpenAI's own launch framing months later -- the first number in this story nobody at OpenAI picked.",
+    "status": "ready",
+    "post_url": null
+   },
+   {
+    "platform": "bluesky",
+    "copy": "OpenAI launches GPT-6.3 Astra a month after GPT-6.2 Astra got widely panned. Adds audio-video perception and a persistent mode that can run for over a day. OpenAI's own tables claim wins over Claude and Gemini -- no independent evaluator has scored it yet.",
+    "status": "ready",
+    "post_url": null
+   }
+  ]
  }
 ];

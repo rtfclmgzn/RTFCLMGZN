@@ -79,6 +79,8 @@ window.RTFC_ENTITIES = {
       kind:"gated offensive-security research model", access:"closed" },
     { re:/\bGPT-6 Cyber\b/i, name:"GPT-6 Cyber", maker:"OpenAI", makerKey:"openai",
       kind:"fourth cybersecurity-focused model this year, previewed at DevDay for authorized pen-testing", access:"closed" },
+    { re:/\bGPT-6\.3 Astra\b/i, name:"GPT-6.3 Astra", maker:"OpenAI", makerKey:"openai",
+      kind:"frontier model, launched Dec. 11 2026 with native audio-video perception and a persistent mode", access:"closed" },
     { re:/\bGPT-6\.2 Astra\b/i, name:"GPT-6.2 Astra", maker:"OpenAI", makerKey:"openai",
       kind:"frontier model, launched alongside GPT-6 Astra at a 20% lower list price", access:"closed" },
     { re:/\bGPT-6 Astra\b|\bAstra\b/i, name:"GPT-6 Astra", maker:"OpenAI", makerKey:"openai",
@@ -99,6 +101,8 @@ window.RTFC_ENTITIES = {
     // --- Google ---
     { re:/\bGemini 4 Argon\b/i, name:"Gemini 4 Argon", maker:"Google DeepMind", makerKey:"google",
       kind:"enterprise/cybersecurity frontier model", access:"closed" },
+    { re:/\bGemini 4 Neon\b/i, name:"Gemini 4 Neon", maker:"Google DeepMind", makerKey:"google",
+      kind:"frontier model, on the Scoreboard with no independent Intelligence Index score yet", access:"closed" },
     { re:/\bGemini 3\.8 Live Extended Thinking\b/i, name:"Gemini 3.8 Live Extended Thinking", maker:"Google DeepMind", makerKey:"google",
       kind:"live voice-dialogue model", access:"closed" },
     { re:/\bGemini 3\.8 Live\b/i, name:"Gemini 3.8 Live", maker:"Google DeepMind", makerKey:"google",
