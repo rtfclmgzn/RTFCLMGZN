@@ -44277,8 +44277,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Musk says Tesla's Optimus line is commissioned at 1 million robots/year design capacity. A September report, unconfirmed by Tesla, put actual output at only several hundred a week.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4haebnocf2y",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4haebnocf2y",
+        "posted_at": "2026-12-12T06:04:22Z"
       }
     ]
   },
@@ -44552,8 +44554,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Baseten raised $3B at a $30B valuation, more than double its $13B value six months ago. Company says ARR tripled -- those figures are its own, unaudited.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4ha53iijg2b",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4ha53iijg2b",
+        "posted_at": "2026-12-12T06:00:21Z"
       }
     ]
   },
@@ -44590,7 +44594,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -44635,8 +44639,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Anthropic says it can no longer call the risk from AI automating AI research \"low.\" New rating: \"uncertain,\" citing an unreleased model -- but the stated reason is security (nobody can yet stop weight theft), not anything the model did.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 11-Dec-26 19:36:29 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ALhHPVd_Ivf3Bb_rnnhtR_X\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 11-Dec-26 22:00:19 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Anph351BADBo8D_AD25WpjU\"}}"
       },
       {
         "platform": "threads",
@@ -44690,7 +44694,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -44738,8 +44742,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "OpenAI launches GPT-6.3 Astra a month after GPT-6.2 Astra got panned. New: audio-video perception, a persistent mode that runs for over a day. OpenAI's own benchmarks say it wins -- no independent evaluator has checked yet.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 11-Dec-26 19:32:25 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ARp0vIzhmqzq375PeNKRO0-\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 11-Dec-26 22:00:19 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A6-FIhUYfGeMTVSlfZMzwVB\"}}"
       },
       {
         "platform": "threads",
