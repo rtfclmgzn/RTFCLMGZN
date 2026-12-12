@@ -127557,6 +127557,13 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   {
    "type": "p",
+   "text": "Huawei's own supply constraint has a traceable cause. The 950PR is made by SMIC on an N+3 process -- roughly equivalent to a 7-nanometer node -- without the EUV lithography tools Chinese manufacturers still can't legally buy; JP Morgan has estimated the resulting cycle time at about eight months from wafer start to finished processor. Huawei has separately raised list prices on the newer 950DT by roughly 60% this year, citing tight component supply directly to customers. Morgan Stanley estimates China's domestic AI-chip market could reach $67 billion by 2030 -- the scale of demand Huawei is racing capacity to meet, and the reason Xu's appeal to suppliers was about building more, not about losing orders.",
+   "citation_urls": [
+    "https://www.tomshardware.com/tech-industry/huawei-expects-12-billion-in-ai-chip-revenue-this-year-as-nvidias-china-market-share-hits-zero"
+   ]
+  },
+  {
+   "type": "p",
    "text": "The numbers land inside a market [Nvidia](/company/nvidia) has mostly vacated. Nvidia CEO Jensen Huang said in a podcast interview earlier this year that his company's share of China's AI-accelerator market has collapsed:",
    "citation_urls": [
     "https://www.tomshardware.com/tech-industry/huawei-expects-12-billion-in-ai-chip-revenue-this-year-as-nvidias-china-market-share-hits-zero"
