@@ -2111,3 +2111,16 @@
   a commit message is a claim, not a receipt. Before skipping a candidate
   story as "already drafted by a prior run," confirm the actual data landed
   in the store, not just that a commit title says it did.
+
+- **2026-12-12T08:05:58Z** (newsroom cycle): hit the `art-035-boardroom-over-the-server-vault`
+  unrecorded-prior-use collision a fourth time (first flagged 2026-12-03, repeated since) --
+  `verify_covers.py pick` recommended it for a Policy story and the manifest showed only one
+  prior use (2026-07-17, 90+ days clear), but `verify_covers.py check` failed it as perceptually
+  near-identical to `newsroom-bis-remote-access-ai-chips-rule-megaspeed-southeast-asia`'s cover,
+  which is a *different* manifest entry's file. Fixed the same way as the prior three cycles:
+  reverted the manifest addition, deleted the applied cover, tried one more library candidate
+  (also a bad semantic fit -- a dusk-crosswalk street scene -- reverted that too), then generated
+  fresh art via `newsroom.cli generate-image` ($0.06). The dedicated audit called for since
+  2026-12-03 (checking every `art-035`-tagged file on disk against every manifest entry that
+  claims it) still hasn't happened; this is now a known, recurring tax on any Policy-desk cycle
+  that reaches for this image, not a fluke.
