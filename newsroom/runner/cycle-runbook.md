@@ -2645,6 +2645,36 @@ this order, and mark it done here.
    nothing on this runner. Same two §3e/§3f next steps as every entry since
    2026-08-30, still open.
 
+   PARTIAL, checked (2026-12-12T03:10:54Z cycle) -- re-checked before
+   writing, since this cycle's own one article (a Frontier research piece on
+   OpenAI's Dec. 11 GPT-6.3 Astra launch, following the month-long GPT-6.2
+   Astra backlash -- see this cycle's §6 report) plus the full §4b/§4c/§4d
+   passes were already the required work. §3c's own candidate search
+   (component-floor check) again found zero articles below their format's
+   floor, consistent with every entry since the archive backfill was
+   declared complete 2026-12-08. No new `primer-issue.js`-only candidate
+   found this cycle. Both structural blockers unchanged, re-confirmed by
+   reading the files directly: `ALLOWED_PREFIXES` in
+   `verify_publish_surface.py` still reads `("web/",
+   "docs/operations/releases/", "image-library/art/manifest.json")`
+   (`functions/` and `newsroom/` both absent), and `which wrangler` returns
+   nothing on this runner. Same two §3e/§3f next steps as every entry since
+   2026-08-30, still open. Separately, worth flagging outside this section:
+   the immediately preceding commit (`5bbc8595`, a breaking-scan run dated
+   2026-12-11T23:35:44Z) claimed in its own message to have drafted a
+   GPT-6.3 Astra "article ... with components and 7 sources pending
+   cover/staging," but `git show --stat` on that commit shows it touched
+   only `web/index.html`'s cache-buster -- no article data was ever
+   committed, and a direct grep of `newsroom-articles.js` confirmed no such
+   entry existed before this cycle wrote one. Verified this independently
+   before treating the story as uncovered, rather than trusting the commit
+   message, then researched and published it fresh this cycle. A
+   breaking-scan commit message describing drafted-but-unshipped work reads,
+   to a cycle that only skims `git log`, exactly like completed work -- the
+   same "no-op state logged" phrasing pattern this runbook's own git history
+   already uses for genuine no-ops, which makes the two cases hard to tell
+   apart without checking the diff.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -3448,6 +3478,15 @@ wrangler` returns nothing on this runner. No item worked. Same two next steps
 as every entry since 2026-08-30, still open.
 
 **Status (2026-12-11T11:41:29Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own one article (see the §3e entry above) plus the full
+§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES` in
+`verify_publish_surface.py` still reads `("web/", "docs/operations/releases/",
+"image-library/art/manifest.json")` (`functions/` and `newsroom/` both
+absent), `find . -iname "issue-001.json"` still returns nothing, and `which
+wrangler` returns nothing on this runner. No item worked. Same two next steps
+as every entry since 2026-08-30, still open.
+
+**Status (2026-12-12T03:10:54Z cycle, re-check):** re-confirmed, unchanged --
 since this cycle's own one article (see the §3e entry above) plus the full
 §4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES` in
 `verify_publish_surface.py` still reads `("web/", "docs/operations/releases/",

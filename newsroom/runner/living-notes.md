@@ -2094,3 +2094,20 @@
   product-launch claim with a reachable rival tracker contradicting it is a
   compliance trigger-6 situation (unverifiable central claim) even for a
   brief, not just for synthesis/research tiers.
+
+- **2026-12-12T03:10:54Z** (newsroom cycle): a breaking-scan commit
+  (`5bbc8595`, 2026-12-11T23:35:44Z) described itself as "article drafted
+  with components and 7 sources pending cover/staging" for a GPT-6.3 Astra
+  story -- but `git show --stat 5bbc8595` shows it touched only
+  `web/index.html` (the cache-buster), and a direct grep of
+  `newsroom-articles.js` before this cycle found no such entry anywhere.
+  Nothing was actually drafted or shipped; the commit was a cache-buster
+  no-op, and the message's wording ("drafted ... pending") reads exactly
+  like real progress to a cycle that trusts `git log` without checking the
+  diff. Caught it by running `git show --stat` and grepping the live store
+  directly before assuming the story was already covered -- then researched
+  and published it fresh this cycle (`openai-gpt-6-3-astra-launch-after-6-2-backlash`).
+  General lesson, extending the 2026-08-19 "divergent branch" entry above:
+  a commit message is a claim, not a receipt. Before skipping a candidate
+  story as "already drafted by a prior run," confirm the actual data landed
+  in the store, not just that a commit title says it did.
