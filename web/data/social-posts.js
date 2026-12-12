@@ -44557,188 +44557,206 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
- {
-  "article_id": "newsroom-anthropic-model-7-automated-ai-rd-risk-uncertain",
-  "ts": "2026-12-11T11:41:29Z",
-  "export": {
-   "article_id": "newsroom-anthropic-model-7-automated-ai-rd-risk-uncertain",
-   "url": "https://rtfclmgzn.com/article/anthropic-model-7-automated-ai-rd-risk-uncertain",
-   "headline": "Anthropic Raises Its Risk Rating for AI Automating AI Research, Citing an Unreleased Model",
-   "hook": "Anthropic just told the public it can no longer call the risk from AI speeding up its own research \"low\" -- citing an unreleased internal model, not any incident.",
-   "key_facts": [
-    "Automated-AI-R&D risk rating moved from \"low\" to \"uncertain\"; misalignment moved from \"very low\" to \"low\"",
-    "Anthropic says the real driver is security: no frontier lab can yet stop a top-tier attacker from stealing a model's weights",
-    "Anthropic delayed its next frontier pretraining run from November 2026 to January 2027 and moved 100+ staff into alignment and security roles"
-   ],
-   "tone": "austere, evaluation-first, skeptical of the company's own framing",
-   "persona": "luka-petrovic",
-   "section": "Frontier",
-   "primary_image": "assets/img/newsroom/anthropic-model-7-automated-ai-rd-risk-uncertain.jpg",
-   "disclaimer": "none"
+  {
+    "article_id": "newsroom-anthropic-model-7-automated-ai-rd-risk-uncertain",
+    "ts": "2026-12-11T11:41:29Z",
+    "export": {
+      "article_id": "newsroom-anthropic-model-7-automated-ai-rd-risk-uncertain",
+      "url": "https://rtfclmgzn.com/article/anthropic-model-7-automated-ai-rd-risk-uncertain",
+      "headline": "Anthropic Raises Its Risk Rating for AI Automating AI Research, Citing an Unreleased Model",
+      "hook": "Anthropic just told the public it can no longer call the risk from AI speeding up its own research \"low\" -- citing an unreleased internal model, not any incident.",
+      "key_facts": [
+        "Automated-AI-R&D risk rating moved from \"low\" to \"uncertain\"; misalignment moved from \"very low\" to \"low\"",
+        "Anthropic says the real driver is security: no frontier lab can yet stop a top-tier attacker from stealing a model's weights",
+        "Anthropic delayed its next frontier pretraining run from November 2026 to January 2027 and moved 100+ staff into alignment and security roles"
+      ],
+      "tone": "austere, evaluation-first, skeptical of the company's own framing",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/anthropic-model-7-automated-ai-rd-risk-uncertain.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Anthropic just told the public it can no longer call the risk from AI speeding up its own research \"low.\" The company moved that rating to \"uncertain,\" citing an unreleased model -- not any incident. The stated reason is security, not what the model did.",
+        "reply_copy": "What actually changed, and why Anthropic says it isn't about the model's behavior:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Anthropic",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-11T16:41:00Z",
+        "copy": "The sharper detail in Anthropic's update: it isn't claiming its unreleased Model 7 did anything dangerous. It's saying nobody in the industry, including Anthropic, can yet stop a top-tier attacker from stealing a model's weights -- and that's the actual reason the rating moved.",
+        "hashtags": [
+          "#AI",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Anthropic just told the public it can no longer call the risk from AI speeding up its own AI research \"low.\"\n\nIn a Dec. 10 update, the company moved that rating from \"low\" to \"uncertain\" -- and separately moved its misalignment rating from \"very low\" to \"low.\"\n\nNeither change followed from an incident. Both followed from testing an unreleased internal model, Model 7, which Anthropic calls \"substantially more capable\" than anything its last report assessed.\n\nThe real reason, in Anthropic's own words: no frontier AI developer -- including Anthropic -- currently has security strong enough to stop a sophisticated attacker from stealing a model's weights.\n\nAnthropic's response: delay its next frontier training run to January 2027, and move 100+ staff into alignment and security work.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#Anthropic",
+          "#AISafety",
+          "#TechNews",
+          "#ArtificialIntelligence"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Anthropic told the public Dec. 10 that it can no longer call the risk from AI systems automating AI research \"low.\" The company moved that rating from \"low\" to \"uncertain,\" and separately moved its misalignment rating from \"very low\" to \"low.\"\n\nNeither change followed from a specific incident -- both followed from testing an unreleased internal model, Model 7, which Anthropic itself calls \"substantially more capable\" than anything its last report assessed.\n\nThe company's own stated reason for the bigger change isn't what the model did: it's that no frontier AI developer, Anthropic included, currently has security strong enough to stop a sophisticated attacker from stealing a model's weights.",
+        "hashtags": [
+          "#AI",
+          "#Anthropic"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122139366177396947",
+        "remote_id": "1238977099292018_122139366177396947",
+        "posted_at": "2026-12-12T03:36:24Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "Anthropic says it can no longer call the risk from AI automating AI research \"low.\" New rating: \"uncertain,\" citing an unreleased model -- but the stated reason is security (nobody can yet stop weight theft), not anything the model did.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 11-Dec-26 19:36:29 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ALhHPVd_Ivf3Bb_rnnhtR_X\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-11T16:41:00Z",
+        "copy": "Worth watching: Anthropic's next frontier training run is now delayed to January 2027, and an outside evaluator (METR) has reviewed every prior section of its Risk Report -- whether it reviews this one is the first outside check on Anthropic's own call.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Anthropic says it can no longer call the risk from AI automating AI research \"low.\" New rating: \"uncertain.\" The stated reason is security -- nobody can yet stop model-weight theft -- not anything the unreleased model actually did.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4gy3uvyv323",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4gy3uvyv323",
+        "posted_at": "2026-12-12T03:36:30Z"
+      }
+    ]
   },
-  "posts": [
-   {
-    "platform": "x",
-    "variant": "hook",
-    "copy": "Anthropic just told the public it can no longer call the risk from AI speeding up its own research \"low.\" The company moved that rating to \"uncertain,\" citing an unreleased model -- not any incident. The stated reason is security, not what the model did.",
-    "reply_copy": "What actually changed, and why Anthropic says it isn't about the model's behavior:",
-    "link_in_reply": true,
-    "hashtags": [
-     "#AI",
-     "#Anthropic",
-     "#AISafety"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "x",
-    "variant": "second-wave",
-    "not_before": "2026-12-11T16:41:00Z",
-    "copy": "The sharper detail in Anthropic's update: it isn't claiming its unreleased Model 7 did anything dangerous. It's saying nobody in the industry, including Anthropic, can yet stop a top-tier attacker from stealing a model's weights -- and that's the actual reason the rating moved.",
-    "hashtags": [
-     "#AI",
-     "#AISafety"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "instagram",
-    "copy": "Anthropic just told the public it can no longer call the risk from AI speeding up its own AI research \"low.\"\n\nIn a Dec. 10 update, the company moved that rating from \"low\" to \"uncertain\" -- and separately moved its misalignment rating from \"very low\" to \"low.\"\n\nNeither change followed from an incident. Both followed from testing an unreleased internal model, Model 7, which Anthropic calls \"substantially more capable\" than anything its last report assessed.\n\nThe real reason, in Anthropic's own words: no frontier AI developer -- including Anthropic -- currently has security strong enough to stop a sophisticated attacker from stealing a model's weights.\n\nAnthropic's response: delay its next frontier training run to January 2027, and move 100+ staff into alignment and security work.\n\nFull breakdown at the link in bio.",
-    "hashtags": [
-     "#AI",
-     "#Anthropic",
-     "#AISafety",
-     "#TechNews",
-     "#ArtificialIntelligence"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "facebook",
-    "copy": "Anthropic told the public Dec. 10 that it can no longer call the risk from AI systems automating AI research \"low.\" The company moved that rating from \"low\" to \"uncertain,\" and separately moved its misalignment rating from \"very low\" to \"low.\"\n\nNeither change followed from a specific incident -- both followed from testing an unreleased internal model, Model 7, which Anthropic itself calls \"substantially more capable\" than anything its last report assessed.\n\nThe company's own stated reason for the bigger change isn't what the model did: it's that no frontier AI developer, Anthropic included, currently has security strong enough to stop a sophisticated attacker from stealing a model's weights.",
-    "hashtags": [
-     "#AI",
-     "#Anthropic"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "threads",
-    "copy": "Anthropic says it can no longer call the risk from AI automating AI research \"low.\" New rating: \"uncertain,\" citing an unreleased model -- but the stated reason is security (nobody can yet stop weight theft), not anything the model did.",
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "threads",
-    "variant": "second-wave",
-    "not_before": "2026-12-11T16:41:00Z",
-    "copy": "Worth watching: Anthropic's next frontier training run is now delayed to January 2027, and an outside evaluator (METR) has reviewed every prior section of its Risk Report -- whether it reviews this one is the first outside check on Anthropic's own call.",
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "bluesky",
-    "copy": "Anthropic says it can no longer call the risk from AI automating AI research \"low.\" New rating: \"uncertain.\" The stated reason is security -- nobody can yet stop model-weight theft -- not anything the unreleased model actually did.",
-    "status": "ready",
-    "post_url": null
-   }
-  ]
- },
- {
-  "article_id": "newsroom-openai-gpt-6-3-astra-launch-after-6-2-backlash",
-  "ts": "2026-12-12T03:10:54Z",
-  "export": {
-   "article_id": "newsroom-openai-gpt-6-3-astra-launch-after-6-2-backlash",
-   "url": "https://rtfclmgzn.com/article/openai-gpt-6-3-astra-launch-after-6-2-backlash",
-   "headline": "OpenAI Launches GPT-6.3 Astra, a Month After Users Called Its Predecessor the Worst Model It Had Shipped",
-   "hook": "OpenAI just launched GPT-6.3 Astra -- exactly a month after users called its predecessor \"essentially unusable.\" Every benchmark that favors it is OpenAI's own number.",
-   "key_facts": [
-    "GPT-6.3 Astra launches one month after GPT-6.2 Astra drew widespread user criticism",
-    "Adds native audio-and-video perception and a persistent mode that can run a task for over a day",
-    "OpenAI's own tables claim wins over Claude Fable 5.2 and Gemini 4 Neon on 7 of 9 benchmarks -- unverified independently",
-    "Safety rating stays Critical for cybersecurity; OpenAI reports it's more likely to act without asking first"
-   ],
-   "tone": "austere, evaluation-first, skeptical of company-self-reported claims",
-   "persona": "luka-petrovic",
-   "section": "Frontier",
-   "primary_image": "assets/img/newsroom/openai-gpt-6-3-astra-launch-after-6-2-backlash.jpg",
-   "disclaimer": "none"
-  },
-  "posts": [
-   {
-    "platform": "x",
-    "variant": "hook",
-    "copy": "OpenAI just launched GPT-6.3 Astra -- a month after users called its predecessor \"essentially unusable.\" It adds audio-video perception and a persistent mode that can run for over a day. Every benchmark that favors it is OpenAI's own number.",
-    "reply_copy": "What's actually new, what's still just OpenAI's word, and what its own safety card flags:",
-    "link_in_reply": true,
-    "hashtags": [
-     "#AI",
-     "#OpenAI",
-     "#GPT6"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "x",
-    "variant": "second-wave",
-    "not_before": "2026-12-12T08:10:54Z",
-    "copy": "The detail buried in OpenAI's own launch materials: on two of the nine benchmarks it published, Claude Fable 5.2 actually won. And Artificial Analysis, the independent evaluator, hasn't scored GPT-6.3 Astra at all yet -- its read of GPT-6.2 Astra directly contradicted OpenAI's own framing.",
-    "hashtags": [
-     "#AI",
-     "#OpenAI",
-     "#Anthropic"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "instagram",
-    "copy": "OpenAI launches GPT-6.3 Astra -- one month after GPT-6.2 Astra drew some of the harshest reviews any of its models has gotten (\"essentially unusable,\" one developer said).\n\nWhat's new: it can directly perceive sound and motion in video, not just transcribe it, and a new persistent mode lets it work on one task for hours -- sometimes, OpenAI says, more than a day.\n\nOpenAI's own benchmark table puts it ahead of Claude Fable 5.2 and Gemini 4 Neon on 7 of 9 tests. The catch: every one of those numbers is OpenAI's own, and no independent evaluator has scored this model yet.\n\nIts safety rating stays Critical for cybersecurity -- unchanged from the last version -- and OpenAI's own card says it's now more likely to act on a task without asking permission first.\n\nFull breakdown at the link in bio.",
-    "hashtags": [
-     "#AI",
-     "#OpenAI",
-     "#ChatGPT",
-     "#ArtificialIntelligence",
-     "#TechNews"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "facebook",
-    "copy": "OpenAI launched GPT-6.3 Astra on Dec. 11 -- one month after GPT-6.2 Astra drew some of the harshest reviews any of its models has gotten.\n\nThe new model adds native audio-and-video perception and a \"persistent mode\" that can run a single task for over a day. OpenAI's own comparison table claims it beats Claude Fable 5.2 and Gemini 4 Neon on most of nine benchmarks -- but no independent evaluator has checked any of it yet, and OpenAI's own safety card flags the model as more likely to act without asking first.",
-    "hashtags": [
-     "#AI",
-     "#OpenAI"
-    ],
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "threads",
-    "copy": "OpenAI launches GPT-6.3 Astra a month after GPT-6.2 Astra got panned. New: audio-video perception, a persistent mode that runs for over a day. OpenAI's own benchmarks say it wins -- no independent evaluator has checked yet.",
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "threads",
-    "variant": "second-wave",
-    "not_before": "2026-12-12T08:10:54Z",
-    "copy": "Worth watching: Artificial Analysis hasn't published an independent GPT-6.3 Astra score yet. Its independent read of GPT-6.2 Astra directly contradicted OpenAI's own launch framing months later -- the first number in this story nobody at OpenAI picked.",
-    "status": "ready",
-    "post_url": null
-   },
-   {
-    "platform": "bluesky",
-    "copy": "OpenAI launches GPT-6.3 Astra a month after GPT-6.2 Astra got widely panned. Adds audio-video perception and a persistent mode that can run for over a day. OpenAI's own tables claim wins over Claude and Gemini -- no independent evaluator has scored it yet.",
-    "status": "ready",
-    "post_url": null
-   }
-  ]
- }
+  {
+    "article_id": "newsroom-openai-gpt-6-3-astra-launch-after-6-2-backlash",
+    "ts": "2026-12-12T03:10:54Z",
+    "export": {
+      "article_id": "newsroom-openai-gpt-6-3-astra-launch-after-6-2-backlash",
+      "url": "https://rtfclmgzn.com/article/openai-gpt-6-3-astra-launch-after-6-2-backlash",
+      "headline": "OpenAI Launches GPT-6.3 Astra, a Month After Users Called Its Predecessor the Worst Model It Had Shipped",
+      "hook": "OpenAI just launched GPT-6.3 Astra -- exactly a month after users called its predecessor \"essentially unusable.\" Every benchmark that favors it is OpenAI's own number.",
+      "key_facts": [
+        "GPT-6.3 Astra launches one month after GPT-6.2 Astra drew widespread user criticism",
+        "Adds native audio-and-video perception and a persistent mode that can run a task for over a day",
+        "OpenAI's own tables claim wins over Claude Fable 5.2 and Gemini 4 Neon on 7 of 9 benchmarks -- unverified independently",
+        "Safety rating stays Critical for cybersecurity; OpenAI reports it's more likely to act without asking first"
+      ],
+      "tone": "austere, evaluation-first, skeptical of company-self-reported claims",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/openai-gpt-6-3-astra-launch-after-6-2-backlash.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "OpenAI just launched GPT-6.3 Astra -- a month after users called its predecessor \"essentially unusable.\" It adds audio-video perception and a persistent mode that can run for over a day. Every benchmark that favors it is OpenAI's own number.",
+        "reply_copy": "What's actually new, what's still just OpenAI's word, and what its own safety card flags:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#OpenAI",
+          "#GPT6"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-12T08:10:54Z",
+        "copy": "The detail buried in OpenAI's own launch materials: on two of the nine benchmarks it published, Claude Fable 5.2 actually won. And Artificial Analysis, the independent evaluator, hasn't scored GPT-6.3 Astra at all yet -- its read of GPT-6.2 Astra directly contradicted OpenAI's own framing.",
+        "hashtags": [
+          "#AI",
+          "#OpenAI",
+          "#Anthropic"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "OpenAI launches GPT-6.3 Astra -- one month after GPT-6.2 Astra drew some of the harshest reviews any of its models has gotten (\"essentially unusable,\" one developer said).\n\nWhat's new: it can directly perceive sound and motion in video, not just transcribe it, and a new persistent mode lets it work on one task for hours -- sometimes, OpenAI says, more than a day.\n\nOpenAI's own benchmark table puts it ahead of Claude Fable 5.2 and Gemini 4 Neon on 7 of 9 tests. The catch: every one of those numbers is OpenAI's own, and no independent evaluator has scored this model yet.\n\nIts safety rating stays Critical for cybersecurity -- unchanged from the last version -- and OpenAI's own card says it's now more likely to act on a task without asking permission first.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AI",
+          "#OpenAI",
+          "#ChatGPT",
+          "#ArtificialIntelligence",
+          "#TechNews"
+        ],
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/Dg1WE47lp9c/",
+        "remote_id": "18122688995519535",
+        "posted_at": "2026-12-12T03:32:10Z"
+      },
+      {
+        "platform": "facebook",
+        "copy": "OpenAI launched GPT-6.3 Astra on Dec. 11 -- one month after GPT-6.2 Astra drew some of the harshest reviews any of its models has gotten.\n\nThe new model adds native audio-and-video perception and a \"persistent mode\" that can run a single task for over a day. OpenAI's own comparison table claims it beats Claude Fable 5.2 and Gemini 4 Neon on most of nine benchmarks -- but no independent evaluator has checked any of it yet, and OpenAI's own safety card flags the model as more likely to act without asking first.",
+        "hashtags": [
+          "#AI",
+          "#OpenAI"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122139365619396947",
+        "remote_id": "1238977099292018_122139365619396947",
+        "posted_at": "2026-12-12T03:32:20Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "OpenAI launches GPT-6.3 Astra a month after GPT-6.2 Astra got panned. New: audio-video perception, a persistent mode that runs for over a day. OpenAI's own benchmarks say it wins -- no independent evaluator has checked yet.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 11-Dec-26 19:32:25 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ARp0vIzhmqzq375PeNKRO0-\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-12T08:10:54Z",
+        "copy": "Worth watching: Artificial Analysis hasn't published an independent GPT-6.3 Astra score yet. Its independent read of GPT-6.2 Astra directly contradicted OpenAI's own launch framing months later -- the first number in this story nobody at OpenAI picked.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "OpenAI launches GPT-6.3 Astra a month after GPT-6.2 Astra got widely panned. Adds audio-video perception and a persistent mode that can run for over a day. OpenAI's own tables claim wins over Claude and Gemini -- no independent evaluator has scored it yet.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4gxumg4b42y",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4gxumg4b42y",
+        "posted_at": "2026-12-12T03:32:26Z"
+      }
+    ]
+  }
 ];
