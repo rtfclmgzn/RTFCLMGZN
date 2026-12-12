@@ -2691,6 +2691,24 @@ this order, and mark it done here.
    nothing on this runner. Same two §3e/§3f next steps as every entry since
    2026-08-30, still open.
 
+   PARTIAL, checked (2026-12-12T11:59:59Z cycle) -- re-checked before
+   writing, since this cycle's own two articles (a Compute synthesis on
+   ERCOT delaying 18 Texas AI data-center projects after Gov. Abbott's
+   audit, and a Policy synthesis on music publishers' renewed
+   personal-liability claim against Anthropic CEO Dario Amodei over
+   alleged LibGen torrenting -- see this cycle's §6 report) plus the full
+   §4b/§4c/§4d passes were already the required work. §3c's own candidate
+   search (component-floor check) again found zero articles below their
+   format's floor, consistent with every entry since the archive backfill
+   was declared complete 2026-12-08. No new `primer-issue.js`-only
+   candidate found this cycle. Both structural blockers unchanged,
+   re-confirmed by reading the files directly: `ALLOWED_PREFIXES` in
+   `verify_publish_surface.py` still reads `("web/",
+   "docs/operations/releases/", "image-library/art/manifest.json")`
+   (`functions/` and `newsroom/` both absent), and `which wrangler` returns
+   nothing on this runner. Same two §3e/§3f next steps as every entry since
+   2026-08-30, still open.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -3514,6 +3532,15 @@ as every entry since 2026-08-30, still open.
 **Status (2026-12-12T08:05:58Z cycle, re-check):** re-confirmed, unchanged --
 since this cycle's own two articles (see the §3e entry above) plus the full
 §3c/§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES` in
+`verify_publish_surface.py` still reads `("web/", "docs/operations/releases/",
+"image-library/art/manifest.json")` (`functions/` and `newsroom/` both
+absent), `find . -iname "issue-001.json"` still returns nothing, and `which
+wrangler` returns nothing on this runner. No item worked. Same two next steps
+as every entry since 2026-08-30, still open.
+
+**Status (2026-12-12T11:59:59Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own two articles (see the §3e entry above) plus the full
+§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES` in
 `verify_publish_surface.py` still reads `("web/", "docs/operations/releases/",
 "image-library/art/manifest.json")` (`functions/` and `newsroom/` both
 absent), `find . -iname "issue-001.json"` still returns nothing, and `which

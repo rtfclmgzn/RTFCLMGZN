@@ -2124,3 +2124,18 @@
   2026-12-03 (checking every `art-035`-tagged file on disk against every manifest entry that
   claims it) still hasn't happened; this is now a known, recurring tax on any Policy-desk cycle
   that reaches for this image, not a fluke.
+- **2026-12-12T11:59:24Z** (newsroom cycle): the same unrecorded-prior-use bug class hit a
+  SECOND distinct image this cycle, not just `art-035` -- `verify_covers.py pick` recommended
+  `art-077-brutalist-data-center-in-a-storm` for a Compute story (last recorded use 2026-08-01,
+  134 days clear per the manifest), but `verify_covers.py check` failed it: its applied file was
+  byte-identical (matching MD5) to `newsroom-nvidia-neocloud-customer-list-chip-reclaim-china-exposure`'s
+  cover, published 2026-11-29 -- only 13 days earlier -- and that usage was never recorded in
+  `art-077`'s `used_in` list at all. Same fix as every `art-035` incident: reverted the manifest
+  addition, deleted the applied cover and its `-ig.jpg` crop, generated fresh art instead ($0.06).
+  General lesson, sharper than the `art-035`-only framing used until now: this is not one bad
+  manifest entry, it's a missing *write path* -- something (plausibly an earlier generate-image
+  or hand-applied cover) can attach a library file to an article without ever appending to that
+  file's `used_in`, so `pick`'s 90-day filter is unreliable for ANY image, not just `art-035`.
+  The dedicated audit called for since 2026-12-03 should check every file on disk against every
+  manifest entry's claimed usage, archive-wide -- not just the one id that happened to get
+  caught first.
