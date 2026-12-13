@@ -45338,5 +45338,171 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-13T02:20:44Z"
       }
     ]
+  },
+  {
+    "article_id": "newsroom-uk-aisi-frontier-ai-best-practices-g20-miami",
+    "ts": "2026-12-13T09:42:20Z",
+    "export": {
+      "article_id": "newsroom-uk-aisi-frontier-ai-best-practices-g20-miami",
+      "url": "https://rtfclmgzn.com/article/uk-aisi-frontier-ai-best-practices-g20-miami",
+      "headline": "UK Drafts Voluntary Frontier-AI Safety Rules Days Before a G20 Summit Where the US Opposes New AI Governance",
+      "hook": "The UK's AI Security Institute drafted voluntary frontier-AI safety practices four days before a G20 summit where the US has spent months keeping any new AI-governance body off the table.",
+      "key_facts": [
+        "AISI published the first draft of three technical best practices on Dec. 10 -- monitoring, R&D-speed transparency, and risk documentation",
+        "No frontier lab has committed to the practices; Anthropic, Google DeepMind, Meta, and OpenAI were only consulted",
+        "The US has pushed since Sept. 1 to keep any new AI-governing body off the G20 table, while China's Xi Jinping has called for stronger governance",
+        "AISI's own text says following the practices 'would not certify a developer as safe'"
+      ],
+      "tone": "composed, legally precise, reconciles three governments' positions rather than picking one",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/uk-aisi-frontier-ai-best-practices-g20-miami.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "The UK just drafted voluntary frontier-AI safety rules -- four days before a G20 summit where the US has spent months keeping any new AI-governing body off the table. No lab has committed to the draft.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AISafety",
+          "#G20"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-13T14:42:20Z",
+        "copy": "AISI's own draft says following its three new safety practices 'would not certify a developer as safe.' That's the UK's own caveat on its flagship release, not a critic's reading.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AISafety",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "The UK just published voluntary rules for frontier AI safety.\n\nFour days before a G20 summit where the US has spent months making sure no new AI-governing body gets built.\n\nThe UK's AI Security Institute drafted three practices on Dec. 10: monitoring AI labs internally, being transparent about how fast AI research is speeding itself up, and documenting risk before big training runs.\n\nAnthropic, Google DeepMind, Meta and OpenAI were consulted. None has committed to any of it.\n\nMeanwhile China's Xi Jinping is calling for the opposite: stronger global AI governance.\n\nThree countries, one summit, three different answers. Full breakdown at the link in bio.",
+        "hashtags": [
+          "#AISafety",
+          "#AIPolicy",
+          "#G20",
+          "#TechNews",
+          "#UK",
+          "#ArtificialIntelligence"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "The UK's AI Security Institute published the first draft of three voluntary technical best practices for frontier AI labs on Dec. 10 -- covering monitoring, R&D-speed transparency, and risk documentation. The timing isn't incidental: it lands four days before G20 leaders meet in Miami, where the US has spent months pushing to keep any new AI-governing body off the agenda. No frontier lab has committed to the UK's draft, and the institute's own text says following it 'would not certify a developer as safe.' China's Xi Jinping, meanwhile, has called for the opposite: stronger global AI governance. Full story at the link.",
+        "hashtags": [
+          "#AISafety",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "The UK drafted voluntary frontier-AI safety rules four days before a G20 summit where the US has spent months keeping any new AI-governing body off the table. No lab has committed. China's Xi Jinping wants the opposite -- stronger governance. Full breakdown at the link.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-13T14:42:20Z",
+        "copy": "AISI's own draft admits following its three new safety practices 'would not certify a developer as safe.' The UK wrote that caveat about its own flagship release.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "UK drafts voluntary frontier-AI safety rules 4 days before a G20 summit where the US has pushed to keep any new AI-governing body off the table. No lab has committed.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-rogo-400-million-series-e-3-75-billion-valuation",
+    "ts": "2026-12-13T09:49:47Z",
+    "export": {
+      "article_id": "newsroom-rogo-400-million-series-e-3-75-billion-valuation",
+      "url": "https://rtfclmgzn.com/article/rogo-400-million-series-e-3-75-billion-valuation",
+      "headline": "Wall Street AI Startup Rogo Raises $400 Million at a $3.75 Billion Valuation, Fivefold Since January",
+      "hook": "Rogo, which builds AI tools for bank research and deal workflows, raised $400M at a $3.75B valuation -- five times what it was worth in January.",
+      "key_facts": [
+        "Rogo's valuation went from $750M in January to $3.75B in December -- fivefold in eleven months",
+        "The company says ARR topped $100M, nearly sixfold growth since January, with 400%+ net dollar retention",
+        "Rogo says it now serves seven of the eight largest global investment banks across 60,000+ seats",
+        "Those growth figures are Rogo's own, unaudited numbers -- not independently confirmed"
+      ],
+      "tone": "brisk, arithmetic-skeptic, flags unaudited growth claims",
+      "persona": "kian-farzan",
+      "section": "Markets",
+      "primary_image": "assets/img/newsroom/rogo-400-million-series-e-3-75-billion-valuation.jpg",
+      "disclaimer": "not-financial-advice"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Wall Street AI startup Rogo just raised $400M at a $3.75B valuation -- 5x what it was worth in January. The growth numbers behind it are the company's own, unaudited.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIFunding",
+          "#WallStreet"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Rogo just raised $400 million at a $3.75 billion valuation.\n\nFive times what it was worth in January. Eleven months.\n\nThe AI platform builds research, deal-workflow, and due-diligence tools for investment banks rather than its own models -- and says it now serves seven of the eight largest banks in the world.\n\nOne catch: the growth numbers behind the new price tag -- tripled ARR, 400%+ retention -- are Rogo's own, unaudited claims.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AIFunding",
+          "#Fintech",
+          "#WallStreet",
+          "#VentureCapital",
+          "#AI",
+          "#StartupNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Rogo, which builds AI tools for investment-banking research and deal workflows rather than its own foundation models, raised a $400 million Series E on Dec. 10 at a $3.75 billion valuation -- five times its $750 million valuation in January. The company says annual recurring revenue has passed $100 million and that it now serves seven of the eight largest global investment banks, though those growth figures are Rogo's own, unaudited numbers. Full story at the link.",
+        "hashtags": [
+          "#AIFunding",
+          "#Fintech"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Rogo raised $400M at a $3.75B valuation -- 5x its January price tag. The AI-for-bankers startup says ARR passed $100M and it now serves 7 of the 8 largest global investment banks. Those growth figures are the company's own, unaudited. Full story at the link.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Rogo (AI tools for bank deal workflows) raised $400M at a $3.75B valuation -- 5x its January price tag. Growth figures behind it are the company's own, unaudited.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];

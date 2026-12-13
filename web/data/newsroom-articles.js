@@ -128345,5 +128345,407 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   "run": "autonomous Claude-runner cycle · 2026-12-13T02:08:13Z"
  }
+},
+ {
+ "slug": "uk-aisi-frontier-ai-best-practices-g20-miami",
+ "title": "UK Drafts Voluntary Frontier-AI Safety Rules Days Before a G20 Summit Where the US Opposes New AI Governance",
+ "dek": "The UK's AI Security Institute published the first draft of three technical best practices -- on monitoring, R&D-speed transparency, and risk documentation -- for frontier AI labs on Dec. 10, after consulting but not binding OpenAI, Anthropic, Google DeepMind, and Meta. The timing sets up a split at next week's G20 summit in Miami, where the U.S. has spent months narrowing the agenda away from new AI-governance bodies while China's Xi Jinping has called for the opposite. No lab has committed to the draft, and AISI's own text says following it \"would not certify a developer as safe.\"",
+ "persona": "evelyn-zhao",
+ "section": "Policy",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "UK's AI Security Institute drafted three voluntary frontier-AI safety practices on Dec. 10, 2026.",
+  "The practices cover lab monitoring, R&D-speed transparency, and documenting high-stakes risks.",
+  "The draft lands four days before a G20 Miami summit where the US opposes new AI-governance bodies.",
+  "China's Xi Jinping has called for stronger global AI governance, the opposite of Washington's stance.",
+  "Caveat: no lab has committed, and AISI's own text says this wouldn't certify any developer as safe."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether any lab formally commits",
+   "text": "Anthropic, Google DeepMind, Meta, and OpenAI were consulted on earlier drafts, but none has said it will adopt the three practices as written."
+  },
+  {
+   "label": "What Miami's closing statement says about AI, if anything",
+   "text": "Previews expect at most a statement with China dissenting, not full G20 consensus -- watch whether AI safety language survives the final text at all."
+  },
+  {
+   "label": "The UK's 2027 G20 presidency",
+   "text": "AI minister Kanishka Narayan ties this draft directly to that incoming role; watch whether it becomes the agenda the UK sets next, rather than a side document Washington can ignore."
+  },
+  {
+   "label": "AISI's revision window",
+   "text": "AISI says it's taking further input over the coming months before finalizing the practices -- the Dec. 10 text is explicitly a first draft, not a finished standard."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Towards safer frontier AI development: our first technical best practices",
+   "url": "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+   "outlet": "UK AI Security Institute",
+   "kind": "primary_official"
+  },
+  {
+   "label": "AI Security Institute publishes best practice guidelines in bid to create a 'shared vision of AI safety'",
+   "url": "https://www.itpro.com/business/policy-legislation/ai-security-institute-publishes-best-practice-guidelines-in-bid-to-create-a-shared-vision-of-ai-safety",
+   "outlet": "ITPro",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "UK AI Security Institute draft guidelines ahead of G20",
+   "url": "https://cryptobriefing.com/uk-ai-security-institute-draft-guidelines-g20/",
+   "outlet": "Crypto Briefing",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "The U.S. will ask the G20 not to build anything to govern AI",
+   "url": "https://thenextweb.com/news/us-g20-hands-off-ai-regulation",
+   "outlet": "TheNextWeb",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "The G20 Summit's United States-Driven Agenda in Miami",
+   "url": "https://foreignpolicy.com/2026/12/11/g20-summit-united-states-trump-agenda-miami/",
+   "outlet": "Foreign Policy (Quincy Institute)",
+   "kind": "expert_or_stakeholder"
+  },
+  {
+   "label": "Global AI governance: A key test for the G20 in Miami",
+   "url": "https://news.cgtn.com/news/2026-12-10/Global-AI-governance-A-key-test-for-the-G20-in-Miami--1SL4CTKghMs/share_amp.html",
+   "outlet": "CGTN",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "The UK's ++AI Security Institute++ published the first draft of three **technical best practices** for frontier AI development on Dec. 10 -- rules on monitoring, transparency, and risk documentation that AISI built with input from Anthropic, Google DeepMind, Meta, and OpenAI but that none of the four has agreed to follow. The timing is not incidental: the draft lands four days before G20 leaders convene in Miami, where the United States has spent months making sure AI governance isn't formally on the table.",
+   "citation_urls": [
+    "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+    "https://foreignpolicy.com/2026/12/11/g20-summit-united-states-trump-agenda-miami/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "AISI frames the document as a conversation-starter, not a finished rulebook. ==Its own text says following the three practices \"would not certify a developer as safe,\" and \"would not on its own be enough to manage the risks\"== of frontier development -- an unusually blunt disclaimer for a government institute to attach to its own flagship release. The three practices: __monitoring__ of high-risk internal deployments so labs can catch a system acting against its own operator's intentions; transparency on how fast AI research-and-development is itself being automated, since AISI's text argues \"progress that is faster than expected could leave too little time to prepare\"; and documented risk reviews -- independently checked, with a named senior person accountable -- before large training runs or risky internal rollouts.",
+   "citation_urls": [
+    "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "AISI says it built the drafts with input not just from the four labs but from METR -- the third-party evaluator several labs already use for pre-release testing -- and Guidelight AI Standards, though it's explicit that none of their participation \"implies endorsement\" of the final text. The institute's own bar for what counts as good practice is narrower than it sounds: guidance should \"[m]ake clear claims that can be tested\" and \"[j]ustify those claims with evidence and have them independently verified.\" That's a sharper standard than the field's prior benchmark, the 2023 Bletchley Declaration, which asked signatories to agree on the existence of frontier-AI risk without specifying how anyone would check whether a lab was actually managing it.",
+   "citation_urls": [
+    "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "The road to Miami",
+    "items": [
+     {
+      "when": "Sept. 1, 2026",
+      "what": "A White House official tells G20 ministers meeting in North Carolina that the US will oppose any new body to govern AI",
+      "source": "https://thenextweb.com/news/us-g20-hands-off-ai-regulation"
+     },
+     {
+      "when": "Oct. 2026",
+      "what": "AISI publishes a priorities document setting up the practices that would follow",
+      "source": "https://cryptobriefing.com/uk-ai-security-institute-draft-guidelines-g20/"
+     },
+     {
+      "when": "Dec. 10, 2026",
+      "what": "AISI publishes its first draft of three technical best practices for frontier AI labs",
+      "hi": true,
+      "source": "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+     },
+     {
+      "when": "Dec. 14-15, 2026",
+      "what": "G20 leaders convene in Miami, where AI sits inside a narrowed 'innovation' track rather than a governance one",
+      "future": true,
+      "source": "https://foreignpolicy.com/2026/12/11/g20-summit-united-states-trump-agenda-miami/"
+     }
+    ],
+    "source": "AISI; TheNextWeb; Foreign Policy"
+   }
+  },
+  {
+   "type": "p",
+   "text": "That backdrop is the real story. Since a Sept. 1 meeting in North Carolina, the US has pushed G20 members not to create any new institution empowered to govern AI -- a procedural stance, not a rival rulebook: Washington isn't proposing its own binding rules so much as blocking anyone else's. By the time leaders meet in Miami, the agenda has reportedly been trimmed to three tracks -- cutting regulatory burdens, energy supply chains, and emerging technologies -- with AI folded into the innovation track and framed around \"super intelligence\" rather than safety. Climate is largely absent and geopolitics sidelined; one Quincy Institute analysis in Foreign Policy calls it Washington's \"back to the basics\" approach, favoring market forces over new mandates.",
+   "citation_urls": [
+    "https://thenextweb.com/news/us-g20-hands-off-ai-regulation",
+    "https://foreignpolicy.com/2026/12/11/g20-summit-united-states-trump-agenda-miami/"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Three positions arriving at the same summit",
+    "columns": [
+     {
+      "label": "United Kingdom"
+     },
+     {
+      "label": "United States",
+      "hi": true
+     },
+     {
+      "label": "China"
+     }
+    ],
+    "rows": [
+     {
+      "label": "This week's move",
+      "values": [
+       "First draft of three technical best practices, published by AISI Dec. 10",
+       "Has pushed since Sept. 1 to keep any new AI-governing body off the G20 table",
+       "Xi Jinping has called publicly for stronger global AI governance"
+      ]
+     },
+     {
+      "label": "Mechanism",
+      "values": [
+       "Voluntary standard, open for further input for months",
+       "Existing national regulators only -- no new institutions",
+       "No draft text published; a stated position, not a proposal"
+      ]
+     },
+     {
+      "label": "Status at Miami",
+      "values": [
+       "Timed to the summit, not a formal agenda item",
+       "Set the narrowed three-track agenda (innovation, energy, deregulation)",
+       "A dissenting voice previews expect to keep any AI language short of consensus"
+      ]
+     }
+    ],
+    "source": "AISI; Foreign Policy; CGTN, Dec. 10-11, 2026"
+   }
+  },
+  {
+   "type": "p",
+   "text": "China's position, as characterized by the state broadcaster ++CGTN++ citing G20 Research Group director John Kirton, is the opposite of Washington's: Xi described as \"forward-looking\" for pushing stronger global AI governance. {{note: CGTN is Chinese state media covering a story where Beijing's own position is the one being praised -- read that framing as Beijing's stated interest, not as independent confirmation of what Miami will actually produce.}} Neither China's framing nor the UK's draft is formally on Miami's three-track agenda; both exist alongside it. The Council on Foreign Relations' own preview expects the most likely outcome to be a \"G20 minus one\" statement, with China the holdout, rather than a document every member signs.",
+   "citation_urls": [
+    "https://news.cgtn.com/news/2026-12-10/Global-AI-governance-A-key-test-for-the-G20-in-Miami--1SL4CTKghMs/share_amp.html"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "AI could be one of the best things to ever happen to humanity, but only if we choose to make it so."
+  },
+  {
+   "type": "p",
+   "text": "That line is UK AI minister Kanishka Narayan's, framing Thursday's release as follow-through on a position the prime minister had already staked out. \"Last week, the prime minister drew his line in the sand: humans must stay in control of AI,\" Narayan said. \"Today is about starting the hard work of finding the practical solutions that make it possible.\" Narayan also tied the draft directly to Britain's own stake in the process: \"AISI has made a critical contribution to the new conversation on AI that the prime minister has kicked off, as we approach the UK's Presidency of the G20 next year.\" That detail matters more than it first appears -- a government does not usually spend political capital drafting standards for a summit it isn't chairing unless it expects to be chairing the next one.",
+   "citation_urls": [
+    "https://www.itpro.com/business/policy-legislation/ai-security-institute-publishes-best-practice-guidelines-in-bid-to-create-a-shared-vision-of-ai-safety"
+   ]
+  },
+  {
+   "type": "counter",
+   "counter": {
+    "points": [
+     {
+      "claim": "Following the practices wouldn't certify any developer as safe or meaningfully reduce risk on its own.",
+      "detail": "That's AISI's own stated caveat, not a critic's reading of the document.",
+      "whoHolds": "AISI's own published text"
+     },
+     {
+      "claim": "No frontier lab has committed to any of the three practices.",
+      "detail": "Anthropic, Google DeepMind, Meta, and OpenAI were consulted on earlier drafts, which AISI explicitly says 'does not imply endorsement.'",
+      "whoHolds": "The absence of any lab statement in the record to date"
+     },
+     {
+      "claim": "The venue this draft was timed for isn't built to adopt it.",
+      "detail": "Miami's own agenda, narrowed by the US-led process, treats AI as a sub-item of an innovation track, not a governance one -- there's no mechanism at the summit itself to take the draft up.",
+      "whoHolds": "Foreign Policy's Sarang Shidore (Quincy Institute), describing the US-set agenda"
+     }
+    ],
+    "verdict": "All three hold, and none of them make the document pointless -- a text explicitly built for discussion doesn't need Miami's sign-off to start setting a baseline other regulators point to later; that's roughly how the 2023 Bletchley commitments worked too, for better and worse. But it does mean this week's actual news is a British proposal timed around American indifference, not an international agreement -- and the gap between those two things is the story, not a footnote to it.",
+    "source": "AISI; Foreign Policy"
+   }
+  },
+  {
+   "type": "p",
+   "text": "What happens next runs on two different clocks. AISI's own is slow by design -- it says it wants \"to hear from everyone\" and is taking input for months before any practice is finalized, and its stated bar for success is practices that are \"[p]roportionate to the risks,\" \"[f]easible for developers to implement,\" and \"[n]ecessary rather than burdensome.\" Miami's clock is four days. Whatever the summit's closing text says about AI -- if it says anything at all -- will land before AISI has even finished collecting feedback on the document this story is about.",
+   "citation_urls": [
+    "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+   ]
+  }
+ ],
+ "id": "newsroom-uk-aisi-frontier-ai-best-practices-g20-miami",
+ "image": "assets/img/newsroom/uk-aisi-frontier-ai-best-practices-g20-miami.jpg",
+ "publishedAt": "2026-12-13T09:42:20Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "6 independent evidence threads: AISI's own Dec. 10 blog post (primary_official, fetched directly from aisi.gov.uk), ITPro's and Crypto Briefing's independent Dec. 10-11 reports on the same release (independent_reporting, each adding distinct quotes/detail), TheNextWeb's Sept. 1 report establishing the US's standing G20 position (independent_reporting, background), Foreign Policy's Dec. 11 analysis of the Miami agenda (expert_or_stakeholder, a Quincy Institute scholar's reporting-based argument), and CGTN's Dec. 10 piece on China's position (independent_reporting, state media, flagged as such in prose). Routed as synthesis: one primary document plus five independent threads spanning three governments' positions, reconciled via compare and counter rather than picking one framing."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny triggers considered: no health, financial, or legal-proceedings claims present. Trigger 4 (negative/accusatory claims about a named party) considered for the description of the US's G20 stance -- written as a sourced, neutral account of a stated negotiating position, not an accusation. Trigger 6 (unverifiable central claim): the core claim (AISI published the draft Dec. 10) is confirmed directly against the primary document; CGTN's state-media framing of China's position is labeled as such rather than treated as independent confirmation."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft stated AISI's practices as more settled than the source supports; revised to foreground AISI's own 'would not certify a developer as safe' caveat in the second paragraph rather than leaving it implicit. Cross-links checked: /company/openai, /company/anthropic, /company/google, /company/meta all resolve (labs named as consulted, not linked individually in body since they're Tier-0 entity-chip territory, not the story's structure); /dictionary not linked here since no single first-use jargon term carries this piece."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "timeline: all 4 dates trace to the cited sources, Dec. 10 marked hi, Dec. 14-15 marked future. compare: 3 columns x 3 rows, every row's values length matches columns length, all cells trace to body prose. counter: all 3 points are real positions (AISI's own text, the absence of lab commitments, Foreign Policy's agenda reporting) with a verdict that concedes rather than dismissing them. No component carries a top-level text field. No two components sit adjacent."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 3 components (timeline, compare, counter) plus one pull quote, 6 sources across one primary government document and five independent/analytical outlets, with China's state-media framing and the labs' non-commitment both marked at the confidence level they actually have."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A primary-sourced account of AISI's draft frontier-AI practices, set against the G20 Miami agenda it was timed around rather than treated as if it were already part of that agenda."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-13T09:42:20Z"
+ }
+},
+ {
+ "slug": "rogo-400-million-series-e-3-75-billion-valuation",
+ "title": "Wall Street AI Startup Rogo Raises $400 Million at a $3.75 Billion Valuation, Fivefold Since January",
+ "dek": "Rogo, which builds AI tools for bank research, deal workflows, and due diligence rather than its own foundation models, closed a $400 million Series E on Dec. 10, co-led by Bessemer Venture Partners and General Catalyst. The company says annual recurring revenue has passed $100 million -- nearly sixfold growth since January -- and that it now serves seven of the eight largest global investment banks, though those figures are Rogo's own, unaudited numbers.",
+ "persona": "kian-farzan",
+ "section": "Markets",
+ "format": "brief",
+ "disclaimer": "not-financial-advice",
+ "tldr": [
+  "Rogo raised a $400 million Series E on Dec. 10, co-led by Bessemer and General Catalyst.",
+  "The round values the AI-for-bankers startup at $3.75 billion, up fivefold since January.",
+  "Rogo says annual recurring revenue topped $100 million, nearly sixfold growth since January.",
+  "The company says it now serves seven of the eight largest global investment banks.",
+  "Caveat: the revenue and retention figures behind the new valuation are Rogo's own, unaudited claims."
+ ],
+ "applyType": "numbers",
+ "apply": [
+  {
+   "label": "An independently audited revenue figure",
+   "text": "Rogo states growth only as multiples (nearly 6x ARR since January) rather than a dollar number next to an outside audit -- the first real check on the new valuation."
+  },
+  {
+   "label": "Whether a named bank discloses its own Rogo spend",
+   "text": "Rogo names Rothschild & Co, Jefferies, Lazard, Moelis, and Nomura as clients; none has published what it pays or how deeply the tool is used."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Rogo Raises $400M Series E at $3.75B as Its AI for Bankers Passes $100M ARR",
+   "url": "https://techfundingnews.com/rogo-raises-400m-series-e-at-3-75b-as-its-ai-for-bankers-passes-100m-arr/",
+   "outlet": "Tech Funding News",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Rogo raises $400 million at a $3.75 billion valuation as recurring revenue tops $100 million",
+   "url": "https://cryptobriefing.com/rogo-raises-400-million-series-e/",
+   "outlet": "Crypto Briefing",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "[Rogo](/company/rogo), which builds AI tools for investment-banking research, deal workflows, and due diligence rather than its own foundation models, raised a **$400 million Series E** on Dec. 10, co-led by Bessemer Venture Partners and General Catalyst, at a **$3.75 billion valuation**. That's roughly ==five times the $750 million valuation Sequoia set in January== and nearly double the $2 billion mark an April Series D set just eight months ago. New investors Sapphire Ventures, Pershing Square, Hedosophia, and Geodesic Capital joined existing backers Sequoia, Khosla Ventures, Thrive Capital, Kleiner Perkins, and J.P. Morgan Equity Growth Partners.",
+   "citation_urls": [
+    "https://techfundingnews.com/rogo-raises-400m-series-e-at-3-75b-as-its-ai-for-bankers-passes-100m-arr/",
+    "https://cryptobriefing.com/rogo-raises-400-million-series-e/"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "Rogo's valuation, eleven months apart",
+    "items": [
+     {
+      "value": "$750M",
+      "unit": "Series C valuation",
+      "label": "January 2026",
+      "includes": "The valuation Sequoia set at the prior round",
+      "excludes": "Any growth since that date -- a snapshot only"
+     },
+     {
+      "value": "$2B",
+      "unit": "Series D valuation",
+      "label": "April 2026",
+      "includes": "Growth over the prior three months, per Bloomberg's reporting",
+      "excludes": "Rogo's own April release, which did not itself state a valuation"
+     },
+     {
+      "value": "$3.75B",
+      "unit": "Series E valuation",
+      "label": "Dec. 10, 2026",
+      "includes": "Reported growth in ARR and client count since April",
+      "excludes": "Independent audit of the underlying revenue and retention figures",
+      "note": "Co-led by Bessemer Venture Partners and General Catalyst."
+     }
+    ],
+    "source": "Tech Funding News; Crypto Briefing, Dec. 10-11, 2026"
+   }
+  },
+  {
+   "type": "p",
+   "text": "Rogo says the jump tracks real growth rather than a hotter market alone: annual recurring revenue has ++passed $100 million++, nearly sixfold since January, and net dollar retention has run above 400% over the past year. The company -- founded in 2021 by Gabriel Stengel, a former Lazard analyst, and John Willett, a JPMorgan alumnus -- says it now serves more than **500 financial institutions** across over **60,000 seats**, including seven of the eight largest global investment banks, with named clients Rothschild & Co, Jefferies, Lazard, Moelis, and Nomura. No single customer accounts for more than 10% of revenue, per the company. {{note: Those figures -- ARR, retention, client count -- all come from Rogo's own announcement; neither outlet reporting the round cites an outside audit of any of them.}}",
+   "citation_urls": [
+    "https://techfundingnews.com/rogo-raises-400m-series-e-at-3-75b-as-its-ai-for-bankers-passes-100m-arr/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The round lands in a crowded field: London's Model ML raised $250 million at a $1.5 billion valuation in November for AI agents inside banks, while smaller players like LinqAlpha, Unique, and Eunice are selling narrower versions of the same pitch to hedge funds, wealth managers, and auditors. Rogo's bet is that depth with a small number of the largest, highest-paying institutions beats breadth across many smaller ones -- a wager that only holds if the bank relationships it's named keep expanding rather than just renewing.",
+   "citation_urls": [
+    "https://techfundingnews.com/rogo-raises-400m-series-e-at-3-75b-as-its-ai-for-bankers-passes-100m-arr/"
+   ]
+  }
+ ],
+ "id": "newsroom-rogo-400-million-series-e-3-75-billion-valuation",
+ "image": "assets/img/newsroom/rogo-400-million-series-e-3-75-billion-valuation.jpg",
+ "publishedAt": "2026-12-13T09:49:47Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "2 independent evidence threads: Tech Funding News's Dec. 11 report and Crypto Briefing's Dec. 10 report, both citing Reuters' and the company's own figures; no primary company blog post was reachable at fetch time, so both are tagged independent_reporting and cross-checked against each other for the headline numbers. Routed as brief: one discrete funding event, well-documented and consistent across both outlets, no competing account of the core facts to reconcile."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny trigger (2) financial/valuation claims considered: the $750M/$2B/$3.75B figures are reported as the round's own stated terms, not as investment advice or a price prediction; the not-financial-advice disclaimer is attached per house convention for Markets/funding pieces. ARR, retention, and client-count figures are explicitly labeled as Rogo's own, unaudited claims rather than independently verified facts."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the draft stated the April Series D valuation as confirmed fact; revised the ledger's own 'includes' field to note that figure came from Bloomberg's reporting, not Rogo's own release, per both sources' own caveat."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "ledger: all three valuations and the April-figure sourcing caveat trace to body prose and the cited outlets. No component carries a top-level text field."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Brief tier, 1 component (ledger), 2 independent sources cross-checked against each other, with every growth figure attributed to the company's own claim rather than stated as fact."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A funding brief that flags its own softest spot -- unaudited growth figures behind a fivefold valuation jump -- rather than repeating them as settled fact."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-13T09:49:47Z"
+ }
 }
 ];
