@@ -45371,7 +45371,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#G20"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -45415,7 +45417,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "The UK drafted voluntary frontier-AI safety rules four days before a G20 summit where the US has spent months keeping any new AI-governing body off the table. No lab has committed. China's Xi Jinping wants the opposite -- stronger governance. Full breakdown at the link.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 13-Dec-26 05:43:36 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AeEGrPK9EQstrE3kQdwxCHO\"}}"
       },
       {
         "platform": "threads",
@@ -45428,8 +45432,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "UK drafts voluntary frontier-AI safety rules 4 days before a G20 summit where the US has pushed to keep any new AI-governing body off the table. No lab has committed.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4kkpggsfp2j",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4kkpggsfp2j",
+        "posted_at": "2026-12-13T13:47:33Z"
       }
     ]
   },
@@ -45465,7 +45471,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#WallStreet"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -45495,13 +45503,17 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "Rogo raised $400M at a $3.75B valuation -- 5x its January price tag. The AI-for-bankers startup says ARR passed $100M and it now serves 7 of the 8 largest global investment banks. Those growth figures are the company's own, unaudited. Full story at the link.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 13-Dec-26 05:43:29 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AI4mQbDCIqGN-Ia8cB1p_6P\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "Rogo (AI tools for bank deal workflows) raised $400M at a $3.75B valuation -- 5x its January price tag. Growth figures behind it are the company's own, unaudited.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4kkia4sqo2u",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4kkia4sqo2u",
+        "posted_at": "2026-12-13T13:43:31Z"
       }
     ]
   }
