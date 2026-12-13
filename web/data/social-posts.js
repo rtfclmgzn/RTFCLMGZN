@@ -45154,8 +45154,7 @@ window.RTFC_SOCIAL_POSTS = [
         "post_url": null
       }
     ]
-  }
-,
+  },
   {
     "article_id": "newsroom-nvidia-lease-not-sell-vera-rubin-china-chip-diversion",
     "ts": "2026-12-13T02:08:13Z",
@@ -45188,7 +45187,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIChips"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -45215,8 +45216,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#JensenHuang",
           "#China"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/Dg3yM5MDHlx/",
+        "remote_id": "18386869510225947",
+        "posted_at": "2026-12-13T02:16:23Z"
       },
       {
         "platform": "facebook",
@@ -45225,14 +45228,18 @@ window.RTFC_SOCIAL_POSTS = [
           "#Nvidia",
           "#AI"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122139553347396947",
+        "remote_id": "1238977099292018_122139553347396947",
+        "posted_at": "2026-12-13T02:16:32Z"
       },
       {
         "platform": "threads",
         "copy": "Nvidia will lease, not sell, its newest Vera Rubin AI systems to regional cloud providers -- Jensen Huang's own prepared remarks for a Dec. 10 closed-door House Intelligence Committee hearing, his third hearing on China chip diversion in ten days. Nvidia keeps ownership for the system's life and inspects where it ends up. No company statement outside the testimony itself confirms the plan.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 12-Dec-26 18:16:38 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AXrYz31ceh1g7xjH0uwseY5\"}}"
       },
       {
         "platform": "threads",
@@ -45245,8 +45252,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Nvidia will lease, not sell, its newest AI chips to regional clouds -- Huang's own prepared remarks for his third China-chip-diversion hearing in ten days. Unconfirmed beyond the testimony itself.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4je3zljz22z",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4je3zljz22z",
+        "posted_at": "2026-12-13T02:16:40Z"
       }
     ]
   },
@@ -45282,7 +45291,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -45305,20 +45316,26 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI",
           "#Ollama"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122139553797396947",
+        "remote_id": "1238977099292018_122139553797396947",
+        "posted_at": "2026-12-13T02:20:36Z"
       },
       {
         "platform": "threads",
         "copy": "New guide: run your first local AI model end to end, with Ollama or LM Studio -- and the 30-second check that confirms it's actually private. Researchers found roughly 175,000 Ollama servers exposed online, all from users who turned off the localhost-only default.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 12-Dec-26 18:20:41 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AmCxj17wCBglP9ryN-iSV5f\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "Running an AI model locally is one install + one command. The part most guides skip: confirming it's not reachable by anyone else. ~175k Ollama servers were found exposed for skipping exactly that.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4jedcdy772d",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4jedcdy772d",
+        "posted_at": "2026-12-13T02:20:44Z"
       }
     ]
   }
