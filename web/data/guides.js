@@ -9384,4 +9384,248 @@ window.RTFC_GUIDES = [
   ],
   "corrections": []
  }
+,
+{
+ "id": "g35",
+ "slug": "run-a-local-ai-model-safely",
+ "image": "assets/img/newsroom/g35.jpg",
+ "title": "How to Run Your First Local AI Model, Start to Finish -- Without Leaving It Open to the Internet",
+ "dek": "Ollama and LM Studio both make running an open-weight model on your own computer a one-command, no-account affair -- but the same default that makes it private by default is the setting roughly 175,000 people worldwide have quietly turned off. Here's the full workflow, including the thirty-second check most quick-start guides skip.",
+ "persona": "jin-park",
+ "section": "Guide",
+ "format": "guide",
+ "publishedAt": "2026-12-13T02:08:13Z",
+ "readMins": 6,
+ "sample": false,
+ "disclaimer": "none",
+ "tldr": [
+  "Running an open-weight model locally takes one install and one command -- Ollama or LM Studio.",
+  "Ollama and LM Studio both default to localhost-only access; the model only answers your own machine.",
+  "Checking the model's license and your hardware fit matters before you download, not after.",
+  "Researchers found roughly 175,000 Ollama servers exposed worldwide -- all from users who changed that default.",
+  "Caveat: adding real authentication is on you if you ever open the server to another device."
+ ],
+ "applyType": "work",
+ "apply": [
+  {
+   "label": "Check your model's license before you build anything with it",
+   "text": "A permissive-sounding open download can still carry usage restrictions -- see the guide on reading an open-weight model's license before you rely on one for anything beyond chatting with it."
+  },
+  {
+   "label": "Decide self-host vs. API before you commit real workflows to either",
+   "text": "Running a model locally for free doesn't automatically mean it's the right call once speed, accuracy, or scale matter -- weigh that separately."
+  },
+  {
+   "label": "Re-run the localhost check after any update to Ollama, LM Studio, or your router",
+   "text": "A firmware update, a new Docker setup, or an OS reinstall can silently change a bind setting that was fine the day you first checked it."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ollama — Access the latest open models with complete privacy, locally or in the cloud",
+   "url": "https://ollama.com",
+   "outlet": "Ollama",
+   "kind": "official"
+  },
+  {
+   "label": "Ollama Quickstart",
+   "url": "https://docs.ollama.com/quickstart",
+   "outlet": "Ollama Docs",
+   "kind": "official"
+  },
+  {
+   "label": "LM Studio — Bionic, LM Studio's agent",
+   "url": "https://lmstudio.ai",
+   "outlet": "LM Studio",
+   "kind": "official"
+  },
+  {
+   "label": "Over 175,000 publicly exposed Ollama AI servers discovered worldwide -- so fix now",
+   "url": "https://www.techradar.com/pro/security/over-175-000-publicly-exposed-ollama-ai-servers-discovered-worldwide-so-fix-now",
+   "outlet": "TechRadar Pro",
+   "kind": "independent_reporting"
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "Running an AI model entirely on your own computer -- no account, no per-token bill, nobody else's server logging your prompts -- sounds like it should be complicated. **Mechanically, it's one install and one command.** The part most quick-start guides skip is the one that matters once the model is actually running: whether anyone besides you can reach it.",
+   "citation_urls": [
+    "https://ollama.com"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Start with the tool, not the model. The two mainstream on-ramps work differently but land in the same place -- a model answering prompts on your own hardware, with no cloud account required.",
+   "citation_urls": []
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Two on-ramps, same idea",
+    "columns": [
+     {
+      "label": "Ollama"
+     },
+     {
+      "label": "LM Studio"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Interface",
+      "values": [
+       "Terminal / command line",
+       "Desktop app with a graphical model browser"
+      ]
+     },
+     {
+      "label": "How you start a model",
+      "values": [
+       "Type `ollama run <model>` in a terminal",
+       "Click a model inside the app's built-in downloader"
+      ]
+     },
+     {
+      "label": "Default network exposure",
+      "values": [
+       "Binds to localhost only, by default",
+       "Runs as a local desktop app; its optional local-server mode also defaults to localhost"
+      ]
+     },
+     {
+      "label": "Underlying engine",
+      "values": [
+       "Its own model-serving engine",
+       "\"LM Studio runtime, with MLX and llama.cpp under the hood\""
+      ]
+     }
+    ],
+    "source": "Ollama.com and docs.ollama.com; LM Studio.ai."
+   }
+  },
+  {
+   "type": "p",
+   "text": "Either way, the actual workflow is the same four moves: pick a model that fits your hardware and its own license, install the runner, download and run it, then __confirm it's actually private before you trust it with anything real__.",
+   "citation_urls": []
+  },
+  {
+   "type": "procedure",
+   "procedure": {
+    "kicker": "DO IT",
+    "title": "Run your first local model, end to end",
+    "sub": "About 15 minutes, most of it spent waiting for a download.",
+    "est": "15 min",
+    "level": "Beginner",
+    "track": true,
+    "prereqs": [
+     "A computer with at least 8GB of free RAM (or VRAM, if you have a dedicated GPU) for a small model.",
+     "5-10GB of free disk space per model you try."
+    ],
+    "steps": [
+     {
+      "do": "Pick a model sized to your hardware, and check its license before downloading it.",
+      "detail": "A small model (labeled 2B-8B parameters) runs on most laptops; a 70B-class model generally needs a dedicated GPU with far more memory than a laptop has. License terms vary by model and publisher -- some restrict commercial use or require attribution.",
+      "verify": "You know the model's parameter size and whether its license allows what you actually want to do with it.",
+      "ifnot": "If you can't find a license or terms file for the model, treat the terms as unclear rather than assuming the download is unrestricted."
+     },
+     {
+      "do": "Install Ollama (terminal-based) or LM Studio (graphical app) from the official site.",
+      "detail": "Both publish installers for macOS, Windows, and Linux directly on their own sites.",
+      "verify": "Running `ollama -v` in a terminal, or opening LM Studio, shows a version number with no error.",
+      "ifnot": "If the install fails silently, check you downloaded from the official site and not a third-party mirror."
+     },
+     {
+      "do": "Download and run the model.",
+      "detail": "In Ollama, `ollama run <model>` pulls the model on first use and drops you into a chat prompt. In LM Studio, select the model in the app and load it.",
+      "verify": "The tool starts streaming a reply to a test prompt. The first run also downloads the model's weights, which can take several minutes depending on size and connection.",
+      "ifnot": "If the download stalls or fails, check free disk space first -- models commonly run from 2GB to well over 40GB."
+     },
+     {
+      "do": "Confirm the model only answers your own machine, not your whole network.",
+      "detail": "Ollama's local API defaults to http://localhost:11434.",
+      "verify": "That address responds when you check it from the same machine; the identical address, substituting your computer's network IP, fails or times out when checked from a phone or another computer on the same Wi-Fi.",
+      "ifnot": "If another device CAN reach it, something rebound the server to all network interfaces instead of localhost -- fix the bind setting before you put any real prompt into it.",
+      "hi": true
+     },
+     {
+      "do": "If you genuinely need another device to reach it later, add real authentication first -- never just open the port.",
+      "detail": "A reverse proxy or VPN that handles login is the difference between a private model and the next entry in a researcher's scan of exposed servers.",
+      "verify": "Reaching the model from another device now requires a password or token, not just the right address."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Step three and four, as actual commands, if you're on Ollama and working in a terminal:",
+   "citation_urls": []
+  },
+  {
+   "type": "snippet",
+   "snippet": {
+    "kicker": "COPY THIS",
+    "title": "Run a model, then check it isn't exposed",
+    "lang": "bash",
+    "body": "ollama run {{MODEL}}\n# from the SAME machine, in a second terminal window:\ncurl -s http://localhost:11434",
+    "expects": "The first line downloads the model on first use and opens a chat prompt. The second returns \"Ollama is running\" when run from the same machine that's hosting it.",
+    "fill": [
+     {
+      "token": "{{MODEL}}",
+      "means": "A model name and tag from Ollama's library",
+      "example": "gemma4:e2b"
+     }
+    ],
+    "source": "docs.ollama.com quickstart."
+   }
+  },
+  {
+   "type": "p",
+   "text": "That curl check is worth repeating any time something about the setup changes -- a Docker network mode, a router update, a new OS install -- because the failure mode here isn't the model misbehaving, it's the server underneath it quietly becoming reachable by someone who was never supposed to find it.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "That isn't hypothetical. ==Researchers at SentinelLABS and Censys found roughly 175,000 Ollama servers reachable from the open internet worldwide==, about half of them configured to allow the model to call tools or APIs. The cause wasn't a bug in Ollama -- it ships bound to localhost by default, same as the setup above. It was people changing that default, to make the server reachable from another device, and skipping the authentication step that should have come with it.",
+   "citation_urls": [
+    "https://www.techradar.com/pro/security/over-175-000-publicly-exposed-ollama-ai-servers-discovered-worldwide-so-fix-now"
+   ]
+  },
+  {
+   "type": "pitfalls",
+   "pitfalls": {
+    "title": "What actually goes wrong",
+    "items": [
+     {
+      "mistake": "Rebinding the server to all network interfaces (0.0.0.0) to reach it from another device, with no password.",
+      "looks": "The model now answers from your phone or another computer on the same network -- it feels like progress.",
+      "why": "Ollama has no built-in login of its own. Anyone who can reach that address can prompt the model directly, which is exactly what let researchers find roughly 175,000 exposed servers worldwide.",
+      "fix": "Keep the server on localhost. If you genuinely need remote access, put a reverse proxy or VPN with real authentication in front of it -- never open the raw port.",
+      "cost": "high"
+     },
+     {
+      "mistake": "Downloading an unfamiliar community model without checking who published it or what its license says.",
+      "looks": "The model works fine in testing, so the question never comes up.",
+      "why": "A model's license can restrict commercial use, redistribution, or specific applications -- terms that don't show up until you've already built on top of it.",
+      "fix": "Check the model card or license file on its source page before downloading, not after you've started relying on it.",
+      "cost": "medium"
+     },
+     {
+      "mistake": "Picking a model larger than your hardware can actually hold in memory.",
+      "looks": "Replies take minutes, the app stutters, or it crashes partway through loading.",
+      "why": "A model roughly in the 7-8B parameter range needs about 8GB of RAM or VRAM; a 70B-class model needs far more than most laptops have.",
+      "fix": "Match the model's size to your free RAM/VRAM before downloading -- both tools list a model's size before you pull it.",
+      "cost": "low"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "None of this requires becoming a systems administrator. The actual skill is the habit at the end of step four: treating \"it works\" and \"it's private\" as two separate questions, and checking both before you trust a local model with anything you wouldn't want to send to a stranger's server -- which was the whole point of running it locally in the first place.",
+   "citation_urls": []
+  }
+ ],
+ "corrections": []
+}
 ];

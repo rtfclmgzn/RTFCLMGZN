@@ -128095,4 +128095,255 @@ window.RTFC_NEWSROOM_ARTICLES = [
   "run": "autonomous Claude-runner cycle · 2026-12-12T11:59:59Z"
  }
 }
+,
+{
+ "slug": "nvidia-lease-not-sell-vera-rubin-china-chip-diversion",
+ "title": "Nvidia Will Lease, Not Sell, Its Newest AI Chips to Regional Clouds -- After a Third Round of China-Diversion Testimony",
+ "dek": "In prepared remarks for a Dec. 10 closed-door House Intelligence Committee hearing -- his third congressional appearance in ten days over chip diversion to China -- Jensen Huang said Nvidia will retain ownership of Vera Rubin-generation AI systems for their full life and lease them to regional cloud providers rather than sell them, with on-site inspections and government-licensed end-user disclosure built in. No Nvidia statement independent of the testimony itself confirms the plan is final.",
+ "persona": "jin-park",
+ "section": "Compute",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "Nvidia will lease, not sell, its newest Vera Rubin AI systems to regional cloud providers, Huang told Congress.",
+  "The plan surfaced in prepared remarks for Huang's third hearing in ten days over China chip-diversion claims.",
+  "Nvidia would retain ownership for the system's full life, inspect locations, and require licensed end-user disclosure.",
+  "It escalates a narrower Nvidia policy from late November that let it reclaim, not permanently keep, allocated chips.",
+  "Caveat: no Nvidia statement outside the testimony itself confirms the leasing plan is final or already in effect."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "The House Intelligence Committee transcript, if it is ever released",
+   "text": "Unlike the Dec. 1 interview's transcript, which the House Select Committee on China said would be released, the Dec. 10 session was classified -- a release is not guaranteed and would be the first non-Huang-sourced account of what he actually told the committee."
+  },
+  {
+   "label": "Whether Nvidia's own newsroom or an SEC filing ever confirms the leasing framework",
+   "text": "As of this writing, nvidianews.nvidia.com and investor.nvidia.com carry no release describing it -- the entire record is Huang's prepared remarks as relayed by press."
+  },
+  {
+   "label": "How the Commerce Department licenses regional-cloud end users in practice",
+   "text": "The framework only does what Huang says it does if Commerce actually screens and denies licenses -- a process with no public track record yet to check against."
+  },
+  {
+   "label": "The Megaspeed criminal case",
+   "text": "Huang's 'to the best of my knowledge' belief that Megaspeed did not divert chips sits against a pending indictment of two of its executives; that case's outcome is the thing that actually settles the underlying dispute, not another hearing."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Nvidia plans to tackle chip smuggling by leasing, not selling, its newest AI systems",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-tackle-chip-smuggling-leasing-174954326.html",
+   "outlet": "Tom's Hardware (via Yahoo Finance)",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Nvidia CEO Jensen Huang acknowledges security lapses in House Intelligence testimony",
+   "url": "https://cryptobriefing.com/nvidia-jensen-huang-security-lapses-house-testimony/",
+   "outlet": "Crypto Briefing (citing Reuters)",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Huang: 'I do believe that computers are being smuggled with our chips in it'",
+   "url": "https://www.foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china",
+   "outlet": "Fox Business",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Jensen Huang's Dec. 1 testimony to the House Foreign Affairs and China Select committees",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+   "outlet": "CNBC",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "**Jensen Huang has now explained Nvidia's China chip-diversion problem to three different congressional committees in ten days, and the explanation changed each time.** On Dec. 1 he told the House Foreign Affairs Committee and the House Select Committee on China that he would not reaffirm his October 2025 claim that there was \"no evidence of any AI chip diversion.\" On Dec. 3, before the Senate Banking Committee, he went further: \"Regretfully, I do believe that computers are being smuggled with our chips in it.\" And in prepared remarks for a Dec. 10 closed-door session with the House Intelligence Committee -- his third appearance in the stretch -- Huang didn't just answer more questions. He announced a change to how Nvidia sells its newest chips.",
+   "citation_urls": [
+    "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+    "https://www.foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**For regional cloud providers, Nvidia will stop selling its newest AI systems outright and lease them instead.** Under what Huang called an \"end-to-end compliance business model,\" Nvidia will supply complete, integrated computer systems but __retain ownership of them for their entire useful life__ -- \"giving us visibility into where every system is and who is using it,\" in his words. The policy starts with the upcoming Vera Rubin generation: ==\"Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework.\"== Providers that want the chips will have to submit lists of their end users and get a **Commerce Department license** before granting them remote access, and Nvidia says it will check compliance with on-site physical inspections as well as software monitoring.",
+   "citation_urls": [
+    "https://finance.yahoo.com/technology/ai/articles/nvidia-tackle-chip-smuggling-leasing-174954326.html"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework.\" -- Jensen Huang, in prepared remarks for the House Intelligence Committee",
+   "citation_urls": [
+    "https://finance.yahoo.com/technology/ai/articles/nvidia-tackle-chip-smuggling-leasing-174954326.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "That is a meaningfully harder line than the [allocation policy Nvidia rolled out five weeks earlier](/article/nvidia-neocloud-customer-list-chip-reclaim-china-exposure), when it began requiring neocloud operators to disclose their customer lists before shipping any chips at all and reserved the right to reclaim hardware if a build ran late. Reclaiming chips already in a customer's hands is a contractual remedy; never selling them in the first place is a structural one. The move from \"we can take it back\" to \"we never gave it to you\" tracks almost exactly with how much worse Nvidia's own diversion story got in the ten days between the two policies.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "The backdrop is **Megaspeed**, the Singapore-based cloud operator at the center of the ouster-and-reinstatement saga that gripped Nvidia a month earlier. Huang has said Megaspeed \"did not divert chips to China, to the best of my knowledge,\" even as two of its executives face a [superseding criminal indictment](/article/megaspeed-superseding-indictment-shao-liaw-chang) over **more than $4 billion** in Nvidia hardware. Secretary of State Marco Rubio told reporters separately that Nvidia has committed to \"fully cooperate\" with any investigation into the matter -- a commitment that, like the leasing plan, currently exists only as something a government official and a CEO have each said out loud.",
+   "citation_urls": [
+    "https://www.foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "Three hearings, ten days",
+    "items": [
+     {
+      "when": "Dec. 1, 2026",
+      "what": "Closed-door, roughly 11-hour interview with the House Foreign Affairs Committee and House Select Committee on China; Huang declines to reaffirm his 2025 \"no evidence of diversion\" claim.",
+      "source": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+     },
+     {
+      "when": "Dec. 3, 2026",
+      "what": "Public Senate Banking Committee hearing. Huang: \"Regretfully, I do believe that computers are being smuggled with our chips in it.\"",
+      "source": "https://www.foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china"
+     },
+     {
+      "when": "Dec. 10, 2026",
+      "what": "Closed-door, classified House Intelligence Committee briefing. Huang \"acknowledges security lapses\" and calls for stronger controls, per Reuters.",
+      "hi": true,
+      "source": "https://cryptobriefing.com/nvidia-jensen-huang-security-lapses-house-testimony/"
+     },
+     {
+      "when": "Dec. 11, 2026",
+      "what": "Huang's prepared remarks for that session surface publicly: Nvidia will lease, not sell, Vera Rubin systems to regional cloud providers.",
+      "hi": true,
+      "source": "https://finance.yahoo.com/technology/ai/articles/nvidia-tackle-chip-smuggling-leasing-174954326.html"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The license requirement isn't a new invention layered onto an old rule -- it leans on one that already exists. A Nov. 19 [Bureau of Industry and Security rule](/article/bis-remote-access-ai-chips-rule-megaspeed-southeast-asia) closed the gap that had let firms rent remote access to advanced chips sitting abroad instead of importing them directly, specifically so a company couldn't get the compute without the hardware ever crossing a border BIS tracks. Huang's framework asks cloud providers to get a license under that same regime before letting an end user touch a leased system remotely -- Nvidia is making compliance with an existing federal rule a condition of the lease itself, rather than leaving enforcement to BIS alone.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "What's actually new this week isn't another hearing -- it's the mechanism Huang says will replace a sale with a standing lease. Here is how Nvidia describes it working, end to end:",
+   "citation_urls": []
+  },
+  {
+   "type": "flow",
+   "flow": {
+    "title": "Nvidia's new compliance model, as Huang described it",
+    "steps": [
+     {
+      "actor": "Nvidia",
+      "what": "Ships a complete, integrated AI computer system to a regional cloud provider -- never a sale, a standing lease"
+     },
+     {
+      "actor": "Nvidia",
+      "what": "Retains ownership of the system for its entire useful life"
+     },
+     {
+      "actor": "Cloud provider",
+      "what": "Submits a list of its intended end users and their use case to Nvidia"
+     },
+     {
+      "actor": "Cloud provider",
+      "what": "Must obtain a U.S. Commerce Department license before giving a listed end user remote access",
+      "hi": true
+     },
+     {
+      "actor": "Nvidia",
+      "what": "Verifies compliance with on-site physical inspections plus software location monitoring"
+     },
+     {
+      "actor": "Unlicensed end user",
+      "what": "Cannot lawfully get remote access to the system",
+      "blocked": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Nearly everything above traces to one place: Huang's own prepared remarks, relayed by the outlets that obtained them, not a Nvidia investor filing, press release, or Commerce Department rule. {{note: Nvidia's own newsroom and investor-relations pages, checked directly for this piece, carried no release describing the leasing framework as of this writing -- which doesn't make the plan untrue, only unconfirmed by anyone other than the person proposing it.}} That gap is worth stating plainly rather than smoothing over.",
+   "citation_urls": []
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "title": "What's actually established",
+    "items": [
+     {
+      "claim": "Nvidia will lease rather than sell Vera Rubin systems to regional cloud providers, effective immediately.",
+      "level": "company",
+      "basis": "Stated in Huang's own prepared remarks for the Dec. 10 House Intelligence Committee session, relayed by press -- no Nvidia newsroom release, investor filing, or Commerce Department notice independently confirms it.",
+      "resolver": "An Nvidia press release, SEC filing, or Commerce Department notice describing the framework in its own words."
+     },
+     {
+      "claim": "Megaspeed did not divert Nvidia chips to China.",
+      "level": "contested",
+      "basis": "Huang's own stated belief (\"to the best of my knowledge\"), set against a pending criminal indictment of two of its executives over the same shipments.",
+      "resolver": "The outcome of the Megaspeed criminal proceeding, or a released, unredacted copy of the Dec. 10 transcript."
+     },
+     {
+      "claim": "Huang's Dec. 1 and Dec. 3 testimony amounts to an admission that chips reached China in violation of export controls.",
+      "level": "partial",
+      "basis": "Lawmakers characterize it that way; Huang himself declined to either reaffirm or retract his earlier \"no evidence\" claim and pointed instead to Nvidia's compliance procedures.",
+      "resolver": "The transcript of the Dec. 1 interview, which the House Select Committee on China said would be released."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Whether the plan survives contact with a cloud provider that doesn't want Nvidia inspecting its data center is a separate, and commercially real, question from whether it survives contact with Congress. Regional cloud operators have spent the past year competing partly on how little of their customer list they have to show anyone; a lessor with standing physical-inspection rights is a different relationship than a buyer who, once the invoice clears, owns the hardware outright. Nvidia is betting providers will accept that trade to keep access to its newest chips -- and that the trade will read, in Washington, as proof it finally built a way to answer the question every one of these hearings keeps circling back to.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "For now, that answer is: ==a lease can tell Nvidia where a chip is in a way a sale never could==. Whether Nvidia actually follows through -- inspecting sites, denying licenses, taking a system back from a provider that fails the check -- is a different kind of bet than the ones the company has made all year, and one that, unlike this week's testimony, won't be settled in a single hearing.",
+   "citation_urls": []
+  }
+ ],
+ "id": "newsroom-nvidia-lease-not-sell-vera-rubin-china-chip-diversion",
+ "image": "assets/img/newsroom/newsroom-nvidia-lease-not-sell-vera-rubin-china-chip-diversion.jpg",
+ "publishedAt": "2026-12-13T02:08:13Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 independent evidence threads, all independent_reporting (no Nvidia-newsroom or investor-site primary statement on the leasing framework specifically was found -- checked both directly): Tom's Hardware/Yahoo Finance (Dec. 11, carries the direct quotes from Huang's prepared Dec. 10 remarks), Crypto Briefing citing Reuters (confirms the Dec. 10 House Intelligence Committee session independently of the leasing story), Fox Business (the Dec. 3 Senate Banking hearing and the Megaspeed quote), and CNBC (the Dec. 1 House Foreign Affairs/China Select hearing, used here only for dated background already established by the 2026-12-02 cycle's own article). Cross-checked against the archive: this does not re-cover the Dec. 2 testimony piece or the Nov. 29 neocloud-allocation piece -- it reports a new, structurally harder policy (lease/never-sell vs. reclaim-rights) surfaced four-plus days after both."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny triggers 3 (legal proceedings -- the Megaspeed indictment and congressional testimony), 4 (accusatory claims about a named real person/company -- diversion allegations against Huang and Megaspeed), and 6 (unverifiable central claim -- the leasing plan is sourced only to Huang's own relayed remarks) all fire. Adjudicated remediate-then-publish: every disputed claim is attributed to a named speaker or outlet, the scorecard states plainly that the central claim rests on the company's own word, and a margin note discloses the absence of an independent Nvidia confirmation. No health/financial disclaimer applies; 'none' is correct."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Critique found an early draft describing the lease framework as Nvidia's confirmed policy rather than a stated plan; revised to attribute it throughout to Huang's prepared remarks and added the scorecard's first item and the margin note to make the gap explicit. Self-referential-language check: clean."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "timeline: all 4 dated items trace to the two sources naming the hearing dates. flow: every step restates the mechanism quoted/described in the Yahoo Finance/Tom's Hardware piece, no invented step. scorecard: all 3 items carry a resolver naming a specific document, filing, or case outcome; level:\"company\" used for the item whose only basis is Nvidia's/Huang's own word. No component carries a top-level text field. No two components sit adjacent -- each is preceded and followed by prose."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication, with remediation applied at Verification (attributed framing throughout, company-sourced central claim flagged rather than stated as settled fact). Synthesis tier: 4 independent_reporting sources, 3 components (timeline, flow, scorecard) plus one pull quote, prior related coverage (Dec. 2 testimony piece, Nov. 29 allocation-policy piece, Megaspeed indictment) linked by event rather than by self-reference."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A sourced-neutral account of a new Nvidia compliance commitment surfaced through congressional testimony, with the central claim's single-source basis disclosed rather than smoothed over, and every accusatory claim about Megaspeed or Huang attributed to its speaker."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-13T02:08:13Z"
+ }
+}
 ];

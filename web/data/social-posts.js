@@ -45155,4 +45155,171 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   }
+,
+  {
+    "article_id": "newsroom-nvidia-lease-not-sell-vera-rubin-china-chip-diversion",
+    "ts": "2026-12-13T02:08:13Z",
+    "export": {
+      "article_id": "newsroom-nvidia-lease-not-sell-vera-rubin-china-chip-diversion",
+      "url": "https://rtfclmgzn.com/article/nvidia-lease-not-sell-vera-rubin-china-chip-diversion",
+      "headline": "Nvidia Will Lease, Not Sell, Its Newest AI Chips to Regional Clouds -- After a Third Round of China-Diversion Testimony",
+      "hook": "Nvidia says it will lease, not sell, its newest Vera Rubin AI systems to regional cloud providers -- disclosed in Jensen Huang's prepared remarks for his third congressional hearing on China chip diversion in ten days.",
+      "key_facts": [
+        "Nvidia will retain ownership of Vera Rubin systems for their full life and lease them, not sell them, to regional cloud providers",
+        "Cloud providers must disclose end users and get a Commerce Department license before granting remote access",
+        "No Nvidia statement outside Huang's own relayed testimony confirms the plan is final",
+        "It escalates a narrower late-November policy that let Nvidia reclaim, not permanently keep, allocated chips"
+      ],
+      "tone": "sourced-neutral, flags a company-sourced claim as unconfirmed rather than asserting it",
+      "persona": "jin-park",
+      "section": "Compute",
+      "primary_image": "assets/img/newsroom/newsroom-nvidia-lease-not-sell-vera-rubin-china-chip-diversion.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Nvidia says it will lease, not sell, its newest AI chips to regional cloud providers -- disclosed in Huang's prepared remarks for his third congressional hearing on China chip diversion in ten days. No Nvidia statement outside the testimony confirms it.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#AIChips"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-13T07:08:13Z",
+        "copy": "Huang's new framework: Nvidia keeps ownership of Vera Rubin AI systems for life, inspects where they are, and requires a government license before a cloud customer's end user gets remote access. A lease, not a sale.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#ExportControls"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Nvidia says it's changing how it sells its newest AI chips.\n\nIn prepared remarks for a Dec. 10 closed-door House Intelligence Committee hearing -- his third congressional appearance in ten days over chip diversion to China -- Jensen Huang said Nvidia will lease, not sell, Vera Rubin-generation systems to regional cloud providers.\n\nNvidia keeps ownership for the system's full life, inspects where it ends up, and requires a government license before an end user gets remote access.\n\nOne catch: no Nvidia statement outside the testimony itself confirms any of this is final.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#Nvidia",
+          "#AIChips",
+          "#TechNews",
+          "#ExportControls",
+          "#JensenHuang",
+          "#China"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "In prepared remarks for a Dec. 10 closed-door House Intelligence Committee hearing, Jensen Huang said Nvidia will stop selling its newest Vera Rubin AI systems to regional cloud providers and lease them instead -- keeping ownership for the system's life, inspecting where it ends up, and requiring a government license before a customer's end user gets remote access. It's a harder line than the allocation policy Nvidia rolled out five weeks earlier, and it comes after Huang's third congressional hearing on China chip diversion in ten days. No Nvidia statement outside the testimony itself confirms the plan is final.",
+        "hashtags": [
+          "#Nvidia",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Nvidia will lease, not sell, its newest Vera Rubin AI systems to regional cloud providers -- Jensen Huang's own prepared remarks for a Dec. 10 closed-door House Intelligence Committee hearing, his third hearing on China chip diversion in ten days. Nvidia keeps ownership for the system's life and inspects where it ends up. No company statement outside the testimony itself confirms the plan.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-13T07:08:13Z",
+        "copy": "The license requirement in Nvidia's new leasing plan isn't new -- it leans on a Nov. 19 federal rule that already closed the remote-access loophole for chips sitting abroad. Huang is folding an existing rule into his own contract terms.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Nvidia will lease, not sell, its newest AI chips to regional clouds -- Huang's own prepared remarks for his third China-chip-diversion hearing in ten days. Unconfirmed beyond the testimony itself.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "g35",
+    "ts": "2026-12-13T02:08:13Z",
+    "export": {
+      "article_id": "g35",
+      "url": "https://rtfclmgzn.com/article/run-a-local-ai-model-safely",
+      "headline": "How to Run Your First Local AI Model, Start to Finish -- Without Leaving It Open to the Internet",
+      "hook": "Running an open-weight AI model on your own computer is one install and one command -- the step most quick-starts skip is confirming nobody else can reach it.",
+      "key_facts": [
+        "Ollama and LM Studio both default to localhost-only access -- the model only answers your own machine",
+        "Researchers found roughly 175,000 Ollama servers exposed to the open internet worldwide",
+        "The cause was users rebinding the server to all network interfaces with no authentication, not a software bug",
+        "Checking a model's license and your hardware fit matters before downloading, not after"
+      ],
+      "tone": "practical, safety-conscious, hands-on",
+      "persona": "jin-park",
+      "section": "Guide",
+      "primary_image": "assets/img/newsroom/g35.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Running an open-weight AI model on your own computer is one install and one command. The part most quick-starts skip: confirming nobody else can reach it. ~175,000 Ollama servers were found exposed worldwide because someone skipped that check.",
+        "reply_copy": "The full guide:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Ollama",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Want to run an AI model on your own computer -- no account, no per-token bill, nobody logging your prompts?\n\nIt's one install and one command with Ollama or LM Studio.\n\nThe part most quick-start guides skip: confirming the model only answers YOUR machine. Researchers found roughly 175,000 Ollama servers exposed to the open internet worldwide -- all from users who turned off the localhost-only default with no password.\n\nFull step-by-step, including the 30-second privacy check, at the link in bio.",
+        "hashtags": [
+          "#Ollama",
+          "#LMStudio",
+          "#AI",
+          "#TechTips",
+          "#Privacy",
+          "#SelfHosted"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "New guide: how to run your first local AI model, start to finish. Ollama and LM Studio both make it a one-install, one-command process -- and both default to keeping the model private to your own machine. The step most quick-starts skip is confirming that's actually true: researchers found roughly 175,000 Ollama servers exposed to the open internet worldwide, all from users who changed that default without adding a password. Full workflow, including the license check and the 30-second privacy test, at the link.",
+        "hashtags": [
+          "#AI",
+          "#Ollama"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "New guide: run your first local AI model end to end, with Ollama or LM Studio -- and the 30-second check that confirms it's actually private. Researchers found roughly 175,000 Ollama servers exposed online, all from users who turned off the localhost-only default.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Running an AI model locally is one install + one command. The part most guides skip: confirming it's not reachable by anyone else. ~175k Ollama servers were found exposed for skipping exactly that.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  }
 ];
