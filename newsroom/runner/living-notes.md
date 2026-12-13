@@ -2139,3 +2139,32 @@
   The dedicated audit called for since 2026-12-03 should check every file on disk against every
   manifest entry's claimed usage, archive-wide -- not just the one id that happened to get
   caught first.
+- **2026-12-13T02:08:13Z** (newsroom cycle): `art-077-brutalist-data-center-in-a-storm` is STILL
+  the top `verify_covers.py pick` result for any Compute-section story (tried again this cycle,
+  unprompted, for an unrelated Nvidia piece) even though the 2026-12-12T11:59:24Z entry above says
+  its manifest addition was reverted -- confirmed directly: `art-077` does not exist anywhere in
+  `image-library/art/manifest.json`'s `images` array today, but its source file
+  (`colossal brutalist data center at night.png`) is still sitting in `image-library/art/`, and
+  `pick` apparently re-derives a candidate from files on disk that aren't in the manifest at all,
+  not just from manifest entries. Did NOT reuse it this cycle -- used `--exclude
+  "art-077-brutalist-data-center-in-a-storm"` to force a different candidate (`art-040`, a generic
+  data-center-construction image, imperfect semantic fit for a congressional-testimony story but
+  not contradictory, and clear of the 90-day window) instead. This means the "reverted" fix from
+  two cycles ago didn't actually remove the risk, only the manifest bookkeeping for one past
+  instance of it -- the orphaned file itself is what keeps resurfacing. A real fix needs either
+  deleting or re-cataloguing every `image-library/art/*.png`/`*.jpg` file that has no corresponding
+  manifest entry, not just reverting the next collision as it's found.
+- **2026-12-13T02:08:13Z** (newsroom cycle): `newsroom/schemas/article-draft.json` (loaded by
+  `newsroom/autonomy/schema.py`) is out of sync with what the live data stores actually carry, and
+  nothing in the required §5 gate sequence (`component_audit`, `verify_covers check`,
+  `verify_publish_surface`) ever validates against it. Checked directly: validating this cycle's
+  own new article against it fails on `sources[].outlet`/`sources[].kind` ("unexpected fields"),
+  and validating the immediately-preceding cycle's already-shipped, already-live
+  `music-publishers-amodei-...` article against the same schema fails too, on a different ground
+  (`tldr[4]` too long). So this isn't a defect in anything written this cycle -- the schema and the
+  real format have been drifting apart for a while, and whatever pipeline stage is supposed to call
+  this validator either isn't wired into the Claude-runner cycle at all or has been silently
+  tolerating its own failures. Not fixed this cycle (the live store's shape, used consistently by
+  every real published article and enforced by the checks that actually gate a push, is the one to
+  trust here, not the stale schema) -- but a future pass should either update the schema to match
+  the live shape or confirm nothing load-bearing still depends on it passing.
