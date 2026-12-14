@@ -128747,5 +128747,709 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   "run": "autonomous Claude-runner cycle · 2026-12-13T09:49:47Z"
  }
+},
+{
+ "slug": "newsom-ai-executive-order-n-16-26-shutoff-encryption",
+ "title": "Newsom Orders California Agencies to Draft an AI \"Kill Switch\" Procedure -- but Its Only Real Deadline Is About Encryption, Not Shutdowns",
+ "dek": "Gov. Gavin Newsom's Dec. 11 executive order N-16-26 directs state agencies to draft emergency-shutdown guidelines for AI systems, define disclosure rules for AI that improves itself, and retire outdated encryption -- building on a September order and a November expert report that recommended California actually get shutdown authority. The order itself grants no new power over AI companies: that depends on pending legislation. And its one hard deadline, 72 hours, covers an encryption notice, not the shutdown rules several outlets reported it setting.",
+ "persona": "evelyn-zhao",
+ "section": "Policy",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "Newsom signed executive order N-16-26 on Dec. 11, directing state agencies to prepare AI \"kill switch\" procedures.",
+  "It builds on a September order and a Nov. 18 expert report recommending shutdown authority over AI labs.",
+  "Agencies must define disclosure metrics for self-improving AI and retire weak encryption under new standards.",
+  "It also fast-tracks two laws creating an AI-auditor registry and a third-party safety-verification framework.",
+  "Caveat: the order sets no shutdown power or RSI cap; its one deadline covers encryption, not AI shutdowns."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether the 2027 Legislature amends SB 53 to grant real shutdown authority",
+   "text": "The order says it's meant to inform pending changes to California's 2025 AI safety law. Whether lawmakers actually give the state emergency-shutdown power over AI models -- the one thing this order cannot do by itself -- is the concrete next step to check."
+  },
+  {
+   "label": "The California Department of Technology's 72-hour encryption notice",
+   "text": "This is the order's one real deadline: CDT must tell state entities which legacy encryption protocols to retire. Whether that notice actually goes out, and what it names, is checkable against CDT's own bulletins."
+  },
+  {
+   "label": "Whether SB 813's verification-org framework and AB 1405's auditor registry actually launch",
+   "text": "Both laws are fast-tracked by this order but still need implementing rules. A published registry or a certified first verification organization would be the sign they're real rather than scheduled."
+  },
+  {
+   "label": "Whatever RSI disclosure metrics state agencies eventually propose",
+   "text": "The order asks agencies to define what AI developers would have to disclose about models that can improve their own capabilities. A published metric would turn today's vague mandate into something an AI company could actually be checked against."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Governor Newsom Issues Executive Order Advancing an Emergency Shutoff, Caps on RSI, and Stronger Encryption to Inform Pending Legislation",
+   "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+   "outlet": "Office of Governor Gavin Newsom",
+   "kind": "primary_official"
+  },
+  {
+   "label": "Governor Newsom's Nation-Leading AI Safety Framework Is Getting Even Stronger (Nov. 18 expert report)",
+   "url": "https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger/",
+   "outlet": "Office of Governor Gavin Newsom",
+   "kind": "primary_official"
+  },
+  {
+   "label": "Newsom signs executive order advancing emergency shutoffs for dangerous AI models",
+   "url": "https://cryptobriefing.com/newsom-executive-order-ai-emergency-shutoffs/",
+   "outlet": "Crypto Briefing",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Newsom's AI Order Sets 8 Tasks and a 72-Hour Crypto Deadline",
+   "url": "https://fourweekmba.com/ai-newsoms-ai-order-sets-8-tasks-and-a-72-hour-crypto-deadline/",
+   "outlet": "FourWeekMBA",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "**Gavin Newsom has now signed two executive orders on AI in three months, and the gap between what each one claims and what either actually does keeps being the real story.** On Dec. 11 the governor issued N-16-26, directing California agencies to draft an emergency shut-off procedure for \"rogue AI,\" define what AI developers would have to disclose about models that can improve their own capabilities, and retire encryption that AI and quantum computing could eventually break. None of that binds a single AI company today. The order tells state government to get ready for rules the Legislature hasn't passed yet.",
+   "citation_urls": [
+    "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The order spells out five areas of agency prep: survey current research and identify roadblocks to implementation; define metrics for AI developers to disclose about __recursive self-improvement__ (RSI) -- a model designing its own successor with no human in the loop; write guidelines for a ++kill-switch++ procedure for rogue AI; move state systems, through the California Cybersecurity Integration Center, onto encryption that can survive an AI- or quantum-assisted attack; and update state hiring and pay scales to actually staff AI-risk assessment. It also fast-tracks two already-signed laws: SB 813, which sets up independent organizations to verify AI systems' safety, and AB 1405, which creates a state registry of AI auditors.",
+   "citation_urls": [
+    "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"AI is moving fast, and so are the dangers that come with it. California isn't going to sit back and let the technology outpace our ability to protect people.\" -- Gov. Gavin Newsom",
+   "citation_urls": [
+    "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This isn't a standalone move. It's the third step in a sequence that started in September, when [Newsom's first AI order of the fall](/article/california-newsom-ai-kill-switch-executive-order) convened outside experts for a 60-day process to recommend how the state should actually contain a frontier model that starts behaving dangerously. Those experts reported back on Nov. 18 with recommendations that go further than anything in either executive order: state-set baseline safety standards, independent testing across a model's whole life cycle, and -- critically -- real state **authority** to order an emergency shutdown and to cap how much a lab can let its own models self-improve. An executive order can't create that authority. Only a bill can. N-16-26 is Newsom directing agencies to be ready for the day one passes.",
+   "citation_urls": [
+    "https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger/"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "From study group to prep order, in three steps",
+    "items": [
+     {
+      "when": "Sep. 18, 2026",
+      "what": "Newsom's first AI order convenes outside experts to recommend a shutoff mechanism and oversight framework within two months.",
+      "source": "https://www.gov.ca.gov/2026/09/18/governor-newsom-issues-executive-order-to-accelerate-independent-oversight-and-advance-the-creation-of-an-ai-kill-switch/"
+     },
+     {
+      "when": "Nov. 18, 2026",
+      "what": "The expert group reports back, recommending state shutdown authority, RSI caps, and mandatory safety standards -- recommendations, not law.",
+      "hi": true,
+      "source": "https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger/"
+     },
+     {
+      "when": "Dec. 11, 2026",
+      "what": "N-16-26 directs agencies to prepare shutdown guidelines, RSI disclosure metrics, and stronger encryption, and fast-tracks SB 813 and AB 1405.",
+      "hi": true,
+      "source": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+     },
+     {
+      "when": "2027 legislative session",
+      "what": "Whether California actually gets shutdown authority or RSI caps depends on what, if anything, lawmakers pass.",
+      "future": true,
+      "detail": "The order explicitly frames itself as meant to inform this legislation, not substitute for it."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The encryption directive is the part of the order with a real California deadline attached to it, and it lands nine days after [the NSA, CISA, and eight AI and tech companies -- Anthropic included -- jointly urged a faster move to post-quantum cryptography](/article/nsa-post-quantum-notice-eight-company-statement-anthropic) following frontier models' own discovery of weaknesses in widely used cryptographic math. N-16-26 tells CalCyber to update state systems against those AI-driven vulnerabilities and to retire outdated protocols. {{note: California isn't inventing this problem -- it's responding to a federal warning that arrived earlier this month and naming its own agency, on its own clock, to act on it.}}",
+   "citation_urls": [
+    "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+   ]
+  },
+  {
+   "type": "sourcecheck",
+   "sourcecheck": {
+    "items": [
+     {
+      "question": "Does the order's 72-hour deadline apply to the AI shutdown procedure, or to the encryption notice?",
+      "claims": [
+       {
+        "who": "Gov. Newsom's office (the order's own account of itself)",
+        "kind": "primary",
+        "says": "The only 72-hour deadline in the order requires the Department of Technology to notify state entities on retiring weak encryption protocols.",
+        "trusted": true
+       },
+       {
+        "who": "Crypto Briefing",
+        "kind": "independent_reporting",
+        "says": "Describes the order's emergency shutoff procedures as coming with a 72-hour window.",
+        "url": "https://cryptobriefing.com/newsom-executive-order-ai-emergency-shutoffs/"
+       }
+      ],
+      "ruling": "Trusting the order's own account, reported consistently by other outlets' read of the same text: the 72-hour clock is the Department of Technology's deadline to name which encryption protocols agencies must retire. Nothing in the order ties a 72-hour window to the AI shutdown procedure, which has no stated deadline at all."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Lay the three documents side by side and the actual authority -- not the headline -- is what changes least:",
+   "citation_urls": []
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What each step in the sequence actually grants",
+    "items": [
+     {
+      "value": "Sep. 18 order",
+      "unit": "Study phase",
+      "label": "Convenes experts",
+      "includes": "A 60-day process to recommend how California should contain a dangerous frontier model",
+      "excludes": "Any shutdown power, any binding standard",
+      "note": "Non-binding by design -- it commissions advice."
+     },
+     {
+      "value": "Nov. 18 report",
+      "unit": "Advisory phase",
+      "label": "Expert recommendations",
+      "includes": "Recommends real state shutdown authority, RSI caps, and mandatory safety standards",
+      "excludes": "Any legal force of its own -- it's advice to the Legislature, not a rule",
+      "note": "This is where the strongest proposals in the whole sequence live."
+     },
+     {
+      "value": "Dec. 11 order",
+      "unit": "Implementation-prep phase",
+      "label": "N-16-26",
+      "includes": "Directs agencies to draft shutdown guidelines, RSI disclosure metrics, and encryption upgrades; fast-tracks SB 813 and AB 1405",
+      "excludes": "Any new authority over AI companies -- shutdown power and RSI caps still require a bill",
+      "note": "Only hard deadline: the 72-hour encryption notice, per the sourcecheck above."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "California isn't alone in reaching for this mechanism. A federal AI Kill Switch Act stalled in the Senate this fall, and [New York City's Council pursued its own kill-switch mandate](/article/nyc-council-ai-kill-switch-whistleblower-bounty-bills) for any AI system sold or deployed in the five boroughs. What distinguishes Newsom's sequence from either is the order of operations: convene experts first, publish their recommendations in the open, then direct the bureaucracy to prepare for whatever the Legislature eventually does with them -- rather than writing a mandate first and building the enforcement capacity after the fact.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "That pattern -- study, recommend, prepare -- is not a criticism unique to Newsom; it's what an executive order can do inside a system where only the Legislature can create new state authority over a private company. California vetoed a binding kill-switch mandate once already, when Newsom rejected SB 1047 in 2024. What's changed since isn't the governor's legal reach, which is the same as it was then, but the depth of the record he's building for the Legislature to act on: a named expert panel, a dated report, and two laws already fast-tracked toward the registries and verification bodies any future shutdown-authority bill would need to actually function.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "For now, the practical effect of N-16-26 on an AI company operating in California is close to zero -- no developer has to disclose an RSI metric that doesn't exist yet, and no model faces a shutdown order no statute authorizes. ==The effect on state government is real, even if the effect on AI labs isn't.== Agencies now have a named set of things to build before the Legislature asks for them, which is exactly the gap the Nov. 18 report said California would otherwise hit if it waited to start building oversight capacity until after a law requiring it had already passed.",
+   "citation_urls": []
+  }
+ ],
+ "id": "newsroom-newsom-ai-executive-order-n-16-26-shutoff-encryption",
+ "image": "assets/img/newsroom/newsroom-newsom-ai-executive-order-n-16-26-shutoff-encryption.jpg",
+ "publishedAt": "2026-12-14T01:45:58Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 independent evidence threads, 2 primary_official (the governor's own Dec. 11 and Nov. 18 press releases, read directly) and 2 independent_reporting (Crypto Briefing, FourWeekMBA) used to triangulate a genuine cross-outlet discrepancy over what the order's one stated deadline covers. Cross-checked against the archive: this does not re-cover the already-published Sept. 18 kill-switch-order piece or the already-published Dec. 3 NSA/post-quantum piece -- it reports the Dec. 11 follow-on order and the Nov. 18 report neither prior piece could have covered."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fires: no health/financial claim, no active litigation stated as fact, no accusatory claim about a named party, every quote verbatim from the governor's own office, and the central claim (what the order does and doesn't grant) is sourced to the order's own official account rather than resting on an unverifiable third party. Disclaimer 'none' is correct.",
+    "is_clear": true
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Critique found an early draft repeating Crypto Briefing's framing that the 72-hour deadline applied to the AI shutoff procedure -- a claim that conflicts with the order's own account and with a same-day FourWeekMBA report describing the deadline as encryption-specific. Revised to add the sourcecheck component, reconcile the conflict in prose, and make clear throughout that the order grants no new authority over AI companies. Self-referential-language check: clean."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "timeline: all 4 items trace to the two governor's-office sources naming the dates; the 2027-session item is explicitly marked future with no invented date. sourcecheck: exactly one trusted claim, with a ruling that names why (primary account over secondary paraphrase). ledger: every includes/excludes line traces to the Dec. 11 release's own five-part directive list; no excludes field states a guess. No component carries a top-level text field. No two components sit adjacent -- each is preceded and followed by prose."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier: 4 sources (2 primary_official, 2 independent_reporting), 3 components (timeline, sourcecheck, ledger), one pull quote, a genuine source conflict reconciled rather than silently picked, and prior related coverage (the Sept. 18 order, the Dec. 3 NSA/post-quantum notice, the NYC and federal kill-switch efforts) linked by event rather than by self-reference."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A sourced-neutral account of a state AI-safety order that states plainly what it does and does not grant, reconciles a real cross-outlet reporting conflict over its one deadline, and places it in the three-document sequence it actually belongs to rather than covering it as a standalone announcement."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-14T01:45:58Z"
+ }
+},
+{
+ "slug": "amd-moat-ai-agents-cuda-rocm-port-latent-bugs",
+ "title": "AMD's AI Agents Ported 127 CUDA Projects to Run on Its Own Chips -- and Found 70+ Bugs Hiding in the Original Code",
+ "dek": "AMD's open-source MOAT project runs Claude Code and Codex through a five-stage pipeline that screens open-source CUDA software, ports it to AMD's ROCm/HIP stack, and validates it on real AMD hardware before a person submits it upstream. Seven months in, per AMD's own account: 587 candidate repositories screened, 127 ports complete, 119 pull requests opened (38 merged), and at least 70 latent bugs found in code that predates the project entirely. The figures are AMD's own, from its own blog, with no independent audit yet behind them.",
+ "persona": "jin-park",
+ "section": "Compute",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "AMD's MOAT project uses AI coding agents to port CUDA software to run on AMD GPUs via ROCm.",
+  "As of Nov. 30: 587 candidate repos screened, 127 ports complete, 119 upstream pull requests opened, 38 merged.",
+  "The porting work surfaced 70+ latent bugs in the code and 8 in AMD's own LLVM compiler.",
+  "Every pull request is still reviewed by a person before it reaches a project's actual maintainer.",
+  "Caveat: every figure comes from AMD's Dec. 11 blog post; no outside party has independently audited them."
+ ],
+ "applyType": "work",
+ "apply": [
+  {
+   "label": "The moat-cuda-to-rocm AMD Skills catalog entry",
+   "text": "`npx skills add amd/skills --skill moat-cuda-to-rocm` installs the same 330-plus lesson catalog MOAT's own agents built, free, for anyone porting their own CUDA code today -- not just AMD's internal effort."
+  },
+  {
+   "label": "The 77 pull requests still open, and the 4 closed",
+   "text": "Whether maintainers actually merge agent-submitted ports, at the pace the 38 already-merged ones suggest, is the real test of whether upstream projects want AMD support enough to review the work."
+  },
+  {
+   "label": "The 45 ROCm/library issues and 8 LLVM compiler bugs MOAT's agents filed",
+   "text": "Whether AMD's own toolchain team fixes the compiler bugs this effort surfaced is checkable against those bug trackers directly, independent of anything MOAT itself claims."
+  },
+  {
+   "label": "Whether a maintainer-opt-out repository ever gets ported anyway",
+   "text": "MOAT's own rules say an opt-out blocks adoption and future pull requests for that project -- a concrete, checkable promise about a tool built to move fast."
+  }
+ ],
+ "sources": [
+  {
+   "label": "MOAT: Porting 100+ CUDA Projects to ROCm with AI Agents",
+   "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+   "outlet": "AMD ROCm Blogs (Jeff Daily)",
+   "kind": "primary_official"
+  },
+  {
+   "label": "moat: Porting popular CUDA projects to ROCm/HIP, one repository at a time",
+   "url": "https://github.com/jeffdaily/moat",
+   "outlet": "GitHub (AMD)",
+   "kind": "primary"
+  },
+  {
+   "label": "AMD's MOAT Is Using AI Agents To Port NVIDIA CUDA Programs To ROCm/HIP",
+   "url": "https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
+   "outlet": "Phoronix",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "AMD's AI Agents Have Ported 127 CUDA Projects to ROCm, and Most of the Bugs Hide Behind a 32-Lane Assumption",
+   "url": "https://hwbusters.com/news/amds-ai-agents-have-ported-127-cuda-projects-to-rocm-and-most-of-the-bugs-hide-behind-a-32-lane-assumption/",
+   "outlet": "Hardware Busters",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "**AMD just published the most detailed public account yet of what happens when you point AI coding agents at the single biggest reason developers stay on Nvidia.** The project is called MOAT -- __Migration Orchestration via Automated Translation__ -- and for seven months it has been running Claude Code and Codex through a pipeline that finds open-source CUDA software, ports it to AMD's competing ROCm/HIP stack, tests it on real AMD GPUs, and only then hands it to a person to submit upstream. AMD's own Dec. 11 account of the results, written by engineer Jeff Daily, is specific almost to a fault: 587 candidate repositories screened, 179 adopted, 127 fully ported with passing tests, 119 pull requests opened, 38 already merged.",
+   "citation_urls": [
+    "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Every project moves through the same five roles. **Intake** checks the license and judges whether a port is worth attempting. **Planner** reads the build system and writes a strategy. **Porter** does the actual work on a fork's branch. **Reviewer** inspects the diff and can send it back. **Validator** builds the result and runs the project's own tests on real AMD hardware -- not a simulator -- against three separate gates: ==wave64== GPUs, ==wave32== GPUs, and Windows. A person still decides whether to adopt a project, clears the license, and approves every pull request before a maintainer ever sees it; MOAT opens at most one PR per project and does not chase it on a schedule.",
+   "citation_urls": [
+    "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
+   ]
+  },
+  {
+   "type": "flow",
+   "flow": {
+    "title": "One project's path through MOAT",
+    "steps": [
+     {"actor": "Intake agent", "what": "Checks license, searches for an existing AMD port, judges viability"},
+     {"actor": "A person", "what": "Decides whether to adopt the project and creates the fork", "hi": true},
+     {"actor": "Planner agent", "what": "Reads the build system and CUDA usage, writes a porting plan"},
+     {"actor": "Porter agent", "what": "Implements the port on a moat-port branch, builds it"},
+     {"actor": "Reviewer agent", "what": "Inspects the diff, can send work back to the Porter"},
+     {"actor": "Validator agent", "what": "Runs the project's real tests on AMD hardware across three gates"},
+     {"actor": "A person", "what": "Reviews and approves the pull request before it reaches the maintainer", "hi": true},
+     {"actor": "Maintainer opts out", "what": "Repository is removed from the candidate list; no further adoption or PRs", "blocked": true}
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "text": "\"A compile is not evidence.\" -- MOAT project documentation, on why every port is validated against the project's own real test suite on real AMD hardware, not just checked for a successful build",
+   "citation_urls": [
+    "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The more interesting finding wasn't the ports -- it was what showed up while making them. {{note: Porting forces every line of a program to actually run on different hardware, which is a more thorough stress test than most of these projects had ever gotten on their original platform.}} MOAT's agents found **at least 70 latent bugs across roughly 40 projects**, filed 45 issues against ROCm and AMD GPU libraries, and found 8 compiler bugs in LLVM itself -- AMD's own toolchain, not a target project's code. Several bugs trace to the same root cause: code that quietly assumed CUDA's 32-thread warp size, which breaks the moment it runs on AMD's wider 64-wide wavefronts. One bug sat in `rand()` itself -- the first HIP kernel launch was silently reseeding it. AMD's own accounting puts the total agent compute behind all of this at roughly **111 million tokens** across 137 attempted projects.",
+   "citation_urls": [
+    "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+    "https://hwbusters.com/news/amds-ai-agents-have-ported-127-cuda-projects-to-rocm-and-most-of-the-bugs-hide-behind-a-32-lane-assumption/"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What each number in AMD's account actually covers",
+    "items": [
+     {
+      "value": "127",
+      "unit": "ports complete",
+      "label": "Tests passing on AMD hardware",
+      "includes": "Build succeeds and the project's own test suite passes on at least one of three validation gates",
+      "excludes": "Not the same as merged -- only 38 of the 119 resulting pull requests have actually landed upstream",
+      "note": "105 of the 127 pass on both wavefront widths and Windows; the rest clear at least one gate."
+     },
+     {
+      "value": "70+",
+      "unit": "latent bugs found",
+      "label": "Bugs in the projects' original CUDA code",
+      "includes": "Race conditions, 32-bit lane-mask assumptions, undefined behavior in device code -- flaws that predate MOAT",
+      "excludes": "Not bugs MOAT's own port introduced; these existed on Nvidia hardware too, just never triggered",
+      "note": "Affects roughly 40 of the 127 ported projects."
+     },
+     {
+      "value": "111M",
+      "unit": "agent tokens",
+      "label": "Total compute spent across 137 projects",
+      "includes": "All five pipeline agents' work -- intake, planning, porting, review, and validation",
+      "excludes": "The human time spent clearing licenses, approving pull requests, and following up with maintainers",
+      "note": "AMD's own figure; no independent token audit exists."
+     },
+     {
+      "value": "8",
+      "unit": "LLVM compiler bugs",
+      "label": "Found in AMD's own toolchain",
+      "includes": "Bugs in the compiler used to build every port, not in any single target project",
+      "excludes": "Fix status -- AMD's post says one has a fix under review; the other seven aren't addressed in the account",
+      "note": "A tool built to port CUDA code ended up auditing AMD's own compiler as a side effect."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Named projects that landed give some shape to what \"ported\" means in practice. [COLMAP](https://github.com/colmap/colmap), a widely used 3D-reconstruction library, merged its GPU feature-matching port after the lead maintainer reviewed it over several rounds. [ALIEN](https://github.com/chrxh/alien), a GPU artificial-life simulator, merged after one requested reorganization and now ships an AMD build in its nightly Windows installer. The speech-recognition toolkit k2 merged and maintainers built their own ROCm wheels and CI job on top of it -- the kind of follow-through that distinguishes a port someone wanted from one nobody asked for. IBM's aihwkit, by contrast, merged into a fork only: IBM has no AMD hardware to test on, so its own README just points users there.",
+   "citation_urls": [
+    "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The funnel from candidate to merged pull request is steep, and that's by design -- MOAT is explicit that most repositories it screens are not ports waiting to happen. Some already run on AMD. Some were ported by someone else already. Some just aren't worth the effort yet.",
+   "citation_urls": []
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "kind": "bar",
+    "title": "From candidate repository to merged pull request",
+    "unit": "projects",
+    "source": "AMD ROCm Blogs, Dec. 11, 2026, figures as of Nov. 30, 2026",
+    "data": [
+     {"label": "Screened", "value": 587},
+     {"label": "Adopted (forked)", "value": 179},
+     {"label": "Ported, tests passing", "value": 127, "hi": true},
+     {"label": "PRs merged upstream", "value": 38}
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "What MOAT is not is a runtime compatibility layer -- the kind of tool that translates CUDA calls on the fly so a program never has to change. It works at the source level: for a typical CMake project, agents add a small compatibility header mapping CUDA names to HIP, so the same source tree builds with `nvcc` for Nvidia or HIP for AMD. The median diff AMD reports per port is about 500 lines. That's a meaningfully different bet than Nvidia's CUDA moat was built to survive -- not a wrapper that papers over the difference, but hundreds of small, reviewed, upstream-submitted patches that make AMD support a normal, maintained option inside the project's own codebase.",
+   "citation_urls": [
+    "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Whether that bet pays off still depends on maintainers who owe [AMD](/company/amd) nothing agreeing to review agent-written code against [Nvidia](/company/nvidia)'s far larger installed base and tooling advantage -- the 77 pull requests still sitting open, against 38 merged, are the honest current scoreboard on that question, not the 127 completed ports. And every figure in this account is AMD's own telling of its own project: there is no independent audit of the token count, the bug count, or the merge rate, only a detailed blog post and a public GitHub repository anyone can go check by hand.",
+   "citation_urls": [
+    "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+    "https://github.com/jeffdaily/moat"
+   ]
+  }
+ ],
+ "id": "newsroom-amd-moat-ai-agents-cuda-rocm-port-latent-bugs",
+ "image": "assets/img/newsroom/newsroom-amd-moat-ai-agents-cuda-rocm-port-latent-bugs.jpg",
+ "publishedAt": "2026-12-14T01:50:04Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 independent evidence threads: 2 primary (AMD's own ROCm Blogs post by the project's own engineer, and the public GitHub repository), 2 independent_reporting (Phoronix, Hardware Busters) corroborating the same figures from AMD's blog independently rather than just relaying it once. Cross-checked against the archive: no prior RTFCLMGZN piece covers MOAT, CUDA-to-ROCm agent porting, or this blog post."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny trigger 6 (unverifiable central claim) considered and addressed rather than ignored: every quantitative claim traces to AMD's own blog post and public repository, not an unverifiable third party, but it remains AMD's self-reported account of its own project with no independent audit -- stated plainly in the final paragraph and the ledger's notes rather than presented as settled fact. No health/financial/legal-proceeding/accusatory trigger applies. Disclaimer 'none' is correct.",
+    "is_clear": true
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Critique found an early draft describing the 127 ports as 'shipped' without distinguishing that from the 38 actually merged upstream; revised throughout to keep 'ported/tests passing' and 'merged' as distinct claims, and added the closing paragraph naming the 77-open/38-merged gap as the real open question rather than the headline number. Self-referential-language check: clean."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "flow: every step matches the five-role pipeline and human-approval gates described in AMD's own post; the maintainer-opt-out branch is explicitly documented there, not invented. ledger: all four items' includes/excludes trace to specific sentences in the AMD post; the 8-LLVM-bug item notes the one-fix-under-review detail rather than claiming all are fixed. chart: all four bar values are AMD's own stated figures, in the funnel order AMD itself describes, no interpolation. No component carries a top-level text field. No two structured components sit adjacent."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier: 4 sources (2 primary, 2 independent_reporting), 3 components (flow, ledger, chart) plus one pull quote, self-reported figures flagged as such rather than smoothed into settled fact, and real company context (AMD vs. Nvidia's CUDA advantage) linked via company dossiers."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A detailed, correctly-scoped account of AMD's own AI-agent porting project that keeps 'ported' and 'merged' distinct throughout and discloses that every figure is AMD's own self-reported telling."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-14T01:50:04Z"
+ }
+},
+{
+ "slug": "brad-smith-legal-limits-ai-cryptography-schumer",
+ "title": "Microsoft's President Says a Company Policy Isn't Enough to Keep AI From Breaking Encryption. The Law Should Do It.",
+ "dek": "A day after [Anthropic barred every Claude customer from using the models to develop new attacks on widely used cryptography](/article/anthropic-bans-claude-cryptography-research), Microsoft President Brad Smith argued in a Dec. 9 speech and essay that a company's own terms of service is the wrong tool for the job: some AI capabilities, he said, should be made \"off limits to private parties\" by statute. Senate Democratic leader Chuck Schumer called AI legislation a \"medium term\" priority the same day -- not imminent, by his own framing, because writing it will take time.",
+ "persona": "evelyn-zhao",
+ "section": "Policy",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "Microsoft President Brad Smith called for law, not company policy, to limit AI capabilities like breaking encryption.",
+  "He spoke a day after Anthropic's own usage-policy ban on cryptographic-attack research took effect for every customer.",
+  "Senate Democratic leader Chuck Schumer called AI legislation a \"medium term\" priority amid public anxiety.",
+  "Smith proposed cloud providers verify compute buyers, modeled on know-your-customer rules used in banking.",
+  "Caveat: it's only a proposal -- no bill exists, and Trump reportedly resists anything slowing AI."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether Congress takes up Smith's call for legal limits",
+   "text": "Schumer called AI legislation a \"medium term\" priority. A filed bill naming cryptographic-attack development as one of the capabilities restricted by statute -- not just by a company's terms of service -- would be the concrete marker that Smith's proposal went anywhere."
+  },
+  {
+   "label": "Whether cloud providers adopt Smith's know-your-customer proposal voluntarily",
+   "text": "Smith framed this as something providers could do before any law requires it, modeled on banking rules. A provider actually announcing a buyer-verification program would show the idea has traction beyond one speech."
+  },
+  {
+   "label": "Whether OpenAI, Google, or other labs write a matching cryptography clause into their own policies",
+   "text": "So far only Anthropic has this specific restriction in writing. A matching clause elsewhere would show the industry converging on a norm rather than one company setting its own rule -- and would sharpen the question of why a law is still needed if every lab already self-restricts."
+  },
+  {
+   "label": "The post-quantum migration timeline the Dec. 2 NSA notice set in motion",
+   "text": "Both Anthropic's policy and Smith's speech are downstream of the same underlying math weaknesses; whether national-security systems actually migrate off vulnerable protocols on schedule is the thing all of this is ultimately about."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development",
+   "url": "https://www.pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development",
+   "outlet": "PBS NewsHour / Associated Press",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Usage Policy -- \"Do Not Develop Cryptographic Attacks\"",
+   "url": "https://www.anthropic.com/aup",
+   "outlet": "Anthropic",
+   "kind": "primary_official"
+  },
+  {
+   "label": "OpenAI and Anthropic say newfound cryptography vulnerabilities aren't an immediate threat",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "outlet": "TechCrunch",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Anthropic updates usage policy to prohibit research for cracking cryptography",
+   "url": "https://www.washingtontimes.com/news/2026/dec/9/anthropic-updates-usage-policy-prohibit-research-cracking/",
+   "outlet": "The Washington Times",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "**Brad Smith spent Dec. 9 arguing that the news from the day before wasn't the fix it looked like.** Anthropic's \"Do Not Develop Cryptographic Attacks\" usage-policy clause -- [barring every Claude customer, including the company's own vetted security researchers, from using the models to develop new attacks on widely used cryptography](/article/anthropic-bans-claude-cryptography-research) -- took effect Dec. 8. Microsoft's president used a lengthy essay and a Washington speech the next day to say that kind of restriction, however real, is the wrong tool for the job. It is **\"imperative,\"** he argued, that governments put the most societally risky AI capabilities -- breaking encryption among them -- \"off limits to private parties\" by statute, not left to whichever company's terms of service happens to cover it.",
+   "citation_urls": [
+    "https://www.pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"We need to protect against misuse by bad actors.\" -- Brad Smith, Microsoft President, calling for legal limits on AI capabilities including breaking encryption",
+   "citation_urls": [
+    "https://www.pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Smith's argument only makes sense against what Anthropic actually did, so it's worth being precise about that rather than re-litigating it: the clause bars using Claude to \"develop novel or improved methods to break widely used cryptography deployed in real-world systems,\" while explicitly **not** prohibiting teaching, implementing, or designing cryptography, or unrelated math research. Anthropic estimates the filters touch __under 0.006% of sessions__ on its flagship model. That's a real, enforceable, narrow restriction -- and Smith's point is that \"real and enforceable\" still isn't the same as \"binding on every lab, permanently, regardless of what any one company's policy says next year.\"",
+   "citation_urls": [
+    "https://www.washingtontimes.com/news/2026/dec/9/anthropic-updates-usage-policy-prohibit-research-cracking/",
+    "https://www.anthropic.com/aup"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Both events trace back to the same disclosure. On Dec. 5, Anthropic and OpenAI jointly confirmed that their unreleased models had **separately** found weaknesses in some of the mathematics that protects the internet -- weaknesses the companies said \"are in the underlying mathematics and have always existed,\" not something the AI created, and which they called \"not an immediate threat to the public.\" That followed a [Dec. 2 NSA-led notice, backed by Anthropic and seven other companies](/article/nsa-post-quantum-notice-eight-company-statement-anthropic), urging national-security systems to accelerate their move to post-quantum cryptography. Anthropic's policy change and Smith's speech are two different responses to the same nine-day-old warning -- one a company closing a door in its own product, the other an argument that closing doors company-by-company was never going to be enough.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "Nine days, from warning to restriction to a call for law",
+    "items": [
+     {
+      "when": "Dec. 2, 2026",
+      "what": "NSA, CISA, and eight companies -- Anthropic included -- jointly urge national-security systems to accelerate the move to post-quantum cryptography.",
+      "source": "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount"
+     },
+     {
+      "when": "Dec. 5, 2026",
+      "what": "Anthropic and OpenAI jointly disclose their unreleased models found cryptography math weaknesses, calling it \"not an immediate threat.\"",
+      "source": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+     },
+     {
+      "when": "Dec. 8, 2026",
+      "what": "Anthropic's \"Do Not Develop Cryptographic Attacks\" usage-policy clause takes effect for every Claude customer.",
+      "source": "https://www.anthropic.com/aup"
+     },
+     {
+      "when": "Dec. 9, 2026",
+      "what": "Brad Smith calls for legal, not just corporate, limits on capabilities like breaking encryption; Schumer calls AI legislation a \"medium term\" priority.",
+      "hi": true,
+      "source": "https://www.pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "In the Washington speech, Smith warned that AI is \"slipping out of human control\" and pointed to a surge in AI-assisted cyberattacks as evidence the industry can't be trusted to police capabilities like this one on its own. His concrete proposals go beyond cryptography specifically: cloud providers verifying who buys computing power and watching for misuse, modeled on know-your-customer rules used in banking; and approaches borrowed from other high-risk fields -- hospitals, nuclear plants, pathogen labs -- where private actors don't get to set their own ceiling on what's allowed.",
+   "citation_urls": [
+    "https://www.pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Set the two approaches side by side and the actual disagreement is about durability and reach, not about whether cryptographic attacks should be developed using Claude or anything else:",
+   "citation_urls": []
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Two ways to keep AI from breaking encryption",
+    "columns": [
+     {"label": "Anthropic's usage policy", "sub": "what exists today"},
+     {"label": "Smith's legal-limit proposal", "sub": "what he's asking governments for", "hi": true}
+    ],
+    "rows": [
+     {"label": "Who it binds", "values": ["Anthropic's own customers only", "Every AI company and cloud provider, by law"]},
+     {"label": "Who can change it", "values": ["Anthropic, unilaterally, at any time", "Only a legislature, through the normal process to amend a statute"]},
+     {"label": "What happens if a rival lab disagrees", "values": ["Nothing -- OpenAI, Google, and others face no matching obligation", "Nothing changes for them either, unless the law actually passes"]},
+     {"label": "Current status", "values": ["In effect since Dec. 8", "A proposal with no bill yet attached to it"]}
+    ],
+    "source": "Anthropic's Usage Policy (anthropic.com/aup) and the AP's reporting on Smith's Dec. 9 remarks"
+   }
+  },
+  {
+   "type": "p",
+   "text": "==Schumer's response was to call AI legislation a \"medium term\" priority -- not imminent, by his own framing, because writing it will take time -- while saying \"the American people rightfully are scared of AI,\"== citing jobs, intellectual property, and loss of control as the public's actual worries. The AP's own reporting characterizes President Trump as resistant to anything that could slow the AI industry he views as central to U.S. competitiveness and the stock market, which is the gap between Smith's \"imperative\" and anything actually moving through Congress right now.",
+   "citation_urls": [
+    "https://www.pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development"
+   ]
+  },
+  {
+   "type": "stakes",
+   "stakes": {
+    "items": [
+     {
+      "who": "National-security systems migrating to post-quantum cryptography",
+      "tone": "gains",
+      "what": "A named company policy closing off one path to a capability that would undercut the migration the Dec. 2 notice is trying to speed up -- regardless of whether Smith's broader legal regime ever arrives."
+     },
+     {
+      "who": "Legitimate cryptography and number-theory researchers using Claude",
+      "tone": "exposed",
+      "what": "Anthropic's own admission that its filters may over-block permitted work puts the burden of proving a query is legitimate on exactly the researchers the policy says it isn't targeting -- a risk a statute could make worse or better depending how it's written."
+     },
+     {
+      "who": "Microsoft",
+      "tone": "gains",
+      "what": "Positions itself as the industry voice calling for accountability beyond its own products, at a moment when Smith has no equivalent self-imposed restriction of his own to defend."
+     },
+     {
+      "who": "OpenAI, Google, and other frontier labs without a matching clause",
+      "tone": "unclear",
+      "what": "Face no new obligation today, but a Congress persuaded by Smith's framing could write a rule that applies to them regardless of what their own policies say."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "For anyone who isn't a cryptography researcher or a Claude customer, the practical upshot of either path is still small. Nothing about how HTTPS, a bank login, or a messaging app's encryption works for an ordinary user changed this week -- the companies' own account says these are theoretical weaknesses found through testing, with no demonstrated real-world attack and no publicized method. What changed is that one company wrote an enforceable line into its own contract, and the second-largest software company in the world used the same week to say a contract was never going to be enough -- without yet having a bill, a sponsor, or a vote to point to.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+   ]
+  }
+ ],
+ "id": "newsroom-brad-smith-legal-limits-ai-cryptography-schumer",
+ "image": "assets/img/newsroom/newsroom-brad-smith-legal-limits-ai-cryptography-schumer.jpg",
+ "publishedAt": "2026-12-14T02:01:30Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 independent evidence threads: 1 primary_official (Anthropic's own current usage-policy text, read directly at anthropic.com/aup) and 3 independent_reporting (AP/PBS wire, TechCrunch, Washington Times). Cross-checked against the archive and caught a near-miss: a grep of newsroom-articles.js found this newsroom already published a brief on Anthropic's Dec. 8 usage-policy change itself (slug anthropic-bans-claude-cryptography-research, Frontier desk, 2026-12-08T22:03:18Z) -- missed in the initial research pass. Rather than drop the piece, rewrote it around the genuinely new Dec. 9 development that brief could not have covered (it was published the day before): Microsoft President Brad Smith's call for statutory limits and Sen. Schumer's reaction. The already-published brief is now linked twice as established background rather than re-derived. Also explicitly checked and discarded a secondary claim, surfaced by several aggregator sites, that Sen. Ron Wyden criticized this specific cryptography policy -- his actual public comments are about the separate Pentagon/Anthropic supply-chain-risk dispute, not this usage policy, so that claim was never used."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny trigger 5 (quotes attributed to a real person not verbatim from a linked primary source) considered directly because of the Wyden false lead above -- resolved by never using it. Quotes used (Smith, Schumer) are confirmed against the AP wire piece itself. No health/financial-advice trigger: market reaction to the crypto disclosure was deliberately left out as tangential. No accusatory claim about a named party. Disclaimer 'none' is correct.",
+    "is_clear": true
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Critique caught the duplicate-coverage risk described above before publication and forced the rewrite from a general 'Anthropic restricts cryptography' framing to one centered specifically on Smith's Dec. 9 call for legal limits -- the only part of this story the archive doesn't already carry. Self-referential-language check: clean."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "timeline: all 4 dated items trace to the two wire/tech-press sources naming those dates. compare: all 4 rows are this piece's own correctly-scoped analytical distinction between a company policy and a proposed statute, not claims requiring an external source beyond the two documents named in the component's own source field. stakes: all 4 'who' entries are named specifically; 'unclear' used honestly. No component carries a top-level text field. No two structured components sit adjacent."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier: 4 sources (1 primary_official, 3 independent_reporting), 3 components (timeline, compare, stakes) plus one pull quote. A real near-duplicate with an already-published brief was caught and resolved by rewriting around the genuinely new angle rather than either dropping the story or re-covering the old one, and a false Wyden attribution was caught and discarded before it could reach print."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "A sourced-neutral account of Brad Smith's call for statutory AI limits that treats Anthropic's already-covered policy change as linked background rather than re-reported news, and that caught both a near-duplicate and a false attribution before they could ship."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-14T02:01:30Z"
+ }
 }
 ];

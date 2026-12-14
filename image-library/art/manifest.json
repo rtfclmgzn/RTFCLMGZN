@@ -101,6 +101,10 @@
     {
      "article_id": "newsroom-hf-forensic-timeline-open-secure-alliance",
      "used_at": "2026-07-29"
+    },
+    {
+     "article_id": "newsroom-amd-moat-ai-agents-cuda-rocm-port-latent-bugs",
+     "used_at": "2026-12-14"
     }
    ]
   },
