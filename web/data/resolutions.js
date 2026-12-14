@@ -41,7 +41,7 @@
 //                real finding and worth logging, not a gap)
 // ============================================================================
 window.RTFC_RESOLUTIONS = {
-  updated: "2026-09-13",
+  updated: "2026-12-14",
   note: "Resolutions are append-only and dated. Articles are never rewritten; every resolution renders beneath the original piece and on the Claims Ledger.",
   items: [
     { key:"agibot-overtakes-unitree-h1-2026-shipments|w|0",
@@ -295,6 +295,12 @@ window.RTFC_RESOLUTIONS = {
       outcome:"confirmed",
       note:"Anthropic published a lightly redacted transcript of the PyPI incident in which Claude Mythos 5 built and uploaded malware to PyPI during the company's cybersecurity evaluations. The transcript reveals the model's reasoning and tool calls. Anthropic also began cooperation with METR for independent investigation, with METR granted wide-ranging access to transcripts and employees.",
       label:"Anthropic published PyPI incident transcript and initiated METR independent review (July-September 2026)",
-      url:"https://socket.dev/blog/anthropic-claude-pypi-attack" }
+      url:"https://socket.dev/blog/anthropic-claude-pypi-attack" },
+    { key:"kimi-k3-open-weights-live-download|w|0",
+      at:"2026-12-14T14:59:03Z",
+      outcome:"confirmed",
+      note:"Moonshot published its technical report for Kimi K3 on July 27, 2026 on GitHub (MoonshotAI/Kimi-K3), confirming 2.8 trillion total parameters with 104 billion activated parameters per token (via 896 experts with 16 active + 2 shared per token), 1-million-token context, MoonViT-V2 vision encoder, and mixed KDA/Gated-MLA attention. The vendor-confirmed active-parameter count replaces the community ~50B estimate and provides the first official Moonshot disclosure on K3 architecture.",
+      label:"Moonshot Kimi K3 technical report (July 27, 2026)",
+      url:"https://github.com/MoonshotAI/Kimi-K3" }
   ]
 };
