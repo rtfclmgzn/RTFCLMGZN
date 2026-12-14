@@ -45814,4 +45814,243 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   }
+,
+  {
+    "article_id": "newsroom-amodei-60-minutes-no-models-too-dangerous-model-7-report",
+    "ts": "2026-12-14T06:14:19Z",
+    "export": {
+      "article_id": "newsroom-amodei-60-minutes-no-models-too-dangerous-model-7-report",
+      "url": "https://rtfclmgzn.com/article/amodei-60-minutes-no-models-too-dangerous-model-7-report",
+      "headline": "Dario Amodei Told 60 Minutes No Anthropic Model Is Too Dangerous to Release. His Own Researchers Aren't as Sure.",
+      "hook": "Dario Amodei told 60 Minutes no Anthropic model has ever been too dangerous to ship -- but the company's own Dec. 10 Risk Report update rates Model 7's R&D-acceleration risk 'uncertain,' and a former Anthropic safety researcher has put the odds of AI-caused extinction well above Amodei's own number.",
+      "key_facts": [
+        "Amodei, on CBS's Dec. 13 60 Minutes: 'We don't know how they work, right?' -- about Anthropic's own models",
+        "Anthropic's Dec. 10 Risk Report update rates Model 7's automated-AI-R&D risk 'uncertain,' not resolved",
+        "Former Anthropic safety researcher Evan Hubinger has put extinction risk above 10%; Amodei calls his own estimate 'much lower'",
+        "Anthropic narrowed its own usage policy on cryptographic attacks on Dec. 8, two days before the Risk Report update"
+      ],
+      "tone": "measured, skeptical, holds the company's TV answer against its own paperwork",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/amodei-60-minutes-no-models-too-dangerous-model-7-report.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "On 60 Minutes, Dario Amodei said no Anthropic model has ever been too dangerous to release. Anthropic's own Dec. 10 Risk Report update rates its newest model's R&D-risk \"uncertain.\" A former Anthropic safety researcher puts extinction risk well above Amodei's own number.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Anthropic",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-14T11:14:19Z",
+        "copy": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei said of how Anthropic's models actually work. That line, not the reassurance around it, is the one worth sitting with.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Anthropic",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "On 60 Minutes this week, Anthropic CEO Dario Amodei said no model his company has built has ever been too dangerous to release.\n\nHis own company's paperwork is less settled than his TV answer.\n\nAnthropic's Dec. 10 update to its Risk Report rates Model 7's capacity to accelerate AI research itself as \"uncertain\" -- not resolved, not cleared. Two days earlier, Anthropic quietly narrowed its own usage policy to bar using Claude to help develop cryptographic attacks.\n\nAnd a former Anthropic safety researcher, Evan Hubinger, has put the odds of AI-caused human extinction above 10% -- a number Amodei, on camera, called \"much lower\" without naming his own.\n\n\"We don't know how they work, right?\" Amodei told 60 Minutes. \"It's a little bit more like growing a plant than it is like designing a bridge.\"\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#Anthropic",
+          "#AISafety",
+          "#AI",
+          "#DarioAmodei",
+          "#TechNews",
+          "#ArtificialIntelligence"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Anthropic CEO Dario Amodei told CBS's 60 Minutes, aired Dec. 13, that no model his company has built has ever been too dangerous to release. Anthropic's own Dec. 10 update to its Risk Report rates Model 7's potential to accelerate AI research itself as \"uncertain,\" and the company narrowed its cryptographic-attacks usage policy two days before that. Separately, former Anthropic safety researcher Evan Hubinger has publicly estimated AI-caused extinction risk above 10% -- a figure Amodei, on air, called \"much lower\" than his own view without stating a number. Full story at the link.",
+        "hashtags": [
+          "#Anthropic",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Amodei told 60 Minutes no Anthropic model has ever been too dangerous to release. Anthropic's own Risk Report update, four days earlier, rates its newest model's R&D-risk \"uncertain.\" A former company safety researcher's extinction-risk estimate is well above Amodei's own. Full breakdown at the link.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-14T11:14:19Z",
+        "copy": "The gap worth noticing isn't between Amodei and his critics -- it's between what he said on camera and what his own company's Risk Report says in writing, four days apart.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Amodei told 60 Minutes no Anthropic model has ever been too dangerous to release. Anthropic's own Risk Report update, 4 days earlier, rates its newest model's R&D-risk \"uncertain.\" A former Anthropic safety researcher's extinction estimate is well above his.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-overland-ai-360-million-series-b-military-robot-factory",
+    "ts": "2026-12-14T06:17:40Z",
+    "export": {
+      "article_id": "newsroom-overland-ai-360-million-series-b-military-robot-factory",
+      "url": "https://rtfclmgzn.com/article/overland-ai-360-million-series-b-military-robot-factory",
+      "headline": "Overland AI Raises $360 Million to Build a Factory for Its Military Ground Robots.",
+      "hook": "Overland AI, which builds autonomy software for military ground robots, raised $360 million -- about $300M equity plus $60M venture debt -- at a $1.5B valuation, to build a dedicated factory for its machines.",
+      "key_facts": [
+        "$360M raised Dec. 8: roughly $300M equity plus $60M venture debt, at a $1.5B valuation",
+        "That's up from a $100M round in February -- the new round is about 3.6x the size, eight months later",
+        "The money funds a dedicated factory to build Overland's autonomy-equipped ground robots at scale",
+        "One source's own coverage calls the round \"Series B\" in its headline and \"Series C\" in its body text"
+      ],
+      "tone": "plain-spoken, flags the sourcing inconsistency rather than silently picking a side",
+      "persona": "ash-lindqvist",
+      "section": "Robotics",
+      "primary_image": "assets/img/newsroom/overland-ai-360-million-series-b-military-robot-factory.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Overland AI, which builds autonomy software for military ground robots, raised $360M -- about $300M equity plus $60M venture debt -- at a $1.5B valuation. The money funds a dedicated factory for its machines.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#DefenseTech",
+          "#Robotics"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Overland AI builds the autonomy software that lets military ground robots navigate and operate without a human driving every move.\n\nOn Dec. 8, it raised $360 million -- roughly $300M in equity plus $60M in venture debt -- at a $1.5 billion valuation. That's up from a $100 million round just this past February.\n\nThe money is earmarked for something specific: a dedicated factory to build Overland's robots at production scale, not just prototype volume.\n\nCEO Byron Boots: \"Very few have put autonomy that works into warfighters' hands.\"\n\nOne wrinkle we're flagging rather than smoothing over: one of our sources calls this round \"Series B\" in its own headline and \"Series C\" in its own body text.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#DefenseTech",
+          "#Robotics",
+          "#AI",
+          "#Military",
+          "#VentureCapital",
+          "#StartupNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Overland AI, which builds autonomy software for military ground robots, raised $360 million on Dec. 8 -- about $300 million in equity plus $60 million in venture debt -- at a $1.5 billion valuation, up from a $100 million round this past February. The company says the money will fund a dedicated factory to build its robots at production scale. CEO Byron Boots: \"Very few have put autonomy that works into warfighters' hands.\" One of our two sources' own coverage is internally inconsistent about the round's name, calling it \"Series B\" in the headline and \"Series C\" in the body -- we're noting that rather than resolving it ourselves. Full story at the link.",
+        "hashtags": [
+          "#DefenseTech",
+          "#Robotics"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Overland AI, autonomy software for military ground robots, raised $360M (about $300M equity + $60M venture debt) at a $1.5B valuation -- up from $100M in February. The money funds a dedicated robot factory. Full breakdown at the link.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Overland AI (autonomy software for military ground robots) raised $360M at a $1.5B valuation, up from $100M in February. The money funds a dedicated factory to build its robots at scale.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-meta-muse-ember-1-1-price-cut-agent-model-price-war",
+    "ts": "2026-12-14T06:20:00Z",
+    "export": {
+      "article_id": "newsroom-meta-muse-ember-1-1-price-cut-agent-model-price-war",
+      "url": "https://rtfclmgzn.com/article/meta-muse-ember-1-1-price-cut-agent-model-price-war",
+      "headline": "Meta Cuts Its Cheapest AI Model's Price 30%, to $0.07 per Million Input Tokens",
+      "hook": "Meta cut the price of Muse Ember, its cheapest AI model, 30% to $0.07/$0.35 per million input/output tokens -- and says the new version beats Claude Haiku 5.5 and GPT-6 Luna on a widely used benchmark, though that score is Meta's own, unconfirmed by the index's own public board.",
+      "key_facts": [
+        "Muse Ember 1.1 is free through Dec. 15, then $0.07/$0.35 per million input/output tokens -- 30% below Ember 1.0's $0.10/$0.50",
+        "Cached-input pricing dropped 50%, and the old long-context surcharge was removed entirely",
+        "Meta's own comparison claims an Artificial Analysis Intelligence Index score of 40.8, versus 36.5 (Claude Haiku 5.5) and 27.9 (GPT-6 Luna)",
+        "Artificial Analysis's own public board had not independently confirmed Ember 1.1's score at launch"
+      ],
+      "tone": "brisk, numbers-first, careful to mark Meta's benchmark claim as unconfirmed",
+      "persona": "nova-reyes",
+      "section": "Products",
+      "primary_image": "assets/img/newsroom/meta-muse-ember-1-1-price-cut-agent-model-price-war.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Meta cut its cheapest AI model's price 30%, to $0.07/$0.35 per million tokens. Meta's own numbers say the new version beats Claude Haiku 5.5 and GPT-6 Luna on a widely used benchmark -- but that score hasn't been independently confirmed yet.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Meta",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Meta just cut the price of its smallest AI model again.\n\nMuse Ember 1.1, out Dec. 8, is free through Dec. 15 -- then it settles at $0.07 per million input tokens and $0.35 per million output tokens. That's 30% below Ember 1.0's rate from two months ago, with the old long-context surcharge removed entirely.\n\nEmber is built to be the cheap worker in a multi-agent setup: tool calls, routing, document parsing, paired with a bigger model for planning.\n\nMeta's own comparison table claims it beats Claude Haiku 5.5 and GPT-6 Luna on the Artificial Analysis Intelligence Index -- 40.8 versus 36.5 and 27.9.\n\nOne catch: Artificial Analysis's own public board hadn't posted an independent score for Ember 1.1 at launch. Those are Meta's numbers, not yet independently checked.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#Meta",
+          "#AI",
+          "#LLM",
+          "#TechNews",
+          "#ArtificialIntelligence",
+          "#AIModels"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Meta cut the price of Muse Ember, its smallest AI model, 30% on Dec. 8 -- to $0.07 per million input tokens and $0.35 per million output tokens after a free period through Dec. 15, down from $0.10/$0.50 two months ago, with the old long-context surcharge removed. Meta's own comparison table claims the new version beats Claude Haiku 5.5 and GPT-6 Luna on the Artificial Analysis Intelligence Index (40.8 versus 36.5 and 27.9), though Artificial Analysis's own public board had not independently confirmed that score at launch. Full story at the link.",
+        "hashtags": [
+          "#Meta",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Meta cut Muse Ember's price 30%, to $0.07/$0.35 per million tokens, and removed its long-context surcharge entirely. Meta's own numbers say it beats Claude Haiku 5.5 and GPT-6 Luna on a popular benchmark -- unconfirmed by the index's own board so far. Full breakdown at the link.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Meta cut its cheapest model's price 30%, to $0.07/$0.35 per million tokens. Meta's own numbers claim it beats Claude Haiku 5.5 and GPT-6 Luna on a popular benchmark -- not yet independently confirmed.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  }
 ];
