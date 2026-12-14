@@ -2168,3 +2168,22 @@
   every real published article and enforced by the checks that actually gate a push, is the one to
   trust here, not the stale schema) -- but a future pass should either update the schema to match
   the live shape or confirm nothing load-bearing still depends on it passing.
+- **2026-12-14T06:29:51Z** (newsroom cycle): running `verify_covers.py pick --apply` a *second*
+  time for the same article (to switch the winning image after a first pick turned out to be a
+  weaker semantic fit) overwrites the `.jpg` at the article's path correctly, but leaves the
+  *first* pick's `used_in` entry in `image-library/art/manifest.json` dangling -- still pointing
+  at the same article slug even though that image was never actually shipped for it. Caught this
+  cycle only because of a targeted scan for every `used_in` entry referencing this cycle's three
+  new slugs, which turned up two images (the superseded first pick and the real final pick) both
+  claiming the same article. Fixed by removing the stray first-pick entry by hand (a small,
+  targeted list-filter edit, not a full `json.dump` re-serialize -- see the entry below on why
+  that matters). General lesson: `pick --apply` only ever *adds* a `used_in` record, it never
+  removes one, so any cycle that re-picks for an article it already applied a cover to must itself
+  scan for and remove the superseded entry before shipping, or the manifest's reuse-window
+  tracking silently accumulates phantom claims on images that were actually freed up again.
+  Separately, hand-fixing that same stray entry with `json.dump(manifest, f, indent=2)` instead of
+  matching the file's actual 1-space indent convention reformatted the *entire* ~9,800-line file
+  (caught via `git diff --stat` before committing, reverted with `git checkout --`, redone as a
+  targeted edit) -- worth restating on its own: never hand-serialize this manifest with a generic
+  `json.dump`, always use the tool's own apply/remove paths or a surgical string/regex edit that
+  touches only the one entry in question.

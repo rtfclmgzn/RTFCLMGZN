@@ -2763,6 +2763,31 @@ this order, and mark it done here.
    a non-path placeholder in a new article's `image` field, even temporarily,
    while any cover tool might read the live store in between.
 
+   PARTIAL, checked (2026-12-14T06:29:51Z cycle) -- re-checked before writing,
+   since this cycle's own three articles (a Frontier synthesis reconciling
+   Dario Amodei's 60 Minutes "no model is too dangerous" answer against
+   Anthropic's own Model 7 Risk Report update, a Robotics brief on Overland
+   AI's $360M funding round, and a Products brief on Meta's Muse Ember 1.1
+   price cut -- see this cycle's §6 report) plus the full §3c/§3d/§4b/§4c/§4d
+   passes were already the required work. §3c's own candidate search
+   (component-floor check) again found zero articles below their format's
+   floor, consistent with every entry since the archive backfill was
+   declared complete 2026-12-08. No new `primer-issue.js`-only candidate
+   found this cycle. Both structural blockers unchanged, re-confirmed by
+   reading the files directly: `ALLOWED_PREFIXES` in `verify_publish_surface.py`
+   still reads `("web/", "docs/operations/releases/",
+   "image-library/art/manifest.json")` (`functions/` and `newsroom/` both
+   absent), and `which wrangler` plus an env scan for Cloudflare credentials
+   both come up empty on this runner. Same two §3e/§3f next steps as every
+   entry since 2026-08-30, still open. Separately hit, and fixed in-cycle:
+   re-running `verify_covers.py pick --apply` for the same article (to
+   switch the winning cover) left a stray duplicate `used_in` manifest entry
+   for the superseded image; found via a targeted scan and removed by hand
+   with a surgical edit rather than a full `json.dump` re-serialize (an
+   earlier attempt at the latter produced a ~9,800-line spurious diff,
+   reverted before committing) -- full detail in living-notes.md, dated
+   this cycle.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -3618,6 +3643,16 @@ in `verify_publish_surface.py` still reads `("web/", "docs/operations/releases/"
 absent), `find . -iname "issue-001.json"` still returns nothing, and `which
 wrangler` returns nothing on this runner. No item worked. Same two next steps
 as every entry since 2026-08-30, still open.
+
+**Status (2026-12-14T06:29:51Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own three articles (see the §3e entry above) plus the
+full §3c/§3d/§4b/§4c/§4d passes were already the required work.
+`ALLOWED_PREFIXES` in `verify_publish_surface.py` still reads `("web/",
+"docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
+still returns nothing, and `which wrangler` plus an env scan for Cloudflare
+credentials both come up empty on this runner. No item worked. Same two
+next steps as every entry since 2026-08-30, still open.
 
 ### Standing rule for every FUTURE issue (effective immediately)
 
