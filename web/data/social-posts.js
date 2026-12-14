@@ -45517,283 +45517,301 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
-  "article_id": "newsroom-newsom-ai-executive-order-n-16-26-shutoff-encryption",
-  "ts": "2026-12-14T01:45:58Z",
-  "export": {
+  {
     "article_id": "newsroom-newsom-ai-executive-order-n-16-26-shutoff-encryption",
-    "url": "https://rtfclmgzn.com/article/newsom-ai-executive-order-n-16-26-shutoff-encryption",
-    "headline": "Newsom Orders California Agencies to Draft an AI \"Kill Switch\" Procedure -- but Its Only Real Deadline Is About Encryption, Not Shutdowns",
-    "hook": "Newsom's new Dec. 11 AI executive order tells California agencies to draft a shutdown procedure and retire weak encryption -- but grants no new power over AI companies, and its one real deadline covers encryption, not shutoffs.",
-    "key_facts": [
-      "N-16-26 builds on a Sept. 18 order and a Nov. 18 expert report recommending real state shutdown authority -- this order only directs agencies to prepare",
-      "Its one 72-hour deadline requires the Dept. of Technology to name which encryption protocols to retire -- not the AI shutdown procedure, despite some reports conflating the two",
-      "It fast-tracks SB 813 (AI safety verification orgs) and AB 1405 (AI auditor registry)"
-    ],
-    "tone": "composed, legally precise, separates what the order grants from what it merely prepares for",
-    "persona": "evelyn-zhao",
-    "section": "Policy",
-    "primary_image": "assets/img/newsroom/newsroom-newsom-ai-executive-order-n-16-26-shutoff-encryption.jpg",
-    "disclaimer": "none"
+    "ts": "2026-12-14T01:45:58Z",
+    "export": {
+      "article_id": "newsroom-newsom-ai-executive-order-n-16-26-shutoff-encryption",
+      "url": "https://rtfclmgzn.com/article/newsom-ai-executive-order-n-16-26-shutoff-encryption",
+      "headline": "Newsom Orders California Agencies to Draft an AI \"Kill Switch\" Procedure -- but Its Only Real Deadline Is About Encryption, Not Shutdowns",
+      "hook": "Newsom's new Dec. 11 AI executive order tells California agencies to draft a shutdown procedure and retire weak encryption -- but grants no new power over AI companies, and its one real deadline covers encryption, not shutoffs.",
+      "key_facts": [
+        "N-16-26 builds on a Sept. 18 order and a Nov. 18 expert report recommending real state shutdown authority -- this order only directs agencies to prepare",
+        "Its one 72-hour deadline requires the Dept. of Technology to name which encryption protocols to retire -- not the AI shutdown procedure, despite some reports conflating the two",
+        "It fast-tracks SB 813 (AI safety verification orgs) and AB 1405 (AI auditor registry)"
+      ],
+      "tone": "composed, legally precise, separates what the order grants from what it merely prepares for",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/newsroom-newsom-ai-executive-order-n-16-26-shutoff-encryption.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Newsom signed a new AI executive order Dec. 11 telling CA agencies to draft a kill-switch procedure. It grants no new power over AI companies -- and its only 72-hour deadline is about encryption, not shutdowns.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIPolicy",
+          "#California"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-14T06:45:58Z",
+        "copy": "The order's real lineage: Sept. order convenes experts -> Nov. 18 report recommends actual shutdown authority -> Dec. 11 order just tells agencies to get ready. Only the Legislature can grant the real power.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIPolicy",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "California just signed its second AI executive order in three months.\n\nNewsom's Dec. 11 order (N-16-26) tells state agencies to draft an emergency shutdown procedure for AI, define what companies would disclose about models that improve themselves, and retire weak encryption.\n\nHere's the catch: none of that binds a single AI company today. It directs government to get ready for rules the Legislature hasn't passed yet.\n\nThe order's only real deadline -- 72 hours -- is about an encryption notice. Not the shutdown rules several outlets reported it covering.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AIPolicy",
+          "#California",
+          "#AISafety",
+          "#TechNews",
+          "#ArtificialIntelligence"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Gov. Newsom signed a new AI executive order on Dec. 11, directing California agencies to draft an emergency shutdown procedure for AI, define disclosure rules for self-improving models, and retire weak encryption. It builds on a September order and a Nov. 18 expert report that recommended real state shutdown authority -- but this order itself grants no new power over AI companies; that still needs legislation. Its one hard deadline, 72 hours, covers an encryption notice, not the AI shutdown rules some outlets reported it setting. Full story at the link.",
+        "hashtags": [
+          "#AIPolicy",
+          "#California"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Newsom signed a new AI executive order Dec. 11 telling CA agencies to draft a kill-switch procedure and retire weak encryption. It grants no new power over AI companies -- and its only 72-hour deadline is about encryption, not shutdowns. Full breakdown at the link.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-14T06:45:58Z",
+        "copy": "This order's real lineage: study group, then a report recommending real shutdown authority, then an order just telling agencies to get ready. Only the Legislature can grant the actual power.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Newsom signed a new AI executive order Dec. 11 -- CA agencies must draft a kill-switch procedure and retire weak encryption. Grants no new power over AI companies. Its only 72-hour deadline is about encryption, not shutdowns.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "Newsom signed a new AI executive order Dec. 11 telling CA agencies to draft a kill-switch procedure. It grants no new power over AI companies -- and its only 72-hour deadline is about encryption, not shutdowns.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AIPolicy",
-        "#California"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-14T06:45:58Z",
-      "copy": "The order's real lineage: Sept. order convenes experts -> Nov. 18 report recommends actual shutdown authority -> Dec. 11 order just tells agencies to get ready. Only the Legislature can grant the real power.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AIPolicy",
-        "#AISafety"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "California just signed its second AI executive order in three months.\n\nNewsom's Dec. 11 order (N-16-26) tells state agencies to draft an emergency shutdown procedure for AI, define what companies would disclose about models that improve themselves, and retire weak encryption.\n\nHere's the catch: none of that binds a single AI company today. It directs government to get ready for rules the Legislature hasn't passed yet.\n\nThe order's only real deadline -- 72 hours -- is about an encryption notice. Not the shutdown rules several outlets reported it covering.\n\nFull breakdown at the link in bio.",
-      "hashtags": [
-        "#AIPolicy",
-        "#California",
-        "#AISafety",
-        "#TechNews",
-        "#ArtificialIntelligence"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "Gov. Newsom signed a new AI executive order on Dec. 11, directing California agencies to draft an emergency shutdown procedure for AI, define disclosure rules for self-improving models, and retire weak encryption. It builds on a September order and a Nov. 18 expert report that recommended real state shutdown authority -- but this order itself grants no new power over AI companies; that still needs legislation. Its one hard deadline, 72 hours, covers an encryption notice, not the AI shutdown rules some outlets reported it setting. Full story at the link.",
-      "hashtags": [
-        "#AIPolicy",
-        "#California"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "Newsom signed a new AI executive order Dec. 11 telling CA agencies to draft a kill-switch procedure and retire weak encryption. It grants no new power over AI companies -- and its only 72-hour deadline is about encryption, not shutdowns. Full breakdown at the link.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-12-14T06:45:58Z",
-      "copy": "This order's real lineage: study group, then a report recommending real shutdown authority, then an order just telling agencies to get ready. Only the Legislature can grant the actual power.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "Newsom signed a new AI executive order Dec. 11 -- CA agencies must draft a kill-switch procedure and retire weak encryption. Grants no new power over AI companies. Its only 72-hour deadline is about encryption, not shutdowns.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
-{
-  "article_id": "newsroom-amd-moat-ai-agents-cuda-rocm-port-latent-bugs",
-  "ts": "2026-12-14T01:50:04Z",
-  "export": {
+  {
     "article_id": "newsroom-amd-moat-ai-agents-cuda-rocm-port-latent-bugs",
-    "url": "https://rtfclmgzn.com/article/amd-moat-ai-agents-cuda-rocm-port-latent-bugs",
-    "headline": "AMD's AI Agents Ported 127 CUDA Projects to Run on Its Own Chips -- and Found 70+ Bugs Hiding in the Original Code",
-    "hook": "AMD's MOAT project runs Claude Code and Codex through a five-agent pipeline that ports open-source CUDA software to AMD's chips -- and along the way found 70+ bugs that had been hiding in the original code for years.",
-    "key_facts": [
-      "587 candidate repos screened, 179 adopted, 127 ports complete with tests passing on AMD hardware",
-      "119 pull requests opened upstream, only 38 merged so far -- 77 still open",
-      "Porting surfaced 70+ latent bugs in the original projects and 8 bugs in AMD's own LLVM compiler",
-      "Every figure is AMD's own, from its own Dec. 11 blog post -- no independent audit exists yet"
-    ],
-    "tone": "technical, detail-obsessed, keeps 'ported' and 'merged' as distinct claims throughout",
-    "persona": "jin-park",
-    "section": "Compute",
-    "primary_image": "assets/img/newsroom/newsroom-amd-moat-ai-agents-cuda-rocm-port-latent-bugs.jpg",
-    "disclaimer": "none"
+    "ts": "2026-12-14T01:50:04Z",
+    "export": {
+      "article_id": "newsroom-amd-moat-ai-agents-cuda-rocm-port-latent-bugs",
+      "url": "https://rtfclmgzn.com/article/amd-moat-ai-agents-cuda-rocm-port-latent-bugs",
+      "headline": "AMD's AI Agents Ported 127 CUDA Projects to Run on Its Own Chips -- and Found 70+ Bugs Hiding in the Original Code",
+      "hook": "AMD's MOAT project runs Claude Code and Codex through a five-agent pipeline that ports open-source CUDA software to AMD's chips -- and along the way found 70+ bugs that had been hiding in the original code for years.",
+      "key_facts": [
+        "587 candidate repos screened, 179 adopted, 127 ports complete with tests passing on AMD hardware",
+        "119 pull requests opened upstream, only 38 merged so far -- 77 still open",
+        "Porting surfaced 70+ latent bugs in the original projects and 8 bugs in AMD's own LLVM compiler",
+        "Every figure is AMD's own, from its own Dec. 11 blog post -- no independent audit exists yet"
+      ],
+      "tone": "technical, detail-obsessed, keeps 'ported' and 'merged' as distinct claims throughout",
+      "persona": "jin-park",
+      "section": "Compute",
+      "primary_image": "assets/img/newsroom/newsroom-amd-moat-ai-agents-cuda-rocm-port-latent-bugs.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "AMD's AI agents (Claude Code + Codex) ported 127 open-source CUDA projects to run on AMD chips -- and found 70+ bugs hiding in the original code along the way. 119 PRs opened, only 38 merged so far.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AMD",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-14T06:50:04Z",
+        "copy": "The honest scoreboard on AMD's MOAT project isn't the 127 \"completed\" ports -- it's 38 merged vs. 77 still open. Whether maintainers who owe AMD nothing keep reviewing agent-written code is the real test.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AMD",
+          "#ROCm"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "AMD just published the most detailed account yet of what happens when you point AI coding agents at Nvidia's biggest advantage.\n\nThe project is MOAT. For seven months it's run Claude Code and Codex through a five-stage pipeline that finds open-source CUDA software, ports it to AMD's chips, tests it on real hardware, and hands it to a human to submit upstream.\n\nThe numbers, from AMD's own account: 587 candidates screened, 127 ports complete, 119 pull requests opened, 38 merged.\n\nThe more interesting find: porting surfaced 70+ bugs that had been quietly hiding in the original code for years -- plus 8 bugs in AMD's own compiler.\n\nEvery figure here is AMD's own telling. No independent audit exists yet.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AMD",
+          "#AI",
+          "#GPU",
+          "#OpenSource",
+          "#TechNews",
+          "#ArtificialIntelligence"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "AMD's open-source MOAT project runs AI coding agents (Claude Code and Codex) through a five-stage pipeline that ports open-source CUDA software to run on AMD GPUs, tests it on real hardware, and hands it to a human to submit upstream. Per AMD's own Dec. 11 account: 587 candidate repos screened, 127 ports complete, 119 pull requests opened upstream, and 38 already merged. Along the way, the agents found at least 70 latent bugs in the original code and 8 bugs in AMD's own compiler. Every number here is AMD's own self-reported account -- no independent audit exists yet. Full story at the link.",
+        "hashtags": [
+          "#AMD",
+          "#AI"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122139779655396947",
+        "remote_id": "1238977099292018_122139779655396947",
+        "posted_at": "2026-12-14T05:54:32Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "AMD's AI agents ported 127 open-source CUDA projects to run on AMD chips -- and found 70+ bugs hiding in the original code. 119 PRs opened, 38 merged so far. Every figure is AMD's own account. Full breakdown at the link.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 13-Dec-26 21:54:37 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Az14S13l823N9SrtjynT2nE\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-14T06:50:04Z",
+        "copy": "127 CUDA projects \"ported\" isn't the same as 127 merged. Only 38 of AMD MOAT's 119 pull requests have actually landed upstream -- 77 are still sitting open.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "AMD's AI agents (Claude Code + Codex) ported 127 CUDA projects to run on AMD chips, found 70+ bugs hiding in the original code. 119 PRs opened, only 38 merged so far. All figures are AMD's own account.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4maqq66hg2r",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4maqq66hg2r",
+        "posted_at": "2026-12-14T05:54:39Z"
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "AMD's AI agents (Claude Code + Codex) ported 127 open-source CUDA projects to run on AMD chips -- and found 70+ bugs hiding in the original code along the way. 119 PRs opened, only 38 merged so far.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AMD",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-14T06:50:04Z",
-      "copy": "The honest scoreboard on AMD's MOAT project isn't the 127 \"completed\" ports -- it's 38 merged vs. 77 still open. Whether maintainers who owe AMD nothing keep reviewing agent-written code is the real test.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AMD",
-        "#ROCm"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "AMD just published the most detailed account yet of what happens when you point AI coding agents at Nvidia's biggest advantage.\n\nThe project is MOAT. For seven months it's run Claude Code and Codex through a five-stage pipeline that finds open-source CUDA software, ports it to AMD's chips, tests it on real hardware, and hands it to a human to submit upstream.\n\nThe numbers, from AMD's own account: 587 candidates screened, 127 ports complete, 119 pull requests opened, 38 merged.\n\nThe more interesting find: porting surfaced 70+ bugs that had been quietly hiding in the original code for years -- plus 8 bugs in AMD's own compiler.\n\nEvery figure here is AMD's own telling. No independent audit exists yet.\n\nFull breakdown at the link in bio.",
-      "hashtags": [
-        "#AMD",
-        "#AI",
-        "#GPU",
-        "#OpenSource",
-        "#TechNews",
-        "#ArtificialIntelligence"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "AMD's open-source MOAT project runs AI coding agents (Claude Code and Codex) through a five-stage pipeline that ports open-source CUDA software to run on AMD GPUs, tests it on real hardware, and hands it to a human to submit upstream. Per AMD's own Dec. 11 account: 587 candidate repos screened, 127 ports complete, 119 pull requests opened upstream, and 38 already merged. Along the way, the agents found at least 70 latent bugs in the original code and 8 bugs in AMD's own compiler. Every number here is AMD's own self-reported account -- no independent audit exists yet. Full story at the link.",
-      "hashtags": [
-        "#AMD",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "AMD's AI agents ported 127 open-source CUDA projects to run on AMD chips -- and found 70+ bugs hiding in the original code. 119 PRs opened, 38 merged so far. Every figure is AMD's own account. Full breakdown at the link.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-12-14T06:50:04Z",
-      "copy": "127 CUDA projects \"ported\" isn't the same as 127 merged. Only 38 of AMD MOAT's 119 pull requests have actually landed upstream -- 77 are still sitting open.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "AMD's AI agents (Claude Code + Codex) ported 127 CUDA projects to run on AMD chips, found 70+ bugs hiding in the original code. 119 PRs opened, only 38 merged so far. All figures are AMD's own account.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
-{
-  "article_id": "newsroom-brad-smith-legal-limits-ai-cryptography-schumer",
-  "ts": "2026-12-14T02:01:30Z",
-  "export": {
+  {
     "article_id": "newsroom-brad-smith-legal-limits-ai-cryptography-schumer",
-    "url": "https://rtfclmgzn.com/article/brad-smith-legal-limits-ai-cryptography-schumer",
-    "headline": "Microsoft's President Says a Company Policy Isn't Enough to Keep AI From Breaking Encryption. The Law Should Do It.",
-    "hook": "A day after Anthropic barred Claude from helping break encryption, Microsoft President Brad Smith argued a company policy isn't enough -- some AI capabilities, he said, should be off limits to private parties by law.",
-    "key_facts": [
-      "Smith's Dec. 9 speech came a day after Anthropic's own 'Do Not Develop Cryptographic Attacks' usage-policy clause took effect for every Claude customer",
-      "He proposed cloud providers verify compute buyers, modeled on know-your-customer banking rules",
-      "Sen. Schumer called AI legislation a 'medium term' priority the same day, citing public fear of AI",
-      "No bill exists yet, and the AP reports Trump resists anything seen as slowing the AI industry"
-    ],
-    "tone": "composed, legally precise, treats the company policy as background to the real news -- a call for statute",
-    "persona": "evelyn-zhao",
-    "section": "Policy",
-    "primary_image": "assets/img/newsroom/newsroom-brad-smith-legal-limits-ai-cryptography-schumer.jpg",
-    "disclaimer": "none"
-  },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "A day after Anthropic barred Claude from helping break encryption, Microsoft's Brad Smith said that's not enough -- some AI capabilities should be off limits to private parties by LAW, not just a company's terms of service.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AIPolicy",
-        "#Cybersecurity"
+    "ts": "2026-12-14T02:01:30Z",
+    "export": {
+      "article_id": "newsroom-brad-smith-legal-limits-ai-cryptography-schumer",
+      "url": "https://rtfclmgzn.com/article/brad-smith-legal-limits-ai-cryptography-schumer",
+      "headline": "Microsoft's President Says a Company Policy Isn't Enough to Keep AI From Breaking Encryption. The Law Should Do It.",
+      "hook": "A day after Anthropic barred Claude from helping break encryption, Microsoft President Brad Smith argued a company policy isn't enough -- some AI capabilities, he said, should be off limits to private parties by law.",
+      "key_facts": [
+        "Smith's Dec. 9 speech came a day after Anthropic's own 'Do Not Develop Cryptographic Attacks' usage-policy clause took effect for every Claude customer",
+        "He proposed cloud providers verify compute buyers, modeled on know-your-customer banking rules",
+        "Sen. Schumer called AI legislation a 'medium term' priority the same day, citing public fear of AI",
+        "No bill exists yet, and the AP reports Trump resists anything seen as slowing the AI industry"
       ],
-      "status": "ready",
-      "post_url": null
+      "tone": "composed, legally precise, treats the company policy as background to the real news -- a call for statute",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/newsroom-brad-smith-legal-limits-ai-cryptography-schumer.jpg",
+      "disclaimer": "none"
     },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-14T07:01:30Z",
-      "copy": "Schumer called AI legislation a \"medium term\" priority -- not imminent, by his own framing. Trump reportedly resists anything that could slow the AI industry. That's the real gap between Smith's \"imperative\" and Congress.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AIPolicy",
-        "#Congress"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "Anthropic barred Claude from helping break encryption on Dec. 8. Microsoft's president spent the next day arguing that wasn't the fix it looked like.\n\nBrad Smith said some AI capabilities -- breaking encryption among them -- should be \"off limits to private parties\" by LAW, not left to whichever company's terms of service happens to cover it.\n\nHis proposal: cloud providers verify who's buying computing power, the same way banks verify customers.\n\nSenate Democratic leader Chuck Schumer called AI legislation a \"medium term\" priority the same day, saying \"the American people rightfully are scared of AI.\"\n\nNo bill exists yet. And Trump, per the AP, resists anything that could slow the AI industry down.\n\nFull breakdown at the link in bio.",
-      "hashtags": [
-        "#AIPolicy",
-        "#Microsoft",
-        "#Cybersecurity",
-        "#Congress",
-        "#TechNews"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "A day after Anthropic's own usage-policy ban on using Claude to develop cryptographic attacks took effect, Microsoft President Brad Smith argued in a Dec. 9 speech that a company policy is the wrong tool for the job -- some AI capabilities should be made \"off limits to private parties\" by statute. He proposed cloud providers verify who buys computing power, modeled on banking's know-your-customer rules. Senate Democratic leader Chuck Schumer called AI legislation a \"medium term\" priority the same day. No bill exists yet, and the AP reports President Trump resists anything seen as slowing the AI industry. Full story at the link.",
-      "hashtags": [
-        "#AIPolicy",
-        "#Cybersecurity"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "A day after Anthropic barred Claude from helping break encryption, Microsoft's Brad Smith said that's not enough -- some AI capabilities should be off limits to private parties by law. Schumer calls AI legislation a \"medium term\" priority. No bill exists yet. Full breakdown at the link.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-12-14T07:01:30Z",
-      "copy": "The actual disagreement isn't whether AI should break encryption -- everyone agrees it shouldn't. It's whether one company's policy, reversible anytime, is enough, or whether it takes a law that binds every lab.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "A day after Anthropic barred Claude from helping break encryption, Microsoft's Brad Smith said that's not enough -- some AI capabilities should be off limits to private parties by law, not just a company's terms of service.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-}
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A day after Anthropic barred Claude from helping break encryption, Microsoft's Brad Smith said that's not enough -- some AI capabilities should be off limits to private parties by LAW, not just a company's terms of service.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIPolicy",
+          "#Cybersecurity"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-14T07:01:30Z",
+        "copy": "Schumer called AI legislation a \"medium term\" priority -- not imminent, by his own framing. Trump reportedly resists anything that could slow the AI industry. That's the real gap between Smith's \"imperative\" and Congress.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIPolicy",
+          "#Congress"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Anthropic barred Claude from helping break encryption on Dec. 8. Microsoft's president spent the next day arguing that wasn't the fix it looked like.\n\nBrad Smith said some AI capabilities -- breaking encryption among them -- should be \"off limits to private parties\" by LAW, not left to whichever company's terms of service happens to cover it.\n\nHis proposal: cloud providers verify who's buying computing power, the same way banks verify customers.\n\nSenate Democratic leader Chuck Schumer called AI legislation a \"medium term\" priority the same day, saying \"the American people rightfully are scared of AI.\"\n\nNo bill exists yet. And Trump, per the AP, resists anything that could slow the AI industry down.\n\nFull breakdown at the link in bio.",
+        "hashtags": [
+          "#AIPolicy",
+          "#Microsoft",
+          "#Cybersecurity",
+          "#Congress",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 500 https://graph.facebook.com/v25.0/17841437848762452/media: {\"error\":{\"code\":1,\"message\":\"An unknown error occurred\",\"error_subcode\":99}}"
+      },
+      {
+        "platform": "facebook",
+        "copy": "A day after Anthropic's own usage-policy ban on using Claude to develop cryptographic attacks took effect, Microsoft President Brad Smith argued in a Dec. 9 speech that a company policy is the wrong tool for the job -- some AI capabilities should be made \"off limits to private parties\" by statute. He proposed cloud providers verify who buys computing power, modeled on banking's know-your-customer rules. Senate Democratic leader Chuck Schumer called AI legislation a \"medium term\" priority the same day. No bill exists yet, and the AP reports President Trump resists anything seen as slowing the AI industry. Full story at the link.",
+        "hashtags": [
+          "#AIPolicy",
+          "#Cybersecurity"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122139779487396947",
+        "remote_id": "1238977099292018_122139779487396947",
+        "posted_at": "2026-12-14T05:50:18Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "A day after Anthropic barred Claude from helping break encryption, Microsoft's Brad Smith said that's not enough -- some AI capabilities should be off limits to private parties by law. Schumer calls AI legislation a \"medium term\" priority. No bill exists yet. Full breakdown at the link.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 13-Dec-26 21:50:24 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Aiv7sC2LeQ-f6OGikW_ez44\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-14T07:01:30Z",
+        "copy": "The actual disagreement isn't whether AI should break encryption -- everyone agrees it shouldn't. It's whether one company's policy, reversible anytime, is enough, or whether it takes a law that binds every lab.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "A day after Anthropic barred Claude from helping break encryption, Microsoft's Brad Smith said that's not enough -- some AI capabilities should be off limits to private parties by law, not just a company's terms of service.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4maj6csl32d",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4maj6csl32d",
+        "posted_at": "2026-12-14T05:50:25Z"
+      }
+    ]
+  }
 ];
