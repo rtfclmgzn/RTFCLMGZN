@@ -2732,6 +2732,37 @@ this order, and mark it done here.
    rather than hitting the collision a second time; full detail in
    living-notes.md, dated this cycle.
 
+   PARTIAL, checked (2026-12-14T01:45:58Z cycle) -- re-checked before writing,
+   since this cycle's own three articles (a Policy synthesis on Newsom's
+   Dec. 11 AI executive order N-16-26, a Compute synthesis on AMD's MOAT
+   AI-agent CUDA-to-ROCm porting project, and a Policy synthesis on
+   Anthropic's new cryptographic-attacks usage-policy clause and Microsoft
+   President Brad Smith's call for legal limits -- see this cycle's SS6
+   report) plus the full SS3c/SS4b/SS4c/SS4d passes were already the
+   required work. SS3c's own candidate search (component-floor check) again
+   found zero articles below their format's floor, consistent with every
+   entry since the archive backfill was declared complete 2026-12-08. No new
+   `primer-issue.js`-only candidate found this cycle. Both structural
+   blockers unchanged, re-confirmed by reading the files directly:
+   `ALLOWED_PREFIXES` in `verify_publish_surface.py` still reads `("web/",
+   "docs/operations/releases/", "image-library/art/manifest.json")`
+   (`functions/` and `newsroom/` both absent), and `which wrangler` returns
+   nothing on this runner. Also hit, and fixed in-cycle rather than leaving
+   for a future pass: `verify_covers.py pick --apply` resolves its output
+   path from the article's *existing* `image` field via `resolve_out_path()`
+   -- an article drafted with a literal placeholder string there (`"image":
+   "PENDING"`) makes the tool write a resized cover to a bogus path (`web/PENDING`)
+   and record a manifest `used_in` entry pointing at a file that was never
+   actually placed where the article points. Caught before shipping by
+   running `verify_covers.py check` and noticing the mismatch; fixed by
+   setting each article's `image` field to its real final path *before*
+   calling `pick --apply`, and by installing Pillow (`pip install pillow`),
+   whose absence had silently downgraded a second cover to a raw PNG
+   copy-through despite the `.jpg` extension and the `JPEG`-save code path
+   in `verify_covers.py` never actually running. Future cycles: never leave
+   a non-path placeholder in a new article's `image` field, even temporarily,
+   while any cover tool might read the live store in between.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -3574,6 +3605,15 @@ as every entry since 2026-08-30, still open.
 since this cycle's own two pieces (see the §3e entry above) plus the full
 §3d/§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES` in
 `verify_publish_surface.py` still reads `("web/", "docs/operations/releases/",
+"image-library/art/manifest.json")` (`functions/` and `newsroom/` both
+absent), `find . -iname "issue-001.json"` still returns nothing, and `which
+wrangler` returns nothing on this runner. No item worked. Same two next steps
+as every entry since 2026-08-30, still open.
+
+**Status (2026-12-14T01:45:58Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own three articles (see the §3e entry above) plus the
+full §3c/§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES`
+in `verify_publish_surface.py` still reads `("web/", "docs/operations/releases/",
 "image-library/art/manifest.json")` (`functions/` and `newsroom/` both
 absent), `find . -iname "issue-001.json"` still returns nothing, and `which
 wrangler` returns nothing on this runner. No item worked. Same two next steps
