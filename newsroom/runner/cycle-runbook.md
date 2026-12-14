@@ -2788,6 +2788,34 @@ this order, and mark it done here.
    reverted before committing) -- full detail in living-notes.md, dated
    this cycle.
 
+   PARTIAL, checked (2026-12-14T10:07:52Z cycle) -- re-checked before writing,
+   since this cycle's own two articles (a Policy synthesis on Albanese
+   pressing AI labs for frontier-model access after Australia's cyberattack
+   wave, reconciled against the breach-by-breach record showing only one of
+   ~18 affected firms named AI as the cause; and a Frontier synthesis on
+   OpenAI, Microsoft, Nvidia and Notion's Interoperable Context consortium
+   launching on top of Anthropic's own donated protocol without Anthropic --
+   see this cycle's §6 report) plus the full §3c/§4b/§4c/§4d passes were
+   already the required work. §3c's own component-floor scan again found
+   zero articles below their format's floor. No new `primer-issue.js`-only
+   candidate found this cycle. Both structural blockers unchanged,
+   re-confirmed by reading the files directly: `ALLOWED_PREFIXES` in
+   `verify_publish_surface.py` still reads `("web/",
+   "docs/operations/releases/", "image-library/art/manifest.json")`
+   (`functions/` and `newsroom/` both absent), and `which wrangler` plus an
+   env scan for Cloudflare credentials both come up empty on this runner.
+   Same two §3e/§3f next steps as every entry since 2026-08-30, still open.
+   Separately hit, and fixed in-cycle (not a backlog item, noted here per
+   the living-notes cross-reference): the keyword-top cover candidate for
+   the Albanese article (`art-035-boardroom-over-the-server-vault`) failed
+   `verify_covers.py check` as a perceptual near-duplicate of a different
+   article's cover within the 90-day window -- the same recurring
+   collision this image id has produced in prior cycles. Fixed by reverting
+   the manifest's `used_in` addition with a surgical edit (not a full
+   re-serialize), deleting the wrongly-copied jpg, and generating fresh
+   cover art via `newsroom.cli generate-image` instead of forcing a
+   semantically weaker library alternate.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -3648,6 +3676,16 @@ as every entry since 2026-08-30, still open.
 since this cycle's own three articles (see the §3e entry above) plus the
 full §3c/§3d/§4b/§4c/§4d passes were already the required work.
 `ALLOWED_PREFIXES` in `verify_publish_surface.py` still reads `("web/",
+"docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
+still returns nothing, and `which wrangler` plus an env scan for Cloudflare
+credentials both come up empty on this runner. No item worked. Same two
+next steps as every entry since 2026-08-30, still open.
+
+**Status (2026-12-14T10:07:52Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own two articles (see the §3e entry above) plus the full
+§3c/§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES`
+in `verify_publish_surface.py` still reads `("web/",
 "docs/operations/releases/", "image-library/art/manifest.json")`
 (`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
 still returns nothing, and `which wrangler` plus an env scan for Cloudflare
