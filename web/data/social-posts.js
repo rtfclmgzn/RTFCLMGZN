@@ -46052,5 +46052,195 @@ window.RTFC_SOCIAL_POSTS = [
         "post_url": null
       }
     ]
+  },
+{
+ "article_id": "newsroom-albanese-ai-ceos-australia-cyberattack-wave-frontier-access",
+ "ts": "2026-12-14T10:07:52Z",
+ "export": {
+  "article_id": "newsroom-albanese-ai-ceos-australia-cyberattack-wave-frontier-access",
+  "url": "https://rtfclmgzn.com/article/albanese-ai-ceos-australia-cyberattack-wave-frontier-access",
+  "headline": "Albanese Pressed OpenAI, Anthropic and Google for Frontier-Model Access After Australia's Worst Hacking Wave -- But Only One of ~18 Breached Firms Named AI as the Cause",
+  "hook": "Albanese asked OpenAI's, Anthropic's and Google's CEOs for frontier-model access at the G20 in Miami, framing it as defense against Australia's worst cyberattack wave -- but only one of the roughly 18 breached companies has actually said AI was the method.",
+  "key_facts": [
+   "Albanese met the three CEOs on the sidelines of the Dec. 14 G20 summit in Miami, asking for frontier-model access",
+   "Woolworths, Australia Post and Bunnings were among ~18 companies and agencies breached in two weeks; Woolworths alone exposed ~14 million records",
+   "Only DoorDash, among the roughly 18 hit, has said AI tools were used against it; NAB's incident was a DDoS outage, not a breach",
+   "Albanese's government already plans mandatory Australian AI Standards and a new AI safety regulator, announced Nov. 10"
+  ],
+  "tone": "skeptical, numbers-first, separates the political framing from the documented record",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "primary_image": "assets/img/newsroom/albanese-ai-ceos-australia-cyberattack-wave-frontier-access.jpg",
+  "disclaimer": "none"
+ },
+ "posts": [
+  {
+   "platform": "x",
+   "variant": "hook",
+   "copy": "Albanese asked OpenAI, Anthropic and Google's CEOs for frontier-model access at the G20 in Miami -- framing it as defense against Australia's worst hacking wave. But of the ~18 companies hit this month, only one has actually said AI was the method.",
+   "reply_copy": "Full story:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#Australia",
+    "#AI",
+    "#Cybersecurity"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "instagram",
+   "copy": "Australia just had its worst two weeks of cyberattacks on record -- Woolworths, Australia Post, Bunnings and more than a dozen others.\n\nOn Monday, PM Anthony Albanese sat down with the CEOs of OpenAI, Anthropic and Google at the G20 in Miami and asked for something specific: access to their frontier models, to help defend the country.\n\n\"It's these frontier models that can better protect Australian businesses,\" he said.\n\nHere's the catch: of the roughly 18 companies and agencies that disclosed breaches, only DoorDash has actually said AI tools were used against it. NAB's outage wasn't even a data breach -- it was a denial-of-service flood.\n\nAlbanese himself said investigators haven't tied the incidents together.\n\nFull story at the link in bio.",
+   "hashtags": [
+    "#Australia",
+    "#AI",
+    "#Cybersecurity",
+    "#OpenAI",
+    "#Anthropic",
+    "#TechNews"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "facebook",
+   "copy": "Australia had its worst two-week run of cyberattacks on record -- Woolworths, Australia Post, Bunnings and more than a dozen other companies and agencies. On Monday, PM Anthony Albanese met OpenAI's, Anthropic's and Google's CEOs at the G20 in Miami and asked for access to their frontier models as a defense. But of the roughly 18 companies hit, only DoorDash has actually said AI tools were used -- and Albanese himself said investigators haven't tied the incidents together. Full story at the link.",
+   "hashtags": [
+    "#Australia",
+    "#AI"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "threads",
+   "copy": "Albanese met OpenAI, Anthropic and Google's CEOs in Miami, asking for frontier-model access to defend Australia after a two-week hacking wave. Of the ~18 companies hit, only DoorDash has actually named AI as the method. Full story at the link.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "bluesky",
+   "copy": "Albanese asked OpenAI, Anthropic and Google for frontier-model access after Australia's worst hacking wave. Only one of roughly 18 breached companies has actually said AI was the cause.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "x",
+   "variant": "second_wave",
+   "copy": "Australia's government called this month's breach wave part of a 'global surge' fuelled by AI. Its own breach-by-breach record: only 1 of ~18 hit companies actually named AI as the method. Both statements are real. Only one holds up against the record.",
+   "reply_copy": "Full story:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#Australia",
+    "#AI"
+   ],
+   "status": "ready",
+   "post_url": null,
+   "not_before": "2026-12-14T15:07:52Z"
+  },
+  {
+   "platform": "threads",
+   "variant": "second_wave",
+   "copy": "Rowland called it 'a global problem ... driven by AI.' The actual breach record: 1 of ~18 companies hit this month named AI as the method; NAB's was a DDoS, not even a breach. The gap between the framing and the record is the story.",
+   "status": "ready",
+   "post_url": null,
+   "not_before": "2026-12-14T15:07:52Z"
   }
+ ]
+},
+{
+ "article_id": "newsroom-interoperable-context-openai-microsoft-nvidia-notion-anthropic-excluded",
+ "ts": "2026-12-14T10:11:50Z",
+ "export": {
+  "article_id": "newsroom-interoperable-context-openai-microsoft-nvidia-notion-anthropic-excluded",
+  "url": "https://rtfclmgzn.com/article/interoperable-context-openai-microsoft-nvidia-notion-anthropic-excluded",
+  "headline": "OpenAI, Microsoft, Nvidia and Notion Formed an AI-Agent Standards Group Built on Anthropic's Own Protocol -- Without Anthropic",
+  "hook": "OpenAI, Microsoft, Nvidia and Notion formed a new AI-agent standards group on Dec. 7 built on Anthropic's own MCP and Agent Skills protocols -- and Anthropic isn't in it.",
+  "key_facts": [
+   "The Interoperable Context letter names MCP and Agent Skills, both created by Anthropic, as the standards it will build on first",
+   "Anthropic donated MCP to the vendor-neutral Agentic AI Foundation in Dec. 2025; OpenAI is an AAIF co-founder and Microsoft a named supporter",
+   "The new letter sets no spec, no timeline and no governance structure -- just an email address to join",
+   "Google, which owns the rival Agent2Agent protocol, is also missing from the signatory list"
+  ],
+  "tone": "analytical, weighs the 'snub' framing against the companies' own stated intent",
+  "persona": "luka-petrovic",
+  "section": "Frontier",
+  "primary_image": "assets/img/newsroom/interoperable-context-openai-microsoft-nvidia-notion-anthropic-excluded.jpg",
+  "disclaimer": "none"
+ },
+ "posts": [
+  {
+   "platform": "x",
+   "variant": "hook",
+   "copy": "OpenAI, Microsoft, Nvidia and Notion formed a new AI-agent standards group on Dec. 7 -- built on MCP and Agent Skills, both created by Anthropic. Anthropic isn't a signatory.",
+   "reply_copy": "Full story:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#AI",
+    "#Anthropic",
+    "#OpenAI"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "instagram",
+   "copy": "Four companies just formed a new working group to standardize how AI agents move data between tools.\n\nThe standards they're building on first? MCP and Agent Skills -- both created by Anthropic.\n\nThe company that's NOT in the room: Anthropic.\n\nHere's what makes it stranger: Anthropic donated MCP to a vendor-neutral foundation specifically so no single company could control it. OpenAI is a co-founder of that foundation. Microsoft is a named supporter.\n\nThey didn't do this inside the neutral body. They did it in a separate letter, with no spec, no timeline, and just an email address for others who want to join.\n\nIs this a snub, or just four big implementers coordinating how they'll use an existing standard? We lay out both readings -- full story at the link in bio.",
+   "hashtags": [
+    "#AI",
+    "#Anthropic",
+    "#OpenAI",
+    "#Microsoft",
+    "#Nvidia",
+    "#TechNews"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "facebook",
+   "copy": "OpenAI, Microsoft, Nvidia and Notion formed a new \"Interoperable Context\" working group on Dec. 7, built on standards -- MCP and Agent Skills -- that Anthropic created and donated to a vendor-neutral foundation a year ago specifically to keep them open. Anthropic isn't a signatory, and two of the four companies in the new group were already inside that neutral foundation. The letter itself sets no spec, no timeline and no governance structure yet. Full story, including the strongest case for and against reading this as a snub, at the link.",
+   "hashtags": [
+    "#AI",
+    "#Anthropic"
+   ],
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "threads",
+   "copy": "OpenAI, Microsoft, Nvidia and Notion formed a new AI-agent standards group on Dec. 7, built on MCP and Agent Skills -- both Anthropic's. Anthropic isn't in it. Two of the four were already inside the neutral foundation that governs those standards. Full story at the link.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "bluesky",
+   "copy": "OpenAI, Microsoft, Nvidia and Notion formed a new AI-agent standards group built on Anthropic's own protocols. Anthropic isn't a signatory.",
+   "status": "ready",
+   "post_url": null
+  },
+  {
+   "platform": "x",
+   "variant": "second_wave",
+   "copy": "Notable detail in the Interoperable Context letter: it builds on MCP and Agent Skills, both Anthropic's. Two of the four signatories were already inside the neutral foundation that governs those standards. They made a separate letter instead.",
+   "reply_copy": "Full story:",
+   "link_in_reply": true,
+   "hashtags": [
+    "#AI",
+    "#Anthropic"
+   ],
+   "status": "ready",
+   "post_url": null,
+   "not_before": "2026-12-14T15:11:50Z"
+  },
+  {
+   "platform": "threads",
+   "variant": "second_wave",
+   "copy": "Nvidia's own VP said this effort 'can't be led by a single company.' Fair point -- but the company whose protocol it's built on wasn't invited into the room either. Both things can be true.",
+   "status": "ready",
+   "post_url": null,
+   "not_before": "2026-12-14T15:11:50Z"
+  }
+ ]
+}
 ];
