@@ -46400,7 +46400,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#ChatGPT"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -46430,7 +46432,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "OpenAI's Skydive lets ChatGPT control your computer by voice -- up to 300 clicks a minute, which OpenAI says is faster than a human with a keyboard and mouse. It's Pro-only, hour-capped, and OpenAI won't confirm which model actually runs it. A new two-stage safety system screens every action in real time. Full story below.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 15-Dec-26 00:02:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AhB1Rq2jKkRWU_w8a8wSlmj\"}}"
       },
       {
         "platform": "bluesky",
@@ -46494,7 +46498,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Gemini"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -46524,13 +46530,17 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "Google's new Gemini agent calls businesses and buys things for you -- free, in 4 countries, and it keeps running after your phone locks. Meta's Muse did this first in September. OpenAI's Dots followed three weeks later. This is Google's fourth \"Gemini agent\" product this year. Full comparison below.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 15-Dec-26 00:02:40 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AlMsS85Dlb5VklCe6hob8fU\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "Google, Meta and OpenAI have now all shipped a personal AI agent that calls businesses and buys things for you. Google's version just went free in 4 countries. Keeping track of which agent does what is basically a full-time job now.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4oyemknsu2p",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4oyemknsu2p",
+        "posted_at": "2026-12-15T08:02:41Z"
       },
       {
         "platform": "x",
