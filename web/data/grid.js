@@ -21,9 +21,9 @@
 // can link straight to that company's dossier and splice in its primary-source links
 // (see followLinks() in app.js). Left null where the operator has no dossier on this site.
 window.RTFC_GRID = {
-  updated: "2026-08-01",
-  cadence: "Reconfirmed once a day, alongside the 6:00 AM ET Morning edition — the same run that puts out the day's flagship coverage.",
-  methodology: "Every pin is placed at city or region level from public reporting and companies' own announcements, never a street address. Status (operating / building / announced) describes construction; confidence (confirmed / reported / early) describes how solid the details are, and the two are independent — a site can be visibly operating while its exact capacity is still just reported.",
+  updated: "2026-12-15",
+  cadence: "Reconfirmed once a day, alongside the 6:00 AM ET Morning edition — the same run that puts out the day's flagship coverage. Spec-chip backfill (power/chips/since/capex) is weekly evolution's job, a few facilities at a time.",
+  methodology: "Every pin is placed at city or region level from public reporting and companies' own announcements, never a street address. Status (operating / building / announced) describes construction; confidence (confirmed / reported / early) describes how solid the details are, and the two are independent — a site can be visibly operating while its exact capacity is still just reported. Optional spec chips (power, chips, since, capex) appear only where a primary or named third-party source backs the figure; a blank chip means unverified, not zero.",
   facilities: [
     /* ---------------- North America ---------------- */
     { id:"stargate-abilene", name:"Stargate — Abilene", operatorKey:"openai", operatorLabel:"OpenAI · Oracle · SoftBank · Crusoe",
@@ -77,15 +77,18 @@ window.RTFC_GRID = {
     { id:"google-council-bluffs", name:"Council Bluffs campus", operatorKey:"google", operatorLabel:"Google",
       place:"Council Bluffs, Iowa, USA", region:"North America", lat:41.2619, lng:-95.8608,
       status:"operating", confidence:"confirmed",
-      scale:"One of Google's longest-running, most-expanded US campuses, now retooled for AI workloads.",
+      power:"reported ~237MW", since:"2007", capex:"reported ~$9.0B",
+      specSrc:"https://epoch.ai/data/ai-data-centers/directory/google-council-bluffs-east",
+      scale:"One of Google's longest-running, most-expanded US campuses, now retooled for AI workloads. Power and capex figures are Epoch AI's satellite/permit-based estimate for this campus, not a Google disclosure; Google's own figure is a state-wide \"$20B+ invested in Iowa since 2007,\" which spans this site plus the newer Cedar Rapids campus, so it isn't used as this row's capex.",
       blurb:"An original Google datacenter hub, expanded repeatedly since, now central to Gemini training and serving.",
-      addedAt:"2026-02-05" },
+      addedAt:"2026-12-15" },
     { id:"google-the-dalles", name:"The Dalles campus", operatorKey:"google", operatorLabel:"Google",
       place:"The Dalles, Oregon, USA", region:"North America", lat:45.5946, lng:-121.1787,
       status:"operating", confidence:"confirmed",
-      scale:"Google's original owned datacenter site, dating to 2006 and expanded several times since.",
+      since:"2006",
+      scale:"Google's original owned datacenter site, dating to 2006 and expanded several times since. Checked this scan for power/chips/capex: Google's own public figures ($1.8B and $7B+) are scoped to Oregon statewide or inconsistent on the town, and third-party (Epoch AI) IT-power estimates disagree with each other (154-185MW across its own two pages) -- left unset rather than pick one.",
       blurb:"The Columbia River site that started Google's owned-datacenter era, now one node in its AI compute network.",
-      addedAt:"2026-02-05" },
+      addedAt:"2026-12-15" },
     { id:"google-mesa", name:"Mesa campus", operatorKey:"google", operatorLabel:"Google",
       place:"Mesa, Arizona, USA", region:"North America", lat:33.4152, lng:-111.8315,
       status:"building", confidence:"reported",
@@ -166,9 +169,11 @@ window.RTFC_GRID = {
     { id:"naver-sejong", name:"Naver “Gak” Sejong", operatorKey:null, operatorLabel:"Naver",
       place:"Sejong, South Korea", region:"Asia-Pacific", lat:36.4800, lng:127.2890,
       status:"operating", confidence:"confirmed",
-      scale:"Naver's second dedicated datacenter, purpose-built after its first (Chuncheon) reached capacity.",
+      power:"270MW", since:"2023", capex:"reported ~$498M (₩650B) so far",
+      specSrc:"https://www.koreatimes.co.kr/amp/business/tech-science/20231108/naver-opens-new-data-center-in-sejong",
+      scale:"Naver's second dedicated datacenter, purpose-built after its first (Chuncheon) reached capacity. Power and the opening year are Naver's own published figures; the won-denominated capex is reported as spent \"so far,\" with further investment reportedly planned toward the trillion-won level as the campus expands in stages.",
       blurb:"Anchors Naver's own HyperCLOVA models — South Korea's clearest example of a domestic platform company running its own frontier-scale site.",
-      addedAt:"2026-02-11" },
+      addedAt:"2026-12-15" },
 
     /* ---------------- Europe ---------------- */
     { id:"nebius-mantsala", name:"Nebius Mäntsälä", operatorKey:null, operatorLabel:"Nebius",

@@ -21,7 +21,7 @@
 // bottom of the page, because a directory that does not say when it was last
 // checked is asking the reader to trust it blindly.
 window.RTFC_EXTENSIONS_META = {
-  updated: "2026-10-12",
+  updated: "2026-12-15",
   cadence: "Re-verified weekly by the newsroom's evolution run.",
   note: "Every link points at the maker's own site. No pricing is printed: in this industry a printed price is a future lie, so the link is the truth."
 };
@@ -35,7 +35,7 @@ window.RTFC_EXTENSIONS = [
         desc:"Anthropic's developer platform for the Claude family — Fable, Opus, Sonnet and Haiku — with tool use, vision, batching and prompt caching.", tags:["official","hosted"] },
       { name:"OpenAI API", by:"OpenAI", kind:"api", url:"https://platform.openai.com",
         desc:"The GPT model line plus image, audio and realtime endpoints, behind the industry's most-copied API shape.", tags:["official","hosted"] },
-      { name:"Gemini API · Google AI Studio", by:"Google", kind:"api", url:"https://ai.google.dev",
+      { name:"Gemini API · Google AI Studio", by:"Google", kind:"api", url:"https://ai.google.dev/gemini-api/docs/",
         desc:"Google's Gemini models with long context, native multimodality, and AI Studio as the free browser workbench for trying them.", tags:["official","hosted"] },
       { name:"Mistral La Plateforme", by:"Mistral AI", kind:"api", url:"https://console.mistral.ai",
         desc:"Europe's frontier lab serving its hosted line and its open-weight models through one API.", tags:["official","hosted"] },
@@ -49,7 +49,7 @@ window.RTFC_EXTENSIONS = [
         desc:"The Jamba model line — hybrid Mamba-transformer architecture — served for long-context enterprise use.", tags:["official","hosted"] },
       { name:"Reka API", by:"Reka", kind:"api", url:"https://www.reka.ai",
         desc:"Multimodal models from an ex-DeepMind founding team, with video understanding as a focus.", tags:["official","hosted"] },
-      { name:"Moonshot AI · Kimi API", by:"Moonshot AI", kind:"api", url:"https://platform.moonshot.ai",
+      { name:"Moonshot AI · Kimi API", by:"Moonshot AI", kind:"api", url:"https://platform.kimi.ai",
         desc:"The Kimi models — including the open-weight K-series agents — over a developer API.", tags:["official","hosted"] },
       { name:"Alibaba Model Studio · Qwen", by:"Alibaba Cloud", kind:"api", url:"https://www.alibabacloud.com/en/product/modelstudio",
         desc:"The Qwen family — the most-forked open-weight line on earth — plus hosted serving on Alibaba Cloud.", tags:["official","hosted"] },
