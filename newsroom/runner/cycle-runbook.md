@@ -2850,6 +2850,49 @@ this order, and mark it done here.
    figure out why its scoring keeps ranking it top candidate for Markets
    stories despite a 90-day collision that keeps recurring.
 
+   PARTIAL, continued (2026-12-15T13:05Z cycle) -- this cycle's own three
+   articles (California's SB 27 compute-cap bill; Anthropic's Dec. 15 lockup
+   expiration and Dec. 21 Nasdaq-100 entry; a leaked EU Quality Jobs Act draft
+   banning algorithmic firing) plus the full §3c/§4b/§4c/§4d passes were
+   already the required news-side work. Re-checked item 6 (agents/jobs/
+   deepfakes) before touching §3e further and confirmed the 2026-09-04
+   finding still holds -- none of the three read as thin on a direct read of
+   the live file, so no further prose thickening was forced. Found a genuine,
+   unblocked, `primer-issue.js`-only candidate under item 5 instead: of the
+   six pages item 5 originally named for `runover` conversion
+   (tokens/context, hallucination, prompting, what-AI-is, safety, honest-
+   limits), a direct read found FOUR already converted, not two as the
+   2026-08-22 log entry implied -- tokens/context and hallucination were
+   already runover before this issue's own history began, the 2026-08-22
+   cycle converted safety, and **honest-limits was also already a 2-page
+   runover feature** (1 `cont` page, `"end":true`) with no log entry ever
+   recording that conversion -- the same "fixed but never logged" pattern
+   items 1, 2 and 4 already hit. That left exactly two of the original six
+   candidates genuinely unconverted: prompting and what-AI-is. Converted
+   **prompting** ("The one skill: brief it like a new hire") this cycle,
+   per priority order -- trimmed the original `band`-layout page to its
+   anecdote and the five-line framework, and added one new `runover`
+   continuation page (`"end":true`) covering the ASK-BACK explanation and
+   the "never accept draft one" reaction tip, with one new illustrative
+   example sentence extending the page's own existing new-hire metaphor (a
+   third sample reaction, "More like the second example, less like the
+   first") -- no new claim, number, or citation introduced. Edited
+   `web/data/primer-issue.js` ONLY; did not touch
+   `functions/api/issue/_data/primer.json`, since `ALLOWED_PREFIXES` in
+   `verify_publish_surface.py` still reads `("web/",
+   "docs/operations/releases/", "image-library/art/manifest.json")`
+   (`functions/` absent, re-confirmed by reading the file directly) and a
+   one-sided edit to the fuller file is the correct direction per the
+   2026-09-04 full-diff finding. Verified `node --check
+   web/data/primer-issue.js` passes and `grep -c '"layout": "runover"'`
+   rose from 7 to 8. Contents-page `p` references and all prior
+   page-number mentions sit well before Act VI, where this edit landed, so
+   neither was affected -- same check prior `runover` conversions in this
+   section already ran. **what-AI-is** ("So what actually is artificial
+   intelligence?", ~152 words, still `posterTop` layout, single page) is
+   now the one remaining item-5 candidate from the original six, and is the
+   concrete next target for a future cycle rather than a fresh search.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -3730,6 +3773,17 @@ next steps as every entry since 2026-08-30, still open.
 since this cycle's own three articles (see the §3e entry above) plus the
 full §3c/§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES`
 in `verify_publish_surface.py` still reads `("web/",
+"docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
+still returns nothing, and `which wrangler` plus an env scan for Cloudflare
+credentials both come up empty on this runner. No item worked. Same two
+next steps as every entry since 2026-08-30, still open.
+
+**Status (2026-12-15T13:05:00Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own three articles (see the §3e entry above) plus the
+full §3c/§4b/§4c/§4d passes, and a §3e `primer-issue.js` runover conversion,
+were already the required work. `ALLOWED_PREFIXES` in
+`verify_publish_surface.py` still reads `("web/",
 "docs/operations/releases/", "image-library/art/manifest.json")`
 (`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
 still returns nothing, and `which wrangler` plus an env scan for Cloudflare

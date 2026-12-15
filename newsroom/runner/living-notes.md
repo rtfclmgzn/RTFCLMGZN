@@ -927,3 +927,29 @@
   `.jpg`-named file is actually JPEG-encoded) -- worth a small addition to `check` that flags a
   cover whose magic bytes don't match its extension, since the runbook's step 5 Pillow reminder is
   easy to skip when `pick --apply` exits 0 either way.
+
+- **2026-12-15T13:05:00Z** (newsroom cycle): `agents/social/article-export.agent.md` and
+  `agents/social/social-posting.agent.md` both still instruct the agent to "log this task to P0"
+  / "the usage ledger" (`web/data/usage-log.js`) for every export and copy-generation step. That
+  directly contradicts the runbook's own current §5 step 1b (Law 3, dated 2026-08-15): the ledger
+  now has exactly one writer -- the harness, after the run, measuring the complete transcript --
+  and an agent writing partial rows itself is the exact failure mode that section exists to
+  prevent. Followed the runbook (the more current, explicitly governing document for this run)
+  and did not write to any ledger file for this cycle's social-staging step; wrote only the one
+  `$RTFC_RUN_SUMMARY` sentence per §5 step 1b. These two agent specs were written before the
+  ledger was centralized and have not been updated to match -- worth a dedicated pass to strike
+  the stale logging instructions from both files so a future cycle (or a lower-effort run that
+  follows the agent spec literally instead of cross-checking the runbook) doesn't reintroduce the
+  partial-row problem.
+
+- **2026-12-15T13:05:00Z** (newsroom cycle): confirmed, while working §3e item 5, that the
+  2026-08-22 log entry's claim "only two of the six candidate pages had already been converted to
+  runover" was itself stale -- a direct read found FOUR already converted (tokens/context,
+  hallucination, safety, and **honest-limits**, the last one never logged anywhere in
+  `cycle-runbook.md`). This is the fourth time this exact pattern has hit §3e (see items 1, 2, 4
+  in the runbook itself): a fix lands in a cycle whose own commit message doesn't call it out, and
+  every log entry after that keeps citing the last RECORDED state instead of the live file. General
+  lesson, stated plainly so it stops being a surprise each time: for `primer-issue.js`/
+  `primer.json` specifically, treat every past log entry's inventory claim as a hypothesis to
+  verify by direct read, never as settled fact -- the file is the source of truth, the log is only
+  ever as current as whichever cycle last happened to check.
