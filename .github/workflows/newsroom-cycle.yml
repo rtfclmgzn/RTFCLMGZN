@@ -35,6 +35,11 @@ on:
         default: auto
         type: choice
         options: [auto, news, reference]
+      brief:
+        description: "Optional extra assignment from the owner for this one run (e.g. a catch-up roundup)"
+        required: false
+        default: ""
+        type: string
 
 env:
   # The single knob. Set to a value no cron fires at (or change the desk input
@@ -126,6 +131,7 @@ jobs:
             that runbook for what to produce; it tells you when to consult the other one.
             You are running unattended. Do not ask questions; make reasonable calls and
             record them in the usage log the runbook tells you to write.
+            ${{ github.event.inputs.brief && format('EXTRA ASSIGNMENT FROM THE OWNER FOR THIS RUN (do it in addition to, or instead of, the normal output where they conflict; every runbook quality gate still applies): {0}', github.event.inputs.brief) || '' }}
           claude_args: |
             --model claude-sonnet-5
             --allowedTools "Bash,Read,Edit,Write,Glob,Grep,WebSearch,WebFetch"
