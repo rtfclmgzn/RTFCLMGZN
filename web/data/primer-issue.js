@@ -1159,8 +1159,19 @@ window.RTFC_MAGAZINE_ISSUES.push({
     "body": [
       "A friend of ours — a genuinely brilliant marketer — once declared AI 'overhyped' after typing four words at it: 'write a launch email.' She got something generic because she asked for something generic. Ninety seconds later, briefed properly, the same tool made her sit back in her chair. The machine hadn't changed. The brief had.",
       "You wouldn't hand a new employee a four-word assignment and expect brilliance. The model is the fastest new hire you've ever had. Brief it like one — five lines, every time it matters:",
-      "**ROLE** — who should it be? ('You're an experienced email marketer.') **JOB** — one sentence, one outcome. **CONTEXT** — the few facts that make your situation specific. **CONSTRAINTS** — what done looks like. ('Under 150 words, one call to action.') And the line nobody uses: ==ASK-BACK== — 'Ask me up to three questions before you start if anything's unclear.'",
-      "That last line flips everything: instead of guessing at what you didn't say — where the generic mush comes from — the model surfaces the gaps first. Then never accept draft one. React to it: 'Warmer.' 'Half as long.' Three quick reactions beat an hour crafting the perfect prompt."
+      "**ROLE** — who should it be? ('You're an experienced email marketer.') **JOB** — one sentence, one outcome. **CONTEXT** — the few facts that make your situation specific. **CONSTRAINTS** — what done looks like. ('Under 150 words, one call to action.') And the line nobody uses: ==ASK-BACK== — 'Ask me up to three questions before you start if anything's unclear.'"
+    ]
+  },
+  {
+    "kind": "text",
+    "folio": "Act VI · The Skill",
+    "layout": "runover",
+    "cont": "The one skill: brief it like a new hire, continued",
+    "crosshead": "The line nobody uses — and the part after the first draft",
+    "end": true,
+    "body": [
+      "That ask-back line flips everything: instead of guessing at what you didn't say — where the generic mush comes from — the model surfaces the gaps first, the same way a sharp new hire would ask a clarifying question before disappearing to do the work wrong.",
+      "Then never accept draft one. React to it: 'Warmer.' 'Half as long.' 'More like the second example, less like the first.' Three quick reactions beat an hour crafting the perfect prompt — you're not grading an exam, you're giving a new hire feedback on their first pass, and the second pass is always the one that counts."
     ]
   },
   {

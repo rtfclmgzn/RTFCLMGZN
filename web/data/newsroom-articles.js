@@ -131323,5 +131323,928 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   "run": "autonomous Claude-runner cycle · 2026-12-15T07:44:29Z"
  }
+},
+{
+ "slug": "california-sb27-keeping-human-control-of-ai-act-compute-cap",
+ "title": "California Bill Would Let the State Cap How Much Compute AI Labs Spend Building Their Own Successors",
+ "dek": "Sen. Josh Becker and Attorney General Rob Bonta introduced SB 27, the “Keeping Human Control of AI Act,” on Dec. 7 -- the first day it could be filed in the new session. Starting in April 2027 it would let California's emergency-services office cap the share of computing power the largest AI developers can spend on their own frontier research, require monthly independently verified compute reports, and set a cooling-off period before a newly trained model can be used to help build the next one. The bill's own text leaves the actual cap percentage and cooling-off length blank.",
+ "persona": "evelyn-zhao",
+ "section": "Policy",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "Becker and Bonta introduced SB 27 on Dec. 7, letting California cap AI labs' own R&D compute.",
+  "Covered developers -- $1B+ a year on frontier R&D -- would file monthly compute reports from May 2027.",
+  "SB 53 set the frontier threshold at 10^26 operations; SB 27 proposes a tenth of that, 10^25.",
+  "Trump's December 2025 order created a federal task force to challenge state AI laws generally.",
+  "The bill's own compute-cap percentage and cooling-off length are both still blank as introduced."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Jan. 7, 2027 -- earliest committee action",
+   "text": "Whether the Legislature fills in the blank compute-cap percentage and cooling-off day-count before any vote, and which numbers it picks, is the detail that turns this from a framework into an actual rule."
+  },
+  {
+   "label": "Apr. 1, 2027 -- the cap's proposed start date",
+   "text": "The real test of whether SB 27 becomes binding law in time to matter, given how far the bill still has to travel through committee first."
+  },
+  {
+   "label": "Whether the DOJ's AI Litigation Task Force responds",
+   "text": "The task force Trump's order created exists specifically to challenge state AI laws; a bill this explicit about pacing frontier development is the kind of law it was built for."
+  },
+  {
+   "label": "May 5, 2027 -- the first monthly compute report",
+   "text": "If SB 27 passes on schedule, this is the first public look at how covered labs actually split compute between safety work, research, and paying customers."
+  }
+ ],
+ "sources": [
+  {
+   "label": "California Attorney General announces sponsorship of AI legislative package, including SB 27",
+   "url": "https://oag.ca.gov/node/633977",
+   "outlet": "California Department of Justice",
+   "kind": "primary_official"
+  },
+  {
+   "label": "California AG, state senator introduce bill to strengthen AI guardrails, enact speed limits",
+   "url": "https://kioncentralcoast.com/news/2026/12/07/california-ag-state-senator-introduce-bill-to-strengthen-ai-guardrails-enact-speed-limits/",
+   "outlet": "KION (AP)",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "California bill would cap AI labs' compute for building AI, from April 2027",
+   "url": "https://ppc.land/california-bill-would-cap-ai-labs-compute-for-building-ai-from-april-2027/",
+   "outlet": "PPC Land",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "RTFB: California bills AB 1 and SB 27",
+   "url": "https://www.lesswrong.com/posts/xeyGojtp65LQrxCiL/rtfb-california-bills-ab-1-and-sb-27",
+   "outlet": "LessWrong (Zvi Mowshowitz)",
+   "kind": "expert_or_stakeholder"
+  },
+  {
+   "label": "New executive order aims to preempt state AI regulation",
+   "url": "https://www.dlapiper.com/en-us/insights/publications/2025/12/new-executive-order-aims-to-preempt-state-ai-regulation",
+   "outlet": "DLA Piper",
+   "kind": "expert_or_stakeholder"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "On Dec. 7 -- the first day bills could be filed for California's new session -- state Sen. **Josh Becker** and Attorney General **Rob Bonta** stood together to introduce Senate Bill 27, the Keeping Human Control of AI Act. It would let a state agency do something no US law has yet attempted: tell the country's largest AI developers how much of their own computing power they are allowed to spend training the next version of themselves.",
+   "citation_urls": [
+    "https://oag.ca.gov/node/633977",
+    "https://kioncentralcoast.com/news/2026/12/07/california-ag-state-senator-introduce-bill-to-strengthen-ai-guardrails-enact-speed-limits/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Becker described the bill in the Attorney General's own release as one that “==establishes transparency, accountability, and a mechanism to pace AI development==.” Bonta, who is co-sponsoring the package, put it more bluntly: “As the technology develops here in our backyard, we need to make sure the guardrails are in place to make it safe.” The bill covers “__very large frontier developers__” -- defined as any company spending more than $1 billion a year on frontier-model research and development, counting relevant employees' salaries toward that figure. Secondary coverage has speculated the threshold would reach five specific labs; the bill itself names none. The nearest thing to a named comparison in any account of the text is Anthropic's own disclosed nine-month 2026 R&D spend of $19.24 billion, cited only to show the threshold is well within reach of today's frontier labs, not as a target written into the bill.",
+   "citation_urls": [
+    "https://oag.ca.gov/node/633977",
+    "https://ppc.land/california-bill-would-cap-ai-labs-compute-for-building-ai-from-april-2027/"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "“We can and we should develop a blueprint that others can follow.” -- Rob Bonta, California Attorney General, Dec. 7, 2026",
+   "citation_urls": [
+    "https://oag.ca.gov/node/633977"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The mechanics are specific. Covered developers would publish monthly “frontier visibility reports” covering their most capable model's catastrophic and security-relevant capabilities, an anonymous employee survey on AI-driven research productivity, and a breakdown of compute use across risk mitigation, R&D, and serving customers. Starting Apr. 1, 2027, a covered developer could not devote more than a set share of its total compute to frontier R&D -- {{note: the bill as introduced leaves that percentage blank; one widely cited outside reading uses 10% purely as an illustrative example, not a number in the text.}} A cooling-off period would also apply before a newly trained model's weights could be used to help design its successor, with the actual number of days likewise left blank.",
+   "citation_urls": [
+    "https://ppc.land/california-bill-would-cap-ai-labs-compute-for-building-ai-from-april-2027/",
+    "https://www.lesswrong.com/posts/xeyGojtp65LQrxCiL/rtfb-california-bills-ab-1-and-sb-27"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "SB 27's own schedule, as introduced",
+    "items": [
+     {
+      "when": "Dec. 7, 2026",
+      "what": "Becker introduces SB 27 with Bonta as co-sponsor",
+      "hi": true
+     },
+     {
+      "when": "Jan. 7, 2027",
+      "what": "Earliest date a committee may act on the bill",
+      "future": true
+     },
+     {
+      "when": "Apr. 1, 2027",
+      "what": "Proposed start of the R&D compute cap and post-training cooling-off period",
+      "future": true
+     },
+     {
+      "when": "May 5, 2027",
+      "what": "First monthly frontier-visibility report due, if enacted on schedule",
+      "future": true
+     },
+     {
+      "when": "Jul. 1, 2027",
+      "what": "First of CalOES's recurring quarterly reviews of the cap",
+      "future": true
+     },
+     {
+      "when": "Oct. 1, 2028",
+      "what": "Independent verification of developer reports becomes mandatory",
+      "future": true
+     }
+    ],
+    "source": "SB 27 as introduced Dec. 7, 2026, per PPC Land's and LessWrong's section-by-section readings of the bill text"
+   }
+  },
+  {
+   "type": "p",
+   "text": "That quarterly-review clause matters more than it sounds. Starting Jul. 1, 2027, California's Office of Emergency Services could not just adjust the cap number -- it could swap in an entirely different pacing tool: limiting how fast measured capability is allowed to advance, restricting how much a developer can use its own frontier models to automate further AI research, or setting a minimum share of compute that must go to catastrophic-risk and security work. The bill is written as a framework an agency can tune, not a fixed number the Legislature locks in once.",
+   "citation_urls": [
+    "https://www.lesswrong.com/posts/xeyGojtp65LQrxCiL/rtfb-california-bills-ab-1-and-sb-27"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "What SB 53 already requires, against what SB 27 would add",
+    "columns": [
+     {
+      "label": "SB 53",
+      "sub": "signed 2025, in effect"
+     },
+     {
+      "label": "SB 27",
+      "sub": "introduced Dec. 7, 2026",
+      "hi": true
+     }
+    ],
+    "rows": [
+     {
+      "label": "Frontier-model compute threshold",
+      "values": [
+       "More than 10^26 operations",
+       "More than 10^25 operations -- one-tenth the size"
+      ]
+     },
+     {
+      "label": "What's required",
+      "values": [
+       "Public safety-protocol disclosure; 15-day critical-incident reports",
+       "Adds monthly compute-allocation reports, an employee productivity survey, and independent verification from Oct. 2028"
+      ]
+     },
+     {
+      "label": "Compute cap on a developer's own R&D",
+      "values": [
+       "None",
+       "A capped share of compute from Apr. 2027 -- percentage left blank in the introduced text"
+      ],
+      "note": "the blank is in SB 27's own text, not an omission in this account"
+     },
+     {
+      "label": "Penalty ceiling",
+      "values": [
+       "Up to $1 million per violation",
+       "Greater of $1 million or a (also blank) share of global annual revenue, per violation per day"
+      ]
+     }
+    ],
+    "source": "SB 53 as signed Sept. 29, 2025; SB 27 as introduced Dec. 7, 2026, via PPC Land's bill-text reading"
+   }
+  },
+  {
+   "type": "p",
+   "text": "SB 27 arrives four days before Gov. Gavin Newsom signed [an executive order directing state agencies to draft their own emergency AI shutdown procedures](/article/newsom-ai-executive-order-n-16-26-shutoff-encryption) -- an order that, by its own text, grants the state no new authority over AI companies and says real shutdown power “depends on pending legislation.” SB 27's compute cap and cooling-off period are two concrete candidates for exactly the authority that order describes as still missing.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "SB 53, for comparison, already requires covered developers to report critical safety incidents to the state within 15 days -- a disclosure duty SB 27 would layer new, specific compute reporting on top of, not replace.",
+   "citation_urls": [
+    "https://www.lesswrong.com/posts/xeyGojtp65LQrxCiL/rtfb-california-bills-ab-1-and-sb-27"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "SB 27 lists two outside co-sponsors, the advocacy groups Encode AI and the Secure AI Project, and Becker and Bonta presented it at the same Dec. 7 press conference as part of a wider slate of 2027 AI proposals rather than a standalone bill. That framing matters for how it will be read in Sacramento: SB 27 is the one entry in the package that reaches past disclosure and into an actual operating constraint on compute, which is also why it is the one drawing the most outside scrutiny before a single hearing has happened.",
+   "citation_urls": [
+    "https://kioncentralcoast.com/news/2026/12/07/california-ag-state-senator-introduce-bill-to-strengthen-ai-guardrails-enact-speed-limits/"
+   ]
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "items": [
+     {
+      "claim": "SB 27's compute-cap percentage and cooling-off period will end up meaningfully restrictive.",
+      "level": "unverified",
+      "basis": "The bill as introduced leaves both numbers blank; no amended version with real figures has been published yet.",
+      "resolver": "The first amended text of SB 27 that fills in an actual percentage and day-count."
+     },
+     {
+      "claim": "SB 27 would specifically bind OpenAI, Anthropic, Google DeepMind, Meta, and xAI.",
+      "level": "contested",
+      "basis": "The $1-billion-a-year R&D threshold would likely reach labs at that spending level, but the bill names no company, and the 'five labs' framing in some secondary coverage describes probable effect, not bill text.",
+      "resolver": "SB 27's committee fiscal and policy analysis, which will estimate how many developers the threshold actually covers."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Both open items point the same direction: SB 27 today is a framework with real teeth sketched in outline, not yet a set of numbers anyone can plan around.",
+   "citation_urls": []
+  },
+  {
+   "type": "counter",
+   "counter": {
+    "points": [
+     {
+      "claim": "A unilateral state cap on how much of their own compute the handful of US frontier labs can spend on R&D risks slowing exactly the companies racing to stay ahead of Chinese developers, at a moment competitiveness is the administration's stated priority.",
+      "detail": "This is the logic behind Washington's own push to preempt state AI laws: a patchwork of state rules, the argument goes, is a drag on a unified national competitiveness posture.",
+      "whoHolds": "The White House's December 2025 executive order creating the AI Litigation Task Force"
+     }
+    ],
+    "verdict": "Bonta's own framing -- a “blueprint others can follow” rather than a unilateral brake -- is the state's answer, but SB 27 can't settle that argument on paper. It can only test, in a Sacramento committee room and quite possibly in federal court, whether a state still has the authority to try.",
+    "source": "oag.ca.gov press release; DLA Piper's analysis of the December 2025 executive order"
+   }
+  },
+  {
+   "type": "p",
+   "text": "That federal fight is not hypothetical for California specifically, and the record is more mixed than it first looks. A leaked draft of Trump's executive order had singled out California's own SB 53 by name as the kind of law the administration wanted gone. The **signed version named only Colorado's AI Act** -- but it still directs the Attorney General to stand up a task force to challenge “unconstitutional, preempted, or otherwise unlawful” state AI laws generally, and directs Commerce to publish an evaluation that could cost non-compliant states broadband funding. SB 27, introduced one day before that EO's own 90-day review window closed, is a considerably more aggressive piece of California law than the one the draft order already objected to.",
+   "citation_urls": [
+    "https://www.dlapiper.com/en-us/insights/publications/2025/12/new-executive-order-aims-to-preempt-state-ai-regulation"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "None of that changes what SB 27 actually is today: an introduced bill with two of its most consequential numbers left blank, four weeks from the earliest date a committee can touch it. What it already establishes is the shape of the fight to come -- a state attorney general and a state senator betting that federal preemption pressure will not reach a bill built, this explicitly, around the premise that **someone has to decide how fast is too fast**, and that it should be a public agency's call rather than a lab's own.",
+   "citation_urls": []
+  }
+ ],
+ "id": "newsroom-california-sb27-keeping-human-control-of-ai-act-compute-cap",
+ "image": "assets/img/newsroom/california-sb27-keeping-human-control-of-ai-act-compute-cap.jpg",
+ "publishedAt": "2026-12-15T12:37:04Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "5 independent evidence threads: the California AG's own Dec. 7 press release announcing sponsorship of SB 27 (primary_official, oag.ca.gov, fetched directly), KION/AP's Dec. 7 report with direct Becker/Bonta quotes (independent_reporting, fetched directly), PPC Land's section-by-section reading of SB 27's introduced text (independent_reporting, fetched directly), Zvi Mowshowitz's LessWrong RTFB post quoting the bill's mechanics directly (expert_or_stakeholder, fetched directly), and DLA Piper's legal analysis of Trump's Dec. 2025 executive order (expert_or_stakeholder, fetched directly). Routed as synthesis: reconciling SB 27's actual (partially blank) text against speculative secondary framing, and against the federal preemption order it will have to survive, is the analytical work."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny trigger 6 (unverifiable central claim) considered directly: corrected an initial draft assumption, drawn from a WebSearch summary, that Trump's executive order named California as a target -- a direct fetch of the DLA Piper analysis showed the SIGNED order names only Colorado, with California named only in an earlier leaked draft. Rewrote the relevant paragraph to state that distinction precisely rather than the looser claim. No company accused of wrongdoing; the bill's own blanks (cap percentage, cooling-off days) are stated as blanks, not filled with an invented number."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the draft implied SB 27 names five specific labs (following some secondary headlines); revised to state plainly that the bill names no company and that the '5 labs' framing describes probable effect, not text, with a scorecard item making that distinction explicit."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "timeline: all six dates trace to the bill's own introduced text per PPC Land/LessWrong; only the Dec. 7 introduction date carries hi:true. compare: every cell traces to SB 53's signed text or SB 27's introduced text, with blanks stated as blanks via a note rather than guessed. scorecard: both items trace to stated facts in surrounding prose; 'unverified' and 'contested' used rather than a false certainty. counter: the claim is attributed to the actual December 2025 executive order's own stated rationale, not a strawman. No component carries a top-level text field. No two components sit adjacent."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 4 components (timeline, compare, scorecard, counter, plus one pull quote) across 5 sources spanning primary-official, independent-reporting and expert_or_stakeholder classes, correcting an unverified assumption about the federal executive order before publication rather than after."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "States plainly which numbers in SB 27 are real and which are still blank, corrects a secondary-coverage assumption about which state Trump's executive order actually names, and sets the bill in the context of Newsom's own Dec. 11 order without overstating what either document currently does."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-15T12:37:04Z"
+ }
+},
+{
+ "slug": "anthropic-first-lockup-expiration-nasdaq-100-entry",
+ "title": "Anthropic's First IPO Lockup Opens Today. Six Days Later, It Joins the Nasdaq-100.",
+ "dek": "About 303 million Anthropic shares -- roughly 31% of its IPO float -- become sellable for the first time on Dec. 15, four weeks after the company's Nasdaq debut. On Dec. 21 it joins the Nasdaq-100 itself, replacing CoreWeave among five removals in Nasdaq's annual reshuffle. The one other company to use the same fast-entry path into the index this year, SpaceX, offers a genuinely mixed precedent: its stock rose on the day of its own first lockup release, then fell on the separate day it actually joined the index.",
+ "persona": "kian-farzan",
+ "section": "Markets",
+ "format": "synthesis",
+ "disclaimer": "not-financial-advice",
+ "tldr": [
+  "About 303 million Anthropic shares, 31% of the IPO float, become sellable Dec. 15 for the first time.",
+  "Anthropic joins the Nasdaq-100 on Dec. 21, as CoreWeave and four others are removed.",
+  "At a $1.62 trillion market cap, Anthropic ranks 9th by value in the Nasdaq-100 and S&P 500 combined.",
+  "SpaceX, the only other recent fast-entry debutant, rose on its own lockup day but fell on its index-entry day.",
+  "Caveat: roughly 20 more lockup releases remain through Nov. 2027, so today's reaction settles little."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Today's trading session",
+   "text": "Whether 303 million newly salable shares move the stock at all is the first real test of how much of this was already priced in by sophisticated holders."
+  },
+  {
+   "label": "Dec. 21 -- the Nasdaq-100's open",
+   "text": "Index-fund buying to match the reconstitution is a separate, opposite-direction source of demand from today's unlock -- Reuters estimated it could pull in 'billions of dollars,' with no firm figure yet attached."
+  },
+  {
+   "label": "Anthropic's first earnings report as a public company",
+   "text": "Several of the roughly 20 remaining lockup tranches are keyed to that filing rather than a fixed calendar date, and outside estimates of their exact size and timing already disagree."
+  },
+  {
+   "label": "Whether CoreWeave's removal reads as coincidence or signal",
+   "text": "An AI-infrastructure stock exits the index the same day an AI lab enters it -- Nasdaq's methodology ties both to the same annual window, but the pairing invites a narrative the facts alone don't settle."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index",
+   "url": "https://finviz.com/news/432908/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index",
+   "outlet": "Nasdaq, Inc. (via Finviz)",
+   "kind": "primary_official"
+  },
+  {
+   "label": "Anthropic's first major lock-up expiration arrives December 15",
+   "url": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/",
+   "outlet": "Crypto Briefing",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "When Does the Anthropic IPO Lockup Expire? (lock-up schedule detail)",
+   "url": "https://www.webull.com/news/15995337513804800",
+   "outlet": "Webull News",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Anthropic to Join Nasdaq-100 -- Here's How It Stacks Up Against Market Giants",
+   "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-to-join-nasdaq-100-here-s-how-it-stacks-up-against-market-giants/cN54mF1R9rI",
+   "outlet": "Stocktwits",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Anthropic is joining the Nasdaq 100, and index funds will follow",
+   "url": "https://finimize.com/content/anthropic-is-joining-the-nasdaq-100-and-index-funds-will-follow",
+   "outlet": "Finimize",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "SpaceX shares slide as it joins the tech-heavy Nasdaq-100",
+   "url": "https://www.aljazeera.com/economy/2026/7/7/spacex-shares-slide-as-it-joins-the-tech-heavy-nasdaq-100",
+   "outlet": "Al Jazeera",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "SpaceX joins NASDAQ-100, $SPCX slides first day",
+   "url": "https://cryptobriefing.com/spacex-nasdaq-100-spcx-slides-first-day/",
+   "outlet": "Crypto Briefing",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "At 6 a.m. Eastern on Dec. 15, the first real test of [Anthropic](/company/anthropic)'s month-old public market arrived on schedule rather than by surprise: roughly **303 million shares** -- 174 million Class A and 129 million Class N, about 31% of the 980 million shares sold in its Nov. 18 initial public offering -- came off lockup and became legally sellable for the first time. At the $83 IPO price, that tranche alone is worth more than **$25 billion** on paper, though what it is actually worth today depends on wherever the stock is trading, which has moved since the debut.",
+   "citation_urls": [
+    "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/",
+    "https://www.webull.com/news/15995337513804800"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Six days later, a second and unrelated mechanical event lands on top of it: on Dec. 21, [Anthropic](/company/anthropic) joins the **Nasdaq-100** itself. Nasdaq's Dec. 11 release names the full annual reconstitution -- Anthropic, General Motors, Hilton Worldwide, Kimberly-Clark and Medline join; Alnylam Pharmaceuticals, CoreWeave, DexCom, Microchip Technology and Old Dominion Freight Line are removed, effective before market open. Anthropic's inclusion runs through the index's __Fast Entry__ provisions, which waive the usual multi-month seasoning period newly listed companies otherwise have to wait out -- the same mechanism that let SpaceX join five months after its own IPO.",
+   "citation_urls": [
+    "https://finviz.com/news/432908/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "Anthropic's post-IPO calendar",
+    "items": [
+     {
+      "when": "Nov. 18, 2026",
+      "what": "IPO priced at $83/share, above the $70-$78 range"
+     },
+     {
+      "when": "Nov. 19, 2026",
+      "what": "Nasdaq debut; stock opens 34% higher before paring most of the gain"
+     },
+     {
+      "when": "Dec. 3, 2026",
+      "what": "Nasdaq first signals Anthropic will join the Nasdaq-100"
+     },
+     {
+      "when": "Dec. 11, 2026",
+      "what": "Nasdaq's official reconstitution announcement names the full add/remove list"
+     },
+     {
+      "when": "Dec. 15, 2026",
+      "what": "First lockup release: ~303 million shares become salable",
+      "hi": true
+     },
+     {
+      "when": "Dec. 21, 2026",
+      "what": "Anthropic's Nasdaq-100 inclusion takes effect before market open",
+      "future": true
+     },
+     {
+      "when": "Through Nov. 18, 2027",
+      "what": "Roughly 20 further lockup releases, the largest tied to future earnings reports",
+      "future": true
+     }
+    ],
+    "source": "Nasdaq's Dec. 11, 2026 release; Crypto Briefing and Webull News reporting on Anthropic's 424B4 lockup schedule"
+   }
+  },
+  {
+   "type": "p",
+   "text": "The scale of what's joining the index is itself a data point. At its current **$1.62 trillion** market capitalization, Anthropic ranks as the ninth most valuable company across the combined Nasdaq-100 and S&P 500 -- roughly double Micron's or AMD's valuation, and more than five times Intel's. That is a striking amount of weight for an index-tracking fund to absorb in one reconstitution window, and it is precisely why the lockup math six days earlier matters to anyone trying to read Dec. 21 cleanly: new supply and new index-driven demand are about to hit the same stock within one trading week, from two unrelated mechanisms pulling in opposite directions.",
+   "citation_urls": [
+    "https://stocktwits.com/news-articles/markets/equity/anthropic-to-join-nasdaq-100-here-s-how-it-stacks-up-against-market-giants/cN54mF1R9rI",
+    "https://finimize.com/content/anthropic-is-joining-the-nasdaq-100-and-index-funds-will-follow"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What this week's two numbers actually cover",
+    "items": [
+     {
+      "value": "~303M shares",
+      "unit": "Dec. 15 lockup release",
+      "label": "174M Class A + 129M Class N",
+      "includes": "Shares held by select pre-IPO stockholders under the smaller-holder lockup track, per the registration statement's release schedule",
+      "excludes": "Co-founder and large-holder stakes, which stay locked until Q1 2027 earnings or later",
+      "note": "~31% of the 980M-share IPO float; not 31% of Anthropic's total shares outstanding."
+     },
+     {
+      "value": "$25B+",
+      "unit": "Face value of today's release",
+      "label": "303M shares x the $83 offer price",
+      "includes": "A static calculation at the IPO price",
+      "excludes": "Actual market value today, which moves with the share price and is not the same number",
+      "note": "No analyst estimate of today's actual sale volume has been published; a large unlock does not mean holders sell all of it at once."
+     },
+     {
+      "value": "~$billions",
+      "unit": "Reuters' estimate of Nasdaq-100 index-fund buying",
+      "label": "Demand triggered by Dec. 21 inclusion",
+      "includes": "Passive funds and ETFs required to rebalance to match the index",
+      "excludes": "An exact dollar figure -- Finimize's report of the Reuters estimate gives no specific number",
+      "note": "This is demand, moving opposite to today's new supply, and lands on a different day."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The one recent precedent for a fast-entry Nasdaq-100 debutant -- SpaceX, which priced its IPO at $135 a share on June 12, 2026 and was fast-tracked into the index 25 days later, on July 7, versus the 33 days between Anthropic's own debut and its Dec. 21 inclusion -- argues against reading either event in isolation. ==Those are two different dates measuring two different things, and conflating them is the easiest mistake to make here.== On the day of SpaceX's own first lockup release, its stock *rose* about 6%, a reaction commentators read as evidence the selling had already been priced in by the market. On the separate day it actually joined the Nasdaq-100, three weeks later, SpaceX stock *fell*: Al Jazeera reported a 5.4% decline, and Crypto Briefing's own reporting on the same day put it at roughly 5%, both citing a broader tech pullback and \"sell the news\" behavior once the widely expected inclusion actually arrived.",
+   "citation_urls": [
+    "https://www.webull.com/news/15995337513804800",
+    "https://www.aljazeera.com/economy/2026/7/7/spacex-shares-slide-as-it-joins-the-tech-heavy-nasdaq-100",
+    "https://cryptobriefing.com/spacex-nasdaq-100-spcx-slides-first-day/"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Two Fast Entry debutants, five months apart",
+    "columns": [
+     {
+      "label": "SpaceX",
+      "sub": "July 2026"
+     },
+     {
+      "label": "Anthropic",
+      "sub": "December 2026",
+      "hi": true
+     }
+    ],
+    "rows": [
+     {
+      "label": "IPO date and price",
+      "values": [
+       "June 12, 2026, $135/share",
+       "Nov. 18, 2026, $83/share"
+      ]
+     },
+     {
+      "label": "Days from IPO to index entry",
+      "values": [
+       "~25 days",
+       "~33 days"
+      ]
+     },
+     {
+      "label": "Reaction on own first lockup day",
+      "values": [
+       "Stock rose ~6%",
+       "Not yet known -- today"
+      ]
+     },
+     {
+      "label": "Reaction on Nasdaq-100 entry day",
+      "values": [
+       "Stock fell ~5%",
+       "Not yet known -- Dec. 21"
+      ]
+     }
+    ],
+    "source": "Al Jazeera, Crypto Briefing and Webull News reporting on SpaceX's and Anthropic's respective schedules"
+   }
+  },
+  {
+   "type": "quote",
+   "text": "\"Short-term selling could create buying opportunities for long-term investors... [but] a sell-off alone isn't a reason to buy.\" -- Adam Levy, The Motley Fool, on Anthropic's lockup schedule",
+   "citation_urls": [
+    "https://www.webull.com/news/15995337513804800"
+   ]
+  },
+  {
+   "type": "counter",
+   "counter": {
+    "points": [
+     {
+      "claim": "A single quiet trading day proves nothing: roughly 20 more lockup releases remain between now and November 2027, several of them larger than today's, and sustained supply over a full year is a structurally different risk than one day's reaction.",
+      "detail": "SpaceX's own smooth first unlock didn't prevent its shares from trading as much as 35% below their post-IPO peak within days of actually joining the index -- the two outcomes aren't in tension, they're just measuring different time horizons.",
+      "whoHolds": "Analysts cited across Webull's and Crypto Briefing's coverage of both companies' lockup schedules"
+     }
+    ],
+    "verdict": "Both things can be true at once: a single unlock date being well-absorbed is a real, measurable fact about market pricing, and it is not a forecast for the next one. Anthropic's own schedule runs for another eleven months past today.",
+    "source": "Webull News and Crypto Briefing reporting on Anthropic's and SpaceX's lockup and index-inclusion histories"
+   }
+  },
+  {
+   "type": "p",
+   "text": "Fast Entry itself is a relatively new wrinkle in Nasdaq-100 methodology, built for exactly this situation: a company large enough to matter to the index immediately, without waiting out the multi-quarter \"seasoning\" period a normal new listing serves. __Seasoning__ exists to let a stock's price find a settled level before index funds are forced to own it; waiving it for Anthropic and, before it, SpaceX means both companies entered the index on a shorter public trading history than almost any other member -- a genuine tradeoff between getting index-fund capital to a large new company faster and giving that capital less time to see how the stock actually behaves first.",
+   "citation_urls": [
+    "https://finviz.com/news/432908/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "There's a second coincidence in Nasdaq's own Dec. 11 release worth sitting with: the same reconstitution that adds Anthropic removes **CoreWeave**, the AI-infrastructure company that leases out GPU capacity to the same frontier labs Anthropic competes against. Nasdaq's methodology ties both moves to ordinary float- and market-cap-based rules applied on the same annual schedule -- CoreWeave's removal reflects its own market value falling relative to the index's cutoff, not any judgment about the AI buildout. But the optics are hard to ignore: an AI-infrastructure stock drops out of the index the same day an AI lab drops in, in a year when the two kinds of company have traded on almost exactly the same \"is this capex justified\" question from investors.",
+   "citation_urls": [
+    "https://finviz.com/news/432908/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Anthropic's own trading history since Nov. 19 gives little reason to expect either event this week to be boring on name alone. [The stock opened 34% above its $83 offer price on debut day and gave back roughly half that gain by the close the same afternoon](/article/anthropic-ipo-83-nasdaq-debut-volatility). A stock that volatile in its first session is not one whose lockup day or index day should be assumed quiet by default, regardless of what either precedent from SpaceX suggests.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "None of this resolves the question that actually matters to anyone holding the stock past this week: whether Anthropic's business, not its float mechanics, justifies a $1.62 trillion valuation. What this week settles is narrower and more mechanical -- **supply arrives today, demand arrives in six days**, and the one other company to walk this exact path showed that those two forces can land on completely different sides of the ledger depending on which specific day you're looking at.",
+   "citation_urls": []
+  }
+ ],
+ "id": "newsroom-anthropic-first-lockup-expiration-nasdaq-100-entry",
+ "image": "assets/img/newsroom/anthropic-first-lockup-expiration-nasdaq-100-entry.jpg",
+ "publishedAt": "2026-12-15T12:52:10Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "7 independent evidence threads: Nasdaq's own Dec. 11 reconstitution release republished by Finviz (primary_official, fetched directly), Crypto Briefing's Dec. 15 lockup report (independent_reporting, fetched directly), Webull News' detailed 424B4 lockup-schedule reporting (independent_reporting, fetched directly), Stocktwits' market-cap comparison (independent_reporting, fetched directly), Finimize's report of Reuters' index-fund-demand estimate (independent_reporting, fetched directly), and Al Jazeera's and Crypto Briefing's separate Jul. 7, 2026 reports on SpaceX's Nasdaq-100 entry-day decline (both independent_reporting, both fetched directly). Routed as synthesis: distinguishing two genuinely different SpaceX reactions (its own lockup day vs. its separate index-entry day) from secondary coverage that tends to conflate them is the analytical work."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny trigger 2 (financial/valuation claims) considered directly: every figure is attributed to Nasdaq's release or named outlets' reporting, framed as description rather than investment advice; 'not-financial-advice' disclaimer applied per house rule for Markets-section coverage. Dropped an initially drafted figure (SpaceX's entry-day decline given as ~6.8%% in one aggregated secondary account) after a direct fetch of Al Jazeera and Crypto Briefing both independently returned ~5%% instead -- used only the two directly-verified figures rather than a number this cycle could not confirm firsthand."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft implied SpaceX's smooth lockup day and rough index-entry day were the same event; revised into an explicit compare block plus a highlighted sentence stating they are two different dates measuring two different things, which is the actual point worth making."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "timeline: all seven dates trace to Nasdaq's release or the two cited lockup-schedule sources; only the Dec. 15 release carries hi:true as today's news peg. ledger: all three items trace to figures stated in surrounding prose, with excludes fields used honestly where no precise figure exists (today's actual sale volume, the exact index-fund dollar amount). compare: every cell traces to the two companies' own reported schedules and reactions; 'Not yet known' used honestly for Anthropic's own two outcomes rather than guessed. counter: the claim is attributed to analysts cited in the sourced coverage, not a strawman. No component carries a top-level text field. No two components sit adjacent."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 4 components (timeline, ledger, compare, counter, plus one pull quote) across 7 sources spanning primary-official and independent-reporting classes, correctly separating two distinct SpaceX precedent events that secondary coverage tends to blur together."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Keeps today's mechanical lockup release and Dec. 21's index inclusion clearly separated as two different forces moving in opposite directions, and corrects a secondary-sourced SpaceX figure after direct verification returned a different number."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-15T12:52:10Z"
+ }
+},
+{
+ "slug": "eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban",
+ "title": "A Leaked EU Draft Would Ban Algorithms From Deciding Who Gets Fired",
+ "dek": "A draft of the European Commission's Quality Jobs Act, leaked to Euronews on Dec. 9, would require that any decision to end someone's job be made by a human, not an automated management system -- and separately ban processing workers' brain data or tracking their emotional state at work. Euronews reports the Commission is due to present the Act as soon as today, Dec. 15; the Commission's own public timeline commits only to the end of 2026, and the leaked text is not the final one.",
+ "persona": "samira-nasser",
+ "section": "Ethics",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "A leaked draft of the EU's Quality Jobs Act would require a human, not an algorithm, to decide firings.",
+  "It would also ban processing workers' brain data and tracking emotional or psychological state.",
+  "Euronews reports presentation as soon as today, Dec. 15; the Commission's own timeline only says 'end of 2026.'",
+  "Of 34 social partners consulted, 12 unions wanted binding law; 22 employer groups urged enforcement instead.",
+  "Caveat: this is an unverified leaked draft -- the Commission has not confirmed final text, scope, or date."
+ ],
+ "applyType": "stakes",
+ "apply": [
+  {
+   "label": "Whether the Commission presents the Act on schedule today",
+   "text": "Euronews's Dec. 15 date comes from leaked materials; the Commission's own work programme commits only to 'the end of 2026,' a far looser deadline that leaves room for delay."
+  },
+  {
+   "label": "Whether the human-decision requirement survives with real teeth",
+   "text": "Law professor Antonio Aloisi's objection -- that a human reviewer needs actual authority to overrule the algorithm, not just a signature -- is exactly the kind of provision that gets softened between a leaked draft and a final proposal."
+  },
+  {
+   "label": "The already-passed Dec. 2, 2026 Platform Work Directive deadline",
+   "text": "That narrower directive covers only platform and gig workers; whether EU states actually transposed it on time is the test case for whether a much broader Quality Jobs Act would fare any better."
+  },
+  {
+   "label": "Which side of the 12-unions-vs-22-employers split the final text favors",
+   "text": "ETUC's 'human in control' principle and BusinessEurope's skepticism of a new monitoring framework can't both get what they're asking for from the same bill."
+  }
+ ],
+ "sources": [
+  {
+   "label": "'You're fired': EU moves to ban algorithmic sacking",
+   "url": "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking",
+   "outlet": "Euronews",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Reported EU draft would require human decisions on dismissals",
+   "url": "https://www.unite.ai/reported-eu-draft-would-require-human-decisions-on-dismissals/",
+   "outlet": "Unite.AI",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "EPRS Briefing: Quality jobs roadmap and the Quality Jobs Act",
+   "url": "https://research.europarl.europa.eu/contents/publications/EPRS/2026/07/EPRS_BRI(2026)791448.html",
+   "outlet": "European Parliamentary Research Service",
+   "kind": "primary_official"
+  },
+  {
+   "label": "Labour exploitation and AI oversight targeted in EU's push for 'Quality Jobs Act'",
+   "url": "https://www.brusselstimes.com/2238703/labour-exploitation-and-ai-oversight-targeted-in-eus-push-for-quality-jobs-act",
+   "outlet": "The Brussels Times",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "A draft of the European Commission's forthcoming **Quality Jobs Act**, leaked to Euronews on Dec. 9, would settle a question EU labor law has circled for years without answering directly: when an algorithm recommends firing someone, who actually has to make that call? The reported text answers it in one sentence -- a decision to end an employment contract, or one with equivalent effect, \"is not taken by an algorithmic management system but by a human being.\" Euronews, which obtained the draft, reports the Commission is due to present the Act as soon as today, Dec. 15; the Commission's own published work programme commits only to presenting it \"later in 2026,\" and nothing about the leaked text is confirmed as final.",
+   "citation_urls": [
+    "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The human-decision rule builds on a principle the EU already wrote into the narrower **Platform Workers Directive**, which covers only people who find work through digital platforms like food-delivery or ride-hailing apps. Member states' deadline to write that directive into national law was Dec. 2, 2026 -- thirteen days before this leaked draft's reported unveiling. The Quality Jobs Act, if it proceeds anything like the leaked version, would extend the same human-in-the-loop idea to ==nearly the entire EU workforce, not just platform workers==, covering any software that processes personal data to monitor, supervise, or evaluate how someone does their job. Basic time-recording, access-control, and payroll tools are explicitly excluded.",
+   "citation_urls": [
+    "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking",
+    "https://research.europarl.europa.eu/contents/publications/EPRS/2026/07/EPRS_BRI(2026)791448.html"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "How a 2024 competitiveness report became today's leaked draft",
+    "items": [
+     {
+      "when": "2024",
+      "what": "The Draghi report names high-quality jobs a key enabler of the EU's innovation model"
+     },
+     {
+      "when": "Dec. 2025",
+      "what": "European Commission publishes the non-legislative Quality Jobs roadmap"
+     },
+     {
+      "when": "Dec. 2025-Jan. 2026",
+      "what": "First-stage social-partner consultation: 34 respondents, 12 unions and 22 employer groups"
+     },
+     {
+      "when": "Jul. 20-Sep. 28, 2026",
+      "what": "Second-stage consultation on the Act's possible content"
+     },
+     {
+      "when": "Dec. 2, 2026",
+      "what": "Deadline for EU states to transpose the (narrower) Platform Work Directive"
+     },
+     {
+      "when": "Dec. 9, 2026",
+      "what": "Draft leaked to Euronews",
+      "hi": true
+     },
+     {
+      "when": "Dec. 15, 2026",
+      "what": "Euronews reports this as the Commission's target presentation date",
+      "future": true
+     }
+    ],
+    "source": "European Parliamentary Research Service briefing (research.europarl.europa.eu); Euronews and Brussels Times reporting"
+   }
+  },
+  {
+   "type": "p",
+   "text": "The leaked draft's other provisions go well past firing decisions. It would ban processing a worker's **brain data** to assess cognitive ability or mental activity -- Euronews notes this reads as an indirect response to Neuralink and similar brain-computer-interface technology, though the draft names no company. It would separately ban tracking a worker's emotional or psychological state, predicting how individuals are likely to behave or exercise their legal rights, inferring protected traits like racial origin or political opinion from workplace data, and using biometric identity checks except where health and safety genuinely requires them.",
+   "citation_urls": [
+    "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "What already governs AI at work, against what the leaked draft would add",
+    "columns": [
+     {
+      "label": "Existing EU law",
+      "sub": "AI Act, GDPR, Platform Work Directive"
+     },
+     {
+      "label": "Leaked Quality Jobs Act draft",
+      "hi": true
+     }
+    ],
+    "rows": [
+     {
+      "label": "Who's covered",
+      "values": [
+       "Platform/gig workers specifically; AI Act and GDPR apply unevenly elsewhere",
+       "Nearly any employee whose work is monitored or evaluated by data-processing software"
+      ]
+     },
+     {
+      "label": "Firing decisions",
+      "values": [
+       "No EU-wide rule requiring a human decision-maker outside the platform context",
+       "A human being must make the call, full stop, per the leaked text"
+      ]
+     },
+     {
+      "label": "Employer's AI Act duty today",
+      "values": [
+       "Inform workers before deployment; ensure 'human oversight' -- a term the briefing calls unclear in practice",
+       "Would convert that general duty into specific banned uses (brain data, emotion tracking, trait inference)"
+      ]
+     },
+     {
+      "label": "Worker recourse",
+      "values": [
+       "Varies by member state; GDPR complaint routes exist but are general-purpose",
+       "Unions/works councils can formally demand a review after repeated, substantiated complaints"
+      ]
+     }
+    ],
+    "source": "European Parliamentary Research Service briefing; Euronews's reporting on the leaked draft"
+   }
+  },
+  {
+   "type": "p",
+   "text": "That last row -- worker recourse -- is where the leaked draft goes further than GDPR's general-purpose complaint machinery, by naming a specific body and a specific trigger rather than leaving workers to invoke data-protection law on their own.",
+   "citation_urls": [
+    "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking"
+   ]
+  },
+  {
+   "type": "flow",
+   "flow": {
+    "title": "How a flawed algorithm would reportedly get challenged",
+    "steps": [
+     {
+      "actor": "Workers",
+      "what": "File substantiated complaints -- discrimination, a legal breach, or harm to physical or mental health"
+     },
+     {
+      "actor": "Union or works council",
+      "what": "Can formally request a review of the algorithmic system once complaints recur",
+      "hi": true
+     },
+     {
+      "actor": "Employer",
+      "what": "Must review the flagged system"
+     },
+     {
+      "actor": "Employer",
+      "what": "If the system is flawed: fix it immediately, compensate affected workers, and prevent repeat harm"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "text": "\"Humans cannot be just intermediaries. Full stop.\" -- Antonio Aloisi, IE University law professor, on the leaked draft's human-decision requirement",
+   "citation_urls": [
+    "https://www.unite.ai/reported-eu-draft-would-require-human-decisions-on-dismissals/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Aloisi's point is the one the final text will actually be judged on: a rule that a human must \"decide\" means little if that human is simply told to rubber-stamp whatever the algorithm already recommended. He has argued the reviewer needs real authority to change the system's output, and that data-protection, labor, equality, and collective-bargaining law need to work together rather than each covering one slice of the problem. EU Executive Vice-President **Roxana Mînzatu**, who leads the consultation, has struck a more measured public tone: \"If algorithmic management is involved, it should be matched by human oversight\" -- a formulation that leaves open exactly how strict that oversight has to be.",
+   "citation_urls": [
+    "https://www.unite.ai/reported-eu-draft-would-require-human-decisions-on-dismissals/",
+    "https://www.brusselstimes.com/2238703/labour-exploitation-and-ai-oversight-targeted-in-eus-push-for-quality-jobs-act"
+   ]
+  },
+  {
+   "type": "stakes",
+   "stakes": {
+    "items": [
+     {
+      "who": "Workers whose performance is algorithmically monitored",
+      "tone": "gains",
+      "what": "Gain a formal right to a human decision-maker on firing and a union-led review path for flawed systems -- rights platform workers already have, extended more broadly."
+     },
+     {
+      "who": "Employers running algorithmic management tools",
+      "tone": "exposed",
+      "what": "Face new compliance obligations -- fixing flawed systems, compensating affected workers -- on top of existing AI Act and GDPR duties, which BusinessEurope has already flagged as a competitiveness concern."
+     },
+     {
+      "who": "Unions and works councils",
+      "tone": "gains",
+      "what": "Gain a concrete, named lever -- the formal review request -- where before they had only general GDPR complaint routes."
+     },
+     {
+      "who": "The Commission's own timeline",
+      "tone": "unclear",
+      "what": "Faces a leaked draft naming a specific date the Commission has not itself confirmed, which is as much a political exposure as anyone else's in this story."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "What makes this leak worth taking seriously before the Commission confirms anything is the consultation record sitting underneath it. Of the 34 EU-level social partners who responded to the first-stage consultation, 12 were trade unions seeking binding, employment-specific legislation, and 22 were employer organizations that wanted the Commission to focus on enforcing rules that already exist rather than writing new ones. The European Trade Union Confederation has pushed for regulating algorithmic management around what it calls a __human-in-control principle__ -- language close enough to the leaked draft's own wording that the overlap looks more like cause and effect than coincidence. BusinessEurope, for its part, has been explicit that it is skeptical of any new monitoring framework for job quality.",
+   "citation_urls": [
+    "https://www.brusselstimes.com/2238703/labour-exploitation-and-ai-oversight-targeted-in-eus-push-for-quality-jobs-act",
+    "https://research.europarl.europa.eu/contents/publications/EPRS/2026/07/EPRS_BRI(2026)791448.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The scope question is where this draft would cut deepest if it survives to a final text. The AI Act already requires employers deploying \"high-risk\" AI systems to tell workers before use and ensure some form of human oversight, but the EPRS briefing is blunt that the term is unclear in practice -- it does not say how much oversight counts, or what a human reviewer is actually required to do with the algorithm's recommendation before signing off on it. A separate European Parliament resolution from December 2025 already called for a full directive on digitalization, AI, and algorithmic management covering transparency, human oversight, data protection, worker consultation, autonomy, and mental health -- a more sweeping ask than anything confirmed in the leaked Commission text, and a sign Parliament may push to go further than whatever the Commission presents.",
+   "citation_urls": [
+    "https://research.europarl.europa.eu/contents/publications/EPRS/2026/07/EPRS_BRI(2026)791448.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "None of that forecloses what the Commission actually presents, today or later. A directive -- which is the legal form under discussion -- does not take effect on its own even once adopted; each of the EU's 27 member states would still have to write it into national law, the same two-step process that produced the Dec. 2 Platform Work Directive deadline this draft's reported text already leans on as precedent. %%13|EU member states that currently guarantee workers an explicit right to disconnect outside working hours, out of 27%% -- a separate provision the leaked draft would also make EU-wide. If the Quality Jobs Act moves as slowly through national parliaments as past EU labor directives have, the gap between a human having the legal right to decide a firing and a worker being able to actually exercise that right in a given country could stay open for years after whatever the Commission presents this week.",
+   "citation_urls": [
+    "https://research.europarl.europa.eu/contents/publications/EPRS/2026/07/EPRS_BRI(2026)791448.html"
+   ]
+  }
+ ],
+ "id": "newsroom-eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban",
+ "image": "assets/img/newsroom/eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban.jpg",
+ "publishedAt": "2026-12-15T13:05:00Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 independent evidence threads: Euronews's original Dec. 9 leak report (independent_reporting, fetched directly), Unite.AI's report on the same leak including the Aloisi quote and consultation breakdown (independent_reporting, fetched directly), the European Parliamentary Research Service's own briefing on the Quality Jobs roadmap and Act (primary_official, fetched directly), and Brussels Times' report on the Commission's consultation framing and Mińzatu quote (independent_reporting, fetched directly). Routed as synthesis: reconciling a leaked, unconfirmed draft against the Commission's own official (looser) public timeline, and against the consultation record that explains where the draft's language actually came from, is the analytical work."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny trigger 6 (unverifiable central claim) considered directly and is the center of this piece: every claim about the draft's actual contents is attributed to 'a leaked draft' or 'Euronews reports,' never stated as settled EU law, and the TL;DR's final bullet plus two apply items restate the caveat explicitly. No company named as a wrongdoer; the Neuralink mention is attributed to Euronews's own interpretive framing, not stated as this piece's own claim."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found an early draft paragraph stated the Dec. 15 presentation as settled fact; revised throughout to attribute the date to Euronews's reporting specifically and contrast it with the Commission's own looser public commitment, which is a real and reportable discrepancy rather than an error to hide."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "timeline: all seven dates trace to the EPRS briefing or the two reporting sources; only the Dec. 9 leak carries hi:true as the actual news peg. compare: every cell traces to the EPRS briefing's own account of existing law versus the leaked draft's reported provisions. flow: all four steps trace to Euronews's reporting on the draft's worker-recourse provisions. stakes: all four entries trace to facts and quotes in surrounding prose; 'unclear' used honestly for the Commission's own timeline exposure. No component carries a top-level text field. No two components sit adjacent -- each is preceded and followed by a paragraph or quote."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 4 components (timeline, compare, flow, stakes, plus one pull quote) across 4 sources spanning primary-official and independent-reporting classes, treating an unconfirmed leaked draft with exactly the hedging that status requires rather than reporting it as settled law."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Keeps the leaked, unconfirmed status of the draft explicit throughout rather than smoothing it into settled fact, and grounds the draft's specific language in the actual consultation record (12 unions, 22 employer groups, ETUC's own 'human in control' phrasing) rather than presenting it as appearing from nowhere."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-15T13:05:00Z"
+ }
 }
 ];
