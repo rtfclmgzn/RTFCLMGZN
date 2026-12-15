@@ -2893,6 +2893,20 @@ this order, and mark it done here.
    now the one remaining item-5 candidate from the original six, and is the
    concrete next target for a future cycle rather than a fresh search.
 
+   PARTIAL, checked (2026-12-15T16:29:18Z cycle) -- re-read the flagged
+   "what-AI-is" page directly before writing anything. It carries four real
+   body paragraphs (~150 words) that already read as a complete, coherent
+   explainer, not a thin stub -- closer in substance to the pages the
+   2026-08-22 entry judged adequate than to the ones it converted. Converting
+   it to a 3-page `runover` feature is the same structural-risk class the
+   2026-08-30 entry flagged (new spreads, `contents.items[].p` references,
+   Act numbering) and this cycle's own required work (two new articles plus
+   the full §3c/§4b/§4c/§4d passes) was already substantial; forcing a
+   rushed structural edit on top of that under time pressure is exactly what
+   this file's own §3b floor-enforcement section warns against. Did not
+   touch either Primer file this cycle. "what-AI-is" remains the next
+   item-5 candidate for a cycle that can give it a careful pass.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -3787,6 +3801,19 @@ were already the required work. `ALLOWED_PREFIXES` in
 "docs/operations/releases/", "image-library/art/manifest.json")`
 (`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
 still returns nothing, and `which wrangler` plus an env scan for Cloudflare
+credentials both come up empty on this runner. No item worked. Same two
+next steps as every entry since 2026-08-30, still open.
+
+**Status (2026-12-15T16:29:18Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own two articles (UK CMA's Dec. 14 emergency order
+against Meta over WhatsApp AI-agent access; CoreWeave's new $4.3B
+chip-backed loan against its debt growth) plus the full §3c/§4b/§4c/§4d
+passes and a §3e check (see entry above -- no edit made, to avoid a rushed
+structural change) were already the required work. `ALLOWED_PREFIXES` in
+`verify_publish_surface.py` still reads `("web/",
+"docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
+still returns nothing, and `which wrangler` plus a check for Cloudflare
 credentials both come up empty on this runner. No item worked. Same two
 next steps as every entry since 2026-08-30, still open.
 

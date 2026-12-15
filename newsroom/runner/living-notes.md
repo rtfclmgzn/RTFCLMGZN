@@ -917,6 +917,30 @@
   past `used_in` entries are somehow not all being read) or whether it should simply be retired
   from Markets-section rotation.
 
+- **2026-12-15T16:50:00Z** (newsroom cycle): repeated, at far larger scale, the exact mistake this
+  file already warns about for `image-library/art/manifest.json` -- used a generic
+  `json.dumps(arr, indent=N, ensure_ascii=False)` on the WHOLE array to insert 2 new records into
+  `web/data/newsroom-articles.js` and `web/data/social-posts.js`. Both round-tripped correctly
+  (valid JSON, passed every gate) but produced diffs touching nearly the entire file
+  (`newsroom-articles.js`: ~174k changed lines for a 2-article insert) instead of just the new
+  content, because neither file's real on-disk convention is "re-dump the whole array."
+  `newsroom-articles.js`'s actual convention: each array element individually dumped via
+  `json.dumps(article, indent=1, ensure_ascii=False)`, joined with `,\n`, with only the very FIRST
+  element getting one leading space before its `{` (confirmed by reconstructing the pre-cycle file
+  byte-for-byte this way; one unrelated historical join-point irregularity elsewhere in the file
+  shows a past cycle used a different tool once, so don't assume perfect self-consistency either).
+  `social-posts.js`'s actual convention, by contrast, genuinely IS `json.dumps(arr, indent=2,
+  ensure_ascii=False)` on the whole array -- confirmed by an exact byte-for-byte round-trip match --
+  so for that file the fix was just correcting `indent` from 1 to 2 and appending (not prepending)
+  the new entries at the end, matching its chronological-append growth pattern. Fixed both via a
+  follow-up commit that reverted each file to its pre-cycle byte content and spliced the new
+  entries in using the correct per-file convention, confirmed by diffing against the pre-cycle
+  commit (not the bloated one) to see only the new lines. General lesson (same as the manifest.json
+  note, now proven to generalize): before writing ANY insertion script against a large hand-tuned
+  JSON-in-JS data file in this repo, verify its actual serialization convention by reconstructing a
+  known-good prior version byte-for-byte first -- never assume `json.dumps` on the whole structure
+  matches, even when the file *looks* like standard indented JSON at a glance.
+
 - **2026-12-15T07:39:38Z** (newsroom cycle): confirmed directly (not assumed from an older note)
   that `pip install pillow` is still needed fresh on this runner every cycle -- `python3 -c "from
   PIL import Image"` failed before the install step, meaning `verify_covers.py pick --apply`
