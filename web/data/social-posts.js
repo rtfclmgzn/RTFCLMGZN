@@ -45975,8 +45975,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Overland AI (autonomy software for military ground robots) raised $360M at a $1.5B valuation, up from $100M in February. The money funds a dedicated factory to build its robots at scale.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4oav5dm5c2n",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4oav5dm5c2n",
+        "posted_at": "2026-12-15T01:02:26Z"
       }
     ]
   },
@@ -46047,8 +46049,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Meta cut its cheapest model's price 30%, to $0.07/$0.35 per million tokens. Meta's own numbers claim it beats Claude Haiku 5.5 and GPT-6 Luna on a popular benchmark -- not yet independently confirmed.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4oanx47ef2h",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4oanx47ef2h",
+        "posted_at": "2026-12-15T00:58:25Z"
       }
     ]
   },
@@ -46100,8 +46104,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#Anthropic",
           "#TechNews"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/Dg8ybAojY-g/",
+        "remote_id": "18136377934893450",
+        "posted_at": "2026-12-15T00:54:35Z"
       },
       {
         "platform": "facebook",
@@ -46110,8 +46116,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#Australia",
           "#AI"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122139973173396947",
+        "remote_id": "1238977099292018_122139973173396947",
+        "posted_at": "2026-12-15T00:58:17Z"
       },
       {
         "platform": "threads",
@@ -46187,7 +46195,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -46213,16 +46221,18 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI",
           "#Anthropic"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122139972981396947",
+        "remote_id": "1238977099292018_122139972981396947",
+        "posted_at": "2026-12-15T00:54:13Z"
       },
       {
         "platform": "threads",
         "copy": "OpenAI, Microsoft, Nvidia and Notion formed a new AI-agent standards group on Dec. 7, built on MCP and Agent Skills -- both Anthropic's. Anthropic isn't in it. Two of the four were already inside the neutral foundation that governs those standards. Full story at the link.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 14-Dec-26 02:23:22 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A1L07Nhq6yZuZqsCVxLnddk\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 14-Dec-26 16:54:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AfFPJOqkAe6-99MVtoFpTG4\"}}"
       },
       {
         "platform": "bluesky",
@@ -46244,7 +46254,9 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "not_before": "2026-12-14T15:11:50Z"
+        "not_before": "2026-12-14T15:11:50Z",
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "threads",
@@ -46252,7 +46264,9 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Nvidia's own VP said this effort 'can't be led by a single company.' Fair point -- but the company whose protocol it's built on wasn't invited into the room either. Both things can be true.",
         "status": "ready",
         "post_url": null,
-        "not_before": "2026-12-14T15:11:50Z"
+        "not_before": "2026-12-14T15:11:50Z",
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 14-Dec-26 16:54:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AU0XCt3QMJRZhuJ2rr54IdP\"}}"
       }
     ]
   }
