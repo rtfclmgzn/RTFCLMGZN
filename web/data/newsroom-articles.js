@@ -130655,5 +130655,673 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   "run": "autonomous Claude-runner cycle · 2026-12-14T10:11:50Z"
  }
+},
+{
+ "slug": "oracle-fully-funded-rpo-shrinks-microsoft-gpu-resale",
+ "title": "Oracle Declared Itself \"Fully Funded\" Through 2030. Days Later, Its Own Earnings Showed the Backlog Shrinking.",
+ "dek": "On Nov. 20, Oracle issued a statement calling itself the first hyperscaler \"fully funded\" for its AI buildout. Its Dec. 14 earnings beat revenue and cloud estimates, but Remaining Performance Obligations fell to $638 billion -- down from $664 billion the prior quarter and short of Wall Street's $691.83 billion forecast, the first sequential decline Oracle has reported. Co-CEO Clay Magouyrk offered a counter-data-point of his own: Oracle resold a GPU cluster Microsoft abandoned at a 12% premium, in 6.5 hours.",
+ "persona": "kian-farzan",
+ "section": "Markets",
+ "format": "synthesis",
+ "disclaimer": "not-financial-advice",
+ "tldr": [
+  "Oracle's Q2 FY2027 revenue beat estimates at $22.1B, up 38%; cloud revenue rose 80% to $14.3B.",
+  "Its RPO backlog fell to $638B, down from $664B last quarter and missing the $691.83B consensus.",
+  "Co-CEO Clay Magouyrk said Oracle resold Microsoft's abandoned GPU cluster at a 12% premium in 6.5 hours.",
+  "Oracle calls itself \"fully funded\" through 2030; Wedbush's Dan Ives calls its OpenAI bet a \"white-knuckle\" risk.",
+  "Caveat: the EPS beat leaned on a one-time $2.7B gain from selling Oracle's Ampere stake to SoftBank."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Oracle's next RPO print, due around March 2027",
+   "text": "Whether the backlog resumes growth or keeps slipping is the single number that will settle whether this quarter's drop was conversion or a demand problem."
+  },
+  {
+   "label": "Free cash flow in the second half of fiscal 2028",
+   "text": "Oracle's own timeline for turning free-cash-flow positive -- a second straight cycle in which that date has stayed exactly where it was, not moved closer."
+  },
+  {
+   "label": "Whether the Microsoft resale repeats",
+   "text": "One cluster resold in 6.5 hours is a data point, not a pattern -- the next vacated cluster is the real test of re-leasing speed at scale."
+  },
+  {
+   "label": "Credit-default-swap pricing on Oracle's debt",
+   "text": "Reuters reported CDS tied to Oracle hit record highs after reports that OpenAI missed revenue targets -- that market is pricing the risk Oracle's own statements don't have to address."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Oracle Says Funding for OpenAI Infrastructure Contract Is Secured",
+   "url": "https://unite.ai/oracle-says-funding-for-openai-infrastructure-contract-is-secured",
+   "outlet": "Unite.AI",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Oracle (ORCL) Q2 FY2027 earnings report",
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "outlet": "CNBC",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Oracle said it immediately sold Microsoft's abandoned GPUs",
+   "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+   "outlet": "TechCrunch",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "\"Oracle's a White Knuckle Sort of Moment,\" Says Dan Ives",
+   "url": "https://247wallst.com/investing/2026/12/14/oracles-a-white-knuckle-sort-of-moment-says-dan-ives-oracle-stock-has-plunged-49-this-year-on-fears-over-its-huge-openai-bet/",
+   "outlet": "24/7 Wall St.",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Microsoft is winding down its deal to rent AI computing from Oracle",
+   "url": "https://thenextweb.com/news/microsoft-winds-down-oracle-ai-cloud-capacity-deal",
+   "outlet": "The Next Web",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Oracle Announces Record Q4 and FY 2026 Results",
+   "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx",
+   "outlet": "Oracle Investor Relations",
+   "kind": "primary_official"
+  },
+  {
+   "label": "Oracle Announces Fiscal Year 2026 Third Quarter Financial Results",
+   "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Fiscal-Year-2026-Third-Quarter-Financial-Results/default.aspx",
+   "outlet": "Oracle Investor Relations",
+   "kind": "primary_official"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "On Nov. 20, [Oracle](/company/oracle) did something a company with no earnings call on the calendar rarely does: it issued a statement devoted entirely to rebutting its own press coverage, saying it had \"secured all the funding\" needed for its OpenAI buildout and calling itself **the first hyperscaler fully funded for this investment cycle**. Three weeks later, on Dec. 14, its actual Q2 fiscal-2027 earnings gave Wall Street something more complicated to sit with: revenue and cloud growth that beat estimates, next to a backlog of signed-but-unbilled work that shrank for the first time in the run of quarters Oracle has reported it.",
+   "citation_urls": [
+    "https://unite.ai/oracle-says-funding-for-openai-infrastructure-contract-is-secured",
+    "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The headline numbers were genuinely strong. Quarterly revenue rose 38% year over year to $22.1 billion, ahead of the $21.32 billion Wall Street had modeled. Cloud revenue climbed 80% to $14.3 billion, and cloud infrastructure -- the line that rents out GPU capacity to AI labs -- grew 146%. Adjusted earnings per share came in at $2.04 against a $1.89 estimate, {{note: that beat leaned on a one-time item -- a $2.7 billion pre-tax gain from selling Oracle's stake in chip designer Ampere to SoftBank, not revenue from the cloud business the quarter was actually about.}} and GAAP net income fell anyway, to $4.96 billion ($1.58 a share) from $6.14 billion ($2.10 a share) a year earlier.",
+   "citation_urls": [
+    "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "==Remaining Performance Obligations -- the backlog of signed cloud contracts not yet billed as revenue, and the single number investors have leaned on most to judge whether Oracle's AI bet is paying off -- fell to $638 billion, down from $664 billion the prior quarter and well short of the $691.83 billion analysts expected.== It is the first sequential decline in the run of quarters Oracle has disclosed RPO. Oracle's own explanation isn't unreasonable on its face: CFO Hilary Maxson told analysts, \"We have RPO converting to revenues, and we had a strong revenue quarter,\" and the quarter also booked $42 billion in new cloud-infrastructure contracts with Google, Meta and other customers -- real new bookings, not an obvious pause in demand. Maxson also cited contracts removed over a U.S. government rule restricting access to AI computing power as a factor in the decline, without saying how large a piece of it that was.",
+   "citation_urls": [
+    "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+   ]
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "title": "Oracle's AI backlog, four straight quarters",
+    "kind": "line",
+    "unit": "$B",
+    "data": [
+     {"label": "Q3 FY26", "value": 553, "note": "reported Mar. 10, 2026"},
+     {"label": "Q4 FY26", "value": 638, "note": "reported Jun. 10, 2026"},
+     {"label": "Q1 FY27", "value": 664, "note": "reported Sep. 2026 -- the peak"},
+     {"label": "Q2 FY27", "value": 638, "hi": true, "note": "reported Dec. 14, 2026 -- first sequential decline"}
+    ],
+    "source": "Oracle's fiscal Q3 2026, Q4 2026, Q1 2027 and Q2 2027 earnings releases"
+   }
+  },
+  {
+   "type": "p",
+   "text": "The other storyline Oracle put in front of analysts concerned a customer that actually left. Bloomberg reported Nov. 6 that [Microsoft](/company/microsoft) was not renewing a 2023 arrangement to rent AI computing capacity from Oracle -- the servers, which ran older Nvidia chips, no longer matched what Microsoft's AI workloads needed. On Monday's call, co-CEO Clay Magouyrk confirmed it directly: \"Microsoft told us months ago they would not be renewing their cluster.\" Rather than let that sit as bad news, Magouyrk turned it into the quarter's reassurance story: Oracle found a new, unnamed customer for the same GPU cluster \"in a new customer's hands in 6.5 hours,\" he said, at **a 12% premium to what Microsoft was paying.**",
+   "citation_urls": [
+    "https://thenextweb.com/news/microsoft-winds-down-oracle-ai-cloud-capacity-deal",
+    "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"They're the poster child, relative to what we're seeing in terms of AI taking on debt. They bet huge on OpenAI. It's actually the only one of these that we're actually cautious on.\" -- Dan Ives, Wedbush Securities, Dec. 14, 2026",
+   "citation_urls": [
+    "https://247wallst.com/investing/2026/12/14/oracles-a-white-knuckle-sort-of-moment-says-dan-ives-oracle-stock-has-plunged-49-this-year-on-fears-over-its-huge-openai-bet/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "That caution isn't confined to one analyst's note. Oracle shares have fallen %%49%|Oracle's stock decline so far in 2026, even after Monday's revenue and cloud beat%% this year and were down 28% in the most recent quarter alone, against a roughly 13% decline on the Nasdaq over the same stretch -- a far steeper drop than peers building similar AI infrastructure: Microsoft closed down 8% year to date the same week, Alphabet down 14%. Debt has climbed toward $135 billion as Oracle borrows to fund the buildout, against free cash flow that ran roughly negative $24.4 billion this quarter; Oracle is still guiding to another negative $5 billion in the first half of next fiscal year before it expects to turn positive in the second half of fiscal 2028 -- a date now being tested for a second straight cycle. Mizuho cut its price target to $250 from $320 after the print; TD Cowen cut its target to $180 from $240. Both banks still rate the stock a buy.",
+   "citation_urls": [
+    "https://247wallst.com/investing/2026/12/14/oracles-a-white-knuckle-sort-of-moment-says-dan-ives-oracle-stock-has-plunged-49-this-year-on-fears-over-its-huge-openai-bet/",
+    "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+   ]
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "items": [
+     {
+      "claim": "Oracle is fully funded for its OpenAI-driven buildout through fiscal 2030.",
+      "level": "company",
+      "basis": "Oracle's own Nov. 20 statement and its Oct. 28 Investor Day funding cap; no independent audit of the claim has been published.",
+      "resolver": "Oracle's actual capital-raise filings through fiscal 2030, tested against the stated $20B cap."
+     },
+     {
+      "claim": "The $26B RPO decline reflects backlog converting to revenue, not slowing demand.",
+      "level": "contested",
+      "basis": "CFO Hilary Maxson's framing on the call is consistent with $42B of real new bookings in the same quarter, but Oracle did not break out how much of the drop was conversion versus contracts removed over the government AI-compute rule.",
+      "resolver": "Oracle's RPO build-versus-convert breakdown, if disclosed in its 10-Q."
+     },
+     {
+      "claim": "Oracle's cloud growth is outrunning its debt.",
+      "level": "partial",
+      "basis": "Cloud revenue up 80% and cloud infrastructure up 146% year over year, but free cash flow stayed deeply negative and debt is near $135B.",
+      "resolver": "Whether free cash flow actually turns positive in the second half of fiscal 2028, as guided for a second straight cycle."
+     },
+     {
+      "claim": "Reselling a vacated cluster in 6.5 hours proves Oracle can fill capacity fast if a major customer leaves.",
+      "level": "company",
+      "basis": "Stated by co-CEO Magouyrk on the earnings call about one specific cluster; no independent party has confirmed the resale price or weighed it against Oracle's total installed capacity.",
+      "resolver": "Disclosure of how much of Oracle's total data-center capacity has ever sat unrented for a meaningful stretch -- a figure Oracle hasn't published."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Stack the financing claim against the backlog number and the gap between them is easier to measure than either side's framing makes it sound."
+  },
+  {
+   "type": "model",
+   "model": {
+    "title": "How many years of revenue does Oracle's backlog represent?",
+    "inputs": [
+     {"key": "rpo", "label": "Remaining Performance Obligations", "value": 638, "min": 500, "max": 700, "step": 1, "prefix": "$", "unit": "B", "dec": 0, "note": "Reported Dec. 14, 2026"},
+     {"key": "qrev", "label": "Quarterly revenue", "value": 22.1, "min": 15, "max": 30, "step": 0.1, "prefix": "$", "unit": "B", "dec": 1, "note": "Reported Dec. 14, 2026"}
+    ],
+    "outputs": [
+     {"label": "Backlog, in years of current revenue", "expr": "rpo/(qrev*4)", "unit": "years", "dec": 1, "note": "Backlog divided by revenue annualized at the current quarterly pace"}
+    ],
+    "source": "Oracle's Q2 FY2027 earnings release, Dec. 14, 2026"
+   }
+  },
+  {
+   "type": "p",
+   "text": "None of this resolves whether Oracle's bet pays off -- that depends on whether OpenAI, Oracle's largest disclosed AI customer, can actually pay for the capacity it has contracted, a question Monday's call did not and could not settle. What the call did settle is narrower: __\"fully funded\"__ and __backlog growth__ are two different claims, and only one of them got new data this week. The backlog shrank. Whether that is conversion working as designed, as Oracle says, or demand finally meeting its limit, as its skeptics suspect, is exactly the kind of question one quarter can't answer -- and the next one, due around March 2027, is the first real test of which reading holds.",
+   "citation_urls": [
+    "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+   ]
+  }
+ ],
+ "id": "newsroom-oracle-fully-funded-rpo-shrinks-microsoft-gpu-resale",
+ "image": "assets/img/newsroom/oracle-fully-funded-rpo-shrinks-microsoft-gpu-resale.jpg",
+ "publishedAt": "2026-12-15T07:39:38Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "6 independent evidence threads: Oracle's own Nov. 20 'fully funded' statement (primary_company, via Unite.AI, fetched directly), Oracle's own Q3 FY26 and Q4 FY26 RPO releases (primary_official, investor.oracle.com, fetched directly), CNBC's Dec. 14 report on the Q2 FY2027 earnings call (independent_reporting, fetched directly), TechCrunch's Dec. 14 report on the Microsoft GPU resale (independent_reporting, fetched directly), 24/7 Wall St.'s Dec. 14 analyst roundup including Dan Ives/Wedbush, Mizuho and TD Cowen (independent_reporting, fetched directly), and The Next Web's Nov. 6 report on Microsoft winding down the 2023 contract (independent_reporting, fetched directly). Routed as synthesis: reconciling Oracle's financing claim against its own backlog print is the analytical work, spanning two primary-official earnings releases, one primary-company statement, and three independent-reporting threads."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny trigger 2 (financial/valuation claims) considered directly: the piece states Oracle's and analysts' figures and quoted opinions as attributed claims, never as investment advice or a buy/sell recommendation; 'not-financial-advice' disclaimer applied per house rule for Markets-section valuation coverage. All four quarterly RPO figures and the Q2 earnings figures traced to Oracle's own releases or direct CNBC/TechCrunch reporting on the earnings call -- no figure estimated or interpolated."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft implied the RPO decline directly contradicted the 'fully funded' claim; revised to state plainly that the two are different claims (capital secured vs. backlog growth) and that only the backlog number got new data this week -- avoiding overstating a contradiction the facts don't establish."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "chart: all four RPO values trace to Oracle's own cited earnings releases; only the newest point (Q2 FY27) carries hi:true as the actual news peg. scorecard: all four claims trace to quotes or figures in surrounding prose; 'company' used honestly for claims resting only on Oracle's own word, 'contested' and 'partial' used where real tension exists. model: both starting values (638, 22.1) are figures reported this quarter; the only bare number in the formula is 4, a quarters-per-year unit constant. No component carries a top-level text field. No two components sit adjacent -- each is preceded and followed by a paragraph or quote."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 3 components (chart, scorecard, model, plus one pull quote) across 7 sources spanning primary-official, primary-company and independent-reporting classes, reconciling Oracle's financing claim against its own backlog print without overstating either side."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "States plainly that Oracle's 'fully funded' claim and its backlog's first sequential decline are two different, separately-sourced facts, crediting Oracle's own conversion explanation and the GPU-resale data point without letting either resolve the open question of demand."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-15T07:39:38Z"
+ }
+},
+{
+ "slug": "openai-skydive-voice-controlled-computer-use-pro-only",
+ "title": "OpenAI's New Skydive Feature Clicks 300 Times a Minute by Voice. It's Also Rationed by the Hour.",
+ "dek": "OpenAI launched Skydive on Dec. 14, a ChatGPT desktop feature that lets a user control a computer by talking to it, with a dedicated two-stage safety system built for real-time action instead of OpenAI's usual prompt-by-prompt review. It's available only to ChatGPT Pro subscribers, capped at roughly 5 to 25 hours a week depending on plan, and OpenAI hasn't said which model actually powers it beyond calling it \"compute-intensive.\"",
+ "persona": "luka-petrovic",
+ "section": "Frontier",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "OpenAI launched Skydive Dec. 14, letting ChatGPT Pro users control a computer by voice.",
+  "In its fastest mode it clicks 300 times a minute -- 26x Terra's rate, OpenAI says.",
+  "Pro's $100/mo plan gets about 5 hours of Skydive weekly; the $500/mo plan gets 25.",
+  "A new two-stage safety system screens real-time actions instead of reviewing prompts one by one.",
+  "Caveat: OpenAI hasn't confirmed which model powers Skydive, only that it needs \"a highly capable model like Astra.\""
+ ],
+ "applyType": "work",
+ "apply": [
+  {
+   "label": "Whether it reaches cheaper tiers",
+   "text": "Watch whether Skydive, or a slower version of it, reaches the $20-a-month Plus tier the way standard ChatGPT Voice eventually did -- the hour caps suggest cost, not capability, is the real gate."
+  },
+  {
+   "label": "What a session actually costs OpenAI",
+   "text": "OpenAI has disclosed weekly hour limits but not the underlying compute cost -- the caps are the only public signal of how expensive this is to run."
+  },
+  {
+   "label": "The safety probe's real false-positive rate",
+   "text": "OpenAI hasn't published how often the real-time probe flags a legitimate action -- the number that would say whether the safety stack slows ordinary use."
+  },
+  {
+   "label": "Whether a rival matches the click speed",
+   "text": "Anthropic's Claude voice mode already directs tasks across apps like Gmail and Slack; whether it adds Skydive-level click speed is the next comparison point."
+  }
+ ],
+ "sources": [
+  {
+   "label": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "outlet": "TechCrunch",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "OpenAI launches ChatGPT Voice on desktop, for programming and more",
+   "url": "https://fortune.com/2026/07/23/openai-launches-chatgpt-voice-desktop-programming/",
+   "outlet": "Fortune",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "OpenAI debuts GPT-6 Astra computer use; Greg Brockman says start of AGI",
+   "url": "https://fortune.com/2026/09/03/openai-debuts-gpt-6-astra-computer-use-greg-brockman-says-start-of-agi/",
+   "outlet": "Fortune",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "[OpenAI](/company/openai) launched ++Skydive++ on Dec. 14, a ChatGPT desktop feature that lets a user control their computer by talking to it, built fast enough that -- in the telling of the people who built it -- the model is no longer the bottleneck. In its fastest mode, Skydive can click up to 300 times a minute, which OpenAI researcher Hanson Wang says is **26 times the clicking speed of Terra**, the model ChatGPT normally uses for computer-use tasks. Separately, OpenAI says the feature overall responds **17 times faster** than its existing Voice mode. Skydive is available only to ChatGPT Pro subscribers, and OpenAI is rationing it by the hour -- which is itself a signal of how expensive it is to run.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Those two headline numbers measure different things, and stacking them without saying so would overstate what either one actually shows."
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What each Skydive speed claim actually measures",
+    "items": [
+     {
+      "value": "17x faster",
+      "unit": "OpenAI's own comparison",
+      "label": "Skydive vs. standard ChatGPT Voice",
+      "includes": "End-to-end latency between a spoken command and the action starting",
+      "excludes": "Click-execution speed once an action is already under way"
+     },
+     {
+      "value": "26x faster",
+      "unit": "OpenAI researcher Hanson Wang",
+      "label": "Skydive's fastest mode vs. Terra-class clicking in ChatGPT",
+      "includes": "Raw on-screen click rate -- up to 300 clicks per minute",
+      "excludes": "The voice-to-action latency the 17x figure measures"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "What a Pro subscriber actually gets is narrower than a 300-clicks-a-minute headline suggests."
+  },
+  {
+   "type": "keyfacts",
+   "keyfacts": {
+    "title": "Skydive, in short",
+    "items": [
+     {"label": "Launched", "value": "Dec. 14, 2026"},
+     {"label": "Access", "value": "ChatGPT Pro only"},
+     {"label": "Weekly allowance", "value": "~5 hrs on the $100/mo plan, ~25 hrs on the $500/mo plan"},
+     {"label": "Top speed", "value": "300 clicks/minute in fastest mode"},
+     {"label": "Underlying model", "value": "Not confirmed -- OpenAI says it needs \"a highly capable model like Astra\" plus dedicated low-latency infrastructure"}
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Ari Weinstein, who leads OpenAI's frontier interfaces team, called Skydive \"a bit compute-intensive to run\" -- the plainest explanation on offer for why it's capped by the hour rather than opened to every subscriber. The accessibility case for it, though, is the part OpenAI leaned on hardest in its own framing. Ryan Hileman, on the product and engineering team, has a painful hand condition and said the project reframed computer use specifically for him. In OpenAI's demo video, actor and writer Danny Kurtzman used video-editing software entirely by voice with Skydive and called the ability \"a gift.\"",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"I think we're entering a completely new era where we are now faster than the keyboard and mouse.\" -- Ryan Hileman, OpenAI product and engineering, Dec. 14, 2026",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Moving a cursor and, potentially, money in real time from a live video feed is a different safety problem than reviewing a model's response prompt by prompt, which is how OpenAI's existing safeguards work. The company says it built a dedicated two-stage system for Skydive specifically: a probe examines the model's internal activations as it acts and flags anything that looks like misbehavior, and a second reasoning system reviews whatever gets flagged before the action completes.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   ]
+  },
+  {
+   "type": "flow",
+   "flow": {
+    "steps": [
+     {"actor": "Skydive", "what": "Takes an action from a live video feed and a spoken command"},
+     {"actor": "First-stage probe", "what": "Examines the model's internal activations in real time for signs of misbehavior", "hi": true},
+     {"actor": "Second-stage reasoner", "what": "Reviews any action the probe flags before it completes"},
+     {"actor": "User", "what": "Is asked to confirm, or the action is blocked, if the review doesn't clear it", "blocked": true}
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "OpenAI safety engineer Tomer said the team made the first-stage probe larger than a typical one to improve accuracy while still keeping it fast enough to run in real time, and sped up the second-stage review so that a flagged action -- sending a payment, for instance -- doesn't make a user {{note: Tomer's own framing, as relayed in OpenAI's briefing: the goal was a review fast enough that a legitimate, flagged action still clears before a user gets impatient and gives up on the feature.}} \"have to wait too long.\"",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Skydive is OpenAI's third attempt this year at merging voice and computer control, and each one has had a narrower job than the last. Standard ChatGPT Voice reached the desktop app in July, open to Plus, Pro, Business, Edu and Enterprise subscribers alike, letting a spoken command direct agents already running inside ChatGPT Work and Codex. GPT-6 Astra followed in September with its own computer-use demos -- OpenAI president Greg Brockman called computer use \"a particularly important part of what's new\" and said \"it's not unreasonable to feel that we are now in the AGI era,\" though Astra's release was itself delayed to add safeguards after an earlier safety incident, and its most advanced cyber capabilities remain restricted to approved partners. __Skydive__ is the version built explicitly for speed over the widest possible access: Pro-only, hour-capped, and -- per OpenAI's own hedge -- dependent on \"a highly capable model like Astra and some investment on the infrastructure side,\" without the company saying which model configuration actually ships inside the product people are using today.",
+   "citation_urls": [
+    "https://fortune.com/2026/07/23/openai-launches-chatgpt-voice-desktop-programming/",
+    "https://fortune.com/2026/09/03/openai-debuts-gpt-6-astra-computer-use-greg-brockman-says-start-of-agi/",
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "None of it is available outside ChatGPT Pro yet, and OpenAI hasn't said when, or whether, a slower and cheaper version might follow the way earlier voice features eventually widened their reach. For now, the fastest thing ChatGPT can do is also the feature fewest people can actually use.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   ]
+  }
+ ],
+ "id": "newsroom-openai-skydive-voice-controlled-computer-use-pro-only",
+ "image": "assets/img/newsroom/openai-skydive-voice-controlled-computer-use-pro-only.jpg",
+ "publishedAt": "2026-12-15T07:43:34Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "3 independent evidence threads: TechCrunch's Dec. 14 report on Skydive's launch (independent_reporting, fetched directly, carrying direct named quotes from four OpenAI staffers -- Hanson Wang, Ryan Hileman, Ari Weinstein and a safety engineer identified only as Tomer -- used as the closest available primary material since OpenAI's own announcement post was not locatable), Fortune's July 23 report on standard ChatGPT Voice reaching desktop (independent_reporting, fetched directly, background for the product-lineage paragraph), and Fortune's Sept. 3 report on GPT-6 Astra's computer-use debut (independent_reporting, fetched directly, same purpose). Routed as synthesis: reconciling the two different speed claims (17x vs. Terra's 26x) and placing Skydive in OpenAI's own product lineage is real analytical work beyond restating one launch post, though the launch facts themselves rest on a single outlet's reporting -- noted honestly in this record rather than papered over."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fired. Checked specifically for an unconfirmed claim: a secondary aggregator (not fetched directly, so not used) asserted Skydive runs on 'GPT-6.1 Terra' specifically -- the directly-fetched TechCrunch source only compares Skydive's speed to Terra and says it needs 'a highly capable model like Astra,' without confirming which model ships inside the product. The piece states this as unconfirmed rather than asserting a model identity neither direct source established."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found the first draft's keyfacts box repeated the lead paragraph's 300-clicks figure with nothing new; revised the box to add the pricing-tier and model-uncertainty facts the lead doesn't carry, so the two don't duplicate each other."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "ledger: both figures (17x, 26x) and what each includes/excludes trace directly to the cited TechCrunch paragraph. keyfacts: all five values trace to the cited source; the 'underlying model' row states the uncertainty rather than inventing an answer. flow: all four steps trace to the safety-system paragraph; only the probe step carries hi:true as the mechanism's actual safeguard. No component carries a top-level text field. No two components sit adjacent -- each is preceded and followed by a paragraph or quote."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 3 components (ledger, keyfacts, flow, plus one pull quote) across 3 independent-reporting sources, reconciling two differently-scoped speed claims and naming honestly what OpenAI has not confirmed about the model behind the feature."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Credits Skydive's real accessibility and speed story while stating plainly what OpenAI has not disclosed -- the underlying model, the compute cost per session, and the safety probe's false-positive rate -- rather than filling those gaps with a plausible guess."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-15T07:43:34Z"
+ }
+},
+{
+ "slug": "google-gemini-agent-consumer-launch-muse-dots-compare",
+ "title": "Google's Gemini Agent Can Now Call Businesses and Buy Things for You -- Joining Meta's Muse and OpenAI's Dots in a Crowded Field",
+ "dek": "On Dec. 14, Google rolled out a consumer version of its Gemini agent that keeps one running conversation thread, works even after a phone is locked, and can call businesses or complete a purchase through Google's own commerce protocol. It's the third company-backed personal AI agent to reach roughly this shape in three months, after Meta's Muse (Sept. 8) and OpenAI's Dots (Sept. 29, expanded to every paid ChatGPT tier Dec. 2) -- and the fourth distinct \"Gemini agent\" product Google itself has shipped this year.",
+ "persona": "nova-reyes",
+ "section": "Products",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "Google rolled out a consumer Gemini agent Dec. 14 that calls businesses and buys things for you.",
+  "It keeps one running conversation thread and keeps working even after a phone is locked.",
+  "It's rolling out in 4 countries -- the US, Canada, Australia and South Korea.",
+  "Meta's Muse (Sept. 8) and OpenAI's Dots (Sept. 29, expanded Dec. 2) already do similar work.",
+  "Caveat: Google already ships three other \"Gemini agent\" products, which even a reporter called hard to track."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether Google consolidates its own agent lineup",
+   "text": "Google now ships a business Gemini agent, \"minis,\" Gemini Live and this consumer agent under overlapping names -- whether it merges any of them is the next real test of strategy versus sprawl."
+  },
+  {
+   "label": "Dots' and Muse's own calling and commerce features",
+   "text": "Both rivals have added calling and checkout features of their own since September; the next comparison point is whether either matches what Google just shipped, not whether either exists."
+  },
+  {
+   "label": "The rollout widening past four countries",
+   "text": "Google says more countries are coming next year -- the list it actually ships to, not the one it promises, is what to recheck."
+  },
+  {
+   "label": "Real usage numbers, not launch announcements",
+   "text": "None of the three companies has published how often a task actually gets routed through its new agent versus its older chat interface -- that number, not the launch, would settle whether this matters."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Google's new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "outlet": "TechCrunch",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Google brings agentic AI to Gemini, starting with businesses",
+   "url": "https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/",
+   "outlet": "TechCrunch",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Introducing Muse: The World's First Personal AI Agent Built for Everyone",
+   "url": "https://about.fb.com/newsroom/introducing-muse-personal-ai-agent/",
+   "outlet": "Meta",
+   "kind": "primary_company"
+  },
+  {
+   "label": "OpenAI launches dots, its bubbly agentic avatar",
+   "url": "https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/",
+   "outlet": "TechCrunch",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "outlet": "TechCrunch",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Universal Commerce Protocol, developer documentation",
+   "url": "https://developers.google.com/universal-commerce-protocol",
+   "outlet": "Google",
+   "kind": "primary_official"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "On Dec. 14, [Google](/company/google) rolled out a consumer version of its Gemini agent that keeps one running conversation thread across a session, keeps working even after a user locks their phone, and can call a business or complete a purchase on a user's behalf -- the purchase piece running through Google's own Universal Commerce Protocol. It's rolling out to users in 4 countries -- the US, Canada, Australia and South Korea -- across Android, iOS, web, macOS and Windows, with more countries promised next year. It's also the third company-backed personal AI agent to reach roughly this shape in three months: [Meta](/company/meta)'s Muse got there first, on Sept. 8; [OpenAI](/company/openai)'s Dots followed three weeks later, on Sept. 29, built on GPT-6 Astra, and reached every paying ChatGPT tier on Dec. 2.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "https://about.fb.com/newsroom/introducing-muse-personal-ai-agent/",
+    "https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Google's own naming makes the landscape harder to parse than the underlying competition already is. This is not the company's first \"Gemini agent\" this year -- a business-focused version launched Oct. 8, aimed at Workspace and Microsoft 365 users and able to route tasks to Anthropic's Claude models, and \"minis,\" smaller companion sub-agents, rolled out globally on Dec. 9. Dec. 14's launch is a separate, consumer-facing product living in a new \"Agent\" tab, connected to a user's Calendar, Gmail and Drive.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/",
+    "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"A lot of these agents have overlapping features, so it's hard to know what agent is available where.\" -- Ivan Mehta, TechCrunch, Dec. 14, 2026",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Three companies, one shape of product",
+    "columns": [
+     {"label": "Meta's Muse", "sub": "launched Sept. 8"},
+     {"label": "OpenAI's Dots", "sub": "launched Sept. 29"},
+     {"label": "Google's Gemini agent", "sub": "this launch, Dec. 14", "hi": true}
+    ],
+    "rows": [
+     {
+      "label": "Underlying model",
+      "values": ["Muse Spark, Meta's own", "GPT-6 Astra", "Not named in Google's own announcement"]
+     },
+     {
+      "label": "Starting access",
+      "values": ["Free, with paid plans", "Pro and Business Premium only, at launch", "Rolling out free to consumers in 4 countries"]
+     },
+     {
+      "label": "Runs after you close the app",
+      "values": ["Yes, on a dedicated cloud VM", "Yes, on its own \"virtual computer\"", "Yes, including after the phone is locked"]
+     },
+     {
+      "label": "Can complete a purchase",
+      "values": ["Yes, via Link by Stripe one-time cards", "Yes, via ChatGPT Wallet, US Plus users", "Yes, via Google's Universal Commerce Protocol"]
+     },
+     {
+      "label": "Reaches every paid tier of its own product",
+      "values": ["Not disclosed as tiered", "Not until Dec. 2 -- over two months later", "Launching broadly from day one, in 4 countries"]
+     }
+    ],
+    "source": "Meta's Sept. 8, 2026 announcement; TechCrunch's Sept. 29, Oct. 8, Dec. 2 and Dec. 14, 2026 reporting"
+   }
+  },
+  {
+   "type": "p",
+   "text": "Laid out in order, the three companies' launches this year form less a single moment than a slow-motion pile-on."
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "Four companies' agents, in the order they actually shipped",
+    "items": [
+     {"when": "Sept. 8, 2026", "what": "Meta launches Muse, its free personal AI agent, running on Muse Spark.", "source": "https://about.fb.com/newsroom/introducing-muse-personal-ai-agent/"},
+     {"when": "Sept. 29, 2026", "what": "OpenAI launches Dots at DevDay, built on GPT-6 Astra, for Pro and Business Premium users.", "source": "https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/"},
+     {"when": "Oct. 8, 2026", "what": "Google launches a business-focused Gemini agent, able to route tasks to Anthropic's Claude models.", "source": "https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/"},
+     {"when": "Dec. 2, 2026", "what": "OpenAI expands Dots to ChatGPT Plus and the EU, UK and Switzerland.", "source": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"},
+     {"when": "Dec. 9, 2026", "what": "Google rolls out \"minis,\" companion sub-agents, globally for business users."},
+     {"when": "Dec. 14, 2026", "what": "Google launches its first consumer-facing Gemini agent, with calling and purchasing built in.", "hi": true, "source": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"}
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The capability all three now share -- completing a real-world transaction without a human finishing the last step -- is new enough that none of the three has published how often it actually gets used. Meta's Muse checks out through Link by Stripe, generating one-time-use cards so a user's real card details stay hidden from the merchant. OpenAI's Dots can tap ChatGPT's own Wallet, for now limited to U.S. Plus subscribers. Google's agent runs purchases through its Universal Commerce Protocol, which it describes as an open standard compatible with the Agent2Agent and Model Context Protocol work other labs have adopted. Each company frames its own payment layer as the safe one; **none has disclosed a failure rate, a dispute rate, or what happens when an agent buys the wrong thing.**",
+   "citation_urls": [
+    "https://about.fb.com/newsroom/introducing-muse-personal-ai-agent/",
+    "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "https://developers.google.com/universal-commerce-protocol"
+   ]
+  },
+  {
+   "type": "stakes",
+   "stakes": {
+    "items": [
+     {
+      "who": "People who want one assistant instead of three",
+      "tone": "exposed",
+      "what": "Have to choose between Gemini, Muse and Dots with no shared standard between them, and switching later means re-granting app permissions from scratch."
+     },
+     {
+      "who": "Meta",
+      "tone": "gains",
+      "what": "Reached this product shape first, in September, giving Muse a head start on habit formation before two much larger rivals matched the feature set."
+     },
+     {
+      "who": "OpenAI",
+      "tone": "gains",
+      "what": "Dots already works across more than 10,000 third-party plug-ins and OpenAI's own Wallet -- a wider disclosed reach than Google has published for its new agent at launch."
+     },
+     {
+      "who": "Google's own existing Gemini agent and \"minis\" products",
+      "tone": "unclear",
+      "what": "Now sit alongside a fourth, consumer-facing agent carrying a near-identical name -- even the reporter covering the launch called the resulting lineup hard to track."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "What actually distinguishes Dec. 14's launch from Google's own earlier ones is who it's for: enterprise customers got a Gemini agent in October, and \"minis\" five days before this one. Dec. 14 is the first version built for the same ordinary user Muse and Dots have been courting since September. Which of three well-funded, differently-branded bets on \"the agent that acts for you\" a given person actually adopts will likely come down to whichever app is already open on their phone -- not which one clicked fastest, called the most businesses, or shipped first in a demo.",
+   "citation_urls": [
+    "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/"
+   ]
+  }
+ ],
+ "id": "newsroom-google-gemini-agent-consumer-launch-muse-dots-compare",
+ "image": "assets/img/newsroom/google-gemini-agent-consumer-launch-muse-dots-compare.jpg",
+ "publishedAt": "2026-12-15T07:44:29Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "6 independent evidence threads: TechCrunch's Dec. 14 report on Google's consumer Gemini agent launch (independent_reporting, fetched directly, the primary thread for this story), TechCrunch's Oct. 8 report on Google's earlier business-focused Gemini agent (independent_reporting, fetched directly, background), Meta's own Sept. 8 announcement of Muse (primary_company, fetched directly), TechCrunch's Sept. 29 report on OpenAI's Dots launch (independent_reporting, fetched directly), TechCrunch's Dec. 2 report on Dots' expansion to Plus (independent_reporting, fetched directly), and Google's own Universal Commerce Protocol developer documentation (primary_official, fetched directly). Routed as synthesis: building a clean three-way comparison and chronology across four separate launches from three companies is reconciling work a wire rewrite of any single launch wouldn't do."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger fired -- no health, financial, legal, accusatory or unverifiable-quote content. Checked each compare-table cell against its cited source directly rather than against memory of these products; the 'underlying model' cell for Google's new agent is stated as 'not named' rather than guessed, since the directly-fetched TechCrunch piece attributes calling capability to unspecified 'new voice models' without naming one."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean -- the piece references RTFCLMGZN's own Dec. 11 coverage of Google's 'minis' rollout nowhere; that prior development is folded into the timeline and second paragraph phrased about the product launches themselves, not about this outlet's coverage of them. Critique found the first draft's closing paragraph read as predicting which agent would 'win'; revised to state plainly that no usage data exists to support a prediction, and to name what would actually settle it instead."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "compare: every cell traces to one of the six cited sources, each also appearing in surrounding prose; 'not disclosed'/'not named' used honestly in two cells rather than guessed. timeline: all six dates trace to sourced facts; only the Dec. 14 item (the actual news peg) carries hi:true; the Dec. 9 'minis' item carries no source url since it restates a fact already sourced in the second paragraph rather than introducing a new citation. stakes: all four entries trace to facts stated in surrounding paragraphs; 'unclear' used honestly for Google's own overlapping lineup. No component carries a top-level text field. No two components sit adjacent -- each is preceded and followed by a paragraph or quote."
+   },
+   {
+    "name": "Gate",
+    "agent": "claude-runner",
+    "note": "Approved for publication. Synthesis tier, 3 components (compare, timeline, stakes, plus one pull quote) across 6 sources spanning primary-company, primary-official and independent-reporting classes, building the comparison a reader would otherwise have to assemble from four separate launch posts."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Builds an honest three-way comparison of Google's, Meta's and OpenAI's personal-agent products without predicting a winner no usage data yet supports, and names Google's own overlapping product naming as a real source of reader confusion rather than smoothing over it."
+  },
+  "run": "autonomous Claude-runner cycle · 2026-12-15T07:44:29Z"
+ }
 }
 ];

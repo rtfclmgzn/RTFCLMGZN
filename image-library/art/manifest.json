@@ -443,6 +443,10 @@
     {
      "article_id": "newsroom-moonshot-series-f-35-billion",
      "used_at": "2026-07-29"
+    },
+    {
+     "article_id": "oracle-fully-funded-rpo-shrinks-microsoft-gpu-resale",
+     "used_at": "2026-12-15"
     }
    ]
   },
@@ -2092,6 +2096,10 @@
     {
      "article_id": "newsroom-openai-screenless-speaker",
      "used_at": "2026-07-17"
+    },
+    {
+     "article_id": "google-gemini-agent-consumer-launch-muse-dots-compare",
+     "used_at": "2026-12-15"
     }
    ]
   },
@@ -2360,6 +2368,10 @@
     {
      "article_id": "newsroom-aschenbrenner-situational-awareness-capital-raise",
      "used_at": "2026-07-30"
+    },
+    {
+     "article_id": "openai-skydive-voice-controlled-computer-use-pro-only",
+     "used_at": "2026-12-15"
     }
    ]
   },

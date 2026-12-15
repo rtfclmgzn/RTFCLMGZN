@@ -46273,5 +46273,287 @@ window.RTFC_SOCIAL_POSTS = [
         "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 14-Dec-26 18:25:49 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AR8rNgmXjIKb_fl0RSyw8gP\"}}"
       }
     ]
+  },
+  {
+    "article_id": "newsroom-oracle-fully-funded-rpo-shrinks-microsoft-gpu-resale",
+    "ts": "2026-12-15T07:39:38Z",
+    "export": {
+      "article_id": "newsroom-oracle-fully-funded-rpo-shrinks-microsoft-gpu-resale",
+      "url": "https://rtfclmgzn.com/article/oracle-fully-funded-rpo-shrinks-microsoft-gpu-resale",
+      "headline": "Oracle Declared Itself \"Fully Funded\" Through 2030. Days Later, Its Own Earnings Showed the Backlog Shrinking.",
+      "hook": "Oracle called itself the first hyperscaler \"fully funded\" through 2030 on Nov. 20 -- then its Dec. 14 earnings showed the backlog that claim rests on just posted its first-ever sequential decline.",
+      "key_facts": [
+        "Remaining Performance Obligations fell to $638B, down from $664B last quarter and short of the $691.83B Wall Street estimate -- Oracle's first sequential RPO decline ever reported",
+        "Revenue beat estimates at $22.1B (up 38%); cloud revenue rose 80% to $14.3B",
+        "Co-CEO Clay Magouyrk says Oracle resold a GPU cluster Microsoft abandoned at a 12% premium, in 6.5 hours",
+        "Wedbush's Dan Ives calls Oracle's OpenAI bet \"the only one of these that we're actually cautious on\""
+      ],
+      "tone": "skeptical, numbers-first -- credits the beat and the resale while stating the backlog miss plainly",
+      "persona": "kian-farzan",
+      "section": "Markets",
+      "primary_image": "assets/img/newsroom/oracle-fully-funded-rpo-shrinks-microsoft-gpu-resale.jpg",
+      "disclaimer": "not-financial-advice"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Oracle called itself \"fully funded\" through 2030 on Nov. 20. Its Dec. 14 earnings: the backlog that claim rests on just posted its first-ever sequential decline -- down to $638B from $664B, missing estimates by $54B. Revenue beat anyway.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Oracle",
+          "#Markets"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Oracle said it was \"fully funded\" through 2030.\n\nThree weeks later, its own earnings told a different number's story.\n\nRemaining Performance Obligations -- the backlog of signed-but-unbilled cloud contracts -- fell to $638 billion. Down from $664 billion last quarter. Short of Wall Street's $691.83 billion estimate. The first sequential decline Oracle has ever reported.\n\nOracle says the backlog is just converting to revenue as designed. Wedbush's Dan Ives calls the OpenAI bet \"the only one of these that we're actually cautious on.\"\n\nBoth things got real data this week. Full breakdown at the link in bio.",
+        "hashtags": [
+          "#Oracle",
+          "#OpenAI",
+          "#AI",
+          "#CloudComputing",
+          "#Markets",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "On Nov. 20, Oracle issued a statement calling itself the first hyperscaler \"fully funded\" for its AI buildout through 2030. Its Dec. 14 earnings beat revenue and cloud estimates -- but Remaining Performance Obligations, the backlog of signed-but-unbilled contracts, fell to $638 billion, down from $664 billion last quarter and short of the $691.83 billion Wall Street expected. It's the first sequential RPO decline Oracle has ever reported. Oracle's CFO says the backlog is simply converting to revenue as planned; Wedbush's Dan Ives calls Oracle's OpenAI bet the one AI infrastructure play he's actually cautious on. Full story at the link.",
+        "hashtags": [
+          "#Oracle",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Oracle spent Nov. 20 insisting it's \"fully funded\" through 2030. Then its Dec. 14 earnings showed the backlog that claim depends on -- Remaining Performance Obligations -- fell for the first time ever, to $638B from $664B, missing estimates by over $50B. Revenue and cloud growth both beat estimates. Both things are true. Full story below.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Oracle declared itself \"fully funded\" through 2030 on Nov. 20. Its Dec. 14 earnings: backlog just posted its first-ever sequential decline, missing estimates by $54B. Revenue beat, though. Make of that what you will.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second_wave",
+        "copy": "Buried in Oracle's earnings call: co-CEO Clay Magouyrk says Oracle resold a GPU cluster Microsoft abandoned -- at a 12% premium, in 6.5 hours. One data point against a $54B backlog miss.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Oracle",
+          "#Microsoft"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "not_before": "2026-12-15T12:39:38Z"
+      },
+      {
+        "platform": "threads",
+        "variant": "second_wave",
+        "copy": "The most interesting number in Oracle's earnings call wasn't the miss -- it was the recovery. Microsoft walked away from a GPU cluster; Oracle says it resold it at a 12% premium in 6.5 hours. Whether that's the norm or a lucky bounce is the real open question.",
+        "status": "ready",
+        "post_url": null,
+        "not_before": "2026-12-15T12:39:38Z"
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-openai-skydive-voice-controlled-computer-use-pro-only",
+    "ts": "2026-12-15T07:43:34Z",
+    "export": {
+      "article_id": "newsroom-openai-skydive-voice-controlled-computer-use-pro-only",
+      "url": "https://rtfclmgzn.com/article/openai-skydive-voice-controlled-computer-use-pro-only",
+      "headline": "OpenAI's New Skydive Feature Clicks 300 Times a Minute by Voice. It's Also Rationed by the Hour.",
+      "hook": "OpenAI launched Skydive on Dec. 14 -- a ChatGPT feature that controls your computer by voice at up to 300 clicks a minute, capped at 5 to 25 hours a week and limited to Pro subscribers.",
+      "key_facts": [
+        "Skydive clicks up to 300 times a minute from a live video feed, driven by voice or text",
+        "Pro's $100/mo plan gets about 5 hours of Skydive weekly; the pricier plan gets 25",
+        "A new two-stage safety system screens real-time actions -- a probe plus a second-stage reasoner -- instead of reviewing prompts one by one",
+        "OpenAI hasn't confirmed which model actually powers it, beyond calling it \"compute-intensive\""
+      ],
+      "tone": "direct, credits the speed and accessibility story while naming what OpenAI hasn't disclosed",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/openai-skydive-voice-controlled-computer-use-pro-only.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "OpenAI's new Skydive feature lets ChatGPT control your computer by voice at up to 300 clicks a minute. It's also capped at 5-25 hours a week, Pro-only, and OpenAI won't say which model is actually running it.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#OpenAI",
+          "#ChatGPT"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "ChatGPT can now control your computer -- by voice.\n\nOpenAI's new Skydive feature clicks up to 300 times a minute -- faster, OpenAI says, than a human with a keyboard and mouse.\n\nThe catch: it's ChatGPT Pro only, capped at 5 to 25 hours a week depending on your plan, and OpenAI hasn't said which model is actually running it under the hood.\n\nA new two-stage safety system watches every action in real time before it completes. Full breakdown at the link in bio.",
+        "hashtags": [
+          "#OpenAI",
+          "#ChatGPT",
+          "#AI",
+          "#Skydive",
+          "#TechNews",
+          "#Productivity"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "OpenAI launched Skydive on Dec. 14, a ChatGPT feature that lets you control your computer with just your voice -- clicking up to 300 times a minute from a live video feed. It's available only to ChatGPT Pro subscribers, capped at roughly 5 to 25 hours a week depending on plan, and OpenAI hasn't disclosed which model actually powers it. A new two-stage safety system -- a real-time probe plus a second-stage reviewer -- screens every action before it completes, a different approach than OpenAI's usual prompt-by-prompt review. Full story at the link.",
+        "hashtags": [
+          "#OpenAI",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "OpenAI's Skydive lets ChatGPT control your computer by voice -- up to 300 clicks a minute, which OpenAI says is faster than a human with a keyboard and mouse. It's Pro-only, hour-capped, and OpenAI won't confirm which model actually runs it. A new two-stage safety system screens every action in real time. Full story below.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "ChatGPT can now click 300 times a minute by voice command. OpenAI calls it Skydive. It's Pro-only, capped at 5-25 hours a week, and nobody at OpenAI will say which model is actually driving it.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second_wave",
+        "copy": "OpenAI says Skydive's safety system doesn't just review a model's output -- a probe watches its internal activations in real time while it acts, flagging anything that looks like misbehavior before a second reasoner double-checks it.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#OpenAI",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "not_before": "2026-12-15T12:43:34Z"
+      },
+      {
+        "platform": "threads",
+        "variant": "second_wave",
+        "copy": "Skydive is OpenAI's third attempt this year at merging voice and computer control -- and each version has had a narrower audience than the last. Standard Voice: everyone. GPT-6 Astra: a wider demo. Skydive: Pro subscribers only, by the hour. Access keeps narrowing as the speed keeps climbing.",
+        "status": "ready",
+        "post_url": null,
+        "not_before": "2026-12-15T12:43:34Z"
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-google-gemini-agent-consumer-launch-muse-dots-compare",
+    "ts": "2026-12-15T07:44:29Z",
+    "export": {
+      "article_id": "newsroom-google-gemini-agent-consumer-launch-muse-dots-compare",
+      "url": "https://rtfclmgzn.com/article/google-gemini-agent-consumer-launch-muse-dots-compare",
+      "headline": "Google's Gemini Agent Can Now Call Businesses and Buy Things for You -- Joining Meta's Muse and OpenAI's Dots in a Crowded Field",
+      "hook": "Google rolled out a free consumer Gemini agent on Dec. 14 that can call businesses and complete purchases for you -- the third company this year to ship this exact kind of personal AI agent, after Meta's Muse and OpenAI's Dots.",
+      "key_facts": [
+        "Rolling out free in 4 countries: the US, Canada, Australia and South Korea",
+        "Keeps working even after a user's phone is locked",
+        "Meta's Muse (Sept. 8) and OpenAI's Dots (Sept. 29, expanded Dec. 2) already do similar work",
+        "It's the fourth distinct \"Gemini agent\" product Google has shipped this year"
+      ],
+      "tone": "comparative, lays three companies' products side by side without picking a winner",
+      "persona": "nova-reyes",
+      "section": "Products",
+      "primary_image": "assets/img/newsroom/google-gemini-agent-consumer-launch-muse-dots-compare.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Google just rolled out a free Gemini agent that calls businesses and buys things for you. It's the third company this year to ship this exact product, after Meta's Muse and OpenAI's Dots -- and Google's fourth \"Gemini agent\" of 2026.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Google",
+          "#Gemini"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Google just joined the race to build \"the agent that acts for you.\"\n\nIts new Gemini agent calls businesses and completes purchases -- through Google's own payment protocol -- and keeps working even after you lock your phone.\n\nIt's rolling out free in 4 countries: the US, Canada, Australia and South Korea.\n\nHere's the twist: Meta's Muse did this first, back in September. OpenAI's Dots followed three weeks later. And this is actually Google's fourth \"Gemini agent\" product this year -- even reporters are struggling to track the lineup.\n\nFull comparison at the link in bio.",
+        "hashtags": [
+          "#Google",
+          "#Gemini",
+          "#AI",
+          "#Meta",
+          "#OpenAI",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "On Dec. 14, Google rolled out a free consumer version of its Gemini agent that can call a business or complete a purchase on your behalf, and keeps working even after you lock your phone. It's rolling out in 4 countries -- the US, Canada, Australia and South Korea -- and it's the third company-backed personal AI agent to reach roughly this shape in three months, after Meta's Muse (Sept. 8) and OpenAI's Dots (Sept. 29). It's also Google's fourth distinct \"Gemini agent\" product this year. Full comparison of all three at the link.",
+        "hashtags": [
+          "#Google",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Google's new Gemini agent calls businesses and buys things for you -- free, in 4 countries, and it keeps running after your phone locks. Meta's Muse did this first in September. OpenAI's Dots followed three weeks later. This is Google's fourth \"Gemini agent\" product this year. Full comparison below.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Google, Meta and OpenAI have now all shipped a personal AI agent that calls businesses and buys things for you. Google's version just went free in 4 countries. Keeping track of which agent does what is basically a full-time job now.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second_wave",
+        "copy": "None of Google, Meta or OpenAI has disclosed how often their new personal agents actually complete a purchase versus how often a human finishes the job -- the launch numbers are all we have so far.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Google"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "not_before": "2026-12-15T12:44:29Z"
+      },
+      {
+        "platform": "threads",
+        "variant": "second_wave",
+        "copy": "A TechCrunch reporter's honest take on the new agent landscape: \"A lot of these agents have overlapping features, so it's hard to know what agent is available where.\" True across Gemini, Muse and Dots -- and even within Google's own four separate \"Gemini agent\" products.",
+        "status": "ready",
+        "post_url": null,
+        "not_before": "2026-12-15T12:44:29Z"
+      }
+    ]
   }
 ];
