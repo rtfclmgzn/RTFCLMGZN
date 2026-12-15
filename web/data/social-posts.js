@@ -45604,8 +45604,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Newsom signed a new AI executive order Dec. 11 -- CA agencies must draft a kill-switch procedure and retire weak encryption. Grants no new power over AI companies. Its only 72-hour deadline is about encryption, not shutdowns.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4ofriopyc2c",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4ofriopyc2c",
+        "posted_at": "2026-12-15T02:29:53Z"
       }
     ]
   },
@@ -45903,8 +45905,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Amodei told 60 Minutes no Anthropic model has ever been too dangerous to release. Anthropic's own Risk Report update, 4 days earlier, rates its newest model's R&D-risk \"uncertain.\" A former Anthropic safety researcher's extinction estimate is well above his.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4ofkby5sl2r",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4ofkby5sl2r",
+        "posted_at": "2026-12-15T02:25:51Z"
       }
     ]
   },
@@ -46193,9 +46197,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Anthropic",
           "#OpenAI"
         ],
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
+        "attempts": 3,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -46229,10 +46233,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "threads",
         "copy": "OpenAI, Microsoft, Nvidia and Notion formed a new AI-agent standards group on Dec. 7, built on MCP and Agent Skills -- both Anthropic's. Anthropic isn't in it. Two of the four were already inside the neutral foundation that governs those standards. Full story at the link.",
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 14-Dec-26 16:54:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AfFPJOqkAe6-99MVtoFpTG4\"}}"
+        "attempts": 3,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 14-Dec-26 18:25:49 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AD0krQl8FWQLGoOiFLlPfXe\"}}"
       },
       {
         "platform": "bluesky",
@@ -46255,7 +46259,7 @@ window.RTFC_SOCIAL_POSTS = [
         "status": "ready",
         "post_url": null,
         "not_before": "2026-12-14T15:11:50Z",
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -46265,8 +46269,8 @@ window.RTFC_SOCIAL_POSTS = [
         "status": "ready",
         "post_url": null,
         "not_before": "2026-12-14T15:11:50Z",
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 14-Dec-26 16:54:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AU0XCt3QMJRZhuJ2rr54IdP\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 14-Dec-26 18:25:49 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AR8rNgmXjIKb_fl0RSyw8gP\"}}"
       }
     ]
   }
