@@ -2816,6 +2816,40 @@ this order, and mark it done here.
    cover art via `newsroom.cli generate-image` instead of forcing a
    semantically weaker library alternate.
 
+   PARTIAL, checked (2026-12-15T07:39:38Z cycle) -- re-checked before
+   writing, since this cycle's own three articles (an Oracle earnings
+   synthesis reconciling its Nov. 20 "fully funded" statement against its
+   first sequential RPO decline; an OpenAI Skydive synthesis; and a
+   three-way Google/Meta/OpenAI personal-agent comparison synthesis -- see
+   this cycle's §6 report) plus the full §3c/§4b/§4c/§4d passes were
+   already the required work. §3c's own component-floor scan again found
+   zero articles below their format's floor. No new `primer-issue.js`-only
+   candidate found this cycle. Both structural blockers unchanged,
+   re-confirmed by reading the files directly: `ALLOWED_PREFIXES` in
+   `verify_publish_surface.py` still reads `("web/",
+   "docs/operations/releases/", "image-library/art/manifest.json")`
+   (`functions/` and `newsroom/` both absent), and `which wrangler` plus an
+   env scan for Cloudflare credentials both come up empty on this runner.
+   Same two §3e/§3f next steps as every entry since 2026-08-30, still open.
+   Separately hit a THIRD time now (see the two entries directly above,
+   2026-12-12T11:59:59Z and 2026-12-14T10:07:52Z): `verify_covers.py pick`'s
+   top keyword candidate for a Markets-section story was again
+   `art-035-boardroom-over-the-server-vault`, and it again failed
+   `verify_covers.py check` as a within-90-day perceptual duplicate of
+   another article's already-shipped cover. Fixed the same way as the
+   2026-12-14 entry: excluded the image, re-picked a different library
+   candidate (`art-014-rooftop-over-the-neon-grid`), and replaced the
+   wrongly-generated jpg and its `-ig.jpg` crop with the new pick's actual
+   resized image bytes (the first fix attempt only updated the manifest
+   pointer and missed re-rendering the jpg itself -- caught by re-running
+   `verify_covers.py check`, which still failed until the physical file was
+   redone). Logged in `living-notes.md` this cycle: this is now the THIRD
+   cycle this specific image id has collided, which is past the point of
+   calling it a one-off -- a dedicated pass should either retire
+   `art-035-boardroom-over-the-server-vault` from the pick rotation or
+   figure out why its scoring keeps ranking it top candidate for Markets
+   stories despite a 90-day collision that keeps recurring.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -3685,6 +3719,16 @@ next steps as every entry since 2026-08-30, still open.
 **Status (2026-12-14T10:07:52Z cycle, re-check):** re-confirmed, unchanged --
 since this cycle's own two articles (see the §3e entry above) plus the full
 §3c/§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES`
+in `verify_publish_surface.py` still reads `("web/",
+"docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
+still returns nothing, and `which wrangler` plus an env scan for Cloudflare
+credentials both come up empty on this runner. No item worked. Same two
+next steps as every entry since 2026-08-30, still open.
+
+**Status (2026-12-15T07:39:38Z cycle, re-check):** re-confirmed, unchanged --
+since this cycle's own three articles (see the §3e entry above) plus the
+full §3c/§4b/§4c/§4d passes were already the required work. `ALLOWED_PREFIXES`
 in `verify_publish_surface.py` still reads `("web/",
 "docs/operations/releases/", "image-library/art/manifest.json")`
 (`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`

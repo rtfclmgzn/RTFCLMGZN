@@ -897,3 +897,33 @@
   elsewhere. General lesson: when a workflow's pinned model ID goes stale, grep every workflow
   file for `--model` in the same pass (Law 7) rather than assuming the one you found is the only
   one -- this time it was, but the next stale ID won't announce itself either.
+
+- **2026-12-15T07:39:38Z** (newsroom cycle): `art-035-boardroom-over-the-server-vault` collided
+  with another article's cover inside the 90-day window for the THIRD time now (prior instances:
+  2026-12-12T11:59:24Z and 2026-12-14T10:07:52Z, both logged in the §3e section of
+  `cycle-runbook.md`) -- `verify_covers.py pick`'s keyword scoring keeps ranking it the top
+  candidate for Markets-section stories regardless of whether a prior use is still inside the
+  cooldown window. Fixed this cycle by excluding it and re-picking (`art-014-rooftop-over-the-neon-grid`),
+  but also hit a second, narrower mistake while fixing it: the first attempt updated only the
+  manifest's `used_in` pointer to the new image without re-rendering the actual `.jpg` file on
+  disk, so `verify_covers.py check` kept failing (correctly) because the article's real cover
+  bytes were still the old, colliding image. The fix isn't done until the physical resized jpg
+  (and its `-ig.jpg` crop) are regenerated from the NEW pick's source file, not just the manifest
+  entry repointed. General lesson for whoever next re-picks after an initial pick turns out wrong:
+  `pick --apply`'s manifest write and its file write are two separate things, and a dry "did the
+  check pass" verification after only fixing one of them will look clean right up until you
+  actually run the check. Separately: three collisions on one image id in four cycles is a
+  pattern, not noise -- a dedicated pass should check whether `art-035` is mis-scored (if its
+  past `used_in` entries are somehow not all being read) or whether it should simply be retired
+  from Markets-section rotation.
+
+- **2026-12-15T07:39:38Z** (newsroom cycle): confirmed directly (not assumed from an older note)
+  that `pip install pillow` is still needed fresh on this runner every cycle -- `python3 -c "from
+  PIL import Image"` failed before the install step, meaning `verify_covers.py pick --apply`
+  silently degrades to a raw `shutil.copyfile` (no resize, original PNG bytes renamed `.jpg`) when
+  skipped. That degraded path produced three ~2MB "jpg" files this cycle that were actually
+  full-resolution PNGs before the installs-and-redo fix. `newsroom/runner/verify_covers.py`'s own
+  `check` subcommand does NOT catch this (it checks existence/size/duplication, not whether a
+  `.jpg`-named file is actually JPEG-encoded) -- worth a small addition to `check` that flags a
+  cover whose magic bytes don't match its extension, since the runbook's step 5 Pillow reminder is
+  easy to skip when `pick --apply` exits 0 either way.
