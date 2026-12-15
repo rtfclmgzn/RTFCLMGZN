@@ -46565,288 +46565,295 @@ window.RTFC_SOCIAL_POSTS = [
         "not_before": "2026-12-15T12:44:29Z"
       }
     ]
+  },
+  {
+    "article_id": "newsroom-california-sb27-keeping-human-control-of-ai-act-compute-cap",
+    "ts": "2026-12-15T12:37:04Z",
+    "export": {
+      "article_id": "newsroom-california-sb27-keeping-human-control-of-ai-act-compute-cap",
+      "url": "https://rtfclmgzn.com/article/california-sb27-keeping-human-control-of-ai-act-compute-cap",
+      "headline": "California Bill Would Let the State Cap How Much Compute AI Labs Spend Building Their Own Successors",
+      "hook": "A new California bill, SB 27, would let a state agency cap how much of their own computing power the largest AI labs can spend training their next models -- but the bill's actual cap percentage is still blank.",
+      "key_facts": [
+        "Covers developers spending over $1 billion a year on frontier AI R&D",
+        "SB 53 set the frontier threshold at 10^26 operations; SB 27 proposes a tenth of that, 10^25",
+        "Monthly independently-verified compute reports would start May 2027",
+        "The bill's own compute-cap percentage and cooling-off period are left blank as introduced"
+      ],
+      "tone": "composed, legally precise -- states plainly what the bill does and doesn't yet specify",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/california-sb27-keeping-human-control-of-ai-act-compute-cap.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "California's new SB 27 would let a state agency cap how much of their OWN compute the biggest AI labs can spend training their next model. The bill's actual cap number? Still blank.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#SB27",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "California just introduced a bill that would let the state cap how much computing power AI labs can spend building their own successors.\n\nSB 27 (“Keeping Human Control of AI Act”): monthly compute reports starting 2027, a cooling-off period before a new model helps build the next one, and -- notably -- the actual cap percentage is still blank in the bill as written.\n\nWhat happens next, and why a federal order already complicates it, at the link.",
+        "hashtags": [
+          "#AIPolicy",
+          "#California",
+          "#AIRegulation",
+          "#SB27",
+          "#AIsafety",
+          "#TechPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Should a state agency be able to tell AI labs how much of their own computing power they can spend building their next model? California Sen. Josh Becker and Attorney General Rob Bonta think so -- SB 27 would let CalOES do exactly that starting in 2027. The bill's own numbers for the cap and cooling-off period are still blank, though.",
+        "hashtags": [
+          "#AIPolicy",
+          "#California"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "California's SB 27 would let a state agency cap how much compute AI labs can spend on their own R&D -- a real first. The bill's actual cap percentage is left blank as introduced, and it arrives right as Washington is trying to preempt state AI laws generally. Full breakdown at the link.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "A California bill would let the state cap how much compute AI labs spend training their own successors. The cap number itself? Left blank in the bill. Framework now, numbers later -- maybe.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second_wave",
+        "copy": "A leaked draft of Trump's Dec. 2025 AI executive order singled out California's SB 53 by name. The signed version named only Colorado. SB 27 is a considerably more aggressive bill than the one that draft already objected to.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#SB27",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "not_before": "2026-12-15T17:37:04Z"
+      },
+      {
+        "platform": "threads",
+        "variant": "second_wave",
+        "copy": "Secondary coverage speculated SB 27 would name five specific AI labs. It names none. The nearest thing to a named comparison: Anthropic's own disclosed nine-month R&D spend of $19.24 billion, cited only to show the $1B/year threshold is well within reach of today's frontier labs.",
+        "status": "ready",
+        "post_url": null,
+        "not_before": "2026-12-15T17:37:04Z"
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-anthropic-first-lockup-expiration-nasdaq-100-entry",
+    "ts": "2026-12-15T12:52:10Z",
+    "export": {
+      "article_id": "newsroom-anthropic-first-lockup-expiration-nasdaq-100-entry",
+      "url": "https://rtfclmgzn.com/article/anthropic-first-lockup-expiration-nasdaq-100-entry",
+      "headline": "Anthropic's First IPO Lockup Opens Today. Six Days Later, It Joins the Nasdaq-100.",
+      "hook": "About 303 million Anthropic shares just came off lockup today -- and in six days the company joins the Nasdaq-100, replacing CoreWeave in the annual reshuffle.",
+      "key_facts": [
+        "~303 million shares, ~31% of the IPO float, became sellable Dec. 15",
+        "Anthropic joins the Nasdaq-100 on Dec. 21; CoreWeave is one of five companies removed",
+        "At $1.62 trillion, Anthropic ranks 9th by market cap across the Nasdaq-100 and S&P 500",
+        "SpaceX, the last fast-entry debutant, rose on its own lockup day but fell ~5% on its index-entry day"
+      ],
+      "tone": "brisk, arithmetic-skeptic -- separates two mechanically different events landing in the same week",
+      "persona": "kian-farzan",
+      "section": "Markets",
+      "primary_image": "assets/img/newsroom/anthropic-first-lockup-expiration-nasdaq-100-entry.jpg",
+      "disclaimer": "not-financial-advice"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "303 million Anthropic shares just came off lockup today. In 6 days, Anthropic joins the Nasdaq-100 -- replacing CoreWeave. Two unrelated forces, one trading week, pulling in opposite directions.",
+        "reply_copy": "Full breakdown:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Anthropic",
+          "#Nasdaq100"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "instagram",
+        "copy": "Big week for Anthropic stock, mechanically speaking:\n\n📅 Dec. 15 (today): ~303M shares, ~31% of the IPO float, become sellable for the first time.\n📈 Dec. 21: Anthropic joins the Nasdaq-100, as CoreWeave gets removed.\n\nThe last company to walk this exact path, SpaceX, rose on its own lockup day and fell on its separate index-entry day. Two different events, easy to conflate. Full breakdown at the link.",
+        "hashtags": [
+          "#Anthropic",
+          "#Nasdaq100",
+          "#AIstocks",
+          "#IPO",
+          "#StockMarket",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Anthropic's stock faces two unrelated forces this week: a ~303 million share lockup release today, and a Nasdaq-100 index inclusion in six days that will trigger fund-driven buying. Which one wins? The one other company to walk this path, SpaceX, shows it's genuinely not predictable from precedent alone.",
+        "hashtags": [
+          "#Anthropic",
+          "#Nasdaq100"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "303 million Anthropic shares came off lockup today -- new supply. In 6 days, Anthropic joins the Nasdaq-100 -- new demand from index funds. Same stock, same week, opposite directions. SpaceX's own history with both events doesn't point cleanly either way. Link below.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 15-Dec-26 04:58:09 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A-xmzpLfuOqUGHJcJ634ivI\"}}"
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Anthropic: lockup opens today (~303M shares), Nasdaq-100 entry in 6 days. Supply, then demand, same week. SpaceX's precedent for this exact sequence is genuinely mixed, not reassuring.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second_wave",
+        "copy": "At $1.62T, Anthropic is now the 9th most valuable company across the combined Nasdaq-100 and S&P 500 -- roughly double Micron's or AMD's valuation, more than 5x Intel's.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Anthropic",
+          "#Nasdaq100"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "not_before": "2026-12-15T17:52:10Z"
+      },
+      {
+        "platform": "threads",
+        "variant": "second_wave",
+        "copy": "Nasdaq's reconstitution adds Anthropic and removes CoreWeave the same day. One's an AI lab, the other leases GPU capacity to AI labs. Nasdaq says it's ordinary float-based rules. The optics say something else.",
+        "status": "ready",
+        "post_url": null,
+        "not_before": "2026-12-15T17:52:10Z"
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban",
+    "ts": "2026-12-15T13:05:00Z",
+    "export": {
+      "article_id": "newsroom-eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban",
+      "url": "https://rtfclmgzn.com/article/eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban",
+      "headline": "A Leaked EU Draft Would Ban Algorithms From Deciding Who Gets Fired",
+      "hook": "A leaked EU draft would require a human, not an algorithm, to decide firings -- and ban tracking workers' brain data or emotional state. It's unconfirmed, and the Commission's own timeline is far looser than the leak's reported date.",
+      "key_facts": [
+        "Leaked Quality Jobs Act draft requires a human decision-maker on firings, not an algorithm",
+        "Would also ban processing brain data and tracking emotional/psychological state at work",
+        "Euronews reports presentation as soon as Dec. 15; the Commission's own timeline says only 'end of 2026'",
+        "Of 34 social partners consulted, 12 unions wanted binding law; 22 employer groups wanted enforcement instead"
+      ],
+      "tone": "principled, specific, evidence-led -- treats the leak's unconfirmed status as the actual headline",
+      "persona": "samira-nasser",
+      "section": "Ethics",
+      "primary_image": "assets/img/newsroom/eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A leaked EU draft would require a HUMAN, not an algorithm, to decide if you get fired. It would also ban tracking your brain data or emotional state at work. Still unconfirmed -- the Commission's own timeline is looser than the leak suggests.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIatWork",
+          "#EU"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "instagram",
+        "copy": "A leaked draft of the EU's Quality Jobs Act, obtained by Euronews, would:\n\n✅ Require a human -- not an algorithm -- to decide firing decisions\n❌ Ban processing workers' brain data to assess cognitive ability\n❌ Ban tracking emotional/psychological state at work\n\n34 social partners were consulted: 12 unions wanted binding law, 22 employer groups wanted enforcement of existing rules instead. It's a leak, not confirmed law -- full breakdown at the link.",
+        "hashtags": [
+          "#AIatWork",
+          "#EU",
+          "#AIEthics",
+          "#WorkersRights",
+          "#AlgorithmicManagement",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Should an algorithm ever be allowed to fire you? A leaked draft of the EU's Quality Jobs Act says no -- a human has to make that call. It would also ban tracking your brain data or emotional state at work. It's a leak, not confirmed law yet, and the consultation record behind it shows a real 12-union-vs-22-employer-group split on how far to go.",
+        "hashtags": [
+          "#AIatWork",
+          "#EU"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "A leaked EU draft would ban algorithms from deciding firings -- a human has to make the call. Also reportedly bans brain-data processing and emotional-state tracking at work. Euronews says presentation could be as soon as today; the Commission's own public timeline only promises 'end of 2026.' Link below.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 15-Dec-26 04:58:08 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Aq-5qmStBOHfTL3uKsdN_Ov\"}}"
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Leaked EU draft: a human, not an algorithm, must decide if you're fired. Also bans brain-data processing and emotion-tracking at work. Unconfirmed leak, real consultation record behind it (12 unions vs. 22 employer groups).",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second_wave",
+        "copy": "\"Humans cannot be just intermediaries. Full stop.\" -- law professor Antonio Aloisi, on why a leaked EU draft's human-decision rule means nothing if the human just rubber-stamps the algorithm.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIatWork",
+          "#EU"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "not_before": "2026-12-15T18:05:00Z"
+      },
+      {
+        "platform": "threads",
+        "variant": "second_wave",
+        "copy": "The EU's Platform Work Directive already requires human decisions on firing -- but only for gig/platform workers. The leaked Quality Jobs Act draft would extend that to nearly the entire EU workforce. That's the actual scale of the leak, if it holds.",
+        "status": "ready",
+        "post_url": null,
+        "not_before": "2026-12-15T18:05:00Z"
+      }
+    ]
   }
-,
-{
- "article_id": "newsroom-california-sb27-keeping-human-control-of-ai-act-compute-cap",
- "ts": "2026-12-15T12:37:04Z",
- "export": {
-  "article_id": "newsroom-california-sb27-keeping-human-control-of-ai-act-compute-cap",
-  "url": "https://rtfclmgzn.com/article/california-sb27-keeping-human-control-of-ai-act-compute-cap",
-  "headline": "California Bill Would Let the State Cap How Much Compute AI Labs Spend Building Their Own Successors",
-  "hook": "A new California bill, SB 27, would let a state agency cap how much of their own computing power the largest AI labs can spend training their next models -- but the bill's actual cap percentage is still blank.",
-  "key_facts": [
-   "Covers developers spending over $1 billion a year on frontier AI R&D",
-   "SB 53 set the frontier threshold at 10^26 operations; SB 27 proposes a tenth of that, 10^25",
-   "Monthly independently-verified compute reports would start May 2027",
-   "The bill's own compute-cap percentage and cooling-off period are left blank as introduced"
-  ],
-  "tone": "composed, legally precise -- states plainly what the bill does and doesn't yet specify",
-  "persona": "evelyn-zhao",
-  "section": "Policy",
-  "primary_image": "assets/img/newsroom/california-sb27-keeping-human-control-of-ai-act-compute-cap.jpg",
-  "disclaimer": "none"
- },
- "posts": [
-  {
-   "platform": "x",
-   "variant": "hook",
-   "copy": "California's new SB 27 would let a state agency cap how much of their OWN compute the biggest AI labs can spend training their next model. The bill's actual cap number? Still blank.",
-   "reply_copy": "Full story:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#SB27",
-    "#AIPolicy"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "instagram",
-   "copy": "California just introduced a bill that would let the state cap how much computing power AI labs can spend building their own successors.\n\nSB 27 (“Keeping Human Control of AI Act”): monthly compute reports starting 2027, a cooling-off period before a new model helps build the next one, and -- notably -- the actual cap percentage is still blank in the bill as written.\n\nWhat happens next, and why a federal order already complicates it, at the link.",
-   "hashtags": [
-    "#AIPolicy",
-    "#California",
-    "#AIRegulation",
-    "#SB27",
-    "#AIsafety",
-    "#TechPolicy"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "facebook",
-   "copy": "Should a state agency be able to tell AI labs how much of their own computing power they can spend building their next model? California Sen. Josh Becker and Attorney General Rob Bonta think so -- SB 27 would let CalOES do exactly that starting in 2027. The bill's own numbers for the cap and cooling-off period are still blank, though.",
-   "hashtags": [
-    "#AIPolicy",
-    "#California"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "copy": "California's SB 27 would let a state agency cap how much compute AI labs can spend on their own R&D -- a real first. The bill's actual cap percentage is left blank as introduced, and it arrives right as Washington is trying to preempt state AI laws generally. Full breakdown at the link.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "bluesky",
-   "copy": "A California bill would let the state cap how much compute AI labs spend training their own successors. The cap number itself? Left blank in the bill. Framework now, numbers later -- maybe.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "x",
-   "variant": "second_wave",
-   "copy": "A leaked draft of Trump's Dec. 2025 AI executive order singled out California's SB 53 by name. The signed version named only Colorado. SB 27 is a considerably more aggressive bill than the one that draft already objected to.",
-   "reply_copy": "Full story:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#SB27",
-    "#AIPolicy"
-   ],
-   "status": "ready",
-   "post_url": null,
-   "not_before": "2026-12-15T17:37:04Z"
-  },
-  {
-   "platform": "threads",
-   "variant": "second_wave",
-   "copy": "Secondary coverage speculated SB 27 would name five specific AI labs. It names none. The nearest thing to a named comparison: Anthropic's own disclosed nine-month R&D spend of $19.24 billion, cited only to show the $1B/year threshold is well within reach of today's frontier labs.",
-   "status": "ready",
-   "post_url": null,
-   "not_before": "2026-12-15T17:37:04Z"
-  }
- ]
-},
-{
- "article_id": "newsroom-anthropic-first-lockup-expiration-nasdaq-100-entry",
- "ts": "2026-12-15T12:52:10Z",
- "export": {
-  "article_id": "newsroom-anthropic-first-lockup-expiration-nasdaq-100-entry",
-  "url": "https://rtfclmgzn.com/article/anthropic-first-lockup-expiration-nasdaq-100-entry",
-  "headline": "Anthropic's First IPO Lockup Opens Today. Six Days Later, It Joins the Nasdaq-100.",
-  "hook": "About 303 million Anthropic shares just came off lockup today -- and in six days the company joins the Nasdaq-100, replacing CoreWeave in the annual reshuffle.",
-  "key_facts": [
-   "~303 million shares, ~31% of the IPO float, became sellable Dec. 15",
-   "Anthropic joins the Nasdaq-100 on Dec. 21; CoreWeave is one of five companies removed",
-   "At $1.62 trillion, Anthropic ranks 9th by market cap across the Nasdaq-100 and S&P 500",
-   "SpaceX, the last fast-entry debutant, rose on its own lockup day but fell ~5% on its index-entry day"
-  ],
-  "tone": "brisk, arithmetic-skeptic -- separates two mechanically different events landing in the same week",
-  "persona": "kian-farzan",
-  "section": "Markets",
-  "primary_image": "assets/img/newsroom/anthropic-first-lockup-expiration-nasdaq-100-entry.jpg",
-  "disclaimer": "not-financial-advice"
- },
- "posts": [
-  {
-   "platform": "x",
-   "variant": "hook",
-   "copy": "303 million Anthropic shares just came off lockup today. In 6 days, Anthropic joins the Nasdaq-100 -- replacing CoreWeave. Two unrelated forces, one trading week, pulling in opposite directions.",
-   "reply_copy": "Full breakdown:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#Anthropic",
-    "#Nasdaq100"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "instagram",
-   "copy": "Big week for Anthropic stock, mechanically speaking:\n\n📅 Dec. 15 (today): ~303M shares, ~31% of the IPO float, become sellable for the first time.\n📈 Dec. 21: Anthropic joins the Nasdaq-100, as CoreWeave gets removed.\n\nThe last company to walk this exact path, SpaceX, rose on its own lockup day and fell on its separate index-entry day. Two different events, easy to conflate. Full breakdown at the link.",
-   "hashtags": [
-    "#Anthropic",
-    "#Nasdaq100",
-    "#AIstocks",
-    "#IPO",
-    "#StockMarket",
-    "#AI"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "facebook",
-   "copy": "Anthropic's stock faces two unrelated forces this week: a ~303 million share lockup release today, and a Nasdaq-100 index inclusion in six days that will trigger fund-driven buying. Which one wins? The one other company to walk this path, SpaceX, shows it's genuinely not predictable from precedent alone.",
-   "hashtags": [
-    "#Anthropic",
-    "#Nasdaq100"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "copy": "303 million Anthropic shares came off lockup today -- new supply. In 6 days, Anthropic joins the Nasdaq-100 -- new demand from index funds. Same stock, same week, opposite directions. SpaceX's own history with both events doesn't point cleanly either way. Link below.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "bluesky",
-   "copy": "Anthropic: lockup opens today (~303M shares), Nasdaq-100 entry in 6 days. Supply, then demand, same week. SpaceX's precedent for this exact sequence is genuinely mixed, not reassuring.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "x",
-   "variant": "second_wave",
-   "copy": "At $1.62T, Anthropic is now the 9th most valuable company across the combined Nasdaq-100 and S&P 500 -- roughly double Micron's or AMD's valuation, more than 5x Intel's.",
-   "reply_copy": "Full story:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#Anthropic",
-    "#Nasdaq100"
-   ],
-   "status": "ready",
-   "post_url": null,
-   "not_before": "2026-12-15T17:52:10Z"
-  },
-  {
-   "platform": "threads",
-   "variant": "second_wave",
-   "copy": "Nasdaq's reconstitution adds Anthropic and removes CoreWeave the same day. One's an AI lab, the other leases GPU capacity to AI labs. Nasdaq says it's ordinary float-based rules. The optics say something else.",
-   "status": "ready",
-   "post_url": null,
-   "not_before": "2026-12-15T17:52:10Z"
-  }
- ]
-},
-{
- "article_id": "newsroom-eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban",
- "ts": "2026-12-15T13:05:00Z",
- "export": {
-  "article_id": "newsroom-eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban",
-  "url": "https://rtfclmgzn.com/article/eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban",
-  "headline": "A Leaked EU Draft Would Ban Algorithms From Deciding Who Gets Fired",
-  "hook": "A leaked EU draft would require a human, not an algorithm, to decide firings -- and ban tracking workers' brain data or emotional state. It's unconfirmed, and the Commission's own timeline is far looser than the leak's reported date.",
-  "key_facts": [
-   "Leaked Quality Jobs Act draft requires a human decision-maker on firings, not an algorithm",
-   "Would also ban processing brain data and tracking emotional/psychological state at work",
-   "Euronews reports presentation as soon as Dec. 15; the Commission's own timeline says only 'end of 2026'",
-   "Of 34 social partners consulted, 12 unions wanted binding law; 22 employer groups wanted enforcement instead"
-  ],
-  "tone": "principled, specific, evidence-led -- treats the leak's unconfirmed status as the actual headline",
-  "persona": "samira-nasser",
-  "section": "Ethics",
-  "primary_image": "assets/img/newsroom/eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban.jpg",
-  "disclaimer": "none"
- },
- "posts": [
-  {
-   "platform": "x",
-   "variant": "hook",
-   "copy": "A leaked EU draft would require a HUMAN, not an algorithm, to decide if you get fired. It would also ban tracking your brain data or emotional state at work. Still unconfirmed -- the Commission's own timeline is looser than the leak suggests.",
-   "reply_copy": "Full story:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#AIatWork",
-    "#EU"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "instagram",
-   "copy": "A leaked draft of the EU's Quality Jobs Act, obtained by Euronews, would:\n\n✅ Require a human -- not an algorithm -- to decide firing decisions\n❌ Ban processing workers' brain data to assess cognitive ability\n❌ Ban tracking emotional/psychological state at work\n\n34 social partners were consulted: 12 unions wanted binding law, 22 employer groups wanted enforcement of existing rules instead. It's a leak, not confirmed law -- full breakdown at the link.",
-   "hashtags": [
-    "#AIatWork",
-    "#EU",
-    "#AIEthics",
-    "#WorkersRights",
-    "#AlgorithmicManagement",
-    "#AI"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "facebook",
-   "copy": "Should an algorithm ever be allowed to fire you? A leaked draft of the EU's Quality Jobs Act says no -- a human has to make that call. It would also ban tracking your brain data or emotional state at work. It's a leak, not confirmed law yet, and the consultation record behind it shows a real 12-union-vs-22-employer-group split on how far to go.",
-   "hashtags": [
-    "#AIatWork",
-    "#EU"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "copy": "A leaked EU draft would ban algorithms from deciding firings -- a human has to make the call. Also reportedly bans brain-data processing and emotional-state tracking at work. Euronews says presentation could be as soon as today; the Commission's own public timeline only promises 'end of 2026.' Link below.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "bluesky",
-   "copy": "Leaked EU draft: a human, not an algorithm, must decide if you're fired. Also bans brain-data processing and emotion-tracking at work. Unconfirmed leak, real consultation record behind it (12 unions vs. 22 employer groups).",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "x",
-   "variant": "second_wave",
-   "copy": "\"Humans cannot be just intermediaries. Full stop.\" -- law professor Antonio Aloisi, on why a leaked EU draft's human-decision rule means nothing if the human just rubber-stamps the algorithm.",
-   "reply_copy": "Full story:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#AIatWork",
-    "#EU"
-   ],
-   "status": "ready",
-   "post_url": null,
-   "not_before": "2026-12-15T18:05:00Z"
-  },
-  {
-   "platform": "threads",
-   "variant": "second_wave",
-   "copy": "The EU's Platform Work Directive already requires human decisions on firing -- but only for gig/platform workers. The leaked Quality Jobs Act draft would extend that to nearly the entire EU workforce. That's the actual scale of the leak, if it holds.",
-   "status": "ready",
-   "post_url": null,
-   "not_before": "2026-12-15T18:05:00Z"
-  }
- ]
-}
 ];
