@@ -56,7 +56,7 @@ jobs:
             basisNote scan entry — the record that the system checked itself IS the
             product.
           claude_args: |
-            --model claude-sonnet-4-5
+            --model claude-sonnet-5
             --allowedTools "Bash,Read,Edit,Write,Glob,Grep,WebSearch,WebFetch"
 
       # Same self-heal tail as every other scheduled job: if the run left any

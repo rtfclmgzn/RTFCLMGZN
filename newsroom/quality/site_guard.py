@@ -858,6 +858,8 @@ def check_ledger():
                 if tag in seen_runs:
                     err("ledger", "run %s is logged twice (%s and %s)" % (tag, seen_runs[tag], r.get("id")))
                 seen_runs[tag] = r.get("id")
+                if r.get("measured") not in (None, "metered", "unmetered"):
+                    continue  # written by the agent itself (e.g. "estimated" for a run it refused), not by log_usage - no transcript to lose (2026-12-14)
                 if r.get("outcome") == "failed":
                     continue  # agent never ran; see log_usage.py RTFC_AGENT_OUTCOME
                 if not ((r.get("input_tokens") or 0) or (r.get("output_tokens") or 0) or r.get("images")):

@@ -41,7 +41,10 @@ CLAUDE_AUTH = re.compile(
     re.I)
 SOCIAL_AUTH = re.compile(
     r"(session has expired|error validating access token|access token.*(expired|invalid)"
-    r"|oauthexception|invalid_grant|expiredtoken|token (has )?expired|\b401\b)", re.I)
+    r"|oauthexception|invalid_grant|expiredtoken|token (has )?expired|\b401\b"
+    # X locks the account instead of expiring a token; same fix (owner logs in),
+    # same treatment: one alert issue, not a red run every 3 hours (2026-12-14).
+    r"|account is temporarily locked|log in to https://x\.com to unlock)", re.I)
 PLATFORMS = ("threads", "instagram", "facebook", "bluesky", "x", "reddit")
 
 CLAUDE_TITLE = "ACTION NEEDED: Claude login for the newsroom expired"
