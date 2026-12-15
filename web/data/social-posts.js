@@ -46888,7 +46888,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Antitrust"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -46918,7 +46920,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "UK regulator to Meta: reopen WhatsApp to rival AI agents, now. The CMA's order came just 5 days after it opened its investigation -- citing an \"imminent threat\" Meta would remove competing agents entirely. Up to 5% of worldwide turnover in fines if Meta doesn't comply. The EU already made Meta do this in June; that order is still on appeal.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 15-Dec-26 08:39:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ax8FBESv7m2c0qZoHuEdb5H\"}}"
       },
       {
         "platform": "bluesky",
@@ -46960,7 +46964,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIInfrastructure"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -46990,7 +46996,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "CoreWeave's two kinds of debt are pricing two different questions. Loan secured by Nvidia chips tied to a Meta contract: ~7% yield. Unsecured corporate bonds: ~15% in October's selloff. Same company. Total debt now $46.9B, backlog now $132.3B -- both roughly doubled this year.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 15-Dec-26 08:39:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AFJayfouAM1mPAvtg35b99n\"}}"
       },
       {
         "platform": "bluesky",
