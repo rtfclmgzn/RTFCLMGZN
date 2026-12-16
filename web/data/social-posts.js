@@ -46731,8 +46731,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Anthropic: lockup opens today (~303M shares), Nasdaq-100 entry in 6 days. Supply, then demand, same week. SpaceX's precedent for this exact sequence is genuinely mixed, not reassuring.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4svjmsaio2n",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4svjmsaio2n",
+        "posted_at": "2026-12-16T21:22:28Z"
       },
       {
         "platform": "x",
@@ -46791,7 +46793,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -46823,14 +46825,16 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "A leaked EU draft would ban algorithms from deciding firings -- a human has to make the call. Also reportedly bans brain-data processing and emotional-state tracking at work. Euronews says presentation could be as soon as today; the Commission's own public timeline only promises 'end of 2026.' Link below.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 15-Dec-26 04:58:08 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Aq-5qmStBOHfTL3uKsdN_Ov\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 16-Dec-26 13:18:23 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A2gR_minNCOeTAlVH7AYgm0\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "Leaked EU draft: a human, not an algorithm, must decide if you're fired. Also bans brain-data processing and emotion-tracking at work. Unconfirmed leak, real consultation record behind it (12 unions vs. 22 employer groups).",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4svcfn2mt2i",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4svcfn2mt2i",
+        "posted_at": "2026-12-16T21:18:25Z"
       },
       {
         "platform": "x",
@@ -46844,7 +46848,9 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "not_before": "2026-12-15T18:05:00Z"
+        "not_before": "2026-12-15T18:05:00Z",
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "threads",
@@ -46852,7 +46858,9 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "The EU's Platform Work Directive already requires human decisions on firing -- but only for gig/platform workers. The leaked Quality Jobs Act draft would extend that to nearly the entire EU workforce. That's the actual scale of the leak, if it holds.",
         "status": "ready",
         "post_url": null,
-        "not_before": "2026-12-15T18:05:00Z"
+        "not_before": "2026-12-15T18:05:00Z",
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 16-Dec-26 13:18:30 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AU7roYi0Zt71cVDGuDR2G30\"}}"
       }
     ]
   },
