@@ -46887,9 +46887,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Meta",
           "#Antitrust"
         ],
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
+        "attempts": 3,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -46913,22 +46913,26 @@ window.RTFC_SOCIAL_POSTS = [
           "#Meta",
           "#Antitrust"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122140370655396947",
+        "remote_id": "1238977099292018_122140370655396947",
+        "posted_at": "2026-12-16T11:56:14Z"
       },
       {
         "platform": "threads",
         "copy": "UK regulator to Meta: reopen WhatsApp to rival AI agents, now. The CMA's order came just 5 days after it opened its investigation -- citing an \"imminent threat\" Meta would remove competing agents entirely. Up to 5% of worldwide turnover in fines if Meta doesn't comply. The EU already made Meta do this in June; that order is still on appeal.",
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 15-Dec-26 15:38:03 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A0kcWlQzjI2caZjezJ45JxN\"}}"
+        "attempts": 3,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 16-Dec-26 03:56:20 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AUPXRJOIqs7bN7Bq3pq6crI\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "UK's CMA ordered Meta to reopen WhatsApp to rival AI agents on pre-investigation terms -- 5 days after opening its probe, citing an \"imminent threat\" of removal. Fines up to 5% of worldwide turnover. The EU ordered the same thing in June; Meta's appeal is still pending.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4rvvesslb2p",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4rvvesslb2p",
+        "posted_at": "2026-12-16T11:56:22Z"
       }
     ]
   },
@@ -46963,9 +46967,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#CoreWeave",
           "#AIInfrastructure"
         ],
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
+        "attempts": 3,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -46978,8 +46982,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIInfrastructure",
           "#Markets"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DhAidjCobS2/",
+        "remote_id": "17962522875037404",
+        "posted_at": "2026-12-16T11:52:02Z"
       },
       {
         "platform": "facebook",
@@ -46989,22 +46995,26 @@ window.RTFC_SOCIAL_POSTS = [
           "#CoreWeave",
           "#Markets"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122140370145396947",
+        "remote_id": "1238977099292018_122140370145396947",
+        "posted_at": "2026-12-16T11:52:12Z"
       },
       {
         "platform": "threads",
         "copy": "CoreWeave's two kinds of debt are pricing two different questions. Loan secured by Nvidia chips tied to a Meta contract: ~7% yield. Unsecured corporate bonds: ~15% in October's selloff. Same company. Total debt now $46.9B, backlog now $132.3B -- both roughly doubled this year.",
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 15-Dec-26 15:38:03 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AuUbmg3ZMvZNWDZZ_pKRe33\"}}"
+        "attempts": 3,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 16-Dec-26 03:52:17 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AOwxS1YIgw8MID1gsPSO6Mk\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "CoreWeave priced a new $4.3B loan secured by Nvidia chips tied to a Meta contract at ~7% yield -- roughly half what its unsecured bonds fetched in October's selloff (~15%). Debt's at $46.9B now, but so is the backlog behind it, at $132.3B. Not financial advice, just the math.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4rvo55or626",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4rvo55or626",
+        "posted_at": "2026-12-16T11:52:20Z"
       }
     ]
   }
