@@ -46341,8 +46341,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Oracle declared itself \"fully funded\" through 2030 on Nov. 20. Its Dec. 14 earnings: backlog just posted its first-ever sequential decline, missing estimates by $54B. Revenue beat, though. Make of that what you will.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4uavua6sy2a",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4uavua6sy2a",
+        "posted_at": "2026-12-17T10:18:48Z"
       },
       {
         "platform": "x",
@@ -46697,7 +46699,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -46731,8 +46733,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "303 million Anthropic shares came off lockup today -- new supply. In 6 days, Anthropic joins the Nasdaq-100 -- new demand from index funds. Same stock, same week, opposite directions. SpaceX's own history with both events doesn't point cleanly either way. Link below.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 15-Dec-26 04:58:09 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A-xmzpLfuOqUGHJcJ634ivI\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 17-Dec-26 02:18:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AmO58tOaHqC6Surz8PFAG1g\"}}"
       },
       {
         "platform": "bluesky",
@@ -46854,21 +46856,21 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIatWork",
           "#EU"
         ],
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
         "not_before": "2026-12-15T18:05:00Z",
-        "attempts": 2,
+        "attempts": 3,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "threads",
         "variant": "second_wave",
         "copy": "The EU's Platform Work Directive already requires human decisions on firing -- but only for gig/platform workers. The leaked Quality Jobs Act draft would extend that to nearly the entire EU workforce. That's the actual scale of the leak, if it holds.",
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
         "not_before": "2026-12-15T18:05:00Z",
-        "attempts": 2,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 16-Dec-26 17:52:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AB0TbHfUJYueTVzGUWOTc2Q\"}}"
+        "attempts": 3,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 17-Dec-26 02:18:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AGqhRD7OYh1-OAYdJu574sy\"}}"
       }
     ]
   },
