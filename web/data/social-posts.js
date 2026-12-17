@@ -46697,9 +46697,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Anthropic",
           "#Nasdaq100"
         ],
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
+        "attempts": 3,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -46731,10 +46731,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "threads",
         "copy": "303 million Anthropic shares came off lockup today -- new supply. In 6 days, Anthropic joins the Nasdaq-100 -- new demand from index funds. Same stock, same week, opposite directions. SpaceX's own history with both events doesn't point cleanly either way. Link below.",
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 17-Dec-26 02:18:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AmO58tOaHqC6Surz8PFAG1g\"}}"
+        "attempts": 3,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 17-Dec-26 09:59:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Atw1Yp-caaAY-zeXJxi9KZF\"}}"
       },
       {
         "platform": "bluesky",
@@ -46756,7 +46756,9 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "not_before": "2026-12-15T17:52:10Z"
+        "not_before": "2026-12-15T17:52:10Z",
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "threads",
@@ -46764,7 +46766,9 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Nasdaq's reconstitution adds Anthropic and removes CoreWeave the same day. One's an AI lab, the other leases GPU capacity to AI labs. Nasdaq says it's ordinary float-based rules. The optics say something else.",
         "status": "ready",
         "post_url": null,
-        "not_before": "2026-12-15T17:52:10Z"
+        "not_before": "2026-12-15T17:52:10Z",
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 17-Dec-26 09:59:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A0lAs03GcJaylu6NQcW4Ggw\"}}"
       }
     ]
   },
