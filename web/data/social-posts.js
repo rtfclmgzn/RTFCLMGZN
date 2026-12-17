@@ -46602,7 +46602,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIPolicy"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -46632,7 +46634,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "California's SB 27 would let a state agency cap how much compute AI labs can spend on their own R&D -- a real first. The bill's actual cap percentage is left blank as introduced, and it arrives right as Washington is trying to preempt state AI laws generally. Full breakdown at the link.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 17-Dec-26 14:22:48 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AgUWjoTIlY_AONtNZh3_0In\"}}"
       },
       {
         "platform": "bluesky",
@@ -46757,7 +46761,7 @@ window.RTFC_SOCIAL_POSTS = [
         "status": "ready",
         "post_url": null,
         "not_before": "2026-12-15T17:52:10Z",
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -46767,8 +46771,8 @@ window.RTFC_SOCIAL_POSTS = [
         "status": "ready",
         "post_url": null,
         "not_before": "2026-12-15T17:52:10Z",
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 17-Dec-26 09:59:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A0lAs03GcJaylu6NQcW4Ggw\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 17-Dec-26 14:22:48 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Aa5YwbyLS3-nVMXmDsxIlYH\"}}"
       }
     ]
   },
