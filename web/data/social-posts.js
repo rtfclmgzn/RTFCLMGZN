@@ -46439,8 +46439,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "ChatGPT can now click 300 times a minute by voice command. OpenAI calls it Skydive. It's Pro-only, capped at 5-25 hours a week, and nobody at OpenAI will say which model is actually driving it.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4tf3ixn2a2y",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4tf3ixn2a2y",
+        "posted_at": "2026-12-17T02:00:54Z"
       },
       {
         "platform": "x",
@@ -46633,8 +46635,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "A California bill would let the state cap how much compute AI labs spend training their own successors. The cap number itself? Left blank in the bill. Framework now, numbers later -- maybe.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n4teubqkim2p",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n4teubqkim2p",
+        "posted_at": "2026-12-17T01:56:52Z"
       },
       {
         "platform": "x",
@@ -46717,8 +46721,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#Anthropic",
           "#Nasdaq100"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122140491321396947",
+        "remote_id": "1238977099292018_122140491321396947",
+        "posted_at": "2026-12-17T01:56:44Z"
       },
       {
         "platform": "threads",
@@ -46791,9 +46797,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIatWork",
           "#EU"
         ],
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
+        "attempts": 3,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -46817,16 +46823,18 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIatWork",
           "#EU"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122140491075396947",
+        "remote_id": "1238977099292018_122140491075396947",
+        "posted_at": "2026-12-17T01:52:41Z"
       },
       {
         "platform": "threads",
         "copy": "A leaked EU draft would ban algorithms from deciding firings -- a human has to make the call. Also reportedly bans brain-data processing and emotional-state tracking at work. Euronews says presentation could be as soon as today; the Commission's own public timeline only promises 'end of 2026.' Link below.",
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 16-Dec-26 13:18:23 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A2gR_minNCOeTAlVH7AYgm0\"}}"
+        "attempts": 3,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 16-Dec-26 17:52:46 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ABldeKxCF6rdi9ZK_CPsicu\"}}"
       },
       {
         "platform": "bluesky",
@@ -46849,7 +46857,7 @@ window.RTFC_SOCIAL_POSTS = [
         "status": "ready",
         "post_url": null,
         "not_before": "2026-12-15T18:05:00Z",
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -46859,8 +46867,8 @@ window.RTFC_SOCIAL_POSTS = [
         "status": "ready",
         "post_url": null,
         "not_before": "2026-12-15T18:05:00Z",
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 16-Dec-26 13:18:30 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AU7roYi0Zt71cVDGuDR2G30\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 16-Dec-26 17:52:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AB0TbHfUJYueTVzGUWOTc2Q\"}}"
       }
     ]
   },
@@ -46910,8 +46918,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#Antitrust",
           "#TechPolicy"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DhCCpr2iSkR/",
+        "remote_id": "18145763617621454",
+        "posted_at": "2026-12-17T01:52:32Z"
       },
       {
         "platform": "facebook",
