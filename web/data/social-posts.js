@@ -46527,8 +46527,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#Google",
           "#AI"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122140695771396947",
+        "remote_id": "1238977099292018_122140695771396947",
+        "posted_at": "2026-12-18T05:49:22Z"
       },
       {
         "platform": "threads",
@@ -46603,7 +46605,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -46627,16 +46629,18 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIPolicy",
           "#California"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122140695225396947",
+        "remote_id": "1238977099292018_122140695225396947",
+        "posted_at": "2026-12-18T05:45:18Z"
       },
       {
         "platform": "threads",
         "copy": "California's SB 27 would let a state agency cap how much compute AI labs can spend on their own R&D -- a real first. The bill's actual cap percentage is left blank as introduced, and it arrives right as Washington is trying to preempt state AI laws generally. Full breakdown at the link.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 17-Dec-26 14:22:48 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AgUWjoTIlY_AONtNZh3_0In\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 17-Dec-26 21:45:23 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AkxRbnQqLwbTCWWFm07puVc\"}}"
       },
       {
         "platform": "bluesky",
@@ -46758,21 +46762,21 @@ window.RTFC_SOCIAL_POSTS = [
           "#Anthropic",
           "#Nasdaq100"
         ],
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
         "not_before": "2026-12-15T17:52:10Z",
-        "attempts": 2,
+        "attempts": 3,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "threads",
         "variant": "second_wave",
         "copy": "Nasdaq's reconstitution adds Anthropic and removes CoreWeave the same day. One's an AI lab, the other leases GPU capacity to AI labs. Nasdaq says it's ordinary float-based rules. The optics say something else.",
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
         "not_before": "2026-12-15T17:52:10Z",
-        "attempts": 2,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 17-Dec-26 14:22:48 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Aa5YwbyLS3-nVMXmDsxIlYH\"}}"
+        "attempts": 3,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 17-Dec-26 21:45:12 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A2gI5fwmC5BhkmlI7fQJe7m\"}}"
       }
     ]
   },
@@ -46823,8 +46827,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#AlgorithmicManagement",
           "#AI"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DhFCDv6Hk6O/",
+        "remote_id": "18195313888408009",
+        "posted_at": "2026-12-18T05:45:07Z"
       },
       {
         "platform": "facebook",
