@@ -977,3 +977,15 @@
   `primer.json` specifically, treat every past log entry's inventory claim as a hypothesis to
   verify by direct read, never as settled fact -- the file is the source of truth, the log is only
   ever as current as whichever cycle last happened to check.
+
+- **2026-12-26T13:15:00Z** (pulse scan): `site_guard.py` exits with 2 pre-existing errors blocking
+  the run: (1) 4 ledger rows since 2026-08-15 carry no run tag, indicating a previous runbook/agent
+  was instructing hand-writes to `web/data/usage-log-current.js` instead of the proper `log_usage.py`
+  harness path (Law 3 / §0b prevents replicating this); and (2) `.github/workflows/publish-magazine.yml`
+  line 8 hardcodes `rtfclmgzn.com` in a comment when new hardcodes should use `engine.config.json`.
+  Neither error was caused by this run. Per Law 6 and the runbook's §0b guidance, these are reported
+  rather than worked around. The first error suggests a stale agent spec or workflow still directing
+  ledger writes (worth checking `agents/**/*.agent.md` for obsolete logging instructions per the
+  2026-12-15T13:05:00Z entry already in this file). The second is a new hardcode that appeared
+  since the baseline was set (possibly a copy-paste in a recent comment edit). Both require a
+  separate fix outside this pulse scan's scope.
