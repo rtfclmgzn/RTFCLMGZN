@@ -4158,7 +4158,7 @@ window.RTFC_GUIDES = [
  {
   "id": "g16",
   "slug": "check-an-ai-distillation-accusation",
-  "image": "assets/img/newsroom/g16.jpg",
+  "image": "assets/img/newsroom/g16-v2.jpg",
   "title": "How to tell whether an AI distillation accusation actually holds up",
   "dek": "Treasury says it's found \"watermarks\" of American models inside Chinese ones and threatened Moonshot with sanctions over Kimi K3. Nvidia's Jensen Huang calls the same technique \"fundamental to intelligence.\" Both can't simply be right — here's the evidence bar an accusation like this actually has to clear, worked through the case that's still unresolved.",
   "persona": "evelyn-zhao",
@@ -4475,7 +4475,7 @@ window.RTFC_GUIDES = [
  {
   "id": "g17",
   "slug": "check-whether-a-video-is-ai-generated",
-  "image": "assets/img/newsroom/g17.jpg",
+  "image": "assets/img/newsroom/g17-v2.jpg",
   "title": "How to check whether a video is AI-generated",
   "dek": "A deepfake video of India's finance minister promising huge returns in a week racked up shares before anyone checked it — and the tools built to verify video are newer, patchier, and different from the ones that already work on photos. Here's what actually verifies a clip today, what's still rolling out, and what a missing visible watermark never proves.",
   "persona": "nova-reyes",
@@ -4805,7 +4805,7 @@ window.RTFC_GUIDES = [
  {
   "id": "g18",
   "slug": "catch-a-bad-ai-transcript-before-you-send-it",
-  "image": "assets/img/newsroom/g18.jpg",
+  "image": "assets/img/newsroom/g18-v2.jpg",
   "title": "How to catch a bad AI transcript before you send it out",
   "dek": "A 2.6% word-error rate still means roughly one wrong word every 40 words -- and the ones that matter aren't random typos. They're a missing \"not,\" a swapped number, or a misheard name, each confident enough to read as correct on a skim. Here's the five-minute check that catches them first.",
   "persona": "nova-reyes",
@@ -5292,14 +5292,14 @@ window.RTFC_GUIDES = [
   ],
   "corrections": [],
   "id": "g19",
-  "image": "assets/img/newsroom/g19.jpg",
+  "image": "assets/img/newsroom/g19-v2.jpg",
   "publishedAt": "2026-09-05T13:36:44Z",
   "applyType": "work"
  },
  {
   "id": "g20",
   "slug": "check-whether-an-ai-shopping-agents-payment-safeguard-is-real",
-  "image": "assets/img/newsroom/g20.jpg",
+  "image": "assets/img/newsroom/g20-v2.jpg",
   "title": "How to check whether an AI shopping agent can actually protect your money",
   "dek": "Google, Perplexity, and Amazon are all wiring agents to buy things on your behalf, months after OpenAI quietly retired ChatGPT's own version of the same idea. The brand name isn't the safeguard -- here's the two-minute check that is.",
   "persona": "nova-reyes",
