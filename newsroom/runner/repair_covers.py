@@ -22,7 +22,6 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "newsroom" / "runner"))
 import verify_covers as vc  # noqa: E402
 from newsroom.autonomy.image_generate import generate_cover_image  # noqa: E402
-from newsroom.runner import ensure_covers  # noqa: E402
 
 FAIL_RE = re.compile(r"^FAIL\s+(\S+?):\s+same cover as")
 
@@ -74,6 +73,20 @@ def repoint(rel: str, entry: dict, new_image: str) -> bool:
     return True
 
 
+def library_covered() -> list[str]:
+    """Articles from the last 180 days still wearing art-library pictures
+    (owner: readers recognise them). Newest first; already re-covered ones
+    (path ends -vN.jpg) are skipped, so this runs down to zero and stays there."""
+    from datetime import datetime, timedelta, timezone
+    src = vc.manifest_source_map()
+    now = datetime.now(timezone.utc)
+    rows = [u for u in vc.collect_uses() if u["kind"] == "article" and u["surface"] in src
+            and u["date"] and now - u["date"] <= timedelta(days=180)
+            and not re.search(r"-v\d+\.jpg$", u["image"])]
+    rows.sort(key=lambda u: u["date"], reverse=True)
+    return [u["surface"] for u in rows]
+
+
 def prompt_for(entry: dict) -> str:
     title = entry.get("title") or entry.get("headline") or entry.get("id")
     dek = (entry.get("dek") or entry.get("summary") or entry.get("excerpt") or "")[:300]
@@ -83,8 +96,12 @@ def prompt_for(entry: dict) -> str:
 
 def main() -> int:
     done, failed = [], []
+    # Articles that got a synthesized placeholder in an earlier run (budget cap)
+    # get a real generated cover now.
+    regen = [x.strip() for x in os.environ.get("RTFC_REGEN_IDS", "").split(",") if x.strip()]
+    regen += library_covered()
     for attempt in range(3):
-        todo = [s for s in failing_surfaces() if s not in failed]
+        todo = [s for s in (regen if attempt == 0 else []) + failing_surfaces() if s not in failed and s not in done]
         if not todo:
             break
         print("pass %d: %d article(s) to re-cover" % (attempt + 1, len(todo)))
@@ -102,14 +119,9 @@ def main() -> int:
             try:
                 generate_cover_image(ROOT, prompt=prompt_for(entry), out_path=out)
             except Exception as e:  # noqa: BLE001
-                print("  generation failed for %s (%s) - synthesizing a unique cover" % (surface, str(e)[:160]))
-                try:
-                    ensure_covers.synthesize(surface, entry.get("section") or "News", out,
-                                             out.with_name(out.stem + "-ig.jpg"))
-                except Exception as e2:  # noqa: BLE001
-                    print("  could not synthesize either: %s" % e2)
-                    failed.append(surface)
-                    continue
+                print("  generation failed for %s (%s) - left for the next run" % (surface, str(e)[:160]))
+                failed.append(surface)
+                continue
             if repoint(rel, entry, rel_img):
                 done.append(surface)
                 print("  re-covered %s -> %s" % (surface, rel_img))

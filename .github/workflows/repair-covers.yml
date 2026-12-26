@@ -2,7 +2,15 @@ name: Repair Covers
 # One-off, run by hand: give every article that repeats another's cover within
 # 180 days its own freshly generated image (owner rule, 2026-12-25).
 on:
+  schedule:
+    - cron: '17 9 * * *'   # daily until every recent article has its own picture; then a no-op
   workflow_dispatch:
+    inputs:
+      regen_ids:
+        description: comma list of article ids to re-cover regardless
+        required: false
+        default: ''
+        type: string
 concurrency:
   group: repair-covers
   cancel-in-progress: false
@@ -19,6 +27,7 @@ jobs:
       - name: Re-cover every repeated image
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          RTFC_REGEN_IDS: ${{ github.event.inputs.regen_ids }}
         run: python3 newsroom/runner/repair_covers.py
       - name: Publish
         run: |
