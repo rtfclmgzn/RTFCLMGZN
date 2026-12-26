@@ -2907,6 +2907,19 @@ this order, and mark it done here.
    touch either Primer file this cycle. "what-AI-is" remains the next
    item-5 candidate for a cycle that can give it a careful pass.
 
+   PARTIAL, checked (2026-12-26T20:17:42Z cycle) -- this is the first
+   newsroom cycle to run since 2026-12-15T16:30:00Z; a revoked
+   `CLAUDE_CODE_OAUTH_TOKEN` made every scheduled cycle fail silently for the
+   eleven days in between (fixed 2026-12-25 per the `login_check.py` guard
+   added that day -- see `living-notes.md`). This cycle's own required work
+   (three new articles covering an 11-day news gap, plus the full
+   §3c/§4b/§4c/§4d passes) was already substantial, so per the same
+   time-pressure reasoning as the entry directly above, no new structural
+   edit was forced onto "what-AI-is." Re-confirmed the §3e/§3f blockers are
+   unchanged (see the §3f status entry below, same timestamp). "what-AI-is"
+   remains the next item-5 candidate for a cycle that can give it a careful
+   pass.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -3814,6 +3827,18 @@ structural change) were already the required work. `ALLOWED_PREFIXES` in
 "docs/operations/releases/", "image-library/art/manifest.json")`
 (`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
 still returns nothing, and `which wrangler` plus a check for Cloudflare
+credentials both come up empty on this runner. No item worked. Same two
+next steps as every entry since 2026-08-30, still open.
+
+**Status (2026-12-26T20:17:42Z cycle, re-check):** first cycle since
+2026-12-15T16:30:00Z -- an eleven-day gap caused by a revoked
+`CLAUDE_CODE_OAUTH_TOKEN` that made every scheduled cycle fail silently
+until a 2026-12-25 fix added a pre-flight login check (see `living-notes.md`
+and the §3e entry above, same timestamp). Re-confirmed, unchanged:
+`ALLOWED_PREFIXES` in `verify_publish_surface.py` still reads `("web/",
+"docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` and `newsroom/` both absent), `find . -iname "issue-001.json"`
+still returns nothing, and `which wrangler` plus an env scan for Cloudflare
 credentials both come up empty on this runner. No item worked. Same two
 next steps as every entry since 2026-08-30, still open.
 
