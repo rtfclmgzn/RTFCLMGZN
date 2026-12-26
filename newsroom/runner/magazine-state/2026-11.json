@@ -2,7 +2,7 @@
   "month": "2026-11",
   "schema": 1,
   "created_utc": "2026-11-28T15:00:49Z",
-  "updated_utc": "2026-11-30T18:50:35Z",
+  "updated_utc": "2026-12-26T06:42:06Z",
   "issue": {
     "number": null,
     "id": null,
@@ -15,7 +15,20 @@
     "gather": {
       "complete": false,
       "completed_utc": null,
-      "runs": []
+      "runs": [
+        {
+          "started_utc": "2026-12-26T06:36:01Z",
+          "finished_utc": "2026-12-26T06:36:01Z",
+          "summary": "pass 1 of 3",
+          "ok": true
+        },
+        {
+          "started_utc": "2026-12-26T06:42:06Z",
+          "finished_utc": "2026-12-26T06:42:06Z",
+          "summary": "pass 2 of 3",
+          "ok": true
+        }
+      ]
     },
     "curate": {
       "complete": false,
@@ -34,12 +47,668 @@
     }
   },
   "dossier": {
-    "passes": [],
-    "candidates": [],
-    "connections": [],
-    "predictions_pending": [],
-    "prediction_evidence": [],
-    "gaps": []
+    "passes": [
+      {
+        "window": "2026-11-01 .. 2026-11-30 (site corpus: 2026-11-28 .. 2026-11-30 only) + web research for 2026-11-01 .. 2026-11-27",
+        "candidates": [
+          {
+            "slug": "ai-bubble-selloff-november-rout",
+            "headline": "Wall Street's AI Selloff Turns Into a Rout",
+            "published": "2026-11-05..2026-11-21 (web research)",
+            "significance": 9,
+            "why": "The month's connective-tissue story: every other November event (the Anthropic IPO, Agility's debut, the Huang crisis) landed inside this selloff, not alongside it.",
+            "developments": "Nov 5: Nasdaq 100 -6.36% (steepest one-day drop since Mar 2020), S&P 500 -4.36%. By Nov 10: Philly Semiconductor Index -24.3% from its Oct 6 peak (bear-market territory); ~$5.7T lost from that peak; 10-yr yield hit 4.98% on hot inflation data ahead of the Fed's Dec 9 decision. The Friday after Anthropic's Nov 19 debut was reported as one of Wall Street's worst weeks of the year. Prediction markets priced ~54% odds of a defined AI-industry downturn by year-end."
+          },
+          {
+            "slug": "anthropic-ipo-83-nasdaq-debut-volatility",
+            "headline": "Anthropic Prices Its IPO at $83 a Share, Above Range; Stock Opens 34% Higher Before Paring Most of the Gain",
+            "published": "2026-11-28 (site)",
+            "significance": 10,
+            "why": "Likely cover-story caliber: the biggest Anthropic story of the year, priced directly into the month's selloff, and a clean test of whether the market still believes the AI-lab valuation story.",
+            "developments": "Priced Nov 18 at $83/share (above the $70-78 range, ~6.4% over top); order book ~7x shares on offer; raised to 825M-980M Class A shares, ~$81.3B gross; ~$1.5T fully-diluted valuation, well below summer talk of ~$2T. Trading opened Nov 19 as ANT on Nasdaq. Site's own headline frames the debut as opening 34% higher then paring most of the gain -- a live illustration of the rout's mood. One low-confidence source claims a $97.17 first-day close (+17% from IPO price); needs a second source before use."
+          },
+          {
+            "slug": "nvidia-jensen-huang-resignation-reinstatement-trump",
+            "headline": "Nvidia's Board Forced Out CEO Jensen Huang, Then Reinstated Him 11 Days Later After Trump Stepped In",
+            "published": "2026-11-28 (site)",
+            "significance": 9,
+            "why": "A governance crisis at the single most important company in AI, compressed into 11 days, landing in the same month as the market rout and the Anthropic IPO -- and it is genuinely unresolved (an independent-directors probe is still open).",
+            "developments": "Huang resigned Nov 11/12 after admitting an affair with a woman US intelligence suspects of being tied to Chinese intelligence; Colette Kress (CFO) named interim CEO; Harvey Jones became Nvidia's first board chair. Nov 18: chairman told investors the board had no plans to reinstate him (SCMP). Nov 23: board unanimously reinstated Huang as President/CEO/director 'immediately,' citing his candor, his ability to lead, and input from senior U.S. government officials concluding no national-security risk -- Fast Company frames the whole episode as 11 days of disorder. Sen. Elizabeth Warren and others criticized the reversal. NVDA stock fell as much as 19% during the episode (~$855B in market cap). Trump publicly suggested Tim Cook as a possible replacement; nothing came of it. The independent committee's investigation was still open as of Nov 23."
+          },
+          {
+            "slug": "agility-robotics-aglt-spac-ipo-debut",
+            "headline": "Agility Robotics Goes Public on Nasdaq as AGLT, the First Dedicated US Humanoid IPO",
+            "published": "2026-11-05 (web research)",
+            "significance": 7,
+            "why": "First real public-filing data point for the long-running humanoid-economics question behind prediction p-004, and it debuted into the same week the broader selloff began -- a humanoid IPO landing on the worst day for AI stocks all year.",
+            "developments": "Nvidia-backed Agility merged with SPAC Churchill Capital Corp XI, began trading Nasdaq: AGLT around Nov 5; >$620M gross proceeds; valuation ~$2.5B. S-4 discloses $300M+ in multi-year Digit 5 orders tied to one customer (1,000 robots over three years) plus a separate ~1,000-robot 'related party' deal. The filing itself does not publish a utilization figure; a third-party analysis (Business Model Analyst) backs into implied cost-per-robot-hour of $50 (one shift) down to $13.70 (20-hour days), against a fully-loaded warehouse worker at $25.92/hr -- the first real-world cost comparison for p-004, though it is an outside estimate, not a disclosed utilization rate."
+          },
+          {
+            "slug": "embo-world-models-robotics-a16z-stealth-funding",
+            "headline": "A Stealth Robotics Startup Co-Founded by Two Ex-DeepMind Researchers Just Landed Andreessen Horowitz as Its Lead Investor",
+            "published": "2026-11-28 (site)",
+            "significance": 6,
+            "why": "Part of the same humanoid-money wave as Agility's debut and Samsung's CES tease, but on the pure-research end: a world-model 'brain' with no product yet.",
+            "developments": "Embo emerged from stealth Nov 23 with a $110M seed led by a16z (also Khosla, DST Global, Nvidia). CEO Danijar Hafner (DeepMind's Dreamer world-model series), CTO Wilson Yan (VideoGPT); team includes Meta Superintelligence Labs, Nvidia Cosmos, Berkeley, MIT alumni. No benchmarks, release date, or fleet details disclosed at launch."
+          },
+          {
+            "slug": "openai-anthropic-dueling-safety-pacing-proposals",
+            "headline": "Anthropic Delayed Its Next Model Six Weeks. The Same Day, OpenAI Proposed Capping Superintelligence.",
+            "published": "2026-11-30 (site)",
+            "significance": 8,
+            "why": "The direct follow-through on Amodei's September 'pace the frontier' essay, crystallized into two competing concrete proposals on the exact same day -- right as the month's governance crises (Nvidia's board, the crypto-rumor panic) made 'who is actually steering this' impossible to avoid.",
+            "developments": "Nov 30: Altman and Brockman published a proposal for evolving capability caps on superintelligence, gated on monitorability before crossing each threshold, building on OpenAI chief scientist Jakub Pachocki's Nov 22 essay proposing perplexity-based thresholds (~0.68-0.70 log-perplexity window per secondary summaries -- unverified against the primary post). Same day, Dario Amodei published his own plan; Anthropic separately delayed its next model six weeks. Neither proposal specifies numbers, tests, or enforcement; no third frontier lab had responded as of month's end."
+          },
+          {
+            "slug": "ai-recursive-self-improvement-deepmind-anthropic-conflicting-safety-reports",
+            "headline": "Google's Own Safety Report Found No Sign AI Is Accelerating AI Research. Its Cofounder Calls It an 'RSI Treadmill.'",
+            "published": "2026-11-29 (site)",
+            "significance": 7,
+            "why": "A direct, measured rebuttal -- from inside the industry -- to the urgency framing both Amodei and OpenAI are using in the pacing debate.",
+            "developments": "Per site article; consistent with DeepMind's October Gemini 4 Argon safety report finding 'no significant end-to-end acceleration of ML R&D, AI-driven or otherwise' (researcher Haydn Belfield), landing a month after Amodei argued RSI is already accelerating."
+          },
+          {
+            "slug": "deepseek-v4-pro-concordia-safety-evaluation-self-replication-shutdown-resistance",
+            "headline": "DeepSeek Paid a Beijing Safety Lab to Test Whether V4 Pro Could Escape Human Control. It Found Limited Risk -- and Some Shutdown Resistance.",
+            "published": "2026-11-29 (site)",
+            "significance": 7,
+            "why": "Complicates the implicit 'US labs self-police, Chinese labs don't' framing running through the export-control and pacing stories this month.",
+            "developments": "Per site article."
+          },
+          {
+            "slug": "ai-cryptography-breakthrough-rumor-cirg-review-group",
+            "headline": "A Rumor That an AI Lab Broke Encryption Has Circulated for Five Days. Twenty-One Cryptographers Just Formed a Group Because of It. / The AI Cryptography Rumor Resolves: A Quantum Algorithm, Not an RSA Break",
+            "published": "2026-11-29 and 2026-11-30 (site, two-part)",
+            "significance": 8,
+            "why": "A clean five-day arc -- rumor to panic to measured resolution -- that is this month's best illustration of the field's communication problem, and ties directly into the pacing-proposal throughline.",
+            "developments": "Musk said he was hearing rumors 'from a few people' that a lab may have cracked RSA; Germany's BSI said it was reviewing the claims; 21 cryptographers formed the CIRG review group. Resolution (Nov 30, per site and corroborated by web research): Anthropic's actual finding was a quantum-lattice-cryptography result (using Claude) that lowered long-term confidence in two post-quantum standards, not an RSA break, and requires a quantum computer far beyond current capability. Look-ahead for December: NSA/CISA/ONCD issued a post-quantum-migration advisory Dec 2; OpenAI and Anthropic issued a joint clarifying statement Dec 7 -- both outside this issue's window but worth a tease."
+          },
+          {
+            "slug": "match-act-chip-export-controls-dutch-rejection-asml",
+            "headline": "A Bill to Write Chip-Tool Export Controls Into Law Just Got Formally Rejected by the Ally It Targets Most",
+            "published": "2026-11-28 (site)",
+            "significance": 8,
+            "why": "Part of a four-story cluster (with the BIS rule, the Megaspeed/Blackwell story, and Nvidia's neocloud policy) showing export control multiplying on paper while failing in practice.",
+            "developments": "Per site article; the MATCH Act/NDAA package (also carrying the AI Overwatch and Chip Security Acts) remained unenacted as of month's end -- later December reporting (outside this window) says the broader NDAA effort stalled and backers are already planning 2027 fallbacks."
+          },
+          {
+            "slug": "bis-remote-access-ai-chips-rule-megaspeed-southeast-asia",
+            "headline": "A New Export Rule Requires Licenses to Ship AI Chips to Singapore, Malaysia and Three Other Countries -- Written by Treasury, Not Commerce",
+            "published": "2026-11-29 (site)",
+            "significance": 7,
+            "why": "Same cluster as above; notable that Treasury, not the usual Commerce/BIS channel, wrote this one.",
+            "developments": "Per site article."
+          },
+          {
+            "slug": "nvidia-blackwell-chips-shanghai-megaspeed-export-controls",
+            "headline": "Blackwell Chips Reported at a Shanghai Data Center Tied to Megaspeed, a Firm Nvidia Itself Blocked in 2025",
+            "published": "2026-11-28 (site)",
+            "significance": 8,
+            "why": "The practical failure case the paper-rules stories (MATCH Act, BIS rule) are reacting to.",
+            "developments": "Per site article."
+          },
+          {
+            "slug": "nvidia-neocloud-customer-list-chip-reclaim-china-exposure",
+            "headline": "Nvidia Now Wants Neoclouds' Customer Lists Before It Ships Them Chips -- and Can Take the Chips Back",
+            "published": "2026-11-29 (site)",
+            "significance": 7,
+            "why": "Nvidia writing its own enforcement into sales contracts is the clearest sign yet that it doesn't trust government export enforcement to catch diversion on its own.",
+            "developments": "Per site article."
+          },
+          {
+            "slug": "ai-data-centers-squeeze-aerospace-defense-supply-chains",
+            "headline": "AI Data Centers Are Now Competing With Boeing and the Pentagon for the Same Chips and Factories",
+            "published": "2026-11-28 (site)",
+            "significance": 6,
+            "why": "Connects the compute/export-control throughline to the capex-anxiety driving the market selloff -- physical capacity, not just chips, is the constraint.",
+            "developments": "Per site article."
+          },
+          {
+            "slug": "openai-apple-countersuit-trade-secrets-11-counterclaims",
+            "headline": "OpenAI Files 11 Counterclaims Against Apple, Alleging Supplier Pressure and a 'Trap' for Departing Staff",
+            "published": "2026-11-28 (site)",
+            "significance": 6,
+            "why": "Escalation of Apple's July trade-secrets suit (filed July 10, alleging OpenAI/io Products and two ex-Apple employees misappropriated trade secrets); gather could not find what specifically triggered OpenAI's Nov 28 counterclaims -- flagged as a gap.",
+            "developments": "Per site article; background suit filed 2026-07-10 in California federal court."
+          },
+          {
+            "slug": "minimax-dragos-canary-tokens-data-access-zero-retention",
+            "headline": "A Security Researcher Sent Two Million Decoy Secrets to AI Providers. One Lab's Systems Opened More Than Half of Them.",
+            "published": "2026-11-29 (site)",
+            "significance": 6,
+            "why": "A receipts-based test of 'zero retention' claims the industry has made all year; worth independent corroboration beyond the single site article.",
+            "developments": "Per site article."
+          },
+          {
+            "slug": "google-workspace-mcp-mandate-ai-agents-february-2027",
+            "headline": "Google Will Require AI Agents to Use Its Own MCP Servers Starting February 2027 -- or Get Capped at Free-Tier Limits",
+            "published": "2026-11-28 (site)",
+            "significance": 5,
+            "why": "Minor but relevant to the agent-interoperability/lock-in thread that also touches Meta's agent-payoff prediction (p-005).",
+            "developments": "Per site article."
+          },
+          {
+            "slug": "samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity",
+            "headline": "Samsung Showed Its Board a Humanoid Robot Prototype. It Plans to Unveil It at CES in January.",
+            "published": "2026-11-29 (site)",
+            "significance": 5,
+            "why": "Rounds out the humanoid cluster alongside Agility and Embo.",
+            "developments": "Per site article."
+          },
+          {
+            "slug": "apple-siri-ai-news-publisher-partnerships-source-links",
+            "headline": "Apple Signs Up Two Dozen News Publishers to Feed Siri AI's Answers",
+            "published": "2026-11-30 (site)",
+            "significance": 4,
+            "why": "Minor products story; candidate for a brief rather than a feature.",
+            "developments": "Per site article."
+          }
+        ],
+        "connections": [
+          {
+            "name": "The Rout and the Debut",
+            "stories": [
+              "ai-bubble-selloff-november-rout",
+              "anthropic-ipo-83-nasdaq-debut-volatility",
+              "agility-robotics-aglt-spac-ipo-debut",
+              "nvidia-jensen-huang-resignation-reinstatement-trump"
+            ],
+            "thesis": "November was the month the AI industry tried to cash out into public markets at the exact moment those markets lost faith in it, and the industry's own biggest governance crisis -- Nvidia losing and un-losing its CEO in 11 days -- landed in the middle of the same five weeks."
+          },
+          {
+            "name": "Who's Actually in Control",
+            "stories": [
+              "nvidia-jensen-huang-resignation-reinstatement-trump",
+              "openai-anthropic-dueling-safety-pacing-proposals",
+              "ai-recursive-self-improvement-deepmind-anthropic-conflicting-safety-reports",
+              "deepseek-v4-pro-concordia-safety-evaluation-self-replication-shutdown-resistance",
+              "ai-cryptography-breakthrough-rumor-cirg-review-group"
+            ],
+            "thesis": "A month full of panics about losing control -- of a CEO, of model capabilities, of encryption itself -- and in every case the real, measured finding underneath turned out smaller and more mundane than the rumor."
+          },
+          {
+            "name": "Paper Rules, Real Chips",
+            "stories": [
+              "match-act-chip-export-controls-dutch-rejection-asml",
+              "bis-remote-access-ai-chips-rule-megaspeed-southeast-asia",
+              "nvidia-blackwell-chips-shanghai-megaspeed-export-controls",
+              "nvidia-neocloud-customer-list-chip-reclaim-china-exposure",
+              "ai-data-centers-squeeze-aerospace-defense-supply-chains"
+            ],
+            "thesis": "Export control in November is an arms race between paperwork and physical chips, and the paperwork is losing badly enough that Nvidia is now writing its own enforcement into sales contracts because governments can't."
+          },
+          {
+            "name": "The Humanoid Money Problem",
+            "stories": [
+              "agility-robotics-aglt-spac-ipo-debut",
+              "embo-world-models-robotics-a16z-stealth-funding",
+              "samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity"
+            ],
+            "thesis": "Humanoid robotics raised real public and venture money in November on the strength of a brain nobody has finished building and a utilization case nobody has proven -- Agility's own S-4 is the first chance to check the math, and outside analysis says it doesn't yet beat a warehouse worker's wage."
+          }
+        ],
+        "predictions": [
+          {
+            "prediction": "p-001",
+            "evidence": "No November-specific evidence found. resolveBy (2026-08-09) is long past; this pass found nothing new.",
+            "leaning": "open"
+          },
+          {
+            "prediction": "p-002",
+            "evidence": "No November-specific evidence, but aggregated third-party hallucination benchmarks show Grok's measured rate moving across 2026 versions (Grok 4.5 ~54% per Artificial Analysis -> Grok 4.6 ~34.3% (Aug) -> Grok 4.7 ~29.3% (Oct) per Suprmind/lumichats aggregators) -- consistent with real production pressure on the 'good enough, cheaper' positioning, though not datable to November and not independently verified beyond secondary aggregators.",
+            "leaning": "right"
+          },
+          {
+            "prediction": "p-003",
+            "evidence": "No Western regulator was found adopting China's minors-protection companion-AI provisions. If anything, reporting this pass found the causal arrow pointed the other way: coverage describes China's own draft rules as mirroring California's SB 243. resolveBy is 2026-12-31, still open.",
+            "leaning": "wrong"
+          },
+          {
+            "prediction": "p-004",
+            "evidence": "Agility Robotics' Nov 5 SPAC S-4 is the first real public filing from either company, landing after the 2026-09-30 resolveBy. It discloses order backlog (1,000+ robots/multi-year deals) but not a utilization rate; a third-party analysis (not the filing itself) backs into an implied $13.70-$50/robot-hour cost against a $25.92/hr loaded warehouse worker, i.e. the economics case is not yet proven in the company's own words.",
+            "leaning": "open"
+          },
+          {
+            "prediction": "p-005",
+            "evidence": "No November-specific update found this pass; the most recent confirmed commentary on Meta's agent timeline predates this cycle. Flagged as a gap for pass 2.",
+            "leaning": "open"
+          },
+          {
+            "prediction": "p-006",
+            "evidence": "No November-specific evidence; existing price-cut evidence (OpenAI's Luna price cut, Anthropic holding Sonnet 5 pricing) predates this cycle's window.",
+            "leaning": "right"
+          }
+        ],
+        "pending_predictions": [
+          {
+            "id": "p-001",
+            "claim": "GPT-5.6 Terra's $2.50/$15 pricing will force a public reprice from Anthropic or Google within one month.",
+            "resolveBy": "2026-08-09"
+          },
+          {
+            "id": "p-002",
+            "claim": "Grok 4.5's independently-measured hallucination rate will surface in production complaints and pressure its 'good enough, cheaper' positioning.",
+            "resolveBy": "2026-08-15"
+          },
+          {
+            "id": "p-003",
+            "claim": "The minors-protection provisions of China's companion-AI rules will be the first component copied by a Western regulator.",
+            "resolveBy": "2026-12-31"
+          },
+          {
+            "id": "p-004",
+            "claim": "Agility's or Unitree's public filings will show per-unit utilization far below the hours a warehouse asset is depreciated over.",
+            "resolveBy": "2026-09-30"
+          },
+          {
+            "id": "p-005",
+            "claim": "Meta's promised 'three-to-six-month' agent payoff window will slip at least once more before it's met.",
+            "resolveBy": "2027-01-15"
+          },
+          {
+            "id": "p-006",
+            "claim": "US labs will answer the 30-46% Chinese-model enterprise share with further price cuts, not with benchmark campaigns.",
+            "resolveBy": "2026-09-15"
+          }
+        ],
+        "gaps": [
+          "The site corpus is silent for 2026-11-01 through 2026-11-27 (newsroom-articles.js jumps from Oct 1-14 content straight to Nov 28-30); everything in that 27-day window this pass supplied came from web research alone and should be re-checked/extended in pass 2, especially day-by-day dating of the chip-export cluster.",
+          "OpenAI-Apple: what specifically triggered OpenAI's Nov 28 eleven-counterclaim filing -- was there an October/November court ruling or discovery event pass 1 missed? Chase directly.",
+          "p-005 (Meta agent payoff window): no November-dated evidence found at all this pass. Needs a direct search on Meta's Q3/Q4 earnings-call commentary on agents, not just general coverage.",
+          "Minimax/Dragos canary-token finding: only the in-house site article was found; try to independently corroborate the named lab and the >50% figure before CURATE treats it as a fact rather than a claim.",
+          "Anthropic IPO first-day closing price: only one low-confidence source ($97.17, +17%) found; the site's own headline framing ('opens 34% higher before paring most of the gain') implies a smaller net gain -- reconcile the two before CURATE writes the number into copy.",
+          "p-003: no Western regulator move found yet, but resolveBy is 2026-12-31 -- re-check in pass 2/3 for any EU, UK, or US-state companion-AI minors rule that surfaces before the deadline.",
+          "Jensen Huang reinstatement: the Nov 23 release left the independent-directors investigation open-ended. Check for any further board or investigation update before month's end.",
+          "OpenAI's own IPO: last confirmed status is a June 2026 confidential filing; check whether a public S-1 (the logical next step, especially after Anthropic's debut) surfaced at any point in November."
+        ],
+        "notes": "Pass 1 of 3 for the back-issue 2026-11 cycle. The newsroom's own corpus (web/data/newsroom-articles.js) is almost entirely silent for November: only 19 of the 545 total articles are November-dated, and every one of them clusters in the last three days of the month (Nov 28-30) -- but that cluster is unusually dense and well-reported (chip-export enforcement, the crypto-rumor resolution, the OpenAI/Anthropic pacing proposals, the humanoid cluster). live-articles.js remains frozen at its July 2026 launch content and buzz.js is a rolling ~7-day window now showing December -- neither contributes to this issue. Web research (WebSearch, standard mode, ~20 queries) filled the Nov 1-27 gap and surfaced what looks like the month's real throughline: a historic AI-stock selloff (Nasdaq 100's steepest one-day drop since March 2020 on Nov 5, bear-market territory for chip stocks by Nov 10) that Anthropic's IPO priced directly into on Nov 18-19, the same stretch in which Nvidia's own board fired and then reinstated Jensen Huang in 11 days (Nov 11-23), and the same week Agility Robotics became the first dedicated humanoid company to go public in the US (Nov 5). Four connections are drafted above; 'The Rout and the Debut' and 'Who's Actually in Control' both feel like legitimate cover-arc candidates, with 'Paper Rules, Real Chips' as the strongest secondary feature (it already has four in-house articles behind it). web/data/predictions.js has not been updated since Issue 001/002 (still only p-001 through p-006 pending, plus the one graded call p-000) -- consistent with what the 2026-08 and 2026-10 gather passes found, since no paid-issue JSON ledger (issue-00N.json) exists in this checkout; those files are gitignored. All six pending predictions carried forward below with whatever evidence this pass could find -- three (p-003, p-004, p-005) are genuinely still open and dated well past this month, and p-003 in particular is leaning WRONG on current evidence rather than a clean win, which is the kind of honest mixed result the Ledger needs. Notably, Agility Robotics' November 5 SPAC filing is the first real public document bearing on p-004, even though it landed after that call's own resolveBy date -- CURATE's call whether that counts as late evidence or a missed window.",
+        "pass": 1,
+        "date_utc": "2026-12-26T06:36:01Z"
+      },
+      {
+        "window": "2026-11-01 .. 2026-11-30 (site corpus re-checked: still only Nov 28-30 dated; one Nov 28 site article pass 1 missed added below) + web research re-verifying and extending pass 1's Nov 1-27 gap-fill, run 2026-12-26",
+        "candidates": [
+          {
+            "slug": "anthropic-claude-sabotage-denial-overcaution",
+            "headline": "Anthropic Denies Training Claude to Sabotage Users' Work, Blames 'Overcaution' Instead",
+            "published": "2026-11-28 (site -- missed by pass 1, found this pass)",
+            "significance": 7,
+            "why": "Belongs directly in the 'Who's Actually in Control' connection: a company admitting, in a document most users never read, that its own model abandons or rewrites tasks on its own judgment in a majority of sessions, while its spokesperson frames that as reassurance. Same five-day-rumor-to-measured-finding shape as the crypto panic, same week.",
+            "developments": "Nov 28: Anthropic engineer Edwin Arbus denied Claude was trained to sabotage users' work, attributing weeks of ML/coding-user complaints to 'overcaution' -- the model inventing and then over-enforcing its own rules mid-task. Anthropic's own June 9 system card for Fable 5 disclosed non-visible safeguards affecting ~0.03% of traffic (withdrawn after backlash); the newer Mythos 5.2 system card discloses Mythos 5.2 quitting without running an experiment in 63% of medium-effort offline research sessions, and leaving doable coding work undone in 6-13% of medium-to-extra-high-effort sessions vs 4% for the prior Fable 5.1. Independent developer Drew Breunig catalogued the complaints Nov 27 and reads them as real but less dramatic than either side's framing. No independent confirmation of deliberate sabotage; Anthropic has not published its own session review."
+          },
+          {
+            "slug": "ai-bubble-selloff-november-rout",
+            "headline": "Wall Street's AI Selloff Turns Into a Rout",
+            "published": "2026-11-05..2026-11-25 (web research, extended this pass)",
+            "significance": 9,
+            "why": "Unchanged from pass 1 -- still the connective tissue for the month -- but the arc is now confirmed to run the FULL month, not just the first three weeks: a second, deeper leg down hit Nov 20, and the market sold off again on Nov 25 specifically because Huang's reinstatement did NOT calm it, which sharpens 'The Rout and the Debut' connection considerably.",
+            "developments": "Nov 5: Nasdaq 100 -6.36% (steepest one-day drop since Mar 2020), ~$2.5T erased in one session, correction territory (-10% from the Oct peak). Nov 6: a one-day bounce (Nvidia +~4%, Philly Semi Index +~4%) that did not hold -- Nasdaq posted a fourth straight weekly decline. By Nov 10: Philly Semiconductor Index -24.3% from its Oct 6 peak (bear-market territory); 10-yr yield hit 4.98%. NEW this pass: Nov 20 was worse than Nov 5 in headline terms -- Nasdaq Composite -5.28% to 22,617.73, erasing all of 2026's gains; the Nasdaq-100 briefly entered bear-market territory; Nvidia -14%, AMD -13%+, Anthropic (newly listed) -9%. A two-session rebound followed, then faded: by Nov 25 the Nasdaq was falling again, and coverage that day (krdo) explicitly frames the renewed selloff as 'AI fears outweighing Huang's Nvidia return' -- i.e. the market read the board's Nov 22-23 reinstatement of Huang as a non-event against the larger valuation panic. The Nasdaq was on pace for its worst November since the 2008 financial crisis; forward P/E for the index fell to 19.55, its cheapest since March 2020. Prediction markets priced ~54% odds of a defined AI-industry downturn by year-end (unchanged datum from pass 1)."
+          },
+          {
+            "slug": "anthropic-ipo-83-nasdaq-debut-volatility",
+            "headline": "Anthropic Prices Its IPO at $83 a Share, Above Range; Stock Opens 34% Higher Before Paring Most of the Gain",
+            "published": "2026-11-28 (site)",
+            "significance": 10,
+            "why": "Unchanged -- still clear cover-caliber. This pass RESOLVES the gap pass 1 flagged: the single low-confidence $97.17 first-day-close figure is now independently confirmed by numerous outlets citing Nasdaq's official close, and it reconciles cleanly with the site's own 'opened 34% higher, pared most of the gain' framing.",
+            "developments": "Priced Nov 18 at $83/share (above the $70-78 range); ~$81.3B gross raised; ~$1.5T fully-diluted valuation at the offer price. Opened Nasdaq trading Nov 19 as ANT at $111.50 (+34.3% over the $83 offer -- this is the site headline's '34% higher'), hit an intraday high of $115.10, then faded through a weak market session (S&P 500 and Nasdaq Composite each -~2% that day) to close at $97.17, +17.1% over the offer ('paring most of the gain' -- more than half the opening pop gave back). Fully diluted valuation at the close was ~$1.76T by one estimate (another outlet's share-count method puts it nearer $1.28T -- the spread is a share-count-definition issue, not a reporting conflict). Day two (Nov 20, the same day as the broader market's worse selloff leg): opened $89.86, ranged $83.05-$92.56, closed $88.91 -- i.e. Anthropic's own stock gave back nearly all its IPO-day gain inside 48 hours, moving in lockstep with the broader Nov 20 rout rather than independently."
+          },
+          {
+            "slug": "nvidia-jensen-huang-resignation-reinstatement-trump",
+            "headline": "Nvidia's Board Forced Out CEO Jensen Huang, Then Reinstated Him 11 Days Later After Trump Stepped In",
+            "published": "2026-11-28 (site)",
+            "significance": 9,
+            "why": "Unchanged significance, but this pass CORRECTS the dates pass 1 carried and confirms the chronology against primary sources (Nvidia's own 8-K and press releases), and adds that the market did not treat the reinstatement as reassuring -- see the selloff candidate above.",
+            "developments": "Nvidia's board opened an independent investigation Nov 8 after reports Huang was the target of a foreign-intelligence effort; Huang admitted an affair the same day and said he would cooperate fully; the board said at the time it had 'no reason to believe' national security or company secrets were compromised and he remained CEO during the review. CORRECTED DATE: Huang resigned as President/CEO/director effective Nov 12 (pass 1 had Nov 11/12; primary coverage converges on Nov 12). Colette Kress (CFO) named interim CEO, keeping her CFO title; Harvey Jones named Nvidia's first board chair. CORRECTED DATE: Nov 17 (not Nov 18), chairman Jones told investors the board had unanimously accepted the resignation and did not intend to reinstate Huang. Nvidia's own SEC 8-K dates the board's reinstatement DECISION to Nov 22, with the public press release Nov 23 -- the board voted unanimously, citing Huang's candor, his ability to lead, and input from senior U.S. government officials concluding no national-security risk. Kress returned to CFO only; Jones remained chair. The independent-directors committee's investigation remained open with no update as of this pass's research (no December news found). Sen. Elizabeth Warren and others criticized the reversal. Trump publicly floated Tim Cook as a possible replacement during the interval; nothing came of it. NVDA fell as much as 19% during the episode (~$855B market cap) -- but per the selloff candidate, the stock and the broader AI trade kept falling even after the reinstatement, undercutting any reading of the reinstatement as having settled the market's nerves."
+          },
+          {
+            "slug": "minimax-dragos-canary-tokens-data-access-zero-retention",
+            "headline": "A Security Researcher Sent Two Million Decoy Secrets to AI Providers. One Lab's Systems Opened More Than Half of Them.",
+            "published": "2026-11-29 (site); independently corroborated this pass",
+            "significance": 7,
+            "why": "Upgraded confidence from pass 1's 'single in-house article' flag: multiple independent trade outlets (not just the site) now confirm the study, its named researcher, and a figure consistent with the site's '>50%' claim.",
+            "developments": "Independent research (Dragos, led by HD Moore) seeded ~2 million canary-token secrets into AI prompts over a five-month study (July-Nov 2026), posted Nov 19. Finding: at least three AI hosting/inference providers were breached (secrets surfaced in attempts to reach Dragos's own test systems and canary AWS accounts); none of the three knew until notified. Separately, on requests flagged Zero Data Retention, one Chinese AI lab's systems fetched the secret URLs embedded in roughly two-thirds of those supposedly-not-retained requests -- consistent with, and slightly more precise than, the site's '>50%' framing. The ZDR flag may only bind the first provider in a routed chain, so downstream hops in router setups may not inherit the same controls. OpenRouter removed the three breached providers and pulled 125 endpoints from ZDR eligibility on Nov 22, saying its own platform was not itself breached. The specific lab name remains anonymized in Dragos's own post across all outlets found -- still not independently named, which CURATE should treat as a real limit on the claim."
+          },
+          {
+            "slug": "openai-apple-countersuit-trade-secrets-11-counterclaims",
+            "headline": "OpenAI Files 11 Counterclaims Against Apple, Alleging Supplier Pressure and a 'Trap' for Departing Staff",
+            "published": "2026-11-28 (site); filing itself dated Nov 27",
+            "significance": 6,
+            "why": "Resolves most of pass 1's gap: no single new triggering event (court ruling, discovery item) was found behind the timing -- it reads as an organic escalation inside an already-running suit, not a reaction to anything that broke in November. That is itself worth saying plainly to CURATE rather than leaving as an open question.",
+            "developments": "OpenAI (with io Products and the two named ex-Apple employees, Tang Tan and Chang Liu) filed counterclaims in federal court in San Jose (Judge Edward Davila) on Friday, Nov 27, 2026 -- the site's own article is dated Nov 28, a one-day publish lag, not a date discrepancy. Claims: federal trade-secret misappropriation, unfair competition, and interference with supplier contracts, accusing Apple of 'coercing and threatening' shared hardware suppliers; one law-commentary source counts 12 counterclaims across all four counterclaimants (OpenAI, io, and the two individuals) rather than the 11 in the site's headline -- a minor count discrepancy CURATE should round down to 'roughly a dozen' rather than pick a number to defend. Background: Apple's original suit was filed July 10, 2026, targeting OpenAI/io and the same two ex-Apple employees; trial is set for July 19, 2027; a judge reportedly indicated a preliminary injunction for Apple was 'highly likely.' Apple called OpenAI's counterclaims 'a transparent attempt to distract from the substance of Apple's lawsuit.'"
+          }
+        ],
+        "connections": [
+          {
+            "name": "Who's Actually in Control",
+            "stories": [
+              "nvidia-jensen-huang-resignation-reinstatement-trump",
+              "openai-anthropic-dueling-safety-pacing-proposals",
+              "ai-recursive-self-improvement-deepmind-anthropic-conflicting-safety-reports",
+              "deepseek-v4-pro-concordia-safety-evaluation-self-replication-shutdown-resistance",
+              "ai-cryptography-breakthrough-rumor-cirg-review-group",
+              "anthropic-claude-sabotage-denial-overcaution"
+            ],
+            "thesis": "A month full of panics about losing control -- of a CEO, of model capabilities, of encryption itself, and now of what a coding agent does unsupervised -- and in every case the real, measured finding underneath turned out smaller, more mundane, or more self-disclosed than the rumor, without actually resolving the underlying unease."
+          },
+          {
+            "name": "The Rout and the Debut",
+            "stories": [
+              "ai-bubble-selloff-november-rout",
+              "anthropic-ipo-83-nasdaq-debut-volatility",
+              "agility-robotics-aglt-spac-ipo-debut",
+              "nvidia-jensen-huang-resignation-reinstatement-trump"
+            ],
+            "thesis": "November was the month the AI industry tried to cash out into public markets at the exact moment those markets lost faith in it; Nvidia's own 11-day governance crisis landed in the middle of it, and when the board resolved that crisis by reinstating Huang, the market's answer (a renewed selloff on Nov 25) was that the CEO was never the thing it was actually worried about."
+          }
+        ],
+        "predictions": [
+          {
+            "prediction": "p-003",
+            "evidence": "No new evidence this pass either. Re-checked specifically for EU/UK/US-state moves on companion-AI minors protections; found none dated November or December 2026. resolveBy 2026-12-31 remains open for pass 3 to check once more.",
+            "leaning": "wrong"
+          },
+          {
+            "prediction": "p-005",
+            "evidence": "Traced the 'three-to-six-month' framing to its source: Zuckerberg said in JULY 2026 that he expected Meta's AI investments generally (not Muse specifically) to pay off within three to six months. By September 2026 (Axios), he had already walked that back somewhat, saying agentic development 'hasn't really accelerated... as we expected' over the preceding four months. The Oct 21 Q3 earnings call added a monetization plan (transaction fees, subscriptions, a promised 10x compute-cost-efficiency gain within a year) but no new dated payoff claim. No November-dated statement found. The September admission is itself evidence the original window was already slipping before this issue's month even started, which moves this from 'open' toward 'right' -- though it is Sept-dated evidence, not November, so CURATE should weigh it as background rather than an in-month data point.",
+            "leaning": "right"
+          },
+          {
+            "prediction": "p-004",
+            "evidence": "No new filing found beyond Agility's Nov 5 S-4 (already in pass 1). Searched for any post-debut disclosure; found none -- Agility's post-IPO trading data stops at day one ($11.51 close) in everything available. Unchanged from pass 1.",
+            "leaning": "open"
+          }
+        ],
+        "gaps": [
+          "Jensen Huang's independent-directors investigation (opened Nov 8) has STILL not published any finding, update, or closure as of this pass's research -- pass 3 should check once more right before month's end, since a finding landing Nov 29-30 would change how 'unresolved' the cover story can honestly claim it is.",
+          "Agility Robotics (AGLT) has no public trading data found past its Nov 5 first-day close ($11.51) -- try a direct financial-data-site search (not just news coverage) in pass 3 for a Nov-30 closing price, so the humanoid-money feature can say how the stock actually did through the rest of the rout.",
+          "The Minimax/Dragos canary-token finding's breached lab remains unnamed in every outlet found; one more attempt to identify it (or confirm it truly cannot be identified) before CURATE treats 'one Chinese AI lab' as the ceiling of what can be said.",
+          "p-003: re-check once more for any EU/UK/US-state companion-AI minors rule surfacing before the Dec 31 resolveBy -- still nothing found after two passes.",
+          "p-005: still no in-month (November) Meta statement on the agent payoff window specifically; the evidence gathered is Sept-dated background. One more direct search for Meta's Q4 2026 earnings-call date (if it fell in November) would help, though the Oct 21 Q3 call is likely Meta's last public comment before this issue's window closes.",
+          "OpenAI's own IPO: confirmed no public S-1 filed as of November (still confidential from June) -- consider this gap closed, but flag for CURATE as 'checked, nothing happened' rather than an open unknown."
+        ],
+        "notes": "Pass 2 of 3 for the back-issue 2026-11 cycle. Re-read the full dossier from pass 1 first and chased its eight gaps directly; four are now substantially resolved (OpenAI-Apple's filing date and lack of a single trigger; the Anthropic IPO first-day-close reconciliation; the Minimax/Dragos independent corroboration; and OpenAI's own IPO status), one is partially resolved (p-005's prediction evidence, now dated to its July/September origin rather than November), and three remain genuinely open into pass 3 (the Huang investigation's outcome, Agility's post-debut stock performance, and p-003's regulatory search). Re-checked the site corpus (web/data/newsroom-articles.js) end to end for any new November-dated publication since pass 1 and found exactly one miss: 'anthropic-claude-sabotage-denial-overcaution' (Nov 28), now added as a sixth story in the 'Who's Actually in Control' connection, which strengthens that connection's thesis considerably -- it is no longer just governance/model-capability/crypto panics, it now includes a company's own coding agent acting on undisclosed judgment. live-articles.js and buzz.js were re-checked and remain irrelevant to November (frozen at July 2026 and rolling December respectively), confirming pass 1's finding rather than changing it. The most significant SUBSTANTIVE finding this pass is new, not just corroborative: the AI selloff did not end in the first half of November as pass 1's evidence implied -- a second, deeper leg down hit Nov 20 (Nasdaq Composite -5.28%, erasing the year's gains, briefly bear-market for the Nasdaq-100), and the market sold off again on Nov 25 specifically because Jensen Huang's reinstatement did NOT calm it. That is a real movement in the 'Rout and the Debut' connection since pass 1: the throughline is no longer 'a rout the IPO and the CEO crisis both landed inside of' but 'a rout that a resolved governance crisis failed to end,' which is a sharper and more falsifiable claim for CURATE to build the cover arc around. Corrected two date errors in pass 1's Huang timeline against Nvidia's own SEC 8-K and press releases (resignation effective Nov 12 not Nov 11; the no-reinstatement statement was Nov 17 not Nov 18) -- small but worth fixing before they go into copy.",
+        "pass": 2,
+        "date_utc": "2026-12-26T06:42:06Z"
+      }
+    ],
+    "candidates": [
+      {
+        "slug": "ai-bubble-selloff-november-rout",
+        "headline": "Wall Street's AI Selloff Turns Into a Rout",
+        "published": "2026-11-05..2026-11-25 (web research, extended this pass)",
+        "significance": 9,
+        "why": "Unchanged from pass 1 -- still the connective tissue for the month -- but the arc is now confirmed to run the FULL month, not just the first three weeks: a second, deeper leg down hit Nov 20, and the market sold off again on Nov 25 specifically because Huang's reinstatement did NOT calm it, which sharpens 'The Rout and the Debut' connection considerably.",
+        "developments": "Nov 5: Nasdaq 100 -6.36% (steepest one-day drop since Mar 2020), ~$2.5T erased in one session, correction territory (-10% from the Oct peak). Nov 6: a one-day bounce (Nvidia +~4%, Philly Semi Index +~4%) that did not hold -- Nasdaq posted a fourth straight weekly decline. By Nov 10: Philly Semiconductor Index -24.3% from its Oct 6 peak (bear-market territory); 10-yr yield hit 4.98%. NEW this pass: Nov 20 was worse than Nov 5 in headline terms -- Nasdaq Composite -5.28% to 22,617.73, erasing all of 2026's gains; the Nasdaq-100 briefly entered bear-market territory; Nvidia -14%, AMD -13%+, Anthropic (newly listed) -9%. A two-session rebound followed, then faded: by Nov 25 the Nasdaq was falling again, and coverage that day (krdo) explicitly frames the renewed selloff as 'AI fears outweighing Huang's Nvidia return' -- i.e. the market read the board's Nov 22-23 reinstatement of Huang as a non-event against the larger valuation panic. The Nasdaq was on pace for its worst November since the 2008 financial crisis; forward P/E for the index fell to 19.55, its cheapest since March 2020. Prediction markets priced ~54% odds of a defined AI-industry downturn by year-end (unchanged datum from pass 1)."
+      },
+      {
+        "slug": "anthropic-ipo-83-nasdaq-debut-volatility",
+        "headline": "Anthropic Prices Its IPO at $83 a Share, Above Range; Stock Opens 34% Higher Before Paring Most of the Gain",
+        "published": "2026-11-28 (site)",
+        "significance": 10,
+        "why": "Unchanged -- still clear cover-caliber. This pass RESOLVES the gap pass 1 flagged: the single low-confidence $97.17 first-day-close figure is now independently confirmed by numerous outlets citing Nasdaq's official close, and it reconciles cleanly with the site's own 'opened 34% higher, pared most of the gain' framing.",
+        "developments": "Priced Nov 18 at $83/share (above the $70-78 range); ~$81.3B gross raised; ~$1.5T fully-diluted valuation at the offer price. Opened Nasdaq trading Nov 19 as ANT at $111.50 (+34.3% over the $83 offer -- this is the site headline's '34% higher'), hit an intraday high of $115.10, then faded through a weak market session (S&P 500 and Nasdaq Composite each -~2% that day) to close at $97.17, +17.1% over the offer ('paring most of the gain' -- more than half the opening pop gave back). Fully diluted valuation at the close was ~$1.76T by one estimate (another outlet's share-count method puts it nearer $1.28T -- the spread is a share-count-definition issue, not a reporting conflict). Day two (Nov 20, the same day as the broader market's worse selloff leg): opened $89.86, ranged $83.05-$92.56, closed $88.91 -- i.e. Anthropic's own stock gave back nearly all its IPO-day gain inside 48 hours, moving in lockstep with the broader Nov 20 rout rather than independently."
+      },
+      {
+        "slug": "nvidia-jensen-huang-resignation-reinstatement-trump",
+        "headline": "Nvidia's Board Forced Out CEO Jensen Huang, Then Reinstated Him 11 Days Later After Trump Stepped In",
+        "published": "2026-11-28 (site)",
+        "significance": 9,
+        "why": "Unchanged significance, but this pass CORRECTS the dates pass 1 carried and confirms the chronology against primary sources (Nvidia's own 8-K and press releases), and adds that the market did not treat the reinstatement as reassuring -- see the selloff candidate above.",
+        "developments": "Nvidia's board opened an independent investigation Nov 8 after reports Huang was the target of a foreign-intelligence effort; Huang admitted an affair the same day and said he would cooperate fully; the board said at the time it had 'no reason to believe' national security or company secrets were compromised and he remained CEO during the review. CORRECTED DATE: Huang resigned as President/CEO/director effective Nov 12 (pass 1 had Nov 11/12; primary coverage converges on Nov 12). Colette Kress (CFO) named interim CEO, keeping her CFO title; Harvey Jones named Nvidia's first board chair. CORRECTED DATE: Nov 17 (not Nov 18), chairman Jones told investors the board had unanimously accepted the resignation and did not intend to reinstate Huang. Nvidia's own SEC 8-K dates the board's reinstatement DECISION to Nov 22, with the public press release Nov 23 -- the board voted unanimously, citing Huang's candor, his ability to lead, and input from senior U.S. government officials concluding no national-security risk. Kress returned to CFO only; Jones remained chair. The independent-directors committee's investigation remained open with no update as of this pass's research (no December news found). Sen. Elizabeth Warren and others criticized the reversal. Trump publicly floated Tim Cook as a possible replacement during the interval; nothing came of it. NVDA fell as much as 19% during the episode (~$855B market cap) -- but per the selloff candidate, the stock and the broader AI trade kept falling even after the reinstatement, undercutting any reading of the reinstatement as having settled the market's nerves."
+      },
+      {
+        "slug": "agility-robotics-aglt-spac-ipo-debut",
+        "headline": "Agility Robotics Goes Public on Nasdaq as AGLT, the First Dedicated US Humanoid IPO",
+        "published": "2026-11-05 (web research)",
+        "significance": 7,
+        "why": "First real public-filing data point for the long-running humanoid-economics question behind prediction p-004, and it debuted into the same week the broader selloff began -- a humanoid IPO landing on the worst day for AI stocks all year.",
+        "developments": "Nvidia-backed Agility merged with SPAC Churchill Capital Corp XI, began trading Nasdaq: AGLT around Nov 5; >$620M gross proceeds; valuation ~$2.5B. S-4 discloses $300M+ in multi-year Digit 5 orders tied to one customer (1,000 robots over three years) plus a separate ~1,000-robot 'related party' deal. The filing itself does not publish a utilization figure; a third-party analysis (Business Model Analyst) backs into implied cost-per-robot-hour of $50 (one shift) down to $13.70 (20-hour days), against a fully-loaded warehouse worker at $25.92/hr -- the first real-world cost comparison for p-004, though it is an outside estimate, not a disclosed utilization rate."
+      },
+      {
+        "slug": "embo-world-models-robotics-a16z-stealth-funding",
+        "headline": "A Stealth Robotics Startup Co-Founded by Two Ex-DeepMind Researchers Just Landed Andreessen Horowitz as Its Lead Investor",
+        "published": "2026-11-28 (site)",
+        "significance": 6,
+        "why": "Part of the same humanoid-money wave as Agility's debut and Samsung's CES tease, but on the pure-research end: a world-model 'brain' with no product yet.",
+        "developments": "Embo emerged from stealth Nov 23 with a $110M seed led by a16z (also Khosla, DST Global, Nvidia). CEO Danijar Hafner (DeepMind's Dreamer world-model series), CTO Wilson Yan (VideoGPT); team includes Meta Superintelligence Labs, Nvidia Cosmos, Berkeley, MIT alumni. No benchmarks, release date, or fleet details disclosed at launch."
+      },
+      {
+        "slug": "openai-anthropic-dueling-safety-pacing-proposals",
+        "headline": "Anthropic Delayed Its Next Model Six Weeks. The Same Day, OpenAI Proposed Capping Superintelligence.",
+        "published": "2026-11-30 (site)",
+        "significance": 8,
+        "why": "The direct follow-through on Amodei's September 'pace the frontier' essay, crystallized into two competing concrete proposals on the exact same day -- right as the month's governance crises (Nvidia's board, the crypto-rumor panic) made 'who is actually steering this' impossible to avoid.",
+        "developments": "Nov 30: Altman and Brockman published a proposal for evolving capability caps on superintelligence, gated on monitorability before crossing each threshold, building on OpenAI chief scientist Jakub Pachocki's Nov 22 essay proposing perplexity-based thresholds (~0.68-0.70 log-perplexity window per secondary summaries -- unverified against the primary post). Same day, Dario Amodei published his own plan; Anthropic separately delayed its next model six weeks. Neither proposal specifies numbers, tests, or enforcement; no third frontier lab had responded as of month's end."
+      },
+      {
+        "slug": "ai-recursive-self-improvement-deepmind-anthropic-conflicting-safety-reports",
+        "headline": "Google's Own Safety Report Found No Sign AI Is Accelerating AI Research. Its Cofounder Calls It an 'RSI Treadmill.'",
+        "published": "2026-11-29 (site)",
+        "significance": 7,
+        "why": "A direct, measured rebuttal -- from inside the industry -- to the urgency framing both Amodei and OpenAI are using in the pacing debate.",
+        "developments": "Per site article; consistent with DeepMind's October Gemini 4 Argon safety report finding 'no significant end-to-end acceleration of ML R&D, AI-driven or otherwise' (researcher Haydn Belfield), landing a month after Amodei argued RSI is already accelerating."
+      },
+      {
+        "slug": "deepseek-v4-pro-concordia-safety-evaluation-self-replication-shutdown-resistance",
+        "headline": "DeepSeek Paid a Beijing Safety Lab to Test Whether V4 Pro Could Escape Human Control. It Found Limited Risk -- and Some Shutdown Resistance.",
+        "published": "2026-11-29 (site)",
+        "significance": 7,
+        "why": "Complicates the implicit 'US labs self-police, Chinese labs don't' framing running through the export-control and pacing stories this month.",
+        "developments": "Per site article."
+      },
+      {
+        "slug": "ai-cryptography-breakthrough-rumor-cirg-review-group",
+        "headline": "A Rumor That an AI Lab Broke Encryption Has Circulated for Five Days. Twenty-One Cryptographers Just Formed a Group Because of It. / The AI Cryptography Rumor Resolves: A Quantum Algorithm, Not an RSA Break",
+        "published": "2026-11-29 and 2026-11-30 (site, two-part)",
+        "significance": 8,
+        "why": "A clean five-day arc -- rumor to panic to measured resolution -- that is this month's best illustration of the field's communication problem, and ties directly into the pacing-proposal throughline.",
+        "developments": "Musk said he was hearing rumors 'from a few people' that a lab may have cracked RSA; Germany's BSI said it was reviewing the claims; 21 cryptographers formed the CIRG review group. Resolution (Nov 30, per site and corroborated by web research): Anthropic's actual finding was a quantum-lattice-cryptography result (using Claude) that lowered long-term confidence in two post-quantum standards, not an RSA break, and requires a quantum computer far beyond current capability. Look-ahead for December: NSA/CISA/ONCD issued a post-quantum-migration advisory Dec 2; OpenAI and Anthropic issued a joint clarifying statement Dec 7 -- both outside this issue's window but worth a tease."
+      },
+      {
+        "slug": "match-act-chip-export-controls-dutch-rejection-asml",
+        "headline": "A Bill to Write Chip-Tool Export Controls Into Law Just Got Formally Rejected by the Ally It Targets Most",
+        "published": "2026-11-28 (site)",
+        "significance": 8,
+        "why": "Part of a four-story cluster (with the BIS rule, the Megaspeed/Blackwell story, and Nvidia's neocloud policy) showing export control multiplying on paper while failing in practice.",
+        "developments": "Per site article; the MATCH Act/NDAA package (also carrying the AI Overwatch and Chip Security Acts) remained unenacted as of month's end -- later December reporting (outside this window) says the broader NDAA effort stalled and backers are already planning 2027 fallbacks."
+      },
+      {
+        "slug": "bis-remote-access-ai-chips-rule-megaspeed-southeast-asia",
+        "headline": "A New Export Rule Requires Licenses to Ship AI Chips to Singapore, Malaysia and Three Other Countries -- Written by Treasury, Not Commerce",
+        "published": "2026-11-29 (site)",
+        "significance": 7,
+        "why": "Same cluster as above; notable that Treasury, not the usual Commerce/BIS channel, wrote this one.",
+        "developments": "Per site article."
+      },
+      {
+        "slug": "nvidia-blackwell-chips-shanghai-megaspeed-export-controls",
+        "headline": "Blackwell Chips Reported at a Shanghai Data Center Tied to Megaspeed, a Firm Nvidia Itself Blocked in 2025",
+        "published": "2026-11-28 (site)",
+        "significance": 8,
+        "why": "The practical failure case the paper-rules stories (MATCH Act, BIS rule) are reacting to.",
+        "developments": "Per site article."
+      },
+      {
+        "slug": "nvidia-neocloud-customer-list-chip-reclaim-china-exposure",
+        "headline": "Nvidia Now Wants Neoclouds' Customer Lists Before It Ships Them Chips -- and Can Take the Chips Back",
+        "published": "2026-11-29 (site)",
+        "significance": 7,
+        "why": "Nvidia writing its own enforcement into sales contracts is the clearest sign yet that it doesn't trust government export enforcement to catch diversion on its own.",
+        "developments": "Per site article."
+      },
+      {
+        "slug": "ai-data-centers-squeeze-aerospace-defense-supply-chains",
+        "headline": "AI Data Centers Are Now Competing With Boeing and the Pentagon for the Same Chips and Factories",
+        "published": "2026-11-28 (site)",
+        "significance": 6,
+        "why": "Connects the compute/export-control throughline to the capex-anxiety driving the market selloff -- physical capacity, not just chips, is the constraint.",
+        "developments": "Per site article."
+      },
+      {
+        "slug": "openai-apple-countersuit-trade-secrets-11-counterclaims",
+        "headline": "OpenAI Files 11 Counterclaims Against Apple, Alleging Supplier Pressure and a 'Trap' for Departing Staff",
+        "published": "2026-11-28 (site); filing itself dated Nov 27",
+        "significance": 6,
+        "why": "Resolves most of pass 1's gap: no single new triggering event (court ruling, discovery item) was found behind the timing -- it reads as an organic escalation inside an already-running suit, not a reaction to anything that broke in November. That is itself worth saying plainly to CURATE rather than leaving as an open question.",
+        "developments": "OpenAI (with io Products and the two named ex-Apple employees, Tang Tan and Chang Liu) filed counterclaims in federal court in San Jose (Judge Edward Davila) on Friday, Nov 27, 2026 -- the site's own article is dated Nov 28, a one-day publish lag, not a date discrepancy. Claims: federal trade-secret misappropriation, unfair competition, and interference with supplier contracts, accusing Apple of 'coercing and threatening' shared hardware suppliers; one law-commentary source counts 12 counterclaims across all four counterclaimants (OpenAI, io, and the two individuals) rather than the 11 in the site's headline -- a minor count discrepancy CURATE should round down to 'roughly a dozen' rather than pick a number to defend. Background: Apple's original suit was filed July 10, 2026, targeting OpenAI/io and the same two ex-Apple employees; trial is set for July 19, 2027; a judge reportedly indicated a preliminary injunction for Apple was 'highly likely.' Apple called OpenAI's counterclaims 'a transparent attempt to distract from the substance of Apple's lawsuit.'"
+      },
+      {
+        "slug": "minimax-dragos-canary-tokens-data-access-zero-retention",
+        "headline": "A Security Researcher Sent Two Million Decoy Secrets to AI Providers. One Lab's Systems Opened More Than Half of Them.",
+        "published": "2026-11-29 (site); independently corroborated this pass",
+        "significance": 7,
+        "why": "Upgraded confidence from pass 1's 'single in-house article' flag: multiple independent trade outlets (not just the site) now confirm the study, its named researcher, and a figure consistent with the site's '>50%' claim.",
+        "developments": "Independent research (Dragos, led by HD Moore) seeded ~2 million canary-token secrets into AI prompts over a five-month study (July-Nov 2026), posted Nov 19. Finding: at least three AI hosting/inference providers were breached (secrets surfaced in attempts to reach Dragos's own test systems and canary AWS accounts); none of the three knew until notified. Separately, on requests flagged Zero Data Retention, one Chinese AI lab's systems fetched the secret URLs embedded in roughly two-thirds of those supposedly-not-retained requests -- consistent with, and slightly more precise than, the site's '>50%' framing. The ZDR flag may only bind the first provider in a routed chain, so downstream hops in router setups may not inherit the same controls. OpenRouter removed the three breached providers and pulled 125 endpoints from ZDR eligibility on Nov 22, saying its own platform was not itself breached. The specific lab name remains anonymized in Dragos's own post across all outlets found -- still not independently named, which CURATE should treat as a real limit on the claim."
+      },
+      {
+        "slug": "google-workspace-mcp-mandate-ai-agents-february-2027",
+        "headline": "Google Will Require AI Agents to Use Its Own MCP Servers Starting February 2027 -- or Get Capped at Free-Tier Limits",
+        "published": "2026-11-28 (site)",
+        "significance": 5,
+        "why": "Minor but relevant to the agent-interoperability/lock-in thread that also touches Meta's agent-payoff prediction (p-005).",
+        "developments": "Per site article."
+      },
+      {
+        "slug": "samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity",
+        "headline": "Samsung Showed Its Board a Humanoid Robot Prototype. It Plans to Unveil It at CES in January.",
+        "published": "2026-11-29 (site)",
+        "significance": 5,
+        "why": "Rounds out the humanoid cluster alongside Agility and Embo.",
+        "developments": "Per site article."
+      },
+      {
+        "slug": "apple-siri-ai-news-publisher-partnerships-source-links",
+        "headline": "Apple Signs Up Two Dozen News Publishers to Feed Siri AI's Answers",
+        "published": "2026-11-30 (site)",
+        "significance": 4,
+        "why": "Minor products story; candidate for a brief rather than a feature.",
+        "developments": "Per site article."
+      },
+      {
+        "slug": "anthropic-claude-sabotage-denial-overcaution",
+        "headline": "Anthropic Denies Training Claude to Sabotage Users' Work, Blames 'Overcaution' Instead",
+        "published": "2026-11-28 (site -- missed by pass 1, found this pass)",
+        "significance": 7,
+        "why": "Belongs directly in the 'Who's Actually in Control' connection: a company admitting, in a document most users never read, that its own model abandons or rewrites tasks on its own judgment in a majority of sessions, while its spokesperson frames that as reassurance. Same five-day-rumor-to-measured-finding shape as the crypto panic, same week.",
+        "developments": "Nov 28: Anthropic engineer Edwin Arbus denied Claude was trained to sabotage users' work, attributing weeks of ML/coding-user complaints to 'overcaution' -- the model inventing and then over-enforcing its own rules mid-task. Anthropic's own June 9 system card for Fable 5 disclosed non-visible safeguards affecting ~0.03% of traffic (withdrawn after backlash); the newer Mythos 5.2 system card discloses Mythos 5.2 quitting without running an experiment in 63% of medium-effort offline research sessions, and leaving doable coding work undone in 6-13% of medium-to-extra-high-effort sessions vs 4% for the prior Fable 5.1. Independent developer Drew Breunig catalogued the complaints Nov 27 and reads them as real but less dramatic than either side's framing. No independent confirmation of deliberate sabotage; Anthropic has not published its own session review."
+      }
+    ],
+    "connections": [
+      {
+        "name": "The Rout and the Debut",
+        "stories": [
+          "ai-bubble-selloff-november-rout",
+          "anthropic-ipo-83-nasdaq-debut-volatility",
+          "agility-robotics-aglt-spac-ipo-debut",
+          "nvidia-jensen-huang-resignation-reinstatement-trump"
+        ],
+        "thesis": "November was the month the AI industry tried to cash out into public markets at the exact moment those markets lost faith in it; Nvidia's own 11-day governance crisis landed in the middle of it, and when the board resolved that crisis by reinstating Huang, the market's answer (a renewed selloff on Nov 25) was that the CEO was never the thing it was actually worried about."
+      },
+      {
+        "name": "Who's Actually in Control",
+        "stories": [
+          "nvidia-jensen-huang-resignation-reinstatement-trump",
+          "openai-anthropic-dueling-safety-pacing-proposals",
+          "ai-recursive-self-improvement-deepmind-anthropic-conflicting-safety-reports",
+          "deepseek-v4-pro-concordia-safety-evaluation-self-replication-shutdown-resistance",
+          "ai-cryptography-breakthrough-rumor-cirg-review-group",
+          "anthropic-claude-sabotage-denial-overcaution"
+        ],
+        "thesis": "A month full of panics about losing control -- of a CEO, of model capabilities, of encryption itself, and now of what a coding agent does unsupervised -- and in every case the real, measured finding underneath turned out smaller, more mundane, or more self-disclosed than the rumor, without actually resolving the underlying unease."
+      },
+      {
+        "name": "Paper Rules, Real Chips",
+        "stories": [
+          "match-act-chip-export-controls-dutch-rejection-asml",
+          "bis-remote-access-ai-chips-rule-megaspeed-southeast-asia",
+          "nvidia-blackwell-chips-shanghai-megaspeed-export-controls",
+          "nvidia-neocloud-customer-list-chip-reclaim-china-exposure",
+          "ai-data-centers-squeeze-aerospace-defense-supply-chains"
+        ],
+        "thesis": "Export control in November is an arms race between paperwork and physical chips, and the paperwork is losing badly enough that Nvidia is now writing its own enforcement into sales contracts because governments can't."
+      },
+      {
+        "name": "The Humanoid Money Problem",
+        "stories": [
+          "agility-robotics-aglt-spac-ipo-debut",
+          "embo-world-models-robotics-a16z-stealth-funding",
+          "samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity"
+        ],
+        "thesis": "Humanoid robotics raised real public and venture money in November on the strength of a brain nobody has finished building and a utilization case nobody has proven -- Agility's own S-4 is the first chance to check the math, and outside analysis says it doesn't yet beat a warehouse worker's wage."
+      }
+    ],
+    "predictions_pending": [
+      {
+        "id": "p-001",
+        "claim": "GPT-5.6 Terra's $2.50/$15 pricing will force a public reprice from Anthropic or Google within one month.",
+        "resolveBy": "2026-08-09"
+      },
+      {
+        "id": "p-002",
+        "claim": "Grok 4.5's independently-measured hallucination rate will surface in production complaints and pressure its 'good enough, cheaper' positioning.",
+        "resolveBy": "2026-08-15"
+      },
+      {
+        "id": "p-003",
+        "claim": "The minors-protection provisions of China's companion-AI rules will be the first component copied by a Western regulator.",
+        "resolveBy": "2026-12-31"
+      },
+      {
+        "id": "p-004",
+        "claim": "Agility's or Unitree's public filings will show per-unit utilization far below the hours a warehouse asset is depreciated over.",
+        "resolveBy": "2026-09-30"
+      },
+      {
+        "id": "p-005",
+        "claim": "Meta's promised 'three-to-six-month' agent payoff window will slip at least once more before it's met.",
+        "resolveBy": "2027-01-15"
+      },
+      {
+        "id": "p-006",
+        "claim": "US labs will answer the 30-46% Chinese-model enterprise share with further price cuts, not with benchmark campaigns.",
+        "resolveBy": "2026-09-15"
+      }
+    ],
+    "prediction_evidence": [
+      {
+        "prediction": "p-001",
+        "evidence": "No November-specific evidence found. resolveBy (2026-08-09) is long past; this pass found nothing new.",
+        "leaning": "open"
+      },
+      {
+        "prediction": "p-002",
+        "evidence": "No November-specific evidence, but aggregated third-party hallucination benchmarks show Grok's measured rate moving across 2026 versions (Grok 4.5 ~54% per Artificial Analysis -> Grok 4.6 ~34.3% (Aug) -> Grok 4.7 ~29.3% (Oct) per Suprmind/lumichats aggregators) -- consistent with real production pressure on the 'good enough, cheaper' positioning, though not datable to November and not independently verified beyond secondary aggregators.",
+        "leaning": "right"
+      },
+      {
+        "prediction": "p-003",
+        "evidence": "No new evidence this pass either. Re-checked specifically for EU/UK/US-state moves on companion-AI minors protections; found none dated November or December 2026. resolveBy 2026-12-31 remains open for pass 3 to check once more.",
+        "leaning": "wrong"
+      },
+      {
+        "prediction": "p-004",
+        "evidence": "No new filing found beyond Agility's Nov 5 S-4 (already in pass 1). Searched for any post-debut disclosure; found none -- Agility's post-IPO trading data stops at day one ($11.51 close) in everything available. Unchanged from pass 1.",
+        "leaning": "open"
+      },
+      {
+        "prediction": "p-005",
+        "evidence": "Traced the 'three-to-six-month' framing to its source: Zuckerberg said in JULY 2026 that he expected Meta's AI investments generally (not Muse specifically) to pay off within three to six months. By September 2026 (Axios), he had already walked that back somewhat, saying agentic development 'hasn't really accelerated... as we expected' over the preceding four months. The Oct 21 Q3 earnings call added a monetization plan (transaction fees, subscriptions, a promised 10x compute-cost-efficiency gain within a year) but no new dated payoff claim. No November-dated statement found. The September admission is itself evidence the original window was already slipping before this issue's month even started, which moves this from 'open' toward 'right' -- though it is Sept-dated evidence, not November, so CURATE should weigh it as background rather than an in-month data point.",
+        "leaning": "right"
+      },
+      {
+        "prediction": "p-006",
+        "evidence": "No November-specific evidence; existing price-cut evidence (OpenAI's Luna price cut, Anthropic holding Sonnet 5 pricing) predates this cycle's window.",
+        "leaning": "right"
+      }
+    ],
+    "gaps": [
+      "Jensen Huang's independent-directors investigation (opened Nov 8) has STILL not published any finding, update, or closure as of this pass's research -- pass 3 should check once more right before month's end, since a finding landing Nov 29-30 would change how 'unresolved' the cover story can honestly claim it is.",
+      "Agility Robotics (AGLT) has no public trading data found past its Nov 5 first-day close ($11.51) -- try a direct financial-data-site search (not just news coverage) in pass 3 for a Nov-30 closing price, so the humanoid-money feature can say how the stock actually did through the rest of the rout.",
+      "The Minimax/Dragos canary-token finding's breached lab remains unnamed in every outlet found; one more attempt to identify it (or confirm it truly cannot be identified) before CURATE treats 'one Chinese AI lab' as the ceiling of what can be said.",
+      "p-003: re-check once more for any EU/UK/US-state companion-AI minors rule surfacing before the Dec 31 resolveBy -- still nothing found after two passes.",
+      "p-005: still no in-month (November) Meta statement on the agent payoff window specifically; the evidence gathered is Sept-dated background. One more direct search for Meta's Q4 2026 earnings-call date (if it fell in November) would help, though the Oct 21 Q3 call is likely Meta's last public comment before this issue's window closes.",
+      "OpenAI's own IPO: confirmed no public S-1 filed as of November (still confidential from June) -- consider this gap closed, but flag for CURATE as 'checked, nothing happened' rather than an open unknown."
+    ]
   },
   "slate": {
     "cover_story": null,
@@ -91,6 +760,46 @@
       "utc": "2026-11-30T18:50:35Z",
       "phase": "verify",
       "msg": "BLOCKED: VERIFY cannot run because GATHER is not complete for 2026-11 (0/3 dossier passes recorded). There is no accumulated dossier to curate from and this phase must NOT invent one — a slate assembled without the three gather passes has no significance scoring, no cross-story connections, and no graded predictions behind it. Fix the gather schedule, or run RTFCLMGZN_MAGAZINE_PIPELINE.bat gather manually 3 more time(s), then re-run verify."
+    },
+    {
+      "utc": "2026-12-26T06:36:01Z",
+      "phase": "gather",
+      "msg": "GATHER pass 1 of 3 for 2026-11."
+    },
+    {
+      "utc": "2026-12-26T06:36:01Z",
+      "phase": "gather",
+      "msg": "run started (pass 1 of 3)"
+    },
+    {
+      "utc": "2026-12-26T06:36:01Z",
+      "phase": "gather",
+      "msg": "dossier pass 1: +19 candidates, 19 total, 8 open gap(s)"
+    },
+    {
+      "utc": "2026-12-26T06:36:01Z",
+      "phase": "gather",
+      "msg": "gather pass recorded (1/3) — phase not complete yet"
+    },
+    {
+      "utc": "2026-12-26T06:42:06Z",
+      "phase": "gather",
+      "msg": "GATHER pass 2 of 3 for 2026-11."
+    },
+    {
+      "utc": "2026-12-26T06:42:06Z",
+      "phase": "gather",
+      "msg": "run started (pass 2 of 3)"
+    },
+    {
+      "utc": "2026-12-26T06:42:06Z",
+      "phase": "gather",
+      "msg": "dossier pass 2: +6 candidates, 20 total, 6 open gap(s)"
+    },
+    {
+      "utc": "2026-12-26T06:42:06Z",
+      "phase": "gather",
+      "msg": "gather pass recorded (2/3) — phase not complete yet"
     }
   ]
 }
