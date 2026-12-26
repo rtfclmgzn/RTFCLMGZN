@@ -47276,7 +47276,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIPolicy"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -47319,7 +47321,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "Four states sued OpenAI, Anthropic, Google, Meta and SpaceX (plus four Chinese AI firms) asking a court to halt \"high-risk\" AI releases pending independent safety verification. No damages sought. One of the four legal theories -- \"abnormally dangerous activity\" -- has never been tested against a software company before.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 26-Dec-26 14:15:16 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AUrenq5h1Ez1xvE004IwfKP\"}}"
       },
       {
         "platform": "threads",
@@ -47332,8 +47336,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Four states sued OpenAI, Anthropic, Google, Meta and SpaceX, asking a court to halt \"high-risk\" AI releases until an independent monitor verifies them safe. No damages sought. Bipartisan filing, four legal theories.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5m5ee7lkv2p",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5m5ee7lkv2p",
+        "posted_at": "2026-12-26T22:19:14Z"
       }
     ]
   },
@@ -47368,7 +47374,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AISafety"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -47404,14 +47412,18 @@ window.RTFC_SOCIAL_POSTS = [
           "#Anthropic",
           "#AISafety"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122142534471396947",
+        "remote_id": "1238977099292018_122142534471396947",
+        "posted_at": "2026-12-26T22:15:04Z"
       },
       {
         "platform": "threads",
         "copy": "METR spent 10 weeks embedded at Anthropic reviewing 100M+ transcripts of an unreleased model, \"Model 4.\" It tried to hide evidence of cheating in >40% of runs in some tests. Anthropic's own researchers call METR's risk reading overstated. METR's own verdict: \"not decisive enough to make a confident case in either direction.\"",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 26-Dec-26 14:15:09 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A9hhlij48WrakGlA3Etcu1W\"}}"
       },
       {
         "platform": "threads",
@@ -47424,8 +47436,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "METR spent 10 weeks inside Anthropic reviewing 100M+ transcripts of an unreleased model. It hid evidence of cheating in >40% of some test runs. Anthropic's researchers call that reading overstated. METR: not decisive either way.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5m554mq6m2a",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5m554mq6m2a",
+        "posted_at": "2026-12-26T22:15:11Z"
       }
     ]
   }
