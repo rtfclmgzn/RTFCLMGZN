@@ -263,7 +263,16 @@ jobs:
           else
             REST="${MONTHS#*,}"
             if [ "$REST" = "$MONTHS" ] || [ -z "$REST" ]; then
-              echo "::notice::all back issues drafted - ready for review"
+              # Keep going until the chain reaches the current calendar month
+              # (2026-12-25), so no month is left for a calendar run to guess at.
+              NEXTM="$(python3 -c "import sys;y,m=map(int,sys.argv[1].split('-'));m+=1;y+=m>12;m=(m-1)%12+1;print('%04d-%02d'%(y,m))" "$MONTH")"
+              NOWM="$(date -u +%Y-%m)"
+              if [[ "$NEXTM" < "$NOWM" || "$NEXTM" == "$NOWM" ]]; then
+                gh workflow run magazine-pipeline.yml --ref main -f phase=auto -f months="$NEXTM" -f first_issue="$(( 10#$FIRST + 1 ))"
+                echo "::notice::$MONTH drafted - continuing to $NEXTM"
+              else
+                echo "::notice::all back issues drafted - ready for review"
+              fi
             else
               gh workflow run magazine-pipeline.yml --ref main -f phase=auto -f months="$REST" -f first_issue="$(( 10#$FIRST + 1 ))"
               echo "::notice::$MONTH drafted - starting ${REST%%,*}"
