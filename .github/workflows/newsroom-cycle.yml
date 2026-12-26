@@ -107,7 +107,21 @@ jobs:
           echo "runbook=$BOOK"  >> "$GITHUB_OUTPUT"
           echo "::notice::desk=$DESK (hour ${HOUR} UTC, reference hour ${REFERENCE_DESK_UTC_HOUR}) runbook=$BOOK"
 
+      - name: Check the Claude login first (dead login = one alert, no red run)
+
+        id: login
+
+        env:
+
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+
+          GH_TOKEN: ${{ github.token }}
+
+        run: python3 newsroom/runner/login_check.py
+
+
       - id: agent
+        if: steps.login.outputs.dead != 'true'
         uses: anthropics/claude-code-action@v1
         env:
           # Without this, image generation is impossible on the runner and every
@@ -139,7 +153,7 @@ jobs:
       # SELF-HEALING cover gate (2026-08-13) — same block as breaking-scan.yml;
       # see the comment there for the incident that made audit-only insufficient.
       - name: Cover gate — self-heal, then audit
-        if: always()
+        if: (always()) && steps.login.outputs.dead != 'true'
         run: |
           python3 -m pip install --quiet pillow
           python3 newsroom/runner/ensure_covers.py --fix

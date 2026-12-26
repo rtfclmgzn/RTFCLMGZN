@@ -159,9 +159,22 @@ jobs:
         if: steps.p.outputs.phase == 'none'
         run: echo "No phase maps to this day. Exiting cleanly."
 
+      - name: Check the Claude login first (dead login = one alert, no red run)
+
+        id: login
+
+        env:
+
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+
+          GH_TOKEN: ${{ github.token }}
+
+        run: python3 newsroom/runner/login_check.py
+
+
       - id: agent
         uses: anthropics/claude-code-action@v1
-        if: steps.p.outputs.phase != 'none'
+        if: (steps.p.outputs.phase != 'none') && steps.login.outputs.dead != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         with:
@@ -223,7 +236,7 @@ jobs:
           overwrite: true
 
       - name: Back issues - start the next phase or the next month
-        if: success() && steps.mo.outputs.months != ''
+        if: success() && steps.mo.outputs.months != '' && steps.login.outputs.dead != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

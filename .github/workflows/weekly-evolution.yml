@@ -44,7 +44,15 @@ jobs:
       - uses: actions/checkout@v6
         with: { fetch-depth: 0 }
       - uses: astral-sh/setup-uv@v5
+      - name: Check the Claude login first (dead login = one alert, no red run)
+        id: login
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 newsroom/runner/login_check.py
+
       - id: agent
+        if: steps.login.outputs.dead != 'true'
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -63,7 +71,7 @@ jobs:
       # coverless article or a stale sitemap behind, fix it here rather than
       # letting it ride to the next cycle.
       - name: Housekeeping — self-heal, then audit
-        if: always()
+        if: (always()) && steps.login.outputs.dead != 'true'
         run: |
           python3 -m pip install --quiet pillow
           python3 newsroom/runner/ensure_covers.py --fix
