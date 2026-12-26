@@ -182,7 +182,7 @@ window.RTFC_LIVE_ARTICLES = [
   {
     "id": "live-015",
     "slug": "ai-corporate-labs-bell-labs-bargain",
-    "image": "assets/img/live-015.jpg",
+    "image": "assets/img/newsroom/live-015-v2.jpg",
     "title": "AI is rebuilding Bell Labs inside five companies. The price is scientific power.",
     "dek": "Industry now participates in roughly 80% of notable AI models, up from about a quarter historically. Basic research is moving back into corporations — and the bargain deserves more scrutiny than nostalgia.",
     "persona": "sage-okafor",
