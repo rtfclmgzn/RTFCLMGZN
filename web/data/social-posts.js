@@ -47084,7 +47084,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIPolicy"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -47109,8 +47111,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#TechNews",
           "#ArtificialIntelligence"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/Dhay-OsGbXw/",
+        "remote_id": "17923349745503845",
+        "posted_at": "2026-12-26T16:36:37Z"
       },
       {
         "platform": "facebook",
@@ -47119,14 +47123,18 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI",
           "#WorkplaceAI"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122142501171396947",
+        "remote_id": "1238977099292018_122142501171396947",
+        "posted_at": "2026-12-26T16:36:46Z"
       },
       {
         "platform": "threads",
         "copy": "New guide: how to check whether your employer's AI monitoring is legal. NY, CT, and DE require notice before electronic monitoring, AI or not. California requires a human to corroborate an algorithm's firing decision -- from July 2027. Illinois's stricter biometric law just cost BNSF $75 million. Most states have neither rule yet.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 26-Dec-26 08:36:51 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AKda_q8ZIUboDBezUZ5QBD_\"}}"
       },
       {
         "platform": "threads",
@@ -47139,8 +47147,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "If an AI is scoring or monitoring you at work, the question is whether your employer followed the specific rule that applies -- not whether it's allowed at all. NY/CT/DE require notice. CA requires a human to corroborate a firing decision from mid-2027. Most states require neither.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5lka6tilo2c",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5lka6tilo2c",
+        "posted_at": "2026-12-26T16:36:53Z"
       }
     ]
   }
