@@ -9388,7 +9388,7 @@ window.RTFC_GUIDES = [
 {
  "id": "g35",
  "slug": "run-a-local-ai-model-safely",
- "image": "assets/img/newsroom/g35-v2.jpg",
+ "image": "assets/img/newsroom/g35-v3.jpg",
  "title": "How to Run Your First Local AI Model, Start to Finish -- Without Leaving It Open to the Internet",
  "dek": "Ollama and LM Studio both make running an open-weight model on your own computer a one-command, no-account affair -- but the same default that makes it private by default is the setting roughly 175,000 people worldwide have quietly turned off. Here's the full workflow, including the thirty-second check most quick-start guides skip.",
  "persona": "jin-park",

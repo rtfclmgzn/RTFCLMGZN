@@ -1425,7 +1425,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-ai-stock-selloff-openai-revenue-miss-nvidia-10q-delay-anthropic-nasdaq-100",
- "image": "assets/img/newsroom/newsroom-ai-stock-selloff-openai-revenue-miss-nvidia-10q-delay-anthropic-nasdaq-100-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-ai-stock-selloff-openai-revenue-miss-nvidia-10q-delay-anthropic-nasdaq-100-v3.jpg",
  "publishedAt": "2026-12-04T23:05:39Z",
  "pipeline": {
   "stages": [
@@ -2354,7 +2354,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "a-2026-10-06-mistral-large-4",
- "image": "assets/img/newsroom/mistral-large-4.jpg",
+ "image": "assets/img/newsroom/a-2026-10-06-mistral-large-4-v2.jpg",
  "pipeline": {
   "run": "breaking-scan-2026-10-06",
   "stages": [
@@ -55165,7 +55165,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-jd-cloud-moore-threads-100000-gpu-cluster",
- "image": "assets/img/newsroom/jd-cloud-moore-threads-100000-gpu-cluster.jpg",
+ "image": "assets/img/newsroom/newsroom-jd-cloud-moore-threads-100000-gpu-cluster-v2.jpg",
  "publishedAt": "2026-09-10T14:28:21Z",
  "pipeline": {
   "run": "autonomous Claude-runner cycle · 2026-09-10T14:28:21Z",
@@ -57104,7 +57104,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-positron-ai-875-million-series-c-5-billion-valuation",
- "image": "assets/img/newsroom/newsroom-positron-ai-875-million-series-c-5-billion-valuation.jpg",
+ "image": "assets/img/newsroom/newsroom-positron-ai-875-million-series-c-5-billion-valuation-v2.jpg",
  "pipeline": {
   "run": "autonomous Claude-runner cycle · 2026-09-11T19:01:02Z",
   "stages": [
@@ -57550,7 +57550,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-jacob-coxon-anthropic-resignation-ai-extinction-risk-hubinger-hinton",
- "image": "assets/img/newsroom/newsroom-jacob-coxon-anthropic-resignation-ai-extinction-risk-hubinger-hinton.jpg",
+ "image": "assets/img/newsroom/newsroom-jacob-coxon-anthropic-resignation-ai-extinction-risk-hubinger-hinton-v2.jpg",
  "pipeline": {
   "run": "autonomous Claude-runner cycle · 2026-09-11T19:04:39Z",
   "stages": [
@@ -58280,7 +58280,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
  ],
  "publishedAt": "2026-09-12T00:12:51Z",
  "id": "newsroom-meta-acquires-stilla-ai-business-agent",
- "image": "assets/img/newsroom/newsroom-meta-acquires-stilla-ai-business-agent.jpg",
+ "image": "assets/img/newsroom/newsroom-meta-acquires-stilla-ai-business-agent-v2.jpg",
  "pipeline": {
   "run": "autonomous Claude-runner cycle · 2026-09-12T00:12:51Z",
   "stages": [
@@ -61401,7 +61401,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-nvidia-anthropic-ipo-anchor-second-10-billion",
- "image": "assets/img/newsroom/nvidia-anthropic-ipo-anchor-second-10-billion.jpg",
+ "image": "assets/img/newsroom/newsroom-nvidia-anthropic-ipo-anchor-second-10-billion-v2.jpg",
  "publishedAt": "2026-09-13T18:49:00Z",
  "pipeline": {
   "run": "autonomous Claude-runner cycle · 2026-09-13T18:49:00Z",
@@ -61724,7 +61724,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-inspur-aivres-nvidia-blackwell-export-loophole-china-summit",
- "image": "assets/img/newsroom/inspur-aivres-nvidia-blackwell-export-loophole-china-summit.jpg",
+ "image": "assets/img/newsroom/newsroom-inspur-aivres-nvidia-blackwell-export-loophole-china-summit-v2.jpg",
  "publishedAt": "2026-09-13T18:55:00Z",
  "pipeline": {
   "run": "autonomous Claude-runner cycle · 2026-09-13T18:55:00Z",
@@ -62287,7 +62287,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-anthropic-claude-code-weekly-limit-25-percent-17-percent-cut",
- "image": "assets/img/newsroom/anthropic-claude-code-weekly-limit-25-percent-17-percent-cut.jpg",
+ "image": "assets/img/newsroom/newsroom-anthropic-claude-code-weekly-limit-25-percent-17-percent-cut-v2.jpg",
  "publishedAt": "2026-09-14T00:09:05Z",
  "pipeline": {
   "run": "autonomous Claude-runner cycle · 2026-09-14T00:09:05Z",
@@ -84826,7 +84826,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   "run": "autonomous Claude-runner cycle · 2026-09-28T00:37:23Z"
  },
- "image": "assets/img/newsroom/trump-xi-ai-incident-channel-super-intelligence-terminology.jpg",
+ "image": "assets/img/newsroom/newsroom-trump-xi-ai-incident-channel-super-intelligence-terminology-v2.jpg",
  "publishedAt": "2026-09-28T00:37:23Z"
 },
 {
@@ -84965,7 +84965,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   "run": "autonomous Claude-runner cycle · 2026-09-28T00:37:23Z"
  },
- "image": "assets/img/newsroom/abridge-va-775-million-ambient-ai-contract-ceiling.jpg",
+ "image": "assets/img/newsroom/newsroom-abridge-va-775-million-ambient-ai-contract-ceiling-v2.jpg",
  "publishedAt": "2026-09-28T00:37:23Z"
 },
 {
@@ -86767,7 +86767,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "rtfc-20260929-openai-dots-01",
- "image": "assets/img/newsroom/rtfc-20260929-openai-dots-01.jpg",
+ "image": "assets/img/newsroom/rtfc-20260929-openai-dots-01-v2.jpg",
  "pipeline": {
   "run": "newsroom-cycle-2026-09-29T20:29:47Z",
   "stages": [
@@ -87278,7 +87278,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "rtfc-20260929-simaai-01",
- "image": "assets/img/newsroom/rtfc-20260929-simaai-01.jpg",
+ "image": "assets/img/newsroom/rtfc-20260929-simaai-01-v2.jpg",
  "pipeline": {
   "run": "newsroom-cycle-2026-09-29T20:29:47Z",
   "stages": [
@@ -91315,7 +91315,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "rtfc-20261002-bcom60b-01",
- "image": "assets/img/newsroom/rtfc-20261002-bcom60b-01.jpg",
+ "image": "assets/img/newsroom/rtfc-20261002-bcom60b-01-v2.jpg",
  "publishedAt": "2026-10-02T20:49:32Z",
  "pipeline": {
   "run": "claude-cycle-2026-10-02T20:49:32Z",
@@ -91897,7 +91897,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "rtfc-20261003-optimusram-01",
- "image": "assets/img/newsroom/rtfc-20261003-optimusram-01.jpg",
+ "image": "assets/img/newsroom/rtfc-20261003-optimusram-01-v2.jpg",
  "publishedAt": "2026-10-03T01:20:12Z",
  "pipeline": {
   "run": "claude-cycle-2026-10-03T01:20:12Z",
@@ -97155,7 +97155,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "rtfc-20261006-beamlaunch-01",
- "image": "assets/img/newsroom/rtfc-20261006-beamlaunch-01.jpg",
+ "image": "assets/img/newsroom/rtfc-20261006-beamlaunch-01-v2.jpg",
  "pipeline": {
   "run": "claude-cycle-2026-10-06T21:01:00Z",
   "stages": [
@@ -106086,7 +106086,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-nvidia-genesis-mission-1-billion-science-pledge",
- "image": "assets/img/newsroom/newsroom-nvidia-genesis-mission-1-billion-science-pledge.jpg",
+ "image": "assets/img/newsroom/newsroom-nvidia-genesis-mission-1-billion-science-pledge-v2.jpg",
  "top": false,
  "sample": false,
  "corrections": [],
@@ -106569,7 +106569,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "rtfc-20261012-maia300-01",
- "image": "assets/img/newsroom/rtfc-20261012-maia300-01.jpg",
+ "image": "assets/img/newsroom/rtfc-20261012-maia300-01-v2.jpg",
  "publishedAt": "2026-10-12T20:08:00Z",
  "pipeline": {
   "run": "claude-cycle-2026-10-12T19:40:48Z",
@@ -110257,7 +110257,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-asml-q3-2026-record-quarter-2027-2028-supply-shortfall",
- "image": "assets/img/newsroom/newsroom-asml-q3-2026-record-quarter-2027-2028-supply-shortfall-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-asml-q3-2026-record-quarter-2027-2028-supply-shortfall-v3.jpg",
  "publishedAt": "2026-10-14T15:19:26Z",
  "pipeline": {
   "stages": [
@@ -111325,7 +111325,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-nvidia-blackwell-chips-shanghai-megaspeed-export-controls",
- "image": "assets/img/newsroom/newsroom-nvidia-blackwell-chips-shanghai-megaspeed-export-controls-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-nvidia-blackwell-chips-shanghai-megaspeed-export-controls-v3.jpg",
  "publishedAt": "2026-11-28T00:27:00Z",
  "pipeline": {
   "stages": [
@@ -111592,7 +111592,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-anthropic-claude-sabotage-denial-overcaution",
- "image": "assets/img/newsroom/newsroom-anthropic-claude-sabotage-denial-overcaution-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-anthropic-claude-sabotage-denial-overcaution-v3.jpg",
  "publishedAt": "2026-11-28T18:12:14Z",
  "pipeline": {
   "stages": [
@@ -111877,7 +111877,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-ai-data-centers-squeeze-aerospace-defense-supply-chains",
- "image": "assets/img/newsroom/newsroom-ai-data-centers-squeeze-aerospace-defense-supply-chains-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-ai-data-centers-squeeze-aerospace-defense-supply-chains-v3.jpg",
  "publishedAt": "2026-11-28T18:18:00Z",
  "pipeline": {
   "stages": [
@@ -112465,7 +112465,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-match-act-chip-export-controls-dutch-rejection-asml",
- "image": "assets/img/newsroom/newsroom-match-act-chip-export-controls-dutch-rejection-asml-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-match-act-chip-export-controls-dutch-rejection-asml-v3.jpg",
  "publishedAt": "2026-11-28T22:46:00Z",
  "pipeline": {
   "stages": [
@@ -112604,7 +112604,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-embo-world-models-robotics-a16z-stealth-funding",
- "image": "assets/img/newsroom/newsroom-embo-world-models-robotics-a16z-stealth-funding-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-embo-world-models-robotics-a16z-stealth-funding-v3.jpg",
  "publishedAt": "2026-11-28T22:52:00Z",
  "pipeline": {
   "stages": [
@@ -112833,7 +112833,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-google-workspace-mcp-mandate-ai-agents-february-2027",
- "image": "assets/img/newsroom/newsroom-google-workspace-mcp-mandate-ai-agents-february-2027-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-google-workspace-mcp-mandate-ai-agents-february-2027-v3.jpg",
  "publishedAt": "2026-11-28T22:58:00Z",
  "pipeline": {
   "stages": [
@@ -113107,7 +113107,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-bis-remote-access-ai-chips-rule-megaspeed-southeast-asia",
- "image": "assets/img/newsroom/newsroom-bis-remote-access-ai-chips-rule-megaspeed-southeast-asia-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-bis-remote-access-ai-chips-rule-megaspeed-southeast-asia-v3.jpg",
  "pipeline": {
   "stages": [
    {
@@ -113354,7 +113354,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-minimax-dragos-canary-tokens-data-access-zero-retention",
- "image": "assets/img/newsroom/newsroom-minimax-dragos-canary-tokens-data-access-zero-retention-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-minimax-dragos-canary-tokens-data-access-zero-retention-v3.jpg",
  "pipeline": {
   "stages": [
    {
@@ -113862,7 +113862,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
    "citation_urls": []
   }
  ],
- "image": "assets/img/newsroom/newsroom-ai-recursive-self-improvement-deepmind-anthropic-conflicting-safety-reports-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-ai-recursive-self-improvement-deepmind-anthropic-conflicting-safety-reports-v3.jpg",
  "pipeline": {
   "stages": [
    {
@@ -114121,7 +114121,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
    "citation_urls": []
   }
  ],
- "image": "assets/img/newsroom/newsroom-deepseek-v4-pro-concordia-safety-evaluation-self-replication-shutdown-resistance-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-deepseek-v4-pro-concordia-safety-evaluation-self-replication-shutdown-resistance-v5.jpg",
  "pipeline": {
   "stages": [
    {
@@ -114712,7 +114712,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
    "citation_urls": []
   }
  ],
- "image": "assets/img/newsroom/newsroom-nvidia-neocloud-customer-list-chip-reclaim-china-exposure-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-nvidia-neocloud-customer-list-chip-reclaim-china-exposure-v3.jpg",
  "pipeline": {
   "stages": [
    {
@@ -114846,7 +114846,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
    ]
   }
  ],
- "image": "assets/img/newsroom/newsroom-samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-samsung-humanoid-robot-ces-2027-board-demo-hand-dexterity-v5.jpg",
  "pipeline": {
   "stages": [
    {
@@ -115424,7 +115424,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
    "text": "Nothing announced on Nov. 30 compels either company to keep any of it up. Amodei's six-week delay is a choice Anthropic made and could unmake; OpenAI's thresholds are principles, not a published number. The test of whether either statement was policy or public relations is the one neither essay can settle by itself: whether Anthropic's pause actually ends in January as scheduled, whether OpenAI's perplexity figures ever get published, and whether a single other frontier lab follows either of them before Congress forces the question."
   }
  ],
- "image": "assets/img/newsroom/newsroom-anthropic-openai-recursive-self-improvement-pacing-policies-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-anthropic-openai-recursive-self-improvement-pacing-policies-v3.jpg",
  "pipeline": {
   "stages": [
    {
@@ -116481,7 +116481,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
    "text": "None of this means the round collapses -- OpenAI has given investors more time, not walked away, and its own IPO plans have simply moved from sometime in 2026 to the first half of 2027 rather than off the table. What's changed since September is simpler: the company that set the AI industry's valuation ceiling is now the one other investors are measuring against, instead of the other way around."
   }
  ],
- "image": "assets/img/newsroom/newsroom-openai-funding-round-stalls-20-billion-anthropic-ipo-pressure-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-openai-funding-round-stalls-20-billion-anthropic-ipo-pressure-v3.jpg",
  "pipeline": {
   "stages": [
    {
@@ -117876,7 +117876,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
    ]
   }
  ],
- "image": "assets/img/newsroom/newsroom-aws-reinvent-anthropic-openai-on-premises-ai-factories-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-aws-reinvent-anthropic-openai-on-premises-ai-factories-v3.jpg",
  "pipeline": {
   "run": "autonomous Claude-runner cycle · 2026-12-02T17:33:40Z",
   "stages": [
@@ -119724,7 +119724,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-openai-apollo-evaluator-access-dispute",
- "image": "assets/img/newsroom/newsroom-openai-apollo-evaluator-access-dispute-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-openai-apollo-evaluator-access-dispute-v5.jpg",
  "publishedAt": "2026-12-05T22:43:40Z",
  "pipeline": {
   "stages": [
@@ -119854,7 +119854,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-soket-ai-200-million-trillion-parameter-raise",
- "image": "assets/img/newsroom/newsroom-soket-ai-200-million-trillion-parameter-raise-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-soket-ai-200-million-trillion-parameter-raise-v5.jpg",
  "publishedAt": "2026-12-05T22:47:27Z",
  "pipeline": {
   "stages": [
@@ -120136,7 +120136,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-openai-anthropic-joint-cryptography-weakness-statement",
- "image": "assets/img/newsroom/newsroom-openai-anthropic-joint-cryptography-weakness-statement-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-openai-anthropic-joint-cryptography-weakness-statement-v5.jpg",
  "publishedAt": "2026-12-05T22:55:21Z",
  "pipeline": {
   "stages": [
@@ -121164,7 +121164,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   "run": "autonomous Claude-runner cycle · 2026-12-06T22:53:25Z"
  },
  "id": "newsroom-deepseek-ai-systemic-risk-management-policy-open-weight-limits",
- "image": "assets/img/newsroom/newsroom-deepseek-ai-systemic-risk-management-policy-open-weight-limits-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-deepseek-ai-systemic-risk-management-policy-open-weight-limits-v5.jpg",
  "publishedAt": "2026-12-06T22:53:25Z"
 },
 {
@@ -124806,7 +124806,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-uk-aisi-kimi-k3-1-pro-claude-mythos-5-cyber-ranges",
- "image": "assets/img/newsroom/newsroom-uk-aisi-kimi-k3-1-pro-claude-mythos-5-cyber-ranges-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-uk-aisi-kimi-k3-1-pro-claude-mythos-5-cyber-ranges-v3.jpg",
  "publishedAt": "2026-12-10T00:53:05Z",
  "pipeline": {
   "stages": [
@@ -124953,7 +124953,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-broadcom-q4-fy2026-record-ai-chip-revenue",
- "image": "assets/img/newsroom/newsroom-broadcom-q4-fy2026-record-ai-chip-revenue-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-broadcom-q4-fy2026-record-ai-chip-revenue-v5.jpg",
  "publishedAt": "2026-12-10T00:53:25Z",
  "pipeline": {
   "stages": [
@@ -125246,7 +125246,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-american-ai-sentiment-turns-negative-2026-polls",
- "image": "assets/img/newsroom/newsroom-american-ai-sentiment-turns-negative-2026-polls-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-american-ai-sentiment-turns-negative-2026-polls-v3.jpg",
  "publishedAt": "2026-12-10T00:53:50Z",
  "pipeline": {
   "stages": [
@@ -125515,7 +125515,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-nscale-monarch-construction-pause-anyscale-scrapped",
- "image": "assets/img/newsroom/newsroom-nscale-monarch-construction-pause-anyscale-scrapped-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-nscale-monarch-construction-pause-anyscale-scrapped-v3.jpg",
  "publishedAt": "2026-12-10T06:21:29Z",
  "pipeline": {
   "stages": [
@@ -126543,7 +126543,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-tesla-optimus-fremont-commissioned-shareholder-meeting",
- "image": "assets/img/newsroom/newsroom-tesla-optimus-fremont-commissioned-shareholder-meeting-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-tesla-optimus-fremont-commissioned-shareholder-meeting-v3.jpg",
  "publishedAt": "2026-12-11T03:19:20Z",
  "pipeline": {
   "stages": [
@@ -127385,7 +127385,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-anthropic-model-7-automated-ai-rd-risk-uncertain",
- "image": "assets/img/newsroom/newsroom-anthropic-model-7-automated-ai-rd-risk-uncertain-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-anthropic-model-7-automated-ai-rd-risk-uncertain-v5.jpg",
  "publishedAt": "2026-12-11T11:41:29Z",
  "pipeline": {
   "stages": [
@@ -127889,7 +127889,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
    "citation_urls": []
   }
  ],
- "image": "assets/img/newsroom/newsroom-openai-gpt-6-3-astra-launch-after-6-2-backlash-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-openai-gpt-6-3-astra-launch-after-6-2-backlash-v5.jpg",
  "pipeline": {
   "stages": [
    {
@@ -128335,7 +128335,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-huawei-ascend-ai-chip-shipments-top-1-million-2026",
- "image": "assets/img/newsroom/newsroom-huawei-ascend-ai-chip-shipments-top-1-million-2026-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-huawei-ascend-ai-chip-shipments-top-1-million-2026-v5.jpg",
  "publishedAt": "2026-12-12T08:12:00Z",
  "pipeline": {
   "stages": [
@@ -129022,7 +129022,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-nvidia-lease-not-sell-vera-rubin-china-chip-diversion",
- "image": "assets/img/newsroom/newsroom-nvidia-lease-not-sell-vera-rubin-china-chip-diversion-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-nvidia-lease-not-sell-vera-rubin-china-chip-diversion-v5.jpg",
  "publishedAt": "2026-12-13T02:08:13Z",
  "pipeline": {
   "stages": [
@@ -129897,7 +129897,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-amd-moat-ai-agents-cuda-rocm-port-latent-bugs",
- "image": "assets/img/newsroom/newsroom-amd-moat-ai-agents-cuda-rocm-port-latent-bugs-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-amd-moat-ai-agents-cuda-rocm-port-latent-bugs-v5.jpg",
  "publishedAt": "2026-12-14T01:50:04Z",
  "pipeline": {
   "stages": [
@@ -130419,7 +130419,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-amodei-60-minutes-no-models-too-dangerous-model-7-report",
- "image": "assets/img/newsroom/newsroom-amodei-60-minutes-no-models-too-dangerous-model-7-report-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-amodei-60-minutes-no-models-too-dangerous-model-7-report-v3.jpg",
  "publishedAt": "2026-12-14T06:14:19Z",
  "pipeline": {
   "stages": [
@@ -131332,7 +131332,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-interoperable-context-openai-microsoft-nvidia-notion-anthropic-excluded",
- "image": "assets/img/newsroom/newsroom-interoperable-context-openai-microsoft-nvidia-notion-anthropic-excluded-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-interoperable-context-openai-microsoft-nvidia-notion-anthropic-excluded-v5.jpg",
  "publishedAt": "2026-12-14T10:11:50Z",
  "pipeline": {
   "stages": [
@@ -131567,7 +131567,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-oracle-fully-funded-rpo-shrinks-microsoft-gpu-resale",
- "image": "assets/img/newsroom/newsroom-oracle-fully-funded-rpo-shrinks-microsoft-gpu-resale-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-oracle-fully-funded-rpo-shrinks-microsoft-gpu-resale-v5.jpg",
  "publishedAt": "2026-12-15T07:39:38Z",
  "pipeline": {
   "stages": [
@@ -131767,7 +131767,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-openai-skydive-voice-controlled-computer-use-pro-only",
- "image": "assets/img/newsroom/newsroom-openai-skydive-voice-controlled-computer-use-pro-only-v2.jpg",
+ "image": "assets/img/newsroom/newsroom-openai-skydive-voice-controlled-computer-use-pro-only-v3.jpg",
  "publishedAt": "2026-12-15T07:43:34Z",
  "pipeline": {
   "stages": [
@@ -132000,7 +132000,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-google-gemini-agent-consumer-launch-muse-dots-compare",
- "image": "assets/img/newsroom/newsroom-google-gemini-agent-consumer-launch-muse-dots-compare-v4.jpg",
+ "image": "assets/img/newsroom/newsroom-google-gemini-agent-consumer-launch-muse-dots-compare-v5.jpg",
  "publishedAt": "2026-12-15T07:44:29Z",
  "pipeline": {
   "stages": [
