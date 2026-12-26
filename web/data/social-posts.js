@@ -47085,7 +47085,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -47133,8 +47133,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "New guide: how to check whether your employer's AI monitoring is legal. NY, CT, and DE require notice before electronic monitoring, AI or not. California requires a human to corroborate an algorithm's firing decision -- from July 2027. Illinois's stricter biometric law just cost BNSF $75 million. Most states have neither rule yet.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 26-Dec-26 08:36:51 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AKda_q8ZIUboDBezUZ5QBD_\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 26-Dec-26 09:47:31 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AvOGBPtWqfh8sfktpL7aOBa\"}}"
       },
       {
         "platform": "threads",
