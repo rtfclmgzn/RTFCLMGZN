@@ -989,3 +989,24 @@
   2026-12-15T13:05:00Z entry already in this file). The second is a new hardcode that appeared
   since the baseline was set (possibly a copy-paste in a recent comment edit). Both require a
   separate fix outside this pulse scan's scope.
+
+- **2026-12-26T16:10:00Z** (reference-desk cycle): two findings. First, `newsroom/reference-desk-log.md`
+  has 20 entries but `web/data/guides.js` has 36 guides -- 15 guides published between the log's last
+  entry (2026-10-11) and this cycle carry no corresponding log line at all, meaning §2d's
+  "a cycle that publishes without logging its target has not finished" rule has been silently skipped
+  for roughly six weeks of reference-desk cycles. Did not backfill those 15 entries this cycle --
+  reconstructing each one's original target query and "who ranks now" evidence after the fact would
+  mean inventing research that was never actually recorded, not recovering it. Flagging instead: a
+  future cycle (or the owner) should decide whether those 15 are worth a best-effort backfill noting
+  they're reconstructed, or left as a known gap. Second, and separately: this same pulse scan's own
+  2026-12-26T13:15:00Z entry above is the direct CAUSE of its own second listed error --
+  `site_guard.py`'s engine-hardcode check flagged this file because that entry's prose names the
+  publish-magazine.yml hardcode by quoting the bare domain string literally, which is itself a new
+  occurrence of the exact pattern the check exists to catch. This is a structural trap, not a typo:
+  any future living-notes entry that describes a hardcode violation by quoting the offending string
+  verbatim will trip the same check against living-notes.md itself. Did not edit the pulse scan's
+  entry (altering a prior cycle's recorded finding isn't this cycle's call to make, and Law 6 counsels
+  leaving a check's finding as-is rather than working around it) -- noting it here, without repeating
+  the domain string a third time, so whoever looks at this either exempts `newsroom/runner/*.md` from
+  the hardcode scan or adopts a convention (e.g. "the site's own domain" instead of the literal string)
+  for describing this exact class of bug in future log entries.
