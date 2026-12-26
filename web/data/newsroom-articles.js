@@ -104108,7 +104108,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   {
    "type": "p",
-   "text": "The friction isn't just about authors. On **Oct. 6**, Simon & Schuster staff circulated an open letter opposing a trial of Skan AI, a workflow-monitoring platform employees linked to KKR, the private-equity firm that has owned the publisher since 2023. CEO Greg Greeley -- a former Amazon executive who took over in March -- told staff the same day that no decision had been made to adopt it. {{note: Layoffs have left some teams managing two to three times as many titles as before, which several staff cited as the reason AI tools feel like a mandate rather than a convenience, whatever the official policy says.}} Literary agents, meanwhile, say some have started adding contract clauses barring their clients' manuscripts from being run through language models at all -- a response to editors' rejection letters that agents say increasingly carry AI's stylistic fingerprints.",
+   "text": "The friction isn't just about authors. On **Oct. 6**, Simon & Schuster staff circulated an open letter opposing a trial of Skan AI, a workflow-monitoring platform employees linked to KKR, the private-equity firm that has owned the publisher since 2023. CEO Greg Greeley -- a former Amazon executive who took over in March -- told staff the same day that no decision had been made to adopt it. {{note: Layoffs have left some teams managing two to three times as many titles as before, which several staff cited as the reason AI tools feel like a mandate rather than a convenience, whatever the official policy says.}} Literary agents, meanwhile, say some have started adding contract clauses barring their clients' manuscripts from being run through language models at all -- a response to editors' rejection letters that agents say increasingly carry AI's stylistic fingerprints. Whether a workflow-monitoring tool like Skan AI even has to disclose that it's watching, separate from whether a publisher adopts it at all, is [a jurisdiction-by-jurisdiction legal question](/article/check-whether-your-employers-ai-monitoring-is-legal) almost nowhere in the US has fully answered yet.",
    "citation_urls": [
     "https://www.wired.com/story/book-publishers-are-quietly-using-more-ai-staff-are-revolting/"
    ]
@@ -129022,7 +129022,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-nvidia-lease-not-sell-vera-rubin-china-chip-diversion",
- "image": "assets/img/newsroom/newsroom-nvidia-lease-not-sell-vera-rubin-china-chip-diversion-v5.jpg",
+ "image": "assets/img/newsroom/nvidia-lease-not-sell-vera-rubin-china-chip-diversion-v6.jpg",
  "publishedAt": "2026-12-13T02:08:13Z",
  "pipeline": {
   "stages": [
@@ -129897,7 +129897,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   }
  ],
  "id": "newsroom-amd-moat-ai-agents-cuda-rocm-port-latent-bugs",
- "image": "assets/img/newsroom/newsroom-amd-moat-ai-agents-cuda-rocm-port-latent-bugs-v5.jpg",
+ "image": "assets/img/newsroom/amd-moat-ai-agents-cuda-rocm-port-latent-bugs-v6.jpg",
  "publishedAt": "2026-12-14T01:50:04Z",
  "pipeline": {
   "stages": [
@@ -132916,7 +132916,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   {
    "type": "p",
-   "text": "None of that forecloses what the Commission actually presents, today or later. A directive -- which is the legal form under discussion -- does not take effect on its own even once adopted; each of the EU's 27 member states would still have to write it into national law, the same two-step process that produced the Dec. 2 Platform Work Directive deadline this draft's reported text already leans on as precedent. %%13|EU member states that currently guarantee workers an explicit right to disconnect outside working hours, out of 27%% -- a separate provision the leaked draft would also make EU-wide. If the Quality Jobs Act moves as slowly through national parliaments as past EU labor directives have, the gap between a human having the legal right to decide a firing and a worker being able to actually exercise that right in a given country could stay open for years after whatever the Commission presents this week.",
+   "text": "None of that forecloses what the Commission actually presents, today or later. A directive -- which is the legal form under discussion -- does not take effect on its own even once adopted; each of the EU's 27 member states would still have to write it into national law, the same two-step process that produced the Dec. 2 Platform Work Directive deadline this draft's reported text already leans on as precedent. %%13|EU member states that currently guarantee workers an explicit right to disconnect outside working hours, out of 27%% -- a separate provision the leaked draft would also make EU-wide. If the Quality Jobs Act moves as slowly through national parliaments as past EU labor directives have, the gap between a human having the legal right to decide a firing and a worker being able to actually exercise that right in a given country could stay open for years after whatever the Commission presents this week. A US worker has no equivalent EU-wide floor to wait on -- only [a state-by-state patchwork of notice and human-review rules](/article/check-whether-your-employers-ai-monitoring-is-legal) that, outside California from mid-2027, mostly doesn't reach algorithmic firing decisions at all.",
    "citation_urls": [
     "https://research.europarl.europa.eu/contents/publications/EPRS/2026/07/EPRS_BRI(2026)791448.html"
    ]

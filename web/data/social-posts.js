@@ -47051,5 +47051,97 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-16T11:52:20Z"
       }
     ]
+  },
+  {
+    "article_id": "g36",
+    "ts": "2026-12-26T16:10:00Z",
+    "export": {
+      "article_id": "g36",
+      "url": "https://rtfclmgzn.com/article/check-whether-your-employers-ai-monitoring-is-legal",
+      "headline": "How to check whether your employer's AI monitoring is legal",
+      "hook": "A notice law in three states already covers AI workplace monitoring even though none of them name AI -- California is the only state that requires a human to corroborate an algorithm's decision to fire you, and not until mid-2027.",
+      "key_facts": [
+        "New York, Connecticut, and Delaware require written notice before any electronic monitoring, with no AI exception needed",
+        "California's SB 947, signed Sept. 30, 2026, bars firing based solely on an automated decision starting July 1, 2027",
+        "Illinois's stricter biometric law (BIPA) has produced real payouts, including BNSF's $75 million fingerprint-scanner settlement",
+        "Most US states still have no electronic-monitoring notice law or AI-decision rule at all"
+      ],
+      "tone": "practical, legally precise, four-question checklist",
+      "persona": "samira-nasser",
+      "section": "Guide",
+      "primary_image": "assets/img/newsroom/g36.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "If an AI is scoring, watching, or flagging you at work, the legal question isn't whether that's allowed -- it almost always is. It's whether your employer followed the one or two specific rules that actually apply. NY, CT, and DE require notice. California requires a human to corroborate a firing decision -- starting mid-2027.",
+        "reply_copy": "The actual check:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#WorkplaceAI",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-26T21:10:00Z",
+        "copy": "Illinois doesn't have a general monitoring-notice law -- it has BIPA, a much stricter biometric-specific one. BNSF Railway found out the hard way: a jury verdict that started at $228 million settled for $75 million over fingerprint-scanning timeclocks.",
+        "hashtags": [
+          "#BIPA",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Is the AI watching you at work even allowed to?\n\nAlmost everywhere, yes -- the real question is whether your employer followed the specific rule that applies.\n\nNew York, Connecticut, and Delaware all require written notice before electronic monitoring, AI or not.\n\nCalifornia goes further: starting July 1, 2027, a human has to corroborate any firing decision an algorithm helps make.\n\nIllinois skips notice laws entirely and regulates biometric data instead -- which is why a fingerprint-timeclock company just settled for $75 million.\n\nMost states have none of this yet. Full four-question check at the link in bio.",
+        "hashtags": [
+          "#WorkplaceAI",
+          "#AIPolicy",
+          "#AIatWork",
+          "#EmployeeRights",
+          "#TechNews",
+          "#ArtificialIntelligence"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "New guide: how to check whether your employer's AI monitoring is legal. New York, Connecticut, and Delaware require written notice before any electronic monitoring -- none of the three laws mention AI by name, but all three already cover it. California goes further: starting July 1, 2027, a human has to corroborate any decision to discipline or fire someone that an algorithm helped make. Illinois takes a different, stricter path with its biometric-privacy law, BIPA -- which is why BNSF Railway settled a fingerprint-scanner lawsuit for $75 million in 2024. Most states have neither kind of rule yet. Full four-question check, plus what a UK legal-aid provider's AI call-scoring dispute shows about the gap between 'legal' and 'comfortable,' at the link.",
+        "hashtags": [
+          "#AI",
+          "#WorkplaceAI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "New guide: how to check whether your employer's AI monitoring is legal. NY, CT, and DE require notice before electronic monitoring, AI or not. California requires a human to corroborate an algorithm's firing decision -- from July 2027. Illinois's stricter biometric law just cost BNSF $75 million. Most states have neither rule yet.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-26T21:10:00Z",
+        "copy": "'Oppressive and dystopian,' a UK legal-aid worker called their employer's AI call-scoring system. The company's defense wasn't that it's secret -- it's that nobody filed a formal complaint. Legal and comfortable are two different questions.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "If an AI is scoring or monitoring you at work, the question is whether your employer followed the specific rule that applies -- not whether it's allowed at all. NY/CT/DE require notice. CA requires a human to corroborate a firing decision from mid-2027. Most states require neither.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];

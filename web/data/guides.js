@@ -8885,7 +8885,7 @@ window.RTFC_GUIDES = [
    },
    {
     "type": "p",
-    "text": "None of this means an AI hiring tool rejected you unfairly, or that it didn't -- it means that question now has an actual, checkable paper trail behind it in a handful of places, and a real gap everywhere else. The same access-first instinct applies to [an AI meeting notetaker that needs everyone's consent before it starts recording](/article/check-whether-your-ai-notetaker-needs-consent): a tool quietly making a decision about you is worth the five minutes it takes to ask what, specifically, it was required to do first.",
+    "text": "None of this means an AI hiring tool rejected you unfairly, or that it didn't -- it means that question now has an actual, checkable paper trail behind it in a handful of places, and a real gap everywhere else. The same access-first instinct applies to [an AI meeting notetaker that needs everyone's consent before it starts recording](/article/check-whether-your-ai-notetaker-needs-consent): a tool quietly making a decision about you is worth the five minutes it takes to ask what, specifically, it was required to do first. The check doesn't end once you're hired, either -- [a separate, mostly different set of laws governs whether the AI watching you on the job has to tell you it's there](/article/check-whether-your-employers-ai-monitoring-is-legal).",
     "citation_urls": []
    }
   ],
@@ -9623,6 +9623,402 @@ window.RTFC_GUIDES = [
   {
    "type": "p",
    "text": "None of this requires becoming a systems administrator. The actual skill is the habit at the end of step four: treating \"it works\" and \"it's private\" as two separate questions, and checking both before you trust a local model with anything you wouldn't want to send to a stranger's server -- which was the whole point of running it locally in the first place.",
+   "citation_urls": []
+  }
+ ],
+ "corrections": []
+},
+{
+ "id": "g36",
+ "slug": "check-whether-your-employers-ai-monitoring-is-legal",
+ "image": "assets/img/newsroom/g36.jpg",
+ "title": "How to check whether your employer's AI monitoring is legal",
+ "dek": "New York, Connecticut, and Delaware require advance notice before any electronic monitoring, AI or not. California now requires a human to corroborate an algorithm's decision to discipline or fire you -- starting July 1, 2027. Almost everywhere else, there's no AI-specific rule at all. Here's how to find out which column your job actually falls into.",
+ "persona": "samira-nasser",
+ "section": "Guide",
+ "format": "guide",
+ "publishedAt": "2026-12-26T16:10:00Z",
+ "readMins": 9,
+ "sample": false,
+ "disclaimer": "none",
+ "tldr": [
+  "New York, Connecticut, and Delaware require written notice before any electronic workplace monitoring.",
+  "California now bars firing based solely on an algorithm's say-so, starting July 1, 2027.",
+  "Connecticut's expanded notice law, effective October 1, 2026, must name the exact locations monitored.",
+  "Illinois biometric-monitoring lawsuits have produced real payouts: BNSF settled for $75 million in 2024.",
+  "Caveat: most US states have no monitoring-notice law or AI-decision rule at all yet."
+ ],
+ "applyType": "work",
+ "apply": [
+  {
+   "label": "Find out whether your state has any electronic-monitoring notice law, and what it actually covers.",
+   "text": "New York, Connecticut, and Delaware require advance notice; most states require nothing specific to monitoring, AI-based or not."
+  },
+  {
+   "label": "Ask for the specific notice document, not a verbal 'yes, we monitor.'",
+   "text": "A posted policy, a signed acknowledgment, or a named list of monitored locations is what the law actually requires -- a verbal assurance isn't."
+  },
+  {
+   "label": "If AI data feeds a discipline or firing decision, ask whether a human corroborated it.",
+   "text": "Outside California, where SB 947 requires this from July 1, 2027, almost nothing currently does."
+  },
+  {
+   "label": "Don't confuse 'legal' with 'comfortable.'",
+   "text": "A monitoring system can clear every notice requirement on the books and still be the thing that makes a job feel unbearable -- that's a separate fight, and this check doesn't settle it."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Civil Rights Law § 52-C*2",
+   "url": "https://www.nysenate.gov/legislation/laws/CVR/52-C*2",
+   "outlet": "New York State Senate",
+   "kind": "primary"
+  },
+  {
+   "label": "Public Act No. 26-73 (Substitute for Senate Bill No. 472)",
+   "url": "https://prdext2.cga.ct.gov/2026/act/Pa/pdf/2026PA-00073-R00SB-00472-PA.PDF",
+   "outlet": "Connecticut General Assembly",
+   "kind": "primary"
+  },
+  {
+   "label": "Delaware Code, Title 19, § 705",
+   "url": "https://codes.findlaw.com/de/title-19-labor/de-code-sect-19-705/",
+   "outlet": "FindLaw",
+   "kind": "primary"
+  },
+  {
+   "label": "California's New AI Employment Regulations Are Set to Go Into Effect on October 1, 2025",
+   "url": "https://www.mayerbrown.com/en/insights/publications/2025/08/california-adopts-new-employment-ai-regulations-effective-october-1-2025",
+   "outlet": "Mayer Brown",
+   "kind": "reporting"
+  },
+  {
+   "label": "California Governor Vetoes Bill on AI Use in Worker Discipline",
+   "url": "https://news.bloomberglaw.com/us-law-week/california-governor-vetoes-bill-on-ai-use-in-worker-discipline",
+   "outlet": "Bloomberg Law",
+   "kind": "reporting"
+  },
+  {
+   "label": "California's 'No Robo Bosses Act': New Restrictions on Employers' Use of AI",
+   "url": "https://natlawreview.com/article/californias-no-robo-bosses-act-new-restrictions-employers-use-ai",
+   "outlet": "The National Law Review",
+   "kind": "reporting"
+  },
+  {
+   "label": "Final Approval Given to Truckers' $4.25M Lytx BIPA Settlement",
+   "url": "https://milberg.com/news/lytx-bipa-settlement/",
+   "outlet": "Milberg",
+   "kind": "reporting"
+  },
+  {
+   "label": "BNSF Settles Illinois Biometric Privacy Case for $75 Million",
+   "url": "https://news.bloomberglaw.com/litigation/bnsf-settles-illinois-biometric-privacy-case-for-75-million",
+   "outlet": "Bloomberg Law",
+   "kind": "reporting"
+  },
+  {
+   "label": "House Bill No. 5579 (2026)",
+   "url": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-5579.htm",
+   "outlet": "Michigan Legislature",
+   "kind": "primary"
+  },
+  {
+   "label": "Co-op Legal Services Defends Use of AI to Monitor Client Calls",
+   "url": "https://www.legalfutures.co.uk/latest-news/co-op-legal-services-defends-use-of-ai-to-monitor-client-calls",
+   "outlet": "Legal Futures",
+   "kind": "reporting"
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "If your employer is using some kind of AI to watch, score, or flag what you do on the job, the question worth answering isn't whether that's allowed -- almost everywhere, it still is. It's whether your employer followed the one or two specific rules that might actually apply: a notice law that predates modern AI by decades, or, in a shrinking number of places, a newer rule about letting an algorithm make the call on its own.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "This isn't hypothetical. [A KKR-linked workflow-monitoring tool trialed at one major book publisher](/article/book-publishers-quietly-using-ai-without-author-consent) drew an open letter from staff in October; a UK legal-aid provider's AI call-scoring system drew an almost identical complaint two months later, discussed below. Neither dispute turned on whether the monitoring felt fair -- it turned on whether anyone had to be told about it first, and that answer depends entirely on where the desk sits.",
+   "citation_urls": []
+  },
+  {
+   "type": "h2",
+   "text": "Where a notice law already reaches, regardless of whether AI is involved",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "New York has the broadest rule currently in force. Since 2022, the state's Civil Rights Law has required any employer monitoring phone calls, email, or internet use to give written notice at hiring, get an acknowledgment, and post the notice somewhere employees will see it -- covering monitoring \"by any lawful means,\" a phrase broad enough to reach an AI-based tool without the statute ever using the word. The attorney general enforces it, with civil penalties of $500 for a first violation, $1,000 for a second, and $3,000 for a third and each one after.",
+   "citation_urls": [
+    "https://www.nysenate.gov/legislation/laws/CVR/52-C*2"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Connecticut's version just got more specific. Public Act 26-73, effective Oct. 1, 2026, replaced the state's three-decade-old monitoring-notice statute with one that requires naming the specific worksite locations where monitoring happens, not just the categories of activity -- and for anyone hired after that date, the notice now has to arrive in writing before their first day, not sometime after. Like New York's law, it carries the same $500/$1,000/$3,000 civil-penalty scale, enforced by the Labor Commissioner rather than the attorney general, and it still doesn't use the word \"AI\" anywhere in its text -- which means a company adding an AI layer to existing monitoring software doesn't need a new notice. The old one already covers it, as long as it was ever actually given.",
+   "citation_urls": [
+    "https://prdext2.cga.ct.gov/2026/act/Pa/pdf/2026PA-00073-R00SB-00472-PA.PDF"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Delaware takes the lightest-touch approach of the three: an employer can satisfy the law with either a daily electronic notice every time a monitored service is used, or a single written notice acknowledged once at the start of employment. The penalty -- $100 per violation -- is a fifth of New York's floor, and the law only reaches phone, email, and internet monitoring specifically, not the broader collection of activity data that Connecticut's statute now covers.",
+   "citation_urls": [
+    "https://codes.findlaw.com/de/title-19-labor/de-code-sect-19-705/"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "kicker": "THREE STATES, ONE OLDER IDEA",
+    "title": "What each state's monitoring-notice law actually requires",
+    "columns": [
+     {
+      "label": "New York",
+      "sub": "Civil Rights Law § 52-c*2"
+     },
+     {
+      "label": "Connecticut",
+      "sub": "Public Act 26-73",
+      "hi": true
+     },
+     {
+      "label": "Delaware",
+      "sub": "Title 19 § 705"
+     }
+    ],
+    "rows": [
+     {
+      "label": "What triggers it",
+      "values": [
+       "Any phone, email, or internet monitoring",
+       "Any electronic monitoring of employee activity",
+       "Phone, email, or internet monitoring specifically"
+      ]
+     },
+     {
+      "label": "Core requirement",
+      "values": [
+       "Written notice at hiring, signed acknowledgment, posted notice",
+       "Written notice naming the specific locations monitored",
+       "Daily electronic notice, or one signed notice up front"
+      ]
+     },
+     {
+      "label": "Advance notice",
+      "values": [
+       "Before monitoring starts, at hiring",
+       "Before first day, for anyone hired after Oct. 1, 2026",
+       "Continuous (daily), or a one-time acknowledgment"
+      ]
+     },
+     {
+      "label": "Who enforces it",
+      "values": [
+       "State Attorney General",
+       "Labor Commissioner",
+       "Private claim -- not an exclusive remedy"
+      ]
+     },
+     {
+      "label": "Penalty",
+      "values": [
+       "$500 / $1,000 / $3,000 per violation",
+       "$500 / $1,000 / $3,000 per violation",
+       "$100 per violation"
+      ]
+     }
+    ],
+    "source": "New York Civil Rights Law § 52-c*2; Connecticut Public Act 26-73; Delaware Title 19 § 705, as cited above."
+   }
+  },
+  {
+   "type": "h2",
+   "text": "Illinois takes a narrower, stricter path",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "Illinois skips a general monitoring-notice law entirely and instead regulates one specific category hard: its Biometric Information Privacy Act (BIPA) covers fingerprints, face scans, and other biometric identifiers, with a penalty structure far sharper than New York's or Connecticut's. An employer that collects a fingerprint or a face scan without the consent BIPA requires isn't looking at a few hundred dollars a violation -- it's looking at a class action.",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "Two recent settlements show what's at stake. Lytx, whose in-cab cameras use AI to flag unsafe driving behavior, agreed to pay $4.25 million to a class of roughly 85,000 truck drivers after a federal court found its biometric data collection lacked the consent BIPA requires -- final approval came in July 2025. BNSF Railway settled a similar case over fingerprint-scanning gate systems for $75 million in 2024, after a jury had first found the company liable for $228 million before a judge ordered a second trial on damages alone. Neither system is \"AI monitoring\" in the way most people mean the phrase -- one's a dashcam, one's a timeclock -- but both show what's at stake once the thing being collected is a biometric identifier rather than a login timestamp.",
+   "citation_urls": [
+    "https://milberg.com/news/lytx-bipa-settlement/",
+    "https://news.bloomberglaw.com/litigation/bnsf-settles-illinois-biometric-privacy-case-for-75-million"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Where the law goes further -- letting the algorithm decide",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "California is the only state regulating the decision itself, not just the watching. Rules from the state's Civil Rights Council took effect Oct. 1, 2025, barring an employer from using an \"automated-decision system\" -- any computational process using AI, machine learning, or statistics to help make an employment decision -- in a way that discriminates under the state's Fair Employment and Housing Act. That reaches further than hiring: discipline, scheduling, and termination calls that lean on monitoring data all count if the tool helped make them.",
+   "citation_urls": [
+    "https://www.mayerbrown.com/en/insights/publications/2025/08/california-adopts-new-employment-ai-regulations-effective-october-1-2025"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A broader bill went further still, and ran into exactly the veto Gov. Gavin Newsom's own language predicted -- not that the idea was wrong, but that the draft was too broad.",
+   "citation_urls": []
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "kicker": "FROM VETO TO LAW",
+    "title": "California's road to requiring a human in the loop",
+    "items": [
+     {
+      "when": "Oct. 13, 2025",
+      "what": "Newsom vetoes SB 7, the original 'No Robo Bosses Act,' calling its notice requirements 'unfocused' and largely already covered by existing rules.",
+      "source": "https://news.bloomberglaw.com/us-law-week/california-governor-vetoes-bill-on-ai-use-in-worker-discipline"
+     },
+     {
+      "when": "Sept. 30, 2026",
+      "what": "Newsom signs the narrower SB 947, adding a new part of the Labor Code specifically for automated decision systems in the workplace.",
+      "hi": true,
+      "source": "https://natlawreview.com/article/californias-no-robo-bosses-act-new-restrictions-employers-use-ai"
+     },
+     {
+      "when": "Jul. 1, 2027",
+      "what": "SB 947 becomes operative: an employer relying primarily on an automated system to discipline or fire someone must have a human corroborate it, and tell the employee afterward.",
+      "future": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "h2",
+   "text": "What \"legal\" doesn't rule out",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "None of this says anything about whether a legal monitoring system is a good idea. Co-op Legal Services, a UK probate-and-wills provider, defended an [OpenAI](/company/openai)-based system that scores more than 50 aspects of every client call and hands managers a pass/fail percentage -- after a whistleblower told the Guardian in October that being assessed on \"absolutely every word\" felt \"oppressive and dystopian.\" Co-op's response wasn't that the system is secret or unlawful; it's that no one has filed a formal complaint about it, and a recent staff survey didn't flag it either.",
+   "citation_urls": [
+    "https://www.legalfutures.co.uk/latest-news/co-op-legal-services-defends-use-of-ai-to-monitor-client-calls"
+   ]
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "items": [
+     {
+      "claim": "Co-op Legal Services' AI call-scoring system is 'oppressive and dystopian,' as a whistleblower described it to the Guardian.",
+      "level": "contested",
+      "basis": "One anonymous staff account relayed by the Guardian and corroborated by Legal Futures' Oct. 12, 2026 report, set against Co-op's on-record denial that it has received any formal complaint or an adverse staff-survey result.",
+      "resolver": "A Solicitors Regulation Authority review, a formal grievance, or an employment-tribunal finding -- none of which has happened yet."
+     },
+     {
+      "claim": "The system helps Co-op maintain service standards and improve coaching, as the company itself describes its purpose.",
+      "level": "company",
+      "basis": "Co-op's own stated rationale for the tool, relayed by Legal Futures -- no independent audit comparing AI-scored calls against client-reported outcomes has been published.",
+      "resolver": "An independent comparison of AI call scores against actual client satisfaction or complaint data, which doesn't yet exist for this system."
+     }
+    ]
+   }
+  },
+  {
+   "type": "h2",
+   "text": "The actual check",
+   "citation_urls": []
+  },
+  {
+   "type": "p",
+   "text": "None of the above requires becoming an employment lawyer before your next shift. It requires running down four specific questions, in order, against the actual monitoring tool in your actual workplace.",
+   "citation_urls": []
+  },
+  {
+   "type": "procedure",
+   "procedure": {
+    "kicker": "DO IT",
+    "title": "Check whether the AI watching you at work had to follow a rule",
+    "sub": "Works whether you already suspect something, or just want to know what your employer actually owes you.",
+    "est": "15 min",
+    "level": "Beginner",
+    "track": true,
+    "prereqs": [
+     "Which state (or country) your actual workplace is in -- not your employer's headquarters.",
+     "Your employee handbook, onboarding paperwork, or any posted notice about monitoring."
+    ],
+    "steps": [
+     {
+      "do": "Check whether your state has a general electronic-monitoring notice law at all.",
+      "detail": "Right now that's New York, Connecticut, and Delaware, each with a different trigger and penalty -- most states have none.",
+      "verify": "You can name the specific law, not just 'I think my state regulates this.'",
+      "ifnot": "If your state has no such law, ordinary workplace-privacy and anti-discrimination law still applies -- there's just no monitoring-specific notice requirement to check."
+     },
+     {
+      "do": "Ask for the actual notice document -- posted policy, signed acknowledgment, or named locations -- not a verbal 'yes, we monitor.'",
+      "detail": "New York and Connecticut both require something you can point to, not just awareness that monitoring happens somewhere.",
+      "verify": "You can locate the document, or get a straight answer that none exists.",
+      "ifnot": "No document and no straight answer is itself the gap worth reporting to your state labor office or attorney general."
+     },
+     {
+      "do": "If a monitoring score feeds into discipline or firing, ask who signed off besides the software.",
+      "detail": "Outside California -- and only from July 1, 2027 there -- nothing requires a human to corroborate an automated call.",
+      "verify": "Someone can describe, specifically, what a person reviewed and decided, not just that 'the system flagged it.'",
+      "ifnot": "A flat 'the AI decided' answer, anywhere but California after mid-2027, isn't illegal on its own -- but it's worth writing down before the conversation is forgotten.",
+      "hi": true
+     },
+     {
+      "do": "Separate the legal question from the comfort question.",
+      "detail": "A system can clear every notice law on the books and still feel like the thing making a job unbearable -- that's a real grievance, just not the one this check answers.",
+      "verify": "You know which complaint you're actually making before you make it.",
+      "ifnot": "If it's a comfort or culture complaint, HR or a union rep is the right first stop, not a notice-law citation that may not even apply."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Running those four checks won't tell you whether your employer should be doing this -- only whether it had to tell you first. In most of the US right now, outside three states and one narrow California rule still a year away, the honest answer is that it didn't have to tell you anything at all.",
+   "citation_urls": []
+  },
+  {
+   "type": "pitfalls",
+   "pitfalls": {
+    "kicker": "WHAT GOES WRONG",
+    "title": "Four ways this check gets confused",
+    "items": [
+     {
+      "mistake": "Assuming 'AI monitoring' and 'electronic monitoring' are different legal categories.",
+      "looks": "Searching for an 'AI monitoring law' and concluding none exists where you work.",
+      "why": "New York's, Connecticut's, and Delaware's notice laws predate modern AI and cover the monitoring method, not whether AI processes the result -- they still apply.",
+      "fix": "Check the general electronic-monitoring statute first; don't wait for a law that names AI specifically.",
+      "cost": "medium"
+     },
+     {
+      "mistake": "Mixing up California's two 'No Robo Bosses' bills.",
+      "looks": "Citing 'the No Robo Bosses Act' as if it's one settled law.",
+      "why": "The broad SB 7 was vetoed Oct. 13, 2025; the narrower SB 947 that actually passed carries the same nickname in some coverage, a year later and with a much smaller scope.",
+      "fix": "Cite the bill number and the date it was actually signed, not the nickname alone.",
+      "cost": "medium"
+     },
+     {
+      "mistake": "Treating a proposed bill as if it already protects you.",
+      "looks": "Citing Michigan's RAISE Act, or a similar bill, as a reason an employer must disclose its monitoring.",
+      "why": "As of this piece, Michigan's HB 5579 is still sitting in committee with no floor vote -- introduced, not enacted.",
+      "fix": "Check a bill's actual status on the state legislature's own site before relying on it.",
+      "cost": "high"
+     },
+     {
+      "mistake": "Treating a BIPA biometric settlement as proof all AI monitoring carries that kind of exposure.",
+      "looks": "Citing BNSF's $75 million fingerprint-scanner settlement as typical of any AI workplace tool.",
+      "why": "Illinois's biometric law is unusually strict and narrow -- it covers fingerprints, face scans, and similar identifiers specifically, not the general productivity or call scoring most states don't regulate at all.",
+      "fix": "Match the type of data actually collected to the specific law that covers it, not the AI label.",
+      "cost": "medium"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Other jurisdictions are moving in the opposite direction. [A leaked EU draft would require a human, not an algorithm, to make the call on firing someone](/article/eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban), EU-wide -- a floor no single US worker currently has outside California's narrow 2027 rule. Until that changes, or doesn't, the honest version of \"is my employer's AI monitoring legal\" is four separate, smaller questions, not one.",
    "citation_urls": []
   }
  ],
