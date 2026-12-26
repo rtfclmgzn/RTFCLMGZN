@@ -106,6 +106,10 @@ def main() -> int:
             break
         print("pass %d: %d article(s) to re-cover" % (attempt + 1, len(todo)))
         for surface in todo:
+            # Leave half the day's image budget for new articles and magazines.
+            if len(done) >= int(os.environ.get("RTFC_MAX_IMAGES", "55")):
+                print("  daily repair quota reached - the rest go tomorrow")
+                break
             rel, entry = find_entry(surface)
             if not entry:
                 print("  skip %s (not an article entry)" % surface)
