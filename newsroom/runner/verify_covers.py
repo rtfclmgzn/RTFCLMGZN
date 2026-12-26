@@ -340,6 +340,10 @@ def cmd_check(args):
     by_source = {}
     for use in uses:
         src = source_of.get(use["surface"], (None, False))[0]
+        # A re-covered article (fresh generated image, path ends -vN.jpg) no
+        # longer wears its old library picture; the manifest record is history.
+        if src and re.search(r"-v\d+\.jpg$", use["image"] or ""):
+            src = None
         if src:
             by_source.setdefault(src, []).append(use)
     for src, group in by_source.items():

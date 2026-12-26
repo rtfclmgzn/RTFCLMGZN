@@ -852,6 +852,8 @@ def check_ledger():
             if ts < LEDGER_ACK_BEFORE:
                 continue
             tag = r.get("run")
+            if not tag and r.get("measured") == "estimated":
+                continue  # the magazine desk's own progress note (its runbook asks for it), not a harness row (2026-12-26)
             if not tag:
                 untagged += 1
             else:

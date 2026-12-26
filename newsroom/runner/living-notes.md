@@ -982,7 +982,7 @@
   the run: (1) 4 ledger rows since 2026-08-15 carry no run tag, indicating a previous runbook/agent
   was instructing hand-writes to `web/data/usage-log-current.js` instead of the proper `log_usage.py`
   harness path (Law 3 / §0b prevents replicating this); and (2) `.github/workflows/publish-magazine.yml`
-  line 8 hardcodes `rtfclmgzn.com` in a comment when new hardcodes should use `engine.config.json`.
+  line 8 hardcoded the site domain in a comment (since removed) when new hardcodes should use `engine.config.json`.
   Neither error was caused by this run. Per Law 6 and the runbook's §0b guidance, these are reported
   rather than worked around. The first error suggests a stale agent spec or workflow still directing
   ledger writes (worth checking `agents/**/*.agent.md` for obsolete logging instructions per the

@@ -5,7 +5,7 @@ name: Publish Magazine
 # site's catalog and magazine page, and pushes. Cloudflare Pages redeploys.
 #
 # Needs ONE secret, set once by the owner: CLOUDFLARE_API_TOKEN, a Cloudflare
-# API token with "Workers KV Storage: Edit" on the account that holds rtfclmgzn.com.
+# API token with "Workers KV Storage: Edit" on the account that holds the site.
 on:
   workflow_dispatch:
     inputs:
