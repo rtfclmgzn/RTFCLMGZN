@@ -1,0 +1,115 @@
+name: Publish Magazine
+# One click per issue, run by the owner after reviewing the draft (2026-12-25).
+# Takes a finished draft from the magazine chain, puts the paid pages into the
+# Cloudflare KV store (never into this public repo), adds the issue to the
+# site's catalog and magazine page, and pushes. Cloudflare Pages redeploys.
+#
+# Needs ONE secret, set once by the owner: CLOUDFLARE_API_TOKEN, a Cloudflare
+# API token with "Workers KV Storage: Edit" on the account that holds rtfclmgzn.com.
+on:
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "Issue month, YYYY-MM (2026-09 = Issue 003, 2026-10 = 004, 2026-11 = 005, 2026-12 = 006)"
+        required: true
+        type: string
+      issue:
+        description: "Issue number, three digits (003, 004, 005, 006)"
+        required: true
+        type: string
+concurrency:
+  group: publish-magazine
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v6
+        with: { fetch-depth: 0 }
+
+      - name: Bring back the finished draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          M="${{ github.event.inputs.month }}"; N="${{ github.event.inputs.issue }}"
+          python3 newsroom/runner/magazine_work.py restore "$M"
+          NEXT="$(RTFC_CYCLE_MONTH=$M python3 newsroom/runner/magazine_work.py next-phase "$M")"
+          if [ "$NEXT" != "done" ]; then
+            echo "::error title=Not ready::the $M issue is not finished yet (next step: $NEXT). Wait for the magazine chain."; exit 1
+          fi
+          for f in "functions/api/issue/_data/issue-$N.json" "web/data/issue-$N-meta.js"; do
+            [ -s "$f" ] || { echo "::error title=Draft incomplete::$f is missing from the $M draft"; exit 1; }
+          done
+          python3 -c "import json,sys; d=json.load(open(sys.argv[1])); print('payload ok:', d.get('title') or d.get('id'), '-', len(d.get('spreads') or d.get('pages') or []), 'spreads')" "functions/api/issue/_data/issue-$N.json"
+
+      - name: Put the paid pages in Cloudflare (private store)
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_NS: ${{ secrets.CF_ISSUES_NAMESPACE_ID }}
+        run: |
+          set -euo pipefail
+          N="${{ github.event.inputs.issue }}"
+          if [ -z "${CF_TOKEN:-}" ]; then
+            echo "::error title=Cloudflare key missing::add the CLOUDFLARE_API_TOKEN secret (one time), then run this again"; exit 1
+          fi
+          python3 - "$N" <<'PY'
+          import json, os, sys, urllib.request
+          n = sys.argv[1]; tok = os.environ["CF_TOKEN"]
+          def api(method, path, data=None, ctype="application/json"):
+              req = urllib.request.Request("https://api.cloudflare.com/client/v4" + path, data=data, method=method,
+                                           headers={"Authorization": "Bearer " + tok, "Content-Type": ctype})
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  return json.loads(r.read() or b"{}")
+          accts = api("GET", "/accounts?per_page=50")["result"]
+          ns_id, acct = os.environ.get("CF_NS", "").strip(), None
+          for a in accts:
+              spaces = api("GET", "/accounts/%s/storage/kv/namespaces?per_page=100" % a["id"])["result"]
+              if ns_id and any(s["id"] == ns_id for s in spaces):
+                  acct = a["id"]; break
+              hits = [s for s in spaces if "issue" in s["title"].lower()]
+              if not ns_id and len(hits) == 1:
+                  acct, ns_id = a["id"], hits[0]["id"]; break
+              print("account %s namespaces: %s" % (a.get("name"), [s["title"] for s in spaces]))
+          if not acct:
+              sys.exit("::error title=Store not found::could not find the issues KV store. Add secret CF_ISSUES_NAMESPACE_ID with its id.")
+          body = open("functions/api/issue/_data/issue-%s.json" % n, "rb").read()
+          json.loads(body)
+          api("PUT", "/accounts/%s/storage/kv/namespaces/%s/values/issue-%s" % (acct, ns_id, n), body, "text/plain")
+          back = api("GET", "/accounts/%s/storage/kv/namespaces/%s/values/issue-%s" % (acct, ns_id, n))
+          assert back, "read-back empty"
+          print("KV: issue-%s stored (%d bytes) and read back" % (n, len(body)))
+          PY
+
+      - name: Add the issue to the site and push
+        run: |
+          set -euo pipefail
+          M="${{ github.event.inputs.month }}"; N="${{ github.event.inputs.issue }}"
+          # The restored draft carries old copies of shared data files - keep main's.
+          git checkout -- web/data functions || true
+          python3 - "$N" "$M" <<'PY'
+          import re, sys
+          n, m = sys.argv[1], sys.argv[2]
+          p = "functions/api/issue/[id].js"; s = open(p).read()
+          if '"issue-%s"' % n not in s:
+              last = list(re.finditer(r'^  "issue-\d{3}": \{ access: "plus", kv: true \},.*$', s, re.M))[-1]
+              s = s[:last.end()] + '\n  "issue-%s": { access: "plus", kv: true },   // %s' % (n, m) + s[last.end():]
+              open(p, "w").write(s)
+          p = "web/index.html"; s = open(p).read()
+          if "issue-%s-meta.js" % n not in s:
+              last = list(re.finditer(r'^.*<script defer src="/data/issue-\d{3}-meta\.js[^"]*"></script>$', s, re.M))[-1]
+              tag = re.sub(r"issue-\d{3}-meta", "issue-%s-meta" % n, last.group(0))
+              s = s[:last.end()] + "\n" + tag + s[last.end():]
+              open(p, "w").write(s)
+          PY
+          git config user.name "rtfclmgzn-pipeline"
+          git config user.email "rtfclmgzn-pipeline@users.noreply.github.com"
+          git add "web/data/issue-$N-meta.js" "functions/api/issue/[id].js" web/index.html
+          git ls-files -o --exclude-standard web/assets web/magazine | xargs -r git add
+          git status --short | head -50
+          git commit -m "magazine: publish Issue $N ($M)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; sleep 10; done; exit 1
