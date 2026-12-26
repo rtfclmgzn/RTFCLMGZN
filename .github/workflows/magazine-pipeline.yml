@@ -10,12 +10,11 @@ name: Magazine Pipeline
 # 06:00 UTC. Build gets 12:00 because it is the long one (it generates every image).
 on:
   schedule:
-    - cron: "0 6 25 * *"     # gather, pass 1
-    - cron: "0 6 26 * *"     # gather, pass 2
-    - cron: "0 6 27 * *"     # gather, pass 3
-    - cron: "0 6 28 * *"     # curate
-    - cron: "0 12 29 * *"    # build + art
-    - cron: "0 6 30 * *"     # verify
+    # Every 3 hours (2026-12-26). Each scheduled run finds the oldest issue that
+    # is not finished (a month's issue becomes due on the 25th) and runs its next
+    # step; a run that hit the Claude usage limit is simply picked up by the next
+    # one. While a hand-started back-issue chain is running, scheduled runs stand down.
+    - cron: "23 */3 * * *"
   workflow_dispatch:
     inputs:
       phase:
@@ -71,7 +70,27 @@ jobs:
             MONTH="${MONTHS%%,*}"
             echo "RTFC_CYCLE_MONTH=$MONTH" >> "$GITHUB_ENV"
           else
-            MONTH="$(python3 newsroom/runner/pipeline_state.py month)"
+            # Oldest unfinished issue from Sept 2026 up to the one now due.
+            MONTH=""
+            DUE="$(python3 -c "import datetime as d;t=d.datetime.utcnow();y,m=t.year,t.month
+          if t.day<25: m-=1
+          if m==0: y,m=y-1,12
+          print('%04d-%02d'%(y,m))")"
+            M=2026-09
+            while [[ "$M" < "$DUE" || "$M" == "$DUE" ]]; do
+              python3 newsroom/runner/magazine_work.py restore "$M" >/dev/null 2>&1 || true
+              NX="$(RTFC_CYCLE_MONTH=$M python3 newsroom/runner/magazine_work.py next-phase "$M" 2>/dev/null || echo stuck)"
+              if [ "$NX" != "done" ] && [ "$NX" != "stuck" ]; then MONTH="$M"; break; fi
+              M="$(python3 -c "import sys;y,m=map(int,sys.argv[1].split('-'));m+=1;y+=m>12;m=(m-1)%12+1;print('%04d-%02d'%(y,m))" "$M")"
+            done
+            if [ -z "$MONTH" ]; then
+              echo "::notice::every issue up to $DUE is drafted - nothing to do"
+              MONTH="$DUE"; echo "skip=true" >> "$GITHUB_OUTPUT"
+            else
+              MONTHS="$MONTH"
+              echo "RTFC_CYCLE_MONTH=$MONTH" >> "$GITHUB_ENV"
+              echo "::notice::scheduled run picks up $MONTH"
+            fi
             # A back-issue chain is building months in order and numbers each
             # issue itself. A calendar run alongside it would race it and guess
             # the wrong issue number, so it stands down (2026-12-25).
@@ -84,13 +103,18 @@ jobs:
           fi
           echo "month=$MONTH" >> "$GITHUB_OUTPUT"
           echo "months=$MONTHS" >> "$GITHUB_OUTPUT"
+          FIRST="${{ github.event.inputs.first_issue || '' }}"
+          if [ -z "$FIRST" ] && [ -n "$MONTHS" ]; then
+            FIRST="$(python3 -c "import sys;y,m=map(int,sys.argv[1].split('-'));print((y-2026)*12+m-6)" "${MONTHS%%,*}")"
+          fi
+          echo "first=$FIRST" >> "$GITHUB_OUTPUT"
           python3 newsroom/runner/magazine_work.py restore "$MONTH"
 
       - name: Issue number for a back issue
         id: num
         run: |
           set -euo pipefail
-          FIRST="${{ github.event.inputs.first_issue || '' }}"
+          FIRST="${{ steps.mo.outputs.first }}"
           if [ -n "$FIRST" ]; then
             printf 'nnn=%03d\n' "$((10#$FIRST))" >> "$GITHUB_OUTPUT"
           else
@@ -246,14 +270,14 @@ jobs:
           overwrite: true
 
       - name: Back issues - start the next phase or the next month
-        if: success() && steps.mo.outputs.months != '' && steps.login.outputs.dead != 'true'
+        if: success() && steps.mo.outputs.months != '' && steps.login.outputs.dead != 'true' && steps.mo.outputs.skip != 'true' && steps.p.outputs.phase != 'none'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           MONTH="${{ steps.mo.outputs.month }}"
           MONTHS="${{ steps.mo.outputs.months }}"
-          FIRST="${{ github.event.inputs.first_issue }}"
+          FIRST="${{ steps.mo.outputs.first }}"
           NEXT="$(python3 newsroom/runner/magazine_work.py next-phase "$MONTH")"
           if [ "$NEXT" = "stuck" ]; then
             echo "::error::$MONTH is stuck - chain stopped, needs a look"; exit 1
