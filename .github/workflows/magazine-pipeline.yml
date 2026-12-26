@@ -72,6 +72,15 @@ jobs:
             echo "RTFC_CYCLE_MONTH=$MONTH" >> "$GITHUB_ENV"
           else
             MONTH="$(python3 newsroom/runner/pipeline_state.py month)"
+            # A back-issue chain is building months in order and numbers each
+            # issue itself. A calendar run alongside it would race it and guess
+            # the wrong issue number, so it stands down (2026-12-25).
+            ACTIVE="$(gh run list -R "$GITHUB_REPOSITORY" -w magazine-pipeline.yml -e workflow_dispatch -L 20 \
+              --json status,databaseId -q "[.[] | select(.status != \"completed\" and .databaseId != ${GITHUB_RUN_ID})] | length" || echo 0)"
+            if [ "${ACTIVE:-0}" != "0" ]; then
+              echo "::notice::back-issue chain is running - calendar run stands down"
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+            fi
           fi
           echo "month=$MONTH" >> "$GITHUB_OUTPUT"
           echo "months=$MONTHS" >> "$GITHUB_OUTPUT"
@@ -113,6 +122,7 @@ jobs:
         run: |
           set -euo pipefail
           CHOICE="${{ github.event.inputs.phase || 'auto' }}"
+          if [ "${{ steps.mo.outputs.skip }}" = "true" ]; then CHOICE=done; fi
           if [ -n "${{ steps.mo.outputs.months }}" ] && [ "$CHOICE" = "auto" ]; then
             CHOICE="$(python3 newsroom/runner/magazine_work.py next-phase "${{ steps.mo.outputs.month }}")"
           fi
