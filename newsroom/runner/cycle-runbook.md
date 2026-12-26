@@ -3827,13 +3827,13 @@ number that cannot be sourced is cut before the issue ships rather than queued f
 
 ## 4. Cover image
 
-Follow `publishing.agent.md`'s rules — now enforced mechanically. The cover gate in §5 step 3 refuses to ship an imageless article or a 90-day reuse (this is not hypothetical: the first night of Actions-hosted cycles, 2026-08-10, shipped a breaking article with no cover and reused library art — the gate exists so that class of failure is structurally impossible). Do it right here:
+Follow `publishing.agent.md`'s rules — now enforced mechanically. The cover gate in §5 step 3 refuses to ship an imageless article or any cover reused within 180 days (this is not hypothetical: the first night of Actions-hosted cycles, 2026-08-10, shipped a breaking article with no cover and reused library art — the gate exists so that class of failure is structurally impossible). Do it right here:
 
-1. **Library-first, via the tool — never by hand.** Run
-   `python3 newsroom/runner/verify_covers.py pick --article-id <id> --section <Section> --subjects "<3-6 comma-separated keywords from the story>"`
-   (dry-run). Read the top pick's `description` and judge the SEMANTIC fit yourself — the score is keyword-based, and the mismatch this judgment exists to prevent is a real incident (robots-as-workers art on a robots-as-product story). Wrong fit → re-run with `--exclude <that id>` or go to step 2. Right fit → re-run the same command **with `--apply`**: it resizes into `web/assets/img/newsroom/<article-id>.jpg`, appends the `used_in` record to the manifest, and prints the exact `image` value for the article JSON. Never hand-resize or hand-edit the manifest — the tool does both precisely so the record can't be forgotten.
-2. If `pick` reports `NO_CLEAN_CANDIDATE` or nothing fits semantically: generate — `python -m newsroom.cli generate-image --prompt "..." --out web/assets/img/newsroom/<article-id>.jpg --section <Section>`. (Budget-guarded, and on the Actions runner it needs the `GEMINI_API_KEY` secret — if generation fails, name the reason in your §6 report.)
-3. If BOTH fail (no clean fit AND generation down): `pick --article-id <id> --section <Section> --apply --allow-lru-exception`. That is the only sanctioned bend of the 90-day rule — it takes the least-recently-used image, records `"exception": true` in the manifest, and you flag it in your §6 report. **A blank cover is never an option; the gate will block the push.**
+**OWNER RULE (2026-12-25): every article gets its OWN freshly generated cover. No image may appear on more than one article within 180 days — and in practice never. Do NOT pick from the art library for article covers; library art is what caused 48 repeat covers.**
+
+1. **Generate, always.** `python -m newsroom.cli generate-image --prompt "<a specific scene for THIS story: its subject, company, setting, mood - never a generic 'AI' scene>" --out web/assets/img/newsroom/<article-id>.jpg --section <Section>`. Make the prompt specific to the story so two articles never get look-alike art (the gate also compares images perceptually and fails near-identical ones).
+2. If generation fails (quota, key, API down): `python3 newsroom/runner/verify_covers.py pick --article-id <id> --section <Section> --apply --allow-lru-exception`. That no longer reuses anything — it synthesizes a unique branded cover seeded from the article id. Name the generation failure in your §6 report.
+3. **A blank cover is never an option, and neither is a reused one; the gate (180-day window) will block the push.**
 4. `git add` the new jpg AND `image-library/art/manifest.json` (both are in the allowed publish surface).
 5. If `from PIL import Image` fails on this runner, run `python3 -m pip install pillow` first — the tools degrade without it, but resize quality and near-duplicate detection are worth the ten seconds.
 

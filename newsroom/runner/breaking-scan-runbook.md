@@ -50,7 +50,7 @@ In particular:
 - Verify the story against a primary source, not just aggregator coverage.
 - Real, working citation URLs only.
 - Self-reported claims from the company in the story (benchmarks, safety scores, etc.) must be attributed as theirs, not stated as neutral fact.
-- Cover image: library-first, semantic match, check `brand_visible` in the manifest carefully — never use an image with a competing company's branding baked into it.
+- Cover image: GENERATE a fresh one for this story (owner rule 2026-12-25: no image on more than one article within 180 days; never pick from the art library). Follow cycle-runbook §4 exactly.
 - Ship it exactly like a regular cycle: bump every `?b=N` cache-buster, `git add` only touched files, run `python -m newsroom.runner.verify_publish_surface` and stop if it's non-zero, commit with a specific message noting this was an out-of-cycle breaking publish and why, then **`git pull --rebase origin main`** (see §5 — mandatory, and it matters most here: you run every 2 hours, between the regular cycles, so you are the schedule most likely to be pushing at the same moment as another one), push, poll-verify the deploy landed.
 
 ## 3b. Refresh Buzz (REQUIRED every scan — regardless of whether Step 3 published anything)

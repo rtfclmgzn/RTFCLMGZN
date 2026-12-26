@@ -1,0 +1,30 @@
+name: Repair Covers
+# One-off, run by hand: give every article that repeats another's cover within
+# 180 days its own freshly generated image (owner rule, 2026-12-25).
+on:
+  workflow_dispatch:
+concurrency:
+  group: repair-covers
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with: { fetch-depth: 0 }
+      - run: python3 -m pip install -q pillow
+      - name: Re-cover every repeated image
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 newsroom/runner/repair_covers.py
+      - name: Publish
+        run: |
+          git config user.name "rtfclmgzn-pipeline"
+          git config user.email "rtfclmgzn-pipeline@users.noreply.github.com"
+          git add web/assets/img web/data
+          git diff --cached --quiet && { echo "nothing to publish"; exit 0; }
+          git commit -m "covers: fresh generated image for every article that repeated a cover within 180 days"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; sleep 10; done; exit 1
