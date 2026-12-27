@@ -133856,5 +133856,710 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   "run": "autonomous Claude-runner cycle · 2026-12-26T20:30:00Z"
  }
+},
+{
+  "slug": "softbank-sb-energy-ipo-pause-ohio-stargate-financing",
+  "title": "SoftBank Pauses the IPO Meant to Help Pay for OpenAI's Ohio Megacampus",
+  "dek": "Bloomberg reports SoftBank has shelved SB Energy's planned listing -- which was to raise $5-7 billion toward the 8-gigawatt Stargate-style site in Piketon, Ohio -- as investors weigh a unit with one 50-megawatt data center running against a $176 billion build still ahead of it.",
+  "persona": "kian-farzan",
+  "section": "Markets",
+  "format": "synthesis",
+  "disclaimer": "not-financial-advice",
+  "tldr": [
+    "SoftBank has paused SB Energy's IPO, which was meant to raise $5-7 billion toward OpenAI's Ohio campus.",
+    "SB Energy's only operating site is a 50-megawatt facility; the Ohio campus plans 8 gigawatts, 160 times larger.",
+    "Nvidia's up to $105 billion guarantee only pays out if OpenAI defaults and the buildings are actually finished.",
+    "Nscale and Firmus, two comparable AI-infrastructure listings, have also paused or scrapped IPOs this year.",
+    "Caveat: Bloomberg's report rests on unnamed sources; SoftBank and OpenAI have not confirmed the pause on the record."
+  ],
+  "applyType": "watch",
+  "apply": [
+    {
+      "label": "The Jan. 29, 2027 wetlands-permit decision",
+      "text": "SB Energy says the 37-day slip on this permit won't change its 2028 first-phase target. That claim gets tested in five weeks."
+    },
+    {
+      "label": "Whether Nvidia's guarantee unlocks debt while the IPO stays paused",
+      "text": "Bloomberg's sources say the $105 billion backstop could still help SB Energy sell investment-grade debt without a public listing -- the real test of whether the guarantee does its job."
+    },
+    {
+      "label": "Whether SB Energy relists once conditions 'improve'",
+      "text": "That's the company's own stated plan, with no date attached -- watch for a renewed filing or a confirmed drop."
+    },
+    {
+      "label": "Whether Son's Malaysia alternative becomes more than a hedge",
+      "text": "Malaysia's prime minister says Son pledged $50 billion there in October; a real buildout would be the clearest signal yet that Ohio has fallen behind."
+    }
+  ],
+  "sources": [
+    {
+      "label": "SoftBank pauses IPO of its $500bn data centre builder, Bloomberg reports",
+      "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+      "outlet": "The Next Web",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "SoftBank's $500 Billion Data Center Bet Tested by Unit IPO Pause",
+      "url": "https://news.bgov.com/esg/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause",
+      "outlet": "Bloomberg Government",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause",
+      "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+      "outlet": "Energy Connects",
+      "kind": "independent_reporting"
+    }
+  ],
+  "links": [],
+  "body": [
+    {
+      "type": "p",
+      "text": "SoftBank has **paused the IPO** of SB Energy, the unit building what's been widely described as a **$500 billion** Ohio data-center campus for OpenAI, Bloomberg reported Dec. 25, citing people familiar with the matter. The listing itself was meant to raise $5 billion to $7 billion toward a campus SB Energy's own November prospectus says will cost roughly **$176 billion** to actually build out. Neither SoftBank nor OpenAI has confirmed the pause on the record; a SoftBank spokesperson declined to comment, and an SB Energy executive told Bloomberg the company still intends to go public once market conditions improve.",
+      "citation_urls": [
+        "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The gap the IPO was supposed to close is the one between what SB Energy has built and what it has promised. The company's only operating data center is a ++50-megawatt++ site in Austin, Texas, that only just started running. The Ohio campus, in Piketon, is planned at **8 gigawatts** across 17 buildings -- roughly 160 times the size of the one facility SB Energy actually has experience operating.",
+      "citation_urls": [
+        "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "\"SB Energy doesn't have a track record and as projects become more complex, which they absolutely are...\" -- David Guarino, managing director, Green Street",
+      "citation_urls": [
+        "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+      ]
+    },
+    {
+      "type": "ledger",
+      "ledger": {
+        "title": "What each SB Energy number actually covers",
+        "items": [
+          {
+            "value": "$500B",
+            "unit": "Ohio campus",
+            "label": "Total projected buildout cited in most coverage of the project",
+            "excludes": "A single confirmed contract amount -- SB Energy's own prospectus states a narrower, nearer-term figure",
+            "note": "The figure attached to the site in most headlines, this article's own included."
+          },
+          {
+            "value": "$176B",
+            "unit": "SB Energy's Nov. prospectus",
+            "label": "What the company says it needs to build out its data centers",
+            "includes": "Construction, equipment, and site build costs across the planned campus",
+            "excludes": "Operating costs once buildings come online"
+          },
+          {
+            "value": "$5-7B",
+            "unit": "The paused IPO",
+            "label": "What the listing itself was meant to raise",
+            "excludes": "Any of the debt financing SB Energy is separately pursuing"
+          },
+          {
+            "value": "$105B",
+            "unit": "Nvidia's guarantee",
+            "label": "Maximum contingent payout backing roughly 4.25 of the campus's 8 GW",
+            "includes": "Only pays if OpenAI becomes insolvent or fails to pay rent, and only for buildings already completed",
+            "note": "Distinct from Nvidia's separate $1.5B direct investment and the additional $1.5B it had committed at the now-paused IPO."
+          },
+          {
+            "value": "$430B",
+            "unit": "OpenAI's lease",
+            "label": "Reported value of OpenAI's 20-year lease on the Ohio and Texas facilities",
+            "note": "The revenue stream the rest of this financing is actually betting on."
+          }
+        ],
+        "source": "SB Energy's November IPO prospectus, via Bloomberg/Energy Connects and Bloomberg Government reporting"
+      }
+    },
+    {
+      "type": "p",
+      "text": "That last distinction is the one investors are reportedly pricing in: Nvidia's guarantee is not cash SB Energy can spend today. Nvidia finance chief Colette Kress described the risk on an earnings call -- the backstop only matters \"if all of that begins and unfortunately they are delayed or they have a challenge in terms of building that\" -- a guarantee against OpenAI's ability to pay, conditioned on SB Energy's ability to actually finish building. SoftBank's own finance costs more than doubled last quarter versus a year earlier, and the cost of insuring its five-year debt against default has risen to its highest level since 2009.",
+      "citation_urls": [
+        "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "None of that has stopped the buildout on paper. SB Energy plans to fund roughly 90% of the Ohio campus with debt and only 10% with equity -- a ratio its own prospectus warns it may not achieve -- and says a wetlands-permit decision slipping 37 days, to Jan. 29, 2027, won't move its 2028 target for opening the first phase. Son, at the March groundbreaking with Commerce Secretary Howard Lutnick, called it \"the largest, most powerful intelligence in the world.\" The whole structure leans on OpenAI's reported **$430 billion**, 20-year lease actually getting paid out over two decades; the prospectus itself reads more cautiously, warning that if that lease were terminated and SB Energy had to repay its financing, \"any such termination and required repayments may lead to our insolvency.\"",
+      "citation_urls": [
+        "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+      ]
+    },
+    {
+      "type": "timeline",
+      "timeline": {
+        "title": "How a March groundbreaking became a paused December IPO",
+        "items": [
+          {
+            "when": "Mar 2026",
+            "what": "Son and Commerce Secretary Howard Lutnick break ground on the Ohio campus"
+          },
+          {
+            "when": "Aug 2026",
+            "what": "OpenAI signs a reported $430B, 20-year lease on the Ohio and Texas facilities",
+            "hi": true
+          },
+          {
+            "when": "Sep 2026",
+            "what": "SB Energy ends the quarter with under $1B in unrestricted cash"
+          },
+          {
+            "when": "Nov 2026",
+            "what": "SB Energy files its IPO prospectus, targeting $5-7B"
+          },
+          {
+            "when": "Dec 25, 2026",
+            "what": "Bloomberg reports the IPO has been paused",
+            "hi": true
+          },
+          {
+            "when": "Jan 29, 2027",
+            "what": "Delayed wetlands-permit decision comes due",
+            "future": true
+          },
+          {
+            "when": "2028",
+            "what": "SB Energy's target date for the Ohio campus's first phase to open",
+            "future": true
+          }
+        ],
+        "source": "SB Energy's prospectus and Bloomberg reporting, via Energy Connects and The Next Web"
+      }
+    },
+    {
+      "type": "p",
+      "text": "SB Energy isn't the only AI-infrastructure listing to stall this year. [Nscale paused construction on Anthropic's West Virginia campus](/article/nscale-monarch-construction-pause-anyscale-scrapped) and pushed its own IPO to 2027; Australia's Firmus scrapped its listing entirely in October. {{note: Three different companies, three different sites, and the same investor question each time -- does the balance sheet match the capacity promised on the slide?}}",
+      "citation_urls": [
+        "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+      ]
+    },
+    {
+      "type": "compare",
+      "compare": {
+        "title": "Three paused AI-infrastructure listings in one year",
+        "columns": [
+          {
+            "label": "SB Energy",
+            "sub": "Ohio, 8GW, OpenAI"
+          },
+          {
+            "label": "Nscale",
+            "sub": "W. Virginia, Anthropic"
+          },
+          {
+            "label": "Firmus",
+            "sub": "Australia/APAC",
+            "hi": true
+          }
+        ],
+        "rows": [
+          {
+            "label": "What happened",
+            "values": [
+              "IPO paused (reported), Dec. 2026",
+              "Construction ramp-down; IPO pushed to 2027",
+              "IPO dropped entirely, Oct. 2026"
+            ]
+          },
+          {
+            "label": "Anchor customer",
+            "values": [
+              "OpenAI",
+              "Anthropic",
+              "Not disclosed in this reporting"
+            ]
+          },
+          {
+            "label": "Stated reason",
+            "values": [
+              "Investor caution on execution risk, per Bloomberg's sources",
+              "Company's own staged ramp-down announcement",
+              "Not detailed in available reporting"
+            ]
+          }
+        ],
+        "source": "RTFCLMGZN reporting; Bloomberg via Energy Connects and The Next Web"
+      }
+    },
+    {
+      "type": "p",
+      "text": "What ties the three together is less the AI buildout slowing than the **financing structure** catching up with it. Each project's pitch rests on long-term leases from the AI labs themselves, treated by lenders and underwriters as collateral for buildings that don't exist yet. SoftBank's own math on SB Energy illustrates the leap being priced: Nvidia's investment in the now-paused IPO reportedly valued the unit at around **$50 billion**, roughly 230 times SB Energy's 2025 revenue -- a multiple that only works if every one of those 17 buildings gets finished, leased, and paid for on schedule. Until investors see that happen once, the market's answer -- at SB Energy, at Nscale, at Firmus -- has been to ask the IPO to wait.",
+      "citation_urls": [
+        "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+      ]
+    }
+  ],
+  "id": "newsroom-softbank-sb-energy-ipo-pause-ohio-stargate-financing",
+  "image": "assets/img/newsroom/softbank-sb-energy-ipo-pause-ohio-stargate-financing.jpg",
+  "publishedAt": "2026-12-27T20:29:07Z",
+  "pipeline": {
+    "stages": [
+      {
+        "name": "Research",
+        "agent": "claude-runner",
+        "note": "3 independent evidence threads behind one underlying Bloomberg scoop plus SB Energy's own filing: Bloomberg's original reporting (independent_reporting, re-carried by The Next Web and Bloomberg Government -- read directly), SB Energy's own November S-1 prospectus quoted within that reporting (primary_company, e.g. the insolvency-risk warning and the 90/10 debt-equity plan), and Nvidia's own earnings-call language on its guarantee (primary_company, via Colette Kress's quote). Cross-checked against this newsroom's own prior, already-published coverage of Nscale's construction pause for the compare block. Routed as synthesis: reconciling what each dollar figure in this story actually covers is the analytical work, not merely relaying the pause."
+      },
+      {
+        "name": "Verification",
+        "agent": "claude-runner",
+        "note": "Mandatory-scrutiny trigger 6 (unverifiable central claim) considered directly: the pause itself rests on Bloomberg's unnamed sources, never stated as SoftBank- or OpenAI-confirmed; the TL;DR's final bullet and headline framing both carry that caveat. No accusatory claim against a named party -- SB Energy's own filing language is quoted verbatim, not paraphrased into an accusation. Financial/valuation framing (trigger 2) considered: no buy/sell recommendation, no price prediction; not-financial-advice disclaimer applied per section default."
+      },
+      {
+        "name": "Loop 1 - critique and revise",
+        "agent": "claude-runner",
+        "note": "Self-referential-language check: clean. Critique found an early draft conflated the $500B 'campus' figure with the $176B prospectus figure as if interchangeable; revised into the ledger component specifically to scope the difference, which is the real story here."
+      },
+      {
+        "name": "Loop 2 - component provenance check",
+        "agent": "claude-runner",
+        "note": "ledger: all five values trace to the cited reporting on SB Energy's own prospectus and Nvidia's guarantee terms. timeline: all seven dates trace to the same reporting; two future items flagged. compare: Firmus row uses 'Not disclosed'/'Not detailed' honestly where this reporting did not cover it, rather than guessing. No component carries a top-level text field. No two components sit adjacent -- each is preceded and followed by prose or a quote."
+      },
+      {
+        "name": "Gate",
+        "agent": "claude-runner",
+        "note": "Approved for publication. Synthesis tier, 3 components (ledger, timeline, compare) plus one pull quote across 3 sources describing the same underlying Bloomberg report, cross-referenced against this newsroom's own prior Nscale coverage. Kept the pause itself attributed throughout rather than stated as confirmed fact."
+      }
+    ],
+    "gate": {
+      "decision": "Approved for publication",
+      "note": "Scopes four different nine-and-ten-figure dollar amounts attached to one project rather than treating them as interchangeable, and keeps the unconfirmed pause itself clearly sourced to Bloomberg throughout."
+    },
+    "run": "autonomous Claude-runner cycle · 2026-12-27T20:29:07Z"
+  }
+},
+{
+  "slug": "india-meity-ai-consultation-draft-safety-tests-no-law-yet",
+  "title": "India Drafts Pre-Release Safety Tests for Powerful AI Models -- but Stops Short of a New Law",
+  "dek": "A Dec. 24 consultation paper from India's IT ministry proposes capability-based safety testing, role-based liability for AI 'actors,' and an advisory IndiaAI Safety Institute -- building on an industry liability framework published seven weeks earlier -- while explicitly declining to say whether India needs AI-specific legislation at all.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "tldr": [
+    "India's IT ministry published a draft AI consultation paper Dec. 24, open for feedback, not final policy.",
+    "It proposes safety testing for powerful models before release, triggered by capability, scale, or compute.",
+    "Liability would depend on each AI actor's role and control, not blanket liability for every harm.",
+    "An advisory IndiaAI Safety Institute and a safety fund are proposed; neither has binding power yet.",
+    "Caveat: the paper is explicitly not a final government decision, and no consultation deadline has been set."
+  ],
+  "applyType": "watch",
+  "apply": [
+    {
+      "label": "Whether the consultation gets a published deadline and response count",
+      "text": "The draft invites feedback but current reporting names no closing date -- the real test of how seriously MeitY treats the input it receives."
+    },
+    {
+      "label": "Whether the AI Safety Institute gains statutory power",
+      "text": "The draft itself asks whether the Institute should move from advisory to binding evaluation authority -- that one decision determines whether India's AI safety body has any teeth."
+    },
+    {
+      "label": "Whether the final text picks a law-vs-amendment path",
+      "text": "MeitY is weighing everything from using existing statutes as-is to a full AI-specific law; which one it picks reshapes who can be sued and under what law."
+    },
+    {
+      "label": "How DSCI's industry framework and MeitY's government one reconcile",
+      "text": "Industry already proposed its own liability 'authority map' in November; whether the government's final framework adopts, overrides, or ignores it is the next concrete marker to watch."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda",
+      "url": "https://www.theweek.in/wire-updates/business/2026/12/25/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda.html",
+      "outlet": "PTI / The Week",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "From safety fund to IndiaAI Safety Institute, what govt's consultation framework for AI propose",
+      "url": "https://www.digit.in/news/general/from-safety-fund-to-indiaai-safety-institute-what-govts-consultation-framework-for-ai-propose.html",
+      "outlet": "Digit",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "DSCI Floats Framework To Determine Liability For Harm Caused By AI Agents",
+      "url": "https://inc42.com/buzz/dsci-floats-framework-to-determine-liability-for-harm-caused-by-ai-agents/",
+      "outlet": "Inc42",
+      "kind": "independent_reporting"
+    }
+  ],
+  "links": [],
+  "body": [
+    {
+      "type": "p",
+      "text": "India's **Ministry of Electronics and Information Technology** released a draft AI regulatory-consultation paper Dec. 24 (PTI's wire distribution carried it a day later, on Dec. 25) floating mandatory safety testing for the most powerful AI models before they reach India, role-based liability running from model developers to the businesses that deploy them, and a new technical body to oversee it all -- while being explicit that none of it is settled. \"This document is a consultation draft and does not represent a final decision of the Government of India,\" the paper states, and MeitY says it has not even decided whether India needs an AI-specific law at all.",
+      "citation_urls": [
+        "https://www.theweek.in/wire-updates/business/2026/12/25/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda.html"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The headline proposal is a **capability-based threshold** for safety testing: the paper asks whether frontier or general-purpose models should face mandatory, periodic safety evaluations before release in India once they cross a line defined by capability, scale, compute, or reach -- evaluations that would then repeat on a schedule or whenever something changes. It is the first time an Indian government document has floated pre-release testing obligations in those specific terms, rather than general duties to inform users or ensure vague \"human oversight.\"",
+      "citation_urls": [
+        "https://www.theweek.in/wire-updates/business/2026/12/25/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda.html"
+      ]
+    },
+    {
+      "type": "flow",
+      "flow": {
+        "title": "The AI agent safeguards MeitY's draft proposes",
+        "steps": [
+          {
+            "actor": "Developer/deployer",
+            "what": "Gives each AI agent a verifiable identity tied to the entity that authorized it"
+          },
+          {
+            "actor": "Deployer",
+            "what": "Grants permissions that can be revoked at any time",
+            "hi": true
+          },
+          {
+            "actor": "System",
+            "what": "Logs every action the agent takes"
+          },
+          {
+            "actor": "Human",
+            "what": "Must confirm certain consequential actions before the agent proceeds"
+          },
+          {
+            "actor": "Operator",
+            "what": "Can suspend the agent outright if something goes wrong",
+            "blocked": true
+          }
+        ],
+        "source": "MeitY's Dec. 24 consultation paper, via PTI/The Week reporting"
+      }
+    },
+    {
+      "type": "p",
+      "text": "Liability works the same way the agent chain does: by role, not by category. The paper rejects what it calls \"standardised or blanket liability for every harmful output,\" and holds that a company cannot point to the AI as the reason it isn't responsible -- nor to the opacity of its own model, since it says a firm can't escape responsibility just because outputs are hard to explain. Where responsibility actually lands depends on who controlled the decision: the original model developer, a company that fine-tunes or rebrands the model, or the business that deployed it -- with firms that \"substantially change\" a system taking on the same obligations as the original provider.",
+      "citation_urls": [
+        "https://www.theweek.in/wire-updates/business/2026/12/25/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda.html"
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "\"Legal responsibility must remain traceable to the person or entity granting or exercising authority.\" -- MeitY's Dec. 24 consultation paper",
+      "citation_urls": [
+        "https://www.theweek.in/wire-updates/business/2026/12/25/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda.html"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "That role-based approach did not appear from nowhere. Seven weeks earlier, on Nov. 4, the industry body **Data Security Council of India** published its own discussion paper, \"AI Liability: Industry Guidance for Agentic AI,\" proposing an \"authority map\" to identify who controlled a decision and could have prevented harm -- built on the same legal footing, duty of care and product liability among them, that MeitY's government draft now echoes. DSCI's version covers five participant groups and recommends six safeguards, including kill switches and mandatory human approval for irreversible actions. Whether MeitY's final framework adopts DSCI's specific authority-map approach, builds something incompatible with it, or leaves industry self-regulation standing alongside a separate statute is exactly what the consultation period exists to sort out.",
+      "citation_urls": [
+        "https://inc42.com/buzz/dsci-floats-framework-to-determine-liability-for-harm-caused-by-ai-agents/"
+      ]
+    },
+    {
+      "type": "compare",
+      "compare": {
+        "title": "What India's existing law covers, against what MeitY's draft would add",
+        "columns": [
+          {
+            "label": "Existing Indian law",
+            "sub": "IT Act, DPDP Act, BNS, sectoral rules"
+          },
+          {
+            "label": "MeitY's Dec. 24 draft",
+            "hi": true
+          }
+        ],
+        "rows": [
+          {
+            "label": "Pre-release testing of powerful models",
+            "values": [
+              "No capability-based testing requirement exists today",
+              "Proposes mandatory evaluation above capability/scale/compute thresholds"
+            ]
+          },
+          {
+            "label": "AI agent accountability",
+            "values": [
+              "General data-protection and IT-Act duties apply unevenly to autonomous agents",
+              "Proposes verifiable identity, revocable permissions, action logs, and human sign-off"
+            ]
+          },
+          {
+            "label": "A dedicated AI safety body",
+            "values": [
+              "None -- CERT-In and sectoral regulators handle AI issues case by case",
+              "Proposes an advisory IndiaAI Safety Institute; statutory power left as an open question"
+            ]
+          },
+          {
+            "label": "Liability for AI-caused harm",
+            "values": [
+              "Existing tort, consumer-protection, and criminal law apply generally",
+              "Proposes role-based liability mapped to who actually controlled the decision"
+            ]
+          }
+        ],
+        "source": "MeitY's Dec. 24 consultation paper, via PTI/The Week and Digit reporting"
+      }
+    },
+    {
+      "type": "p",
+      "text": "What the draft doesn't do is just as telling as what it proposes. It does not commit to a new AI-specific statute -- it explicitly asks the public whether existing law, targeted amendments, sector-specific rules, or a full AI Act would work better, a genuinely open question India hasn't answered even as the EU, several US states, and China have each picked their own path. And for now it leaves the IndiaAI Safety Institute without compliance power: the paper describes it as a body that \"may function as an advisory\" one, with binding evaluation authority listed only as a question to be decided later, alongside a proposed **AI Safety Fund** for research, testing infrastructure, and independent evaluation. For a government that has moved fast on digital infrastructure before -- UPI, Aadhaar -- choosing to consult this openly on AI, rather than legislate first and adjust later, is itself a signal of how unsettled Delhi still is on where the lines should sit.",
+      "citation_urls": [
+        "https://www.digit.in/news/general/from-safety-fund-to-indiaai-safety-institute-what-govts-consultation-framework-for-ai-propose.html"
+      ]
+    }
+  ],
+  "id": "newsroom-india-meity-ai-consultation-draft-safety-tests-no-law-yet",
+  "image": "assets/img/newsroom/india-meity-ai-consultation-draft-safety-tests-no-law-yet.jpg",
+  "publishedAt": "2026-12-27T20:30:01Z",
+  "pipeline": {
+    "stages": [
+      {
+        "name": "Research",
+        "agent": "claude-runner",
+        "note": "3 independent evidence threads: PTI's wire report on MeitY's consultation paper (independent_reporting, fetched directly, carries direct quotes from the primary document), Digit's separate report adding the AI Safety Fund and AISI-as-advisory-body detail (independent_reporting, fetched directly), and DSCI's own Nov. 4 industry liability framework as prior, distinct context (independent_reporting on a primary industry document, fetched directly). Could not locate or fetch MeitY's own paper directly (a linked PDF returned unreadable binary content), so every direct quote is sourced to the two outlets quoting it verbatim rather than to an unverified file. Routed as synthesis: reconciling the government draft against the earlier industry framework, and against what existing Indian law already covers, is the analytical work."
+      },
+      {
+        "name": "Verification",
+        "agent": "claude-runner",
+        "note": "Mandatory-scrutiny trigger 6 (unverifiable central claim) and trigger 3 (legal/regulatory) both considered: every proposal is attributed to 'the draft' or 'the paper' and explicitly flagged as non-final throughout, including in the headline, dek, and TL;DR's final bullet. No accusatory claim against a named party. Noted and reconciled a minor date discrepancy (Dec. 24 portal/Digit date vs. Dec. 25 PTI wire distribution) in the first paragraph rather than silently picking one."
+      },
+      {
+        "name": "Loop 1 - critique and revise",
+        "agent": "claude-runner",
+        "note": "Self-referential-language check: clean. Critique found an early draft implied the AI Safety Institute already has evaluation authority; revised to state plainly that statutory power is an open question the paper itself raises, not a settled feature."
+      },
+      {
+        "name": "Loop 2 - component provenance check",
+        "agent": "claude-runner",
+        "note": "flow: all five steps trace to the agent-safeguard list reported by PTI/The Week. compare: every cell traces to the cited reporting's account of existing law versus the draft's proposals. No component carries a top-level text field. No two components sit adjacent -- each is preceded and followed by prose or a quote."
+      },
+      {
+        "name": "Gate",
+        "agent": "claude-runner",
+        "note": "Approved for publication. Synthesis tier, 2 components (flow, compare) plus one pull quote across 3 independent_reporting sources, treating an explicitly non-final government draft with the hedging that status requires and crediting the industry framework that preceded it."
+      }
+    ],
+    "gate": {
+      "decision": "Approved for publication",
+      "note": "Keeps the draft's own non-final status explicit throughout, credits DSCI's earlier industry framework rather than treating the government proposal as appearing from nowhere, and does not overstate the AI Safety Institute's current (advisory-only) authority."
+    },
+    "run": "autonomous Claude-runner cycle · 2026-12-27T20:30:01Z"
+  }
+},
+{
+  "slug": "claude-saved-logins-beta-two-permission-modes",
+  "title": "Claude Can Now Save Your Passwords and Log Into Sites for You -- but Only One of Its Two Modes Keeps Anthropic Locked Out",
+  "dek": "Anthropic's new 'Saved logins' beta lets Claude sign into websites on its own, including during scheduled tasks that run while you're away. The fine print: one permission mode encrypts the password with a key Anthropic says it never holds, and the other hands Anthropic that key outright.",
+  "persona": "nova-reyes",
+  "section": "Products",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "tldr": [
+    "Claude's new 'Saved logins' beta stores website passwords and signs in automatically, even unattended.",
+    "'Ask every time' mode encrypts the password with a key Anthropic says it does not hold.",
+    "'Always allow' mode gives Anthropic that decryption key so Claude can sign in without asking.",
+    "Several banks, including Spain's BBVA starting Feb. 24, 2027, already bar sharing passwords with AI agents.",
+    "Caveat: Claude can still see a password if the website itself displays it on screen during sign-in."
+  ],
+  "applyType": "work",
+  "apply": [
+    {
+      "label": "Check Settings > Capabilities > Saved logins before you forget it's on",
+      "text": "Review which sites are set to 'Always allow' -- that's the mode where Anthropic holds the key, not you."
+    },
+    {
+      "label": "Keep financial and primary email logins on 'Ask every time,' not 'Always allow'",
+      "text": "The passkey-gated mode is slower but is the only one where Anthropic itself cannot decrypt the stored password."
+    },
+    {
+      "label": "If you already use 1Password, its Claude integration never exposes the password at all",
+      "text": "1Password fills the credential directly on the page; Claude learns only which login it used, never the password or a one-time code."
+    },
+    {
+      "label": "Don't assume deleting a saved login signs Claude out immediately",
+      "text": "Anthropic's own documentation says a cloud-browser session can stay signed in for up to seven days after last use -- sign out separately if that matters to you."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Claude can now store your passwords and sign in to websites for you",
+      "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
+      "outlet": "The Next Web",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "Claude's saved logins hit iPhone, Mac, but one mode hands Anthropic the key",
+      "url": "https://www.igeeksblog.com/claude-saved-logins-iphone-mac/",
+      "outlet": "iGeeksBlog",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "Get started with 1Password for Claude",
+      "url": "https://support.claude.com/en/articles/15936181-get-started-with-1password-for-claude",
+      "outlet": "Anthropic Support",
+      "kind": "primary_company"
+    }
+  ],
+  "links": [],
+  "body": [
+    {
+      "type": "p",
+      "text": "Claude can now remember your website passwords and log in on its own -- including during **scheduled tasks** that run while you're away from your computer. Anthropic is rolling the \"Saved logins\" feature out gradually, in beta, to paid Pro, Max, and Ultra subscribers in the US. The pitch is convenience: stop re-entering the same login every time an agent needs to check a site. The more interesting part is the fine print, because Claude's two permission modes don't just differ in how often they ask -- they differ in **who can see the password after you've saved it**.",
+      "citation_urls": [
+        "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The default mode, \"Ask every time,\" requires a passkey approval -- Face ID, Touch ID, or your device's screen lock -- before each sign-in. Anthropic encrypts that stored password in two layers with **AES-256-GCM**, using a key tied to your own passkey that Anthropic itself says it does not hold. Switch a site to \"Always allow,\" and Claude can sign in without asking in most cases, including during unattended scheduled tasks and Claude Duet's background runs -- but the price is that Anthropic now holds the decryption key for that password.",
+      "citation_urls": [
+        "https://www.igeeksblog.com/claude-saved-logins-iphone-mac/"
+      ]
+    },
+    {
+      "type": "compare",
+      "compare": {
+        "title": "Claude's two saved-login modes",
+        "columns": [
+          {
+            "label": "Ask every time",
+            "sub": "default"
+          },
+          {
+            "label": "Always allow",
+            "hi": true
+          }
+        ],
+        "rows": [
+          {
+            "label": "Who holds the decryption key",
+            "values": [
+              "You, via your device passkey -- Anthropic says it cannot decrypt the password",
+              "Anthropic"
+            ]
+          },
+          {
+            "label": "Approval required per sign-in",
+            "values": [
+              "Yes, every time, via passkey",
+              "No, after one-time setup per site"
+            ]
+          },
+          {
+            "label": "Works during unattended scheduled tasks",
+            "values": [
+              "No -- needs your live approval",
+              "Yes, including Claude Duet background runs"
+            ]
+          },
+          {
+            "label": "Anthropic emails you when a site is switched to this mode",
+            "values": [
+              "Not applicable",
+              "Yes"
+            ]
+          }
+        ],
+        "source": "Anthropic's saved-logins rollout, via The Next Web and iGeeksBlog reporting"
+      }
+    },
+    {
+      "type": "p",
+      "text": "Both modes share the same limits. Anthropic hides password fields from Claude and says it never uses saved passwords to train its models, but Claude can still see a password if a website displays it in plain text on the page. Saved passwords expire after 90 days, and a password can linger in encrypted backups for roughly three weeks after you delete it or it expires. Platform support is also uneven this early in the beta: it works on the web, iPhone, and Mac through Claude's built-in browser, but not yet on Android or Windows, and not through the Claude Chrome extension at all.",
+      "citation_urls": [
+        "https://www.igeeksblog.com/claude-saved-logins-iphone-mac/",
+        "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic"
+      ]
+    },
+    {
+      "type": "timeline",
+      "timeline": {
+        "title": "From a zero-exposure integration to Anthropic's own two-mode feature",
+        "items": [
+          {
+            "when": "Jul 2026",
+            "what": "Anthropic ships its 1Password integration -- credentials fill on-page, never seen by Claude"
+          },
+          {
+            "when": "Dec 2026",
+            "what": "Saved logins beta begins rolling out to US Pro, Max, and Ultra subscribers",
+            "hi": true
+          },
+          {
+            "when": "Feb 24, 2027",
+            "what": "Spain's BBVA begins barring customers from sharing passwords with AI agents",
+            "future": true
+          }
+        ],
+        "source": "Anthropic Support (1Password for Claude) and The Next Web reporting"
+      }
+    },
+    {
+      "type": "p",
+      "text": "The feature arrives alongside a separate integration Anthropic shipped in July with **1Password**, which takes a different approach entirely: 1Password fills the login directly on the page, and Claude only ever learns which credential it used -- never the password or a one-time code itself. {{note: that's a meaningfully stronger privacy design than either of Claude's own two native modes, though it requires a 1Password account and, for now, Claude Desktop on a Mac.}} Anthropic's own support page describes each sign-in as needing a fresh approval, with access limited to the current task.",
+      "citation_urls": [
+        "https://support.claude.com/en/articles/15936181-get-started-with-1password-for-claude"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Security reviewers are split on whether either native mode is ready for everyday use. Several argue \"Always allow\" is the one to avoid entirely -- reserving it, at most, for throwaway accounts rather than primary email or anything financial -- because the core risk with any agent that can act on a page is **prompt injection**: hidden instructions buried in a website or email that trick the agent into acting on them before a user notices. Anthropic doesn't deny the risk; its guidance is to start with low-stakes scheduled tasks and avoid ones that make purchases or send messages.",
+      "citation_urls": [
+        "https://www.igeeksblog.com/claude-saved-logins-iphone-mac/"
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "\"Claude can sign in and act as you on that site while you're away.\" -- from Anthropic's own help documentation",
+      "citation_urls": [
+        "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Some of the accounts most people would most want automated are the ones the feature can't touch yet. Many banks and single sign-on logins can't be saved at all inside the beta, and the list of holdouts is growing from the other direction too: Spain's **BBVA** has told customers it will bar sharing passwords with AI agents outright, starting Feb. 24, 2027. That leaves Claude's saved logins solving exactly the problem it was built for -- the repetitive, low-stakes sign-in -- while the accounts carrying actual money or health data stay, for now, either locked out by the bank or safer left on the slower, passkey-gated mode by choice.",
+      "citation_urls": [
+        "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic"
+      ]
+    }
+  ],
+  "id": "newsroom-claude-saved-logins-beta-two-permission-modes",
+  "image": "assets/img/newsroom/claude-saved-logins-beta-two-permission-modes.jpg",
+  "publishedAt": "2026-12-27T20:30:44Z",
+  "pipeline": {
+    "stages": [
+      {
+        "name": "Research",
+        "agent": "claude-runner",
+        "note": "3 independent evidence threads: The Next Web's report on the Saved logins beta (independent_reporting, fetched directly, carries the Anthropic help-page quote), iGeeksBlog's separate, more technical report with the AES-256-GCM and key-custody detail (independent_reporting, fetched directly), and Anthropic's own 1Password-for-Claude support page (primary_company, fetched directly). Routed as synthesis: reconciling what each of Claude's two permission modes actually guarantees, and contrasting both against the separate 1Password integration's stronger design, is the analytical work."
+      },
+      {
+        "name": "Verification",
+        "agent": "claude-runner",
+        "note": "No mandatory-scrutiny trigger fired (no health/financial/legal claim, no accusatory claim against a named party, no unverifiable central claim -- every technical detail traces to Anthropic's own documentation or direct reporting on it). Reconciled a minor gap: The Next Web's article does not mention Claude Duet or AES-256-GCM, while iGeeksBlog's does -- treated as additive detail from a more technical write-up, not a conflict, and cited accordingly per paragraph."
+      },
+      {
+        "name": "Loop 1 - critique and revise",
+        "agent": "claude-runner",
+        "note": "Self-referential-language check: clean. Critique found an early draft implied both modes are equally exposed to prompt injection without noting that's a shared risk, not a 'Always allow'-specific one; revised the prompt-injection paragraph to state the risk applies to any agent acting on a page, with 'Always allow' simply removing the one checkpoint that would otherwise catch it."
+      },
+      {
+        "name": "Loop 2 - component provenance check",
+        "agent": "claude-runner",
+        "note": "compare: all four rows trace to the cited reporting on the two modes' mechanics. timeline: all three dates trace to Anthropic's own support page or direct reporting; the BBVA date flagged future:true. No component carries a top-level text field. No two components sit adjacent -- each is preceded and followed by prose or a quote."
+      },
+      {
+        "name": "Gate",
+        "agent": "claude-runner",
+        "note": "Approved for publication. Synthesis tier, 2 components (compare, timeline) plus one pull quote across 3 sources including Anthropic's own documentation, giving the reader a clear action (check which sites are set to 'Always allow') rather than just describing the feature."
+      }
+    ],
+    "gate": {
+      "decision": "Approved for publication",
+      "note": "Draws the actual distinction between Claude's two permission modes rather than treating 'saved logins' as one uniform feature, and is explicit that the security critique applies to agentic browsing generally, not uniquely to Anthropic's implementation."
+    },
+    "run": "autonomous Claude-runner cycle · 2026-12-27T20:30:44Z"
+  }
 }
 ];
