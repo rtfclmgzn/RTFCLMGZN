@@ -47281,7 +47281,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -47328,8 +47328,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Four states sued OpenAI, Anthropic, Google, Meta and SpaceX (plus four Chinese AI firms) asking a court to halt \"high-risk\" AI releases pending independent safety verification. No damages sought. One of the four legal theories -- \"abnormally dangerous activity\" -- has never been tested against a software company before.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 26-Dec-26 14:15:16 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AUrenq5h1Ez1xvE004IwfKP\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 27-Dec-26 11:56:21 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AfD4LpgsjdlsqITA5Z7l6NO\"}}"
       },
       {
         "platform": "threads",
@@ -47487,7 +47487,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -47532,8 +47532,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "No company sends a rejection letter that says \"a machine did this.\" But 65% of US hiring managers now admit their own AI auto-rejects applicants with no human review, and California's new ADMT rule makes that checkable for the first time -- for some employers, starting Jan. 1, 2027.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 27-Dec-26 09:13:58 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AMEPK7KiM7yp-TsSUc8q-eG\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 27-Dec-26 11:56:21 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A8NDC4i8nN04d_ib3o832aa\"}}"
       },
       {
         "platform": "threads",
