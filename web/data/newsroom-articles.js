@@ -5646,7 +5646,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   {
    "type": "p",
-   "text": "Here's the part that survives regardless of which explanation turns out to dominate. Whether the mechanism is a formal layoff or a job that simply never opens, the practical effect concentrates on the same group: people trying to get an entry-level role, which is exactly the kind of job easiest to automate or simply not refill. A hiring slowdown doesn't show up as a headline layoff number, and it doesn't need one to hurt — it just needs to be quiet enough that nobody counts it. That is the harder story to report, and it's the one underneath the louder one.",
+   "text": "Here's the part that survives regardless of which explanation turns out to dominate. Whether the mechanism is a formal layoff or a job that simply never opens, the practical effect concentrates on the same group: people trying to get an entry-level role, which is exactly the kind of job easiest to automate or simply not refill. A hiring slowdown doesn't show up as a headline layoff number, and it doesn't need one to hurt — it just needs to be quiet enough that nobody counts it. That is the harder story to report, and it's the one underneath the louder one. And the quiet half of that squeeze starts before anyone is even hired: [our guide to telling whether an AI resume screener rejected you before a human saw it](/article/check-whether-an-ai-resume-screener-rejected-you) walks through what's actually known about that earlier filter.",
    "citation_urls": [
     "https://www.cbsnews.com/news/ai-layoffs-hiring-entry-level-workers/"
    ]

@@ -47454,5 +47454,97 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-26T22:15:11Z"
       }
     ]
+  },
+  {
+    "article_id": "g37",
+    "ts": "2026-12-27T16:30:00Z",
+    "export": {
+      "article_id": "g37",
+      "url": "https://rtfclmgzn.com/article/check-whether-an-ai-resume-screener-rejected-you",
+      "headline": "How to tell whether an AI resume screener rejected you before a human saw it",
+      "hook": "A May 2026 survey found 65% of US hiring managers say their own AI auto-rejects applicants with no human review -- and starting January 1, 2027, California is the first state requiring some of those tools to disclose that at all.",
+      "key_facts": [
+        "MyPerfectResume's May 2026 survey of 1,000 US hiring managers: 65% say AI auto-rejects before human review",
+        "California's ADMT rule requires pre-use notice and an opt-out right for AI hiring decisions, starting Jan. 1, 2027",
+        "A named exception for assessing a candidate's ability to perform the job likely excludes plain resume-keyword screening"
+      ],
+      "tone": "legally precise, practical, skeptical of the loudest claims",
+      "persona": "evelyn-zhao",
+      "section": "Guide",
+      "primary_image": "assets/img/newsroom/g37.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "65% of US hiring managers say their own AI auto-rejects applicants before a human ever looks. California becomes the first state requiring some of those tools to disclose that, starting Jan. 1, 2027 -- but a named exception likely excuses the most common screen.",
+        "reply_copy": "The actual check:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIHiring",
+          "#WorkplaceAI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-27T21:30:00Z",
+        "copy": "47% of hiring managers admit their own AI screening tool filtered out a candidate they personally would have advanced. Not a critic's claim -- the people running the tool, in their own words.",
+        "hashtags": [
+          "#AIHiring",
+          "#JobSearch"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "No company sends a rejection letter that says \"a machine did this.\"\n\nBut a May 2026 survey of 1,000 US hiring managers found 65% say their own AI auto-rejects applicants before any person reviews the resume.\n\nStarting January 1, 2027, California becomes the first state requiring some of those tools to say, in writing, that they were used.\n\nThe catch: a named exception for screening a candidate's ability to do the job likely excuses the most common version of the tool anyway.\n\nFull breakdown -- the mechanism, the new rule, and what you can actually check -- at the link in bio.",
+        "hashtags": [
+          "#AIHiring",
+          "#JobSearch",
+          "#WorkplaceAI",
+          "#CareerAdvice",
+          "#AIPolicy",
+          "#TechNews",
+          "#ArtificialIntelligence"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "New guide: how to tell whether an AI resume screener rejected you before a human saw it. A May 2026 survey of 1,000 US hiring managers found 65% say their AI auto-rejects candidates before any person reviews them, and 47% admit the tool filtered out someone they personally would have advanced. Starting January 1, 2027, California becomes the first state requiring some employers to give notice and an opt-out right for AI used in hiring decisions -- but a named exception for assessing a candidate's ability to do the job likely keeps that right from reaching ordinary keyword-based resume screening. Full mechanism, the legal gap, and a practical check at the link.",
+        "hashtags": [
+          "#AIHiring",
+          "#WorkplaceAI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "No company sends a rejection letter that says \"a machine did this.\" But 65% of US hiring managers now admit their own AI auto-rejects applicants with no human review, and California's new ADMT rule makes that checkable for the first time -- for some employers, starting Jan. 1, 2027.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-27T21:30:00Z",
+        "copy": "The part most coverage of California's new AI-hiring rule misses: a named exception for assessing a candidate's ability to do the job likely excuses plain resume-keyword screening from the opt-out right entirely.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "65% of hiring managers say their AI auto-rejects applicants before any human looks. California requires notice + opt-out starting Jan 1, 2027 -- but a named exception likely excuses plain resume screening anyway.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];
