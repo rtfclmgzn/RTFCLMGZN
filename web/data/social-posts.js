@@ -47393,9 +47393,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Anthropic",
           "#AISafety"
         ],
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
+        "attempts": 3,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -47440,10 +47440,10 @@ window.RTFC_SOCIAL_POSTS = [
         "variant": "second-wave",
         "not_before": "2026-12-27T01:30:00Z",
         "copy": "This is METR's third major Anthropic assessment in four months. All three report the same complaint: Anthropic's redactions blocked the evidence METR found most informative.",
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 27-Dec-26 05:48:45 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AVsBlfJ9JSYEwU1ebDJulj1\"}}"
+        "attempts": 3,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 27-Dec-26 09:14:05 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AF4bd7DPzDIa8e7kFGe9qE4\"}}"
       },
       {
         "platform": "bluesky",
@@ -47486,7 +47486,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#WorkplaceAI"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -47529,7 +47531,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "No company sends a rejection letter that says \"a machine did this.\" But 65% of US hiring managers now admit their own AI auto-rejects applicants with no human review, and California's new ADMT rule makes that checkable for the first time -- for some employers, starting Jan. 1, 2027.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 27-Dec-26 09:13:58 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AMEPK7KiM7yp-TsSUc8q-eG\"}}"
       },
       {
         "platform": "threads",
@@ -47542,8 +47546,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "65% of hiring managers say their AI auto-rejects applicants before any human looks. California requires notice + opt-out starting Jan 1, 2027 -- but a named exception likely excuses plain resume screening anyway.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5o4rhk5562j",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5o4rhk5562j",
+        "posted_at": "2026-12-27T17:14:00Z"
       }
     ]
   }
