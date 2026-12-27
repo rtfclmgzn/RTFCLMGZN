@@ -301,6 +301,18 @@ window.RTFC_RESOLUTIONS = {
       outcome:"confirmed",
       note:"Moonshot published its technical report for Kimi K3 on July 27, 2026 on GitHub (MoonshotAI/Kimi-K3), confirming 2.8 trillion total parameters with 104 billion activated parameters per token (via 896 experts with 16 active + 2 shared per token), 1-million-token context, MoonViT-V2 vision encoder, and mixed KDA/Gated-MLA attention. The vendor-confirmed active-parameter count replaces the community ~50B estimate and provides the first official Moonshot disclosure on K3 architecture.",
       label:"Moonshot Kimi K3 technical report (July 27, 2026)",
-      url:"https://github.com/MoonshotAI/Kimi-K3" }
+      url:"https://github.com/MoonshotAI/Kimi-K3" },
+    { key:"samsung-q2-2026-record-chip-profit-mobile-loss|w|0",
+      at:"2026-12-27T06:39:00Z",
+      outcome:"confirmed",
+      note:"Samsung's MX (mobile) division repeated its prior-quarter operating loss in Q3 2026. The combined MX and Networks segment posted an operating loss of KRW 0.6 trillion (~$450 million) primarily due to mobile device costs exceeding revenue amid elevated HBM4 and DRAM memory chip pricing. The company expects year-end peak-season recovery led by Galaxy S26 and Z Fold8 launches.",
+      label:"Samsung Q3 2026 results: MX division loss repeated (October 29, 2026)",
+      url:"https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results" },
+    { key:"ai-memory-price-squeeze-amazon-apple-capex-2026|w|0",
+      at:"2026-12-27T06:39:00Z",
+      outcome:"partly",
+      note:"Apple's September-quarter (Q4 FY2026) gross margin of 47.9% landed within the guided 47-48% range, suggesting that quarterly guidance already incorporated elevated AI-infrastructure memory costs. CFO commentary in earnings calls highlights higher memory costs and Siri AI ramp expenses as continued margin headwinds for the December quarter, confirming that memory pricing remains a binding constraint on near-term margin expansion despite the range being hit.",
+      label:"Apple Q4 FY2026 results: margin in guidance range despite memory headwinds (November 2026)",
+      url:"https://www.mactrast.com/2026/11/apple-posts-fiscal-q4-2026-results-30-7b-profit-on-114-5b-revenue/" }
   ]
 };
