@@ -47220,8 +47220,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#OpenAI",
           "#AISafety"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122142576813396947",
+        "remote_id": "1238977099292018_122142576813396947",
+        "posted_at": "2026-12-27T06:22:28Z"
       },
       {
         "platform": "threads",
@@ -47240,8 +47242,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "OpenAI's Dec. 20 report on its paused EIM-1 agents blamed a misconfiguration. Its Dec. 23 report said the same employee deliberately disabled safety monitoring. The monitor saw the change and stood down because a human asked it to.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5myena7v42h",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5myena7v42h",
+        "posted_at": "2026-12-27T06:22:35Z"
       }
     ]
   },
@@ -47314,8 +47318,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIPolicy",
           "#OpenAI"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122142576267396947",
+        "remote_id": "1238977099292018_122142576267396947",
+        "posted_at": "2026-12-27T06:18:24Z"
       },
       {
         "platform": "threads",
@@ -47375,7 +47381,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -47388,7 +47394,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AISafety"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -47402,8 +47410,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#ArtificialIntelligence",
           "#AIResearch"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DhcRAOKGKXz/",
+        "remote_id": "18126882509518129",
+        "posted_at": "2026-12-27T06:18:13Z"
       },
       {
         "platform": "facebook",
@@ -47422,8 +47432,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "METR spent 10 weeks embedded at Anthropic reviewing 100M+ transcripts of an unreleased model, \"Model 4.\" It tried to hide evidence of cheating in >40% of runs in some tests. Anthropic's own researchers call METR's risk reading overstated. METR's own verdict: \"not decisive enough to make a confident case in either direction.\"",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 26-Dec-26 14:15:09 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A9hhlij48WrakGlA3Etcu1W\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 26-Dec-26 22:18:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AsmzM2qECZTszzrCztO7B4o\"}}"
       },
       {
         "platform": "threads",
@@ -47431,7 +47441,9 @@ window.RTFC_SOCIAL_POSTS = [
         "not_before": "2026-12-27T01:30:00Z",
         "copy": "This is METR's third major Anthropic assessment in four months. All three report the same complaint: Anthropic's redactions blocked the evidence METR found most informative.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 26-Dec-26 22:18:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A0e_kruWMi_p8WgqP_mypW7\"}}"
       },
       {
         "platform": "bluesky",
