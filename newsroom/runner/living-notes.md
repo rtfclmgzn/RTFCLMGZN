@@ -1010,3 +1010,16 @@
   the domain string a third time, so whoever looks at this either exempts `newsroom/runner/*.md` from
   the hardcode scan or adopts a convention (e.g. "the site's own domain" instead of the literal string)
   for describing this exact class of bug in future log entries.
+
+- **2026-12-27T17:15:00Z** (reference-desk cycle): a live-URL verification gotcha, worth knowing before
+  it causes a false "the deploy broke a page" report. `curl -s -o /dev/null -w "%{http_code}" -L --max-redirs 0 <url>`
+  returned a flat `404` for a page that was actually live and correctly rendering (confirmed seconds later
+  by a plain `curl -s -D -` on the same URL, which showed a clean `200`). The `-L` plus `--max-redirs 0`
+  combination is self-contradictory -- `-L` asks curl to follow redirects, `--max-redirs 0` then caps the
+  allowed follows at zero -- and curl's behavior on that combination is not "ignore `-L`," it returns a
+  synthetic failure code instead of the real one. Re-ran with just `curl -s -o /dev/null -w "%{http_code}"`
+  (no `-L`, no `--max-redirs`) and got the true status. §5 step 7 of `cycle-runbook.md` only checks for the
+  cache-buster number in the homepage body, which this cycle did successfully -- the false-404 only showed
+  up because this cycle additionally spot-checked the new article's own URL directly. Future cycles doing
+  the same extra check: don't combine `-L` with `--max-redirs 0`; either use `-L` alone (follows and reports
+  the final real status) or omit both flags entirely for a direct, unambiguous status check.
