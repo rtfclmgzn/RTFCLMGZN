@@ -21,7 +21,7 @@
 // bottom of the page, because a directory that does not say when it was last
 // checked is asking the reader to trust it blindly.
 window.RTFC_EXTENSIONS_META = {
-  updated: "2026-12-15",
+  updated: "2026-12-28",
   cadence: "Re-verified weekly by the newsroom's evolution run.",
   note: "Every link points at the maker's own site. No pricing is printed: in this industry a printed price is a future lie, so the link is the truth."
 };

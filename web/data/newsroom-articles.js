@@ -133922,7 +133922,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
     },
     {
       "type": "p",
-      "text": "The gap the IPO was supposed to close is the one between what SB Energy has built and what it has promised. The company's only operating data center is a ++50-megawatt++ site in Austin, Texas, that only just started running. The Ohio campus, in Piketon, is planned at **8 gigawatts** across 17 buildings -- roughly 160 times the size of the one facility SB Energy actually has experience operating.",
+      "text": "The gap the IPO was supposed to close ==is the one between what SB Energy has built and what it has promised==. The company's only operating data center is a ++50-megawatt++ site in Austin, Texas, that only just started running. The Ohio campus, in Piketon, is planned at **8 gigawatts** across 17 buildings -- roughly 160 times the size of the one facility SB Energy actually has experience operating.",
       "citation_urls": [
         "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
       ]
@@ -134123,6 +134123,11 @@ window.RTFC_NEWSROOM_ARTICLES = [
         "name": "Gate",
         "agent": "claude-runner",
         "note": "Approved for publication. Synthesis tier, 3 components (ledger, timeline, compare) plus one pull quote across 3 sources describing the same underlying Bloomberg report, cross-referenced against this newsroom's own prior Nscale coverage. Kept the pause itself attributed throughout rather than stated as confirmed fact."
+      },
+      {
+        "name": "Ink layer catch-up",
+        "agent": "claude-runner",
+        "note": "ink layer applied 2026-12-28: added one highlight marker to existing body prose per §3b+; no wording changed."
       }
     ],
     "gate": {
@@ -134235,7 +134240,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
     },
     {
       "type": "p",
-      "text": "Liability works the same way the agent chain does: by role, not by category. The paper rejects what it calls \"standardised or blanket liability for every harmful output,\" and holds that a company cannot point to the AI as the reason it isn't responsible -- nor to the opacity of its own model, since it says a firm can't escape responsibility just because outputs are hard to explain. Where responsibility actually lands depends on who controlled the decision: the original model developer, a company that fine-tunes or rebrands the model, or the business that deployed it -- with firms that \"substantially change\" a system taking on the same obligations as the original provider.",
+      "text": "Liability works the same way the agent chain does: by role, not by category. The paper rejects what it calls \"standardised or blanket liability for every harmful output,\" and holds that ==a company cannot point to the AI as the reason it isn't responsible== -- nor to the opacity of its own model, since it says a firm can't escape responsibility just because outputs are hard to explain. Where responsibility actually lands depends on who controlled the decision: the original model developer, a company that fine-tunes or rebrands the model, or the business that deployed it -- with firms that \"substantially change\" a system taking on the same obligations as the original provider.",
       "citation_urls": [
         "https://www.theweek.in/wire-updates/business/2026/12/25/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda.html"
       ]
@@ -134338,6 +134343,11 @@ window.RTFC_NEWSROOM_ARTICLES = [
         "name": "Gate",
         "agent": "claude-runner",
         "note": "Approved for publication. Synthesis tier, 2 components (flow, compare) plus one pull quote across 3 independent_reporting sources, treating an explicitly non-final government draft with the hedging that status requires and crediting the industry framework that preceded it."
+      },
+      {
+        "name": "Ink layer catch-up",
+        "agent": "claude-runner",
+        "note": "ink layer applied 2026-12-28: added one highlight marker to existing body prose per §3b+; no wording changed."
       }
     ],
     "gate": {
@@ -134412,7 +134422,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
     },
     {
       "type": "p",
-      "text": "The default mode, \"Ask every time,\" requires a passkey approval -- Face ID, Touch ID, or your device's screen lock -- before each sign-in. Anthropic encrypts that stored password in two layers with **AES-256-GCM**, using a key tied to your own passkey that Anthropic itself says it does not hold. Switch a site to \"Always allow,\" and Claude can sign in without asking in most cases, including during unattended scheduled tasks and Claude Duet's background runs -- but the price is that Anthropic now holds the decryption key for that password.",
+      "text": "The default mode, \"Ask every time,\" requires a passkey approval -- Face ID, Touch ID, or your device's screen lock -- before each sign-in. Anthropic encrypts that stored password in two layers with **AES-256-GCM**, using a key tied to your own passkey that Anthropic itself says it does not hold. Switch a site to \"Always allow,\" and Claude can sign in without asking in most cases, including during unattended scheduled tasks and Claude Duet's background runs -- but ==the price is that Anthropic now holds the decryption key for that password==.",
       "citation_urls": [
         "https://www.igeeksblog.com/claude-saved-logins-iphone-mac/"
       ]
@@ -134553,6 +134563,11 @@ window.RTFC_NEWSROOM_ARTICLES = [
         "name": "Gate",
         "agent": "claude-runner",
         "note": "Approved for publication. Synthesis tier, 2 components (compare, timeline) plus one pull quote across 3 sources including Anthropic's own documentation, giving the reader a clear action (check which sites are set to 'Always allow') rather than just describing the feature."
+      },
+      {
+        "name": "Ink layer catch-up",
+        "agent": "claude-runner",
+        "note": "ink layer applied 2026-12-28: added one highlight marker to existing body prose per §3b+; no wording changed."
       }
     ],
     "gate": {

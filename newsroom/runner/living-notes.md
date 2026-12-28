@@ -1,345 +1,5 @@
 # Living Notes — operational lessons for future runs
 
-- **2026-10-07T17:20:33Z** (newsroom cycle): `web/data/social-posts.js`'s own
-  header comment (line 2) contains a literal `posts[]` -- a naive merge script
-  doing `src.indexOf('[')` to find the start of the `window.RTFC_SOCIAL_POSTS =`
-  array finds that comment's `[` first and parses garbage. `newsroom-articles.js`
-  and `buzz.js` don't have this problem (no stray `[`/`]` in their header
-  comments), so a script that works against those files will silently break
-  against this one. Fix: anchor the search on the literal assignment text
-  (`indexOf('RTFC_SOCIAL_POSTS = [')`), not a bare bracket search.
-
-
-- **2026-10-07T17:20:33Z** (newsroom cycle, same run): `verify_covers.py check`'s
-  90-day perceptual-near-duplicate detector caught a real near-miss worth noting
-  for future generated art: an abstract-glow prompt for a biology/cell story
-  ("translucent membrane, glowing internal structures... deep blues and warm
-  gold") rendered close enough to an unrelated prior article's generated cover
-  to FAIL the check, even though the prompts shared no explicit wording. Fully
-  abstract/glow-style generation prompts appear to collapse toward a smaller
-  visual space than concrete-scene prompts do; switching to a concrete scene
-  (a lab researcher at a cryo-electron microscope) cleared the check on the
-  first try. Worth defaulting to concrete scenes over abstract glow art when
-  prompting `generate-image`, not just when `pick` is exhausted.
-
-
-- **2026-10-07T17:20:33Z** (newsroom cycle, same run): `verify_covers.py pick`
-  reproduced the same library-exhaustion mismatch this log has tracked since
-  2026-08-26 for all three of this cycle's stories (a teen-safety story, a
-  biology-funding story, a cybersecurity story) -- top candidate was the same
-  surgical-suite image regardless of `--subjects` keywords. Generated fresh
-  art for all three ($0.18 total) rather than ship a mismatch.
-
-
-- **2026-10-07T21:32:00Z** (newsroom cycle): `WebFetch` on a live aggregator
-  page (Techmeme's front page, fetched twice at different offsets) produced at
-  least one headline cluster this cycle could not independently corroborate
-  after a direct follow-up search: a claimed "GPT-6 ChatGPT Intelligent UI"
-  rollout with interactive charts/buttons/forms, attributed to an
-  `openai.com/index/gpt-6-for-everyone/` URL that returned HTTP 403 when
-  fetched directly. Independent search turned up GPT-6's actual (narrower,
-  limited-rollout) status and ChatGPT's existing interactive-charts feature,
-  but nothing matching the "Intelligent UI" framing or that URL. Dropped the
-  story rather than publish on an unconfirmable aggregator summary. Separately,
-  two more Techmeme-summarized items this cycle (a SpaceX $40B/Apollo Nvidia-
-  chip financing deal; Musk's Terafab project "ruling out" a TSMC role) also
-  failed independent verification on follow-up search -- the first found no
-  corroborating report at that figure, the second found TSMC's actual comments
-  were skeptical-but-not-a-refusal and Bloomberg's actual reporting was about
-  equipment-supplier outreach, not a ruled-out TSMC role. General lesson: a
-  single quick-fetch pass over an aggregator's homepage is a discovery tool for
-  finding *that* a story exists, not a citable source for its specifics --
-  always re-verify the aggregator's own framing and any URL it supplies with an
-  independent search or a second direct fetch before using either in a
-  published article or a Buzz card. This is why this cycle's Buzz additions
-  (2 cards) came in under the usual 3-6 range: two other Techmeme-sourced
-  candidates were dropped at this same verification step rather than published
-  on an unconfirmed basis.
-
-
-- **2026-10-07T21:32:00Z** (newsroom cycle, same run): found and corrected a
-  real, live pricing error on the Scoreboard, unrelated to anything this cycle
-  set out to check. Claude Sonnet 5.5's row had read `pin:3, pout:15` since the
-  2026-10-01 pulse scan, but Anthropic's own pricing page
-  (anthropic.com/claude-haiku-5-5, fetched directly while researching this
-  cycle's Haiku 5.5 piece) states Sonnet 5.5's rate is "unchanged" at $2/$10
-  per million tokens alongside this week's cache-read cut -- not $3/$15.
-  Corrected the row per the standing rule that a number no longer matching its
-  source gets corrected, not defended (full reasoning recorded in the
-  Scoreboard's own `basisNote`). Worth a dedicated look at where the original
-  $3/$15 figure came from on 2026-10-01, since nothing in this cycle's research
-  turned up a prior Anthropic announcement actually stating that price --
-  it may have been a transcription error from that scan, not a since-reversed
-  real price change.
-
-
-- **2026-10-08T01:38:21Z** (newsroom cycle): a `WebFetch` pass over Techmeme's
-  front page this cycle produced an unusually high failure rate on independent
-  verification -- roughly 15 of the ~20 candidate headlines it surfaced did not
-  hold up on a direct follow-up search, well above the one-or-two-per-cycle rate
-  prior entries (2026-10-07T21:32:00Z above) have logged. Specific failures:
-  a claimed GPT-6 "Intelligent UI" rollout (no matching OpenAI announcement or
-  independent coverage found anywhere); a claim that Musk's Grok "routes" tasks
-  to Claude Opus, Midjourney, and Suno (no source at all -- the search that
-  produced this may have conflated a third-party multi-model API gateway's own
-  marketing with a Grok feature); a Google "Playground"/Unity "Spark" AI game-
-  maker (neither product name resolved to anything real); Mecka AI's "$60M
-  Series B" and Keyu Tian's "stealth world-model lab" funding figures, both of
-  which turned out real but materially different on direct search (Mecka's
-  $60M was actually a Series A + follow-on from June, not a Series B, and the
-  Sequoia $500M-valuation story that prompted the search was itself three weeks
-  stale, from Sept. 11; Tian's raise is "tens of millions" at a $200M valuation
-  per Chinese-language sources, not the specific $30M figure); a Sriram
-  Krishnan "$500M fund" (no trace at all -- the $500M figure in search results
-  was actually "$500 billion," referring to Stargate); and a Meta "Watermelon"
-  model "targeting October" that traced back to an August 24-30 leak, not
-  anything from this week. Lesson, extending the 2026-10-07T21:32:00Z entry:
-  the aggregator-noise problem isn't rare or occasional -- on a slow-ish news
-  day it can be the majority of what an aggregator sweep surfaces, and the
-  failure modes are varied enough (wrong date, wrong number, wrong company,
-  outright fabricated-sounding claim with zero source) that no single check
-  catches them all. Budget real search time to verify EVERY aggregator
-  headline independently before treating it as a candidate, not just the ones
-  that feel surprising.
-
-
-- **2026-10-08T01:38:21Z** (newsroom cycle, same run): a candidate this cycle
-  drafted toward ("California subpoenas OpenAI... dragnet widens") turned out
-  to already be published under slug `california-subpoenas-openai-rogue-
-  agents-dragnet-widens` (2026-10-03T14:44:33Z) -- caught only because this
-  cycle grepped existing slugs for keywords from the candidate BEFORE drafting,
-  per runbook §2's instruction to check `web/data/newsroom-articles.js` first.
-  The near-miss: the underlying Techmeme/search hit read as fresh (a subpoena
-  "Oct. 1" framing) and nothing about it screamed "already covered" without
-  that grep step. Reinforces that the slug/title/publishedAt grep in §2 is not
-  a formality to skip when a story feels novel -- it is exactly how a 5-day-old
-  already-published story gets caught before tokens are spent drafting it.
-
-
-- **2026-10-08T17:15:47Z** (newsroom cycle): another aggregator-noise instance,
-  extending the 2026-10-07T21:32:00Z and 2026-10-08T01:38:21Z entries. A
-  Techmeme summary attributed to VentureBeat/Bloomberg/The Verge described a
-  "Gemini at Work 2026" event where Google shipped a "universal Gemini agent"
-  handling "multiday workflows" and -- per a single outlet, RuntimeWire --
-  routes tasks to Claude. Direct searches for "Gemini at Work 2026", for the
-  VentureBeat/Bloomberg coverage by name, and for the Claude-routing claim
-  specifically all came back empty or contradictory: what does exist is
-  Google's real Gemini Enterprise platform (formerly Agentspace), which
-  integrates with Microsoft 365/Slack/Salesforce/SAP but has no corroborated
-  claim anywhere of routing work to a competitor's model. Dropped the
-  candidate entirely (no article, no Buzz card) rather than publish on an
-  unconfirmed basis. Separately verified a second candidate from the same
-  Techmeme sweep, Scott Aaronson's "Mathocalypse" post on AI labs testing
-  cryptographic protocols, the opposite way: his own blog post couldn't be
-  located or fetched directly (scottaaronson.blog's URL structure didn't
-  resolve via search), but his direct quote ("important cryptographic
-  protocols and primitives") and the post's title/date were corroborated by
-  an independent secondary outlet (Startup Fortune) that had apparently read
-  the primary post -- used in this cycle's research piece, attributed to that
-  secondary report rather than implying a primary link, per the compliance
-  rule on quotes not verbatim-sourced to a primary post. Lesson: the same
-  aggregator sweep can produce one claim that's pure noise and one that's
-  real-but-only-secondarily-verifiable in the same batch; the fix in both
-  cases is the same (verify independently, attribute honestly to whatever
-  tier of source you actually reached), not a blanket accept or reject of
-  Techmeme-sourced leads.
-
-- **2026-10-09** (reference-desk cycle): `verify_covers.py` and the §4c Instagram portrait-crop step both silently degrade when Pillow isn't installed (`pip install Pillow` -- not pre-installed on this runner, confirmed by `python3 -c "import PIL"` failing cold) -- `verify_covers.py check` just skips perceptual near-dup detection with a WARN rather than failing, and the portrait crop would have to be skipped-and-reported per cycle-runbook.md §4c step 3's own fallback language. `pip install --quiet Pillow` worked cleanly and cost nothing; worth running it unconditionally at the start of any cycle doing cover or social-image work rather than discovering the gap mid-step and reporting a skip. Separately, confirmed two already-documented patterns recur exactly as logged: `verify_publish_surface.py` still blocks `newsroom/reference-desk-log.md` (same fix: standalone commit, per the 2026-08-17/08-31 entries above), and a concurrent breaking-scan bumped `web/index.html`'s cache-buster to the identical value this cycle had already computed, auto-resolving as identical hunks on rebase (per the 2026-08-19/23 entries above).
-
-- **2026-10-09T20:41:26Z** (newsroom cycle): a new wrinkle on the aggregator-noise pattern this file has tracked since early October -- this time the story itself was real, but one fact inside a `WebFetch` summary of it was inverted. Techmeme's own page, fetched and summarized this cycle, described the AI-agent tool behind the AI-linked South Korean bank breaches (ARTEX) as having gone "closed-source" after the attacks. CrowdStrike's own Oct. 7 blog post, and three other independent outlets found on direct search, all describe the opposite: ARTEX is a newly-*open*-sourced tool (AGPL-3.0, on GitHub since July 26, published by an "Autumn-27" account) -- nothing about it closed. The underlying campaign, the affected banks, and the timeline were all confirmed accurate; only this one directional fact was flipped. Lesson: "does this story exist" and "is this specific fact in the fetch summary correct" are two different checks, and passing the first doesn't excuse skipping the second -- a `WebFetch` summary of an aggregator page is a paraphrase of a paraphrase, and paraphrase errors don't announce themselves as more or less suspicious than the facts around them. Treat every discrete factual claim inside a fetch summary (not just the headline-level "is this real") as needing its own verification pass before it goes in a published article.
-
-- **2026-10-10T01:36:12Z** (newsroom cycle): extending the aggregator-noise
-  pattern this file has tracked since early October -- today's Techmeme sweep
-  surfaced several headline-level claims that collapsed on direct follow-up.
-  "Nvidia committed $1B over five years to US science" turned out to conflate
-  two unrelated things: a January 2026 Nvidia/Eli Lilly drug-discovery lab
-  deal and a June 2026 Japan/US $500M-each Genesis Mission science pledge --
-  no source anywhere ties a $1B, five-year figure to Nvidia specifically.
-  "Nuvacore raising at a $2.5B valuation" and "SoftBank/Genesis Mission $2.4B
-  pledge" both had the headline fact (a raise, a pledge) real but the
-  specific dollar figure unconfirmable on direct search. "A man charged
-  alongside Super Micro's co-founder pleaded guilty" couldn't be confirmed
-  either -- the most recent court record found was an April 2026 not-guilty
-  plea with a November 2 trial date, no guilty plea for any of the three
-  defendants turned up. All four were dropped rather than published or
-  added to Buzz. Separately, "Flock Safety offered buyouts to 270 employees"
-  -- the exact figure in Techmeme's own one-line summary -- does not appear
-  in any underlying report; the real, well-corroborated story is a voluntary
-  buyout program open to Flock's roughly 1,500 employees, triggered by 90+
-  cities dropping its cameras in August. Used the real, sourced framing on
-  the Buzz card instead of the unconfirmed headline number. Lesson,
-  consistent with every entry in this pattern since 2026-10-07: a number
-  that rides along in an aggregator's own one-line summary needs the same
-  independent check as a number in the underlying article -- summaries
-  invent precision at roughly the same rate the underlying stories do.
-
-- **2026-10-10T16:02Z** (newsroom cycle): independently re-confirmed two of the
-  2026-10-10T01:36:12Z entry's dropped leads as still unconfirmable on a fresh
-  search a few hours later -- "Nuvacore raising at a $2.5B valuation" (only a
-  July 2026 Series A with a blank valuation field turns up on direct search)
-  and "Super Micro co-founder pleaded guilty" (the only court record found is
-  an April 2026 *not-guilty* plea with a Nov. 2 trial date). Dropped both
-  again rather than reuse the earlier cycle's finding uncritically. Separately
-  caught a third, new instance of the same pattern: one aggregator (Techmeme's
-  WebFetch summary) gave Ramp's in-talks funding round as "$1.85 billion
-  at $60B," but direct search across five independent outlets (Bloomberg via
-  pymnts/thenextweb/dealroom/kucoin/cryptobriefing) consistently puts it at
-  "roughly $1 billion at $60B" -- used the corroborated figure, not the
-  WebFetch summary's. The image-library mismatch pattern (§4 of the runbook)
-  also reproduced for all three of this cycle's sections at once (Markets,
-  Policy, Ethics) -- `verify_covers.py pick` returned the same two candidates
-  (a silicon-wafer wallpaper, a surgical-arms photo) regardless of section or
-  subject keywords tried, confirming the pool is now effectively exhausted
-  across sections, not just the Policy/Markets ones prior entries flagged.
-  Generated fresh art for all three ($0.18 total) rather than ship a mismatch.
-
-- **2026-10-11T01:10Z** (newsroom cycle): extending the aggregator-noise
-  pattern this file has tracked since early October -- today's sweep
-  surfaced five distinct leads that each failed independent verification
-  for a different reason, all from the same Techmeme front-page pass. A
-  claimed Sen. Sanders call for "criminal prosecution of AI CEOs" over the
-  Anthropic Philadelphia false-tip incident: direct search found only his
-  earlier, broader August letter urging a development pause, nothing about
-  prosecution. A Gary Marcus "recall open-ended AI agents" post this week:
-  could not be located at all, despite Marcus being a real, frequently
-  quoted critic on exactly this topic -- the specific claim appears to be
-  the aggregator's own gloss, not a real post. A Nikkei-sourced claim that
-  Synopsys is exploring chip-design partnerships with Chinese AI labs: one
-  secondary outlet (Crypto Briefing) explicitly contradicts it, saying
-  Synopsys made no such announcement and the claim traces to a single X
-  post. A CMS Medicare Slack workspace with 1,700 members where Microsoft
-  and OpenAI "shape AI policy": no trace anywhere on direct search; the
-  closest real things are CMS's unrelated Health Technology Ecosystem
-  pledge program and ordinary vendor health-AI products. And an Nvidia-
-  backed Reflection AI "in talks to acquire or invest more" lead that
-  looked current on Techmeme's front page turned out, on direct search, to
-  be a stale restatement of a March 2026 funding-talks report (a $2.5B
-  raise at a $25B pre-money valuation) -- not a fresh Oct. 10 development.
-  All five were dropped from the article slate and from Buzz. Lesson,
-  consistent with every entry in this pattern since 2026-10-07: a
-  Techmeme-surfaced claim needs its own independent search before it's
-  usable anywhere, even a Buzz card -- and "this sounds like something a
-  real critic/outlet would say" is not a substitute for finding the actual
-  post or report. Separately, confirmed two already-documented patterns
-  recur exactly as logged: `verify_publish_surface.py` still blocks
-  `newsroom/runner/cycle-runbook.md` and `living-notes.md` themselves (same
-  fix: standalone `runbook:`-prefixed commit, per the 2026-08-17/08-31
-  entries above), and Pillow is still not pre-installed on this runner
-  (`pip install --quiet Pillow` fixed it again, cost nothing).
-
-- **2026-10-12** (weekly evolution): Scoreboard scan caught Claude Haiku 5.5 score appearing (null→43) five days after its Oct 7 release. Extensions verification caught Claude docs URL change (docs.claude.com→platform.claude.com/docs); site_guard's "DeepSeek V4 Pro 0813 scored but no entities.js entry" warning needed a separate entities.js row despite regex already matching via optional group—the guard's substring test doesn't credit regex-only matches. Grid enrichment (power/chips/since/capex primary-source research) and dictionary growth deferred this run—both within "up to N" allowance but worth prioritizing in future evolutions.
-
-- **2026-10-12T01:40Z** (newsroom cycle): two findings worth recording. First,
-  `agents/social/post_social.py --live` is NOT in a credentials-missing
-  dry-run state on this runner the way `agents/social/.secrets.json`'s
-  absence from the repo would suggest -- it picked up real credentials from
-  somewhere outside the repo and actually posted live to Threads and Bluesky
-  this cycle (both returned real post URLs). X failed on all attempts with
-  HTTP 403 "Your account is temporarily locked. Please log in to
-  https://x.com to unlock your account." -- not a missing-credentials skip,
-  an actual account lock the dispatcher cannot self-heal. Worth a human
-  checking the X account directly; the dispatcher will keep retrying and
-  failing until someone does. Second, the same run sat in real anti-burst
-  cooldowns (up to 234s) between same-platform posts -- this is the
-  dispatcher's own by-design rate limiting (visible in
-  `social_dispatch_log.txt`'s "anti-burst cooldown" lines), not a hang, but
-  it means `post_social.py --live` can legitimately run several minutes past
-  the point a cycle's other work is done; don't mistake the `nanosleep`
-  wchan for a stuck process if you check on it mid-run.
-
-- **2026-10-12T01:40Z** (newsroom cycle, separate finding): this cycle's
-  Techmeme sweep surfaced a claim ("Nvidia and Reflection AI in talks to
-  acquire/invest more") that is the exact same stale lead the
-  2026-10-11T01:10Z entry above already found and dropped -- it traces to
-  the same March 2026 $2.5B-at-$25B funding-talks report, still being
-  recirculated by aggregators as if new seven months later. Dropped again
-  without re-litigating. Separately, this cycle's Decart-related research
-  surfaced a genuine (not aggregator-noise) factual conflict worth flagging
-  for pattern-recognition: SiliconANGLE's October 11 report calls Decart an
-  "Israeli-founded startup" while BigGo Finance's write-up of the identical
-  WSJ scoop calls it a "San Francisco startup" -- both are defensible
-  (US-incorporated company, Israeli founders), but neither outlet states
-  which, and the published article had to reconcile this explicitly rather
-  than silently pick one. A separate Neolix/robovan fleet-size claim
-  ("27,000" per one Techmeme summary) also didn't survive direct search --
-  real reporting puts Neolix's own fleet at 10,000-17,000 depending on the
-  date of the count, with a rival (Zelos) separately claiming 25,000+ -- the
-  27,000 figure appears to be nobody's actual claim, just a garbled
-  aggregator blend. Used the Buzz card to state only the confirmed facts
-  (Shenzhen's March nighttime-delivery policy, Neolix's own pivot statement)
-  and skipped the disputed fleet number entirely rather than picking a side.
-
-- **2026-10-12T19:40Z** (newsroom cycle): `render_smoke.py` (run for the first time
-  in a while on this runner -- required installing both `pip install playwright`
-  and `python3 -m playwright install chromium --with-deps`, neither pre-installed)
-  flagged one pre-existing crash this cycle did not cause and did not touch:
-  `article/jacob-coxon-anthropic-resignation-ai-extinction-risk-hubinger-hinton`
-  renders a crash screen. The record itself looks complete (has `pipeline.gate`,
-  all expected top-level fields, `format:"synthesis"`) so this is not the
-  missing-gate-block failure mode Law 2 already covers -- something else in this
-  specific record's body is tripping an unguarded renderer read. A quick manual
-  Playwright check against a plain static server (not render_smoke's own SPA-aware
-  server) only surfaced a 404-resource console message, not the real in-app error,
-  so the actual root cause is still unisolated. Flagging rather than fixing blind:
-  whoever picks this up next should reproduce with render_smoke's own server setup
-  (or `page.on("pageerror")` against the real dev server) to get the actual stack,
-  then decide whether it's a renderer gap (new check needed, Law 7) or a bad field
-  in this one record (fix the record). Separately: Pillow was also not pre-installed
-  this cycle (`pip install Pillow` fixed it, consistent with prior entries).
-
-- **2026-10-13T03:26Z** (newsroom cycle): root-caused the
-  `jacob-coxon-anthropic-resignation-ai-extinction-risk-hubinger-hinton` render_smoke
-  failure the 2026-10-12T19:40Z entry above left open. **It is a false positive in
-  `render_smoke.py` itself, not a bad record and not a renderer bug.** The script's
-  crash-detection `PROBE` does `h.textContent.indexOf('didn') >= 0` against the
-  article's own `<h1>` (the rendered title) -- meant to catch the real crash markup's
-  exact text, `<h1>This page didn’t render</h1>` (app.js line ~8440, curly
-  apostrophe U+2019). This article's own real, correctly-rendered title legitimately
-  contains the word "didn't" (straight apostrophe U+0027) as ordinary prose -- "His
-  former colleague didn't dispute it" -- which the loose substring match also matches.
-  Reproduced definitively with a standalone Playwright script reusing render_smoke's
-  own `serve()`/PORT and its exact visit sequence (RTFC_ARTICLES+LIVE+NEWSROOM+
-  RESEARCH+GUIDES concatenated, settle=140ms): the article renders its full, correct
-  body with zero console/pageerror output every time; `crashed` still flips `true`
-  purely because of the headline text. A standalone single-page visit to the same URL
-  (no preceding navigations, longer settle) also renders cleanly, which is why an
-  isolated check looked fine while the full-sequence run kept failing -- not a
-  flaky race, a deterministic string match on legitimate content. Did NOT fix
-  `render_smoke.py` -- Law 6 and the runbook's own §0b line ("Never edit
-  `newsroom/quality/*` to make a check pass") forbid it even though the fix is a
-  one-line, high-confidence change. Recorded here instead, left failing for the
-  owner: change the PROBE's crash test to match the exact phrase `didn’t render`
-  (or check for the `.back` link + absence of real body content) instead of the bare
-  substring `didn`, which will false-positive on any future headline containing
-  "didn't," "wasn't," or similar. This also means the article's own `pipeline`
-  record and content do NOT need investigation -- the earlier entry's open question
-  is resolved as "check bug," not "record bug."
-
-- **2026-10-13T18:03:41Z** (newsroom cycle): `verify_covers.py pick`'s scoring
-  function gives any never-used library image a flat `age_bonus` of 5, which
-  beats every previously-used-but-now-clean image (capped below 4 until 360
-  days post-use) regardless of actual subject or section match. This is why
-  the same generic `art-073-surgical-suite-dual-robot-arms` topped the pick
-  for all three of this cycle's completely different stories (Markets,
-  Robotics, Health) -- confirmed by reading `score()` in
-  `newsroom/runner/verify_covers.py` directly, not just inferred from
-  behavior. For Health/Robotics it had a real `best_for_sections` match (so
-  the high score was structurally explainable, just visually wrong for a
-  non-surgical story); for the Markets query it had zero section or subject
-  overlap and still won purely on the flat unused-bonus, meaning no
-  currently-clean Markets-tagged image in the library currently outscores it.
-  This generalizes the library-thinness pattern 2026-09-28/09-29 already
-  logged for Policy/Markets/Frontier to Robotics and Health as well, and adds
-  a root cause: it isn't only that the library is thin on a given section,
-  it's that an unused-but-poorly-matched image is mechanically favored over a
-  well-matched once-used one. Did not fix the scorer (Law 6, and §0b's "never
-  edit `newsroom/quality/*`" doesn't even strictly cover this file, but the
-  same spirit applies to any check/tool an agent didn't author this cycle);
-  generated fresh covers for all three articles instead. A real fix would
-  weight section/subject match more heavily than recency, or cap the
-  never-used bonus at or below what a long-unused-but-matched image can
-  reach -- worth a dedicated pass, left here for whoever picks it up.
-
 - **2026-10-13T21:35Z** (newsroom cycle): a sharper version of the "verify
   search-surfaced claims independently" lesson this file has logged repeatedly
   since 2026-10-07 -- this time the fabrication wasn't a stale date, it was a
@@ -1023,3 +683,52 @@
   up because this cycle additionally spot-checked the new article's own URL directly. Future cycles doing
   the same extra check: don't combine `-L` with `--max-redirs 0`; either use `-L` alone (follows and reports
   the final real status) or omit both flags entirely for a direct, unambiguous status check.
+
+- **2026-12-28** (weekly evolution): found, and fixed in this run, a widespread version of the
+  stale-"log to P0" problem the 2026-12-15T13:05:00Z entry above first flagged for just two
+  social agent specs. A repo-wide grep for "P0" logging instructions turned up TEN agent spec
+  files still telling the agent to hand-write its own usage-ledger row -- `agents/magazine/
+  MAGAZINE-STANDARD.md`, `curation-editor.agent.md`, `layout-production.agent.md`, `agents/
+  social/article-export.agent.md`, `social-posting.agent.md`, `agents/oversight/
+  standards-editor.agent.md`, `agents/review/editorial-review.agent.md`, `agents/email/
+  daily-digest.agent.md`, `newsletter-editor.agent.md`, and the shared `agents/_shared/
+  publishing-cadence.md` (read by every daily-run slot). This isn't theoretical: the ledger
+  itself shows four `measured:"estimated"` rows from the magazine pipeline dated 2026-12-26 --
+  three days before this run -- meaning the magazine chain is still actively hand-writing rows
+  today, the exact Law 3 failure mode. Rewrote all ten to state the work in the agent's own run
+  summary instead and point at `log_usage.py`/Law 3 by name. Unverified whether any agent
+  actually reads these specs closely enough for the fix to stick without a mechanical check
+  (Law 7's own third step) -- worth a `site_guard.py` addition that flags any ledger row with
+  no `run:` tag and a `measured` value other than `"metered"`/`"unmetered"` written after
+  2026-08-14, since that signature (no run tag + `measured:"estimated"`) is exactly what a
+  hand-written row looks like and nothing currently catches it automatically.
+
+- **2026-12-28** (weekly evolution): a ledger-audit method worth recording, since a raw
+  unmetered-row count is misleading on its own. Not every `measured:"unmetered"` row is the
+  silent-harness-failure problem Law 3 exists to catch -- most carry an explicit
+  `[agent step failure ...]` or `[agent step skipped ...]` marker in their own description,
+  meaning the run genuinely didn't do billable work (an auth outage, or the Dec 25 login-check
+  self-heal from commit `e85a7082` skipping the agent on a dead token) and was logged honestly.
+  Filtering those out, the actual "real work happened but the harness couldn't measure it"
+  pattern -- the one that froze the cost figure at $11.48 -- has exactly zero occurrences since
+  2026-11-08, across two outage episodes since (the Oct-Nov ~6-week login outage and a second
+  Dec 16-21 OAuth-revocation episode) that both produced 100%-explained unmetered rows instead.
+  Future ledger audits should grep each unmetered row's own description for "agent step" before
+  citing a raw percentage -- the trend that actually matters (silent, unexplained misses) is
+  flat at zero, not rising, even though the raw unmetered rate spikes visibly during any outage.
+
+- **2026-12-28** (weekly evolution): the Artificial Analysis Intelligence Index appears to have
+  moved to a new version (v5.1) sometime between the 2026-12-15 and 2026-12-28 evolution scans --
+  independent search confirmed Claude Opus 5.5's old top score (58) was "measured on an older
+  index version (v4.3)," explicitly flagging cross-version comparisons as unreliable. This
+  produced a uniform ~3-4 point drop across nearly every previously-scored row on this cycle's
+  Scoreboard re-scan (Fable 5.2 65->62, GPT-6.3 Astra 64->61, GPT-6.2 Sol 57->54, Haiku 5.5
+  37->34, Grok 4.7 35->34, Ergo 38->35, GPT-6 Luna 28->24, Muse Wonder/Wonder Full -4 each,
+  Qwen4-35B-A3B 25->24) -- consistent enough across unrelated labs to be a recalibration, not
+  independent per-model regressions. Lesson for the next scan: a batch of small, uniform drops
+  across many unrelated models is a version-bump signal, not a reason to second-guess the fetch;
+  conversely, don't apply a same-named model's score across a mode mismatch (e.g. the live board
+  showing "Xhigh" when this file records "default") just because a version bump is underway --
+  several rows (Gemini 4 Neon, Kimi K3.1 Pro, GLM-5.3-Flash, Muse Ember 1.1, Mistral Large 4)
+  were deliberately left unchanged this scan for exactly that reason, and still need a same-mode
+  reading next time.

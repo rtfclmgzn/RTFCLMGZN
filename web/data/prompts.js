@@ -20,7 +20,7 @@
 // Maintained by the weekly evolution run: new entries as techniques prove out,
 // and anything that stops working gets removed rather than left to rot.
 window.RTFC_PROMPTS_META = {
-  updated: "2026-12-15",
+  updated: "2026-12-28",
   cadence: "Reviewed weekly; prompts that stop working are removed, not left to rot."
 };
 
@@ -112,7 +112,11 @@ window.RTFC_PROMPTS = [
       { title:"Design the check, not just the fix", use:"Make a fix permanent.",
         needs:"Any model.",
         why:"Every recurring bug is a missing check. This converts an incident into an invariant — the only way a system actually learns.",
-        text:"We just fixed this problem: <WHAT BROKE AND WHAT WE CHANGED>.\n\nNow make it permanent:\n1. Where else in this system could the same class of mistake exist right now? Be specific.\n2. What automated check would have caught it BEFORE it reached a user — a test, a linter rule, a CI step, a schema constraint?\n3. Write that check.\n4. Prove it works by describing exactly how it fails when the old bug is reintroduced.\n\nA fix with no check behind it is not finished." }
+        text:"We just fixed this problem: <WHAT BROKE AND WHAT WE CHANGED>.\n\nNow make it permanent:\n1. Where else in this system could the same class of mistake exist right now? Be specific.\n2. What automated check would have caught it BEFORE it reached a user — a test, a linter rule, a CI step, a schema constraint?\n3. Write that check.\n4. Prove it works by describing exactly how it fails when the old bug is reintroduced.\n\nA fix with no check behind it is not finished." },
+      { title:"Vet a new tool before you connect it", use:"Decide whether to give an MCP server, browser extension, or third-party integration access to your accounts.",
+        needs:"Any model; paste the tool's own docs or permissions page if you have it.",
+        why:"A tool's own pitch describes its benefits, never its blast radius. Asking what it can see, what it can act on, and what a compromise would let it do turns a one-line permission prompt into an actual decision.",
+        text:"I'm considering connecting <TOOL / MCP SERVER / EXTENSION> to <ACCOUNT OR SYSTEM>. Here's what I know about it: <PASTE DOCS, PERMISSIONS PAGE, OR DESCRIPTION>.\n\nTell me:\n1. Exactly what data or actions it can access, in plain terms — not what it says it needs, what the grant actually allows.\n2. What it could do if the tool itself were malicious or got compromised, not just misused by me.\n3. Whether it needs standing access, or could work with a scoped, revocable, or one-time grant instead.\n4. The single question I should ask the vendor that their own docs don't answer.\n\nEnd with a plain go/no-go recommendation and the one condition that would flip it." }
     ]},
 
   { cat:"Learn and decide with data", id:"data", icon:"▤",
