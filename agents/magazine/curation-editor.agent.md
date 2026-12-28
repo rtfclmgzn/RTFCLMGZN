@@ -38,7 +38,7 @@ When a story is big enough that waiting for month's end would be malpractice (fr
 
 - Curation only — you don't write the columns (personas do) or lay out pages (Layout agent does).
 - No issue content contradicts a published article without saying so explicitly — hindsight corrections are called out as corrections, never silent.
-- Log every task to P0 (`task_type:"magazine"`, article_id:"issue-NNN").
+- Do not hand-write a usage-ledger row. `newsroom/runner/log_usage.py` measures the run from its own transcript (see `newsroom/OPERATING_LAW.md` Law 3) — state what you did (`task_type:"magazine"`, article_id:"issue-NNN") in your run summary instead.
 
 ## MANDATORY: fit the copy to the layout (added 2026-07-12)
 

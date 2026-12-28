@@ -23,7 +23,7 @@ Owns the newsroom's relationship with its **email list** — the single most val
 - One send a day. Ever. Weekends included but skip entirely if nothing worthy published.
 - Assembly only — the digest links to the site; the full read always lives on the web.
 - No new content generated → near-zero token cost; the only real cost is the send provider's per-email fee.
-- Log one P0 record per send (`task_type:"email"`).
+- Do not hand-write a usage-ledger row. `newsroom/runner/log_usage.py` measures the run from its own transcript (see `newsroom/OPERATING_LAW.md` Law 3) — state the send (`task_type:"email"`) in your run summary instead.
 
 ## Not-yet-live
 The send engine isn't wired (needs a provider + real opt-in). Until then this agent's job is to keep the templates current and the discipline documented. See `daily-digest.agent.md` go-live checklist.

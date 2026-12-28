@@ -21,7 +21,7 @@ Turns the newsroom's reporting into **structured, checkable data**: the Scoreboa
 ## Hard rules
 - **Never invent or estimate a number to fill a cell.** Missing data is shown as missing — that honesty is the product.
 - Every datum traces to a primary or clearly-attributed source.
-- Keep all data files valid JS. One P0 usage record per run that touches a data file (`task_type:"data"`).
+- Keep all data files valid JS. Do not hand-write a usage-ledger row — `newsroom/runner/log_usage.py` measures the run from its own transcript (see `newsroom/OPERATING_LAW.md` Law 3); state what you touched (`task_type:"data"`) in your run summary instead.
 
 ## Cost
 Haiku. This is structured extraction and formatting — the textbook case for the budget tier (see the Right-tool-right-job guide). Escalate only if a genuinely ambiguous judgment call appears.

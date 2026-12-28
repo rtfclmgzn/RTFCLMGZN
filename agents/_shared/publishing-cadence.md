@@ -33,8 +33,8 @@ The winning AI publications (TLDR AI: 1.1M readers, one 8AM-ET email · The Rund
 2. Research sweep sized to the slot (flagship: broad; others: targeted "what broke since the last run").
 3. Full pipeline per DAILY-RUN.md for anything published — every stage, every slot, no shortcuts because a slot is "light."
 4. **Buzz Desk refresh every slot** (3–6 cards/day total across slots, retire >5 days — compliance-rulebook §7).
-5. Section pages, RSS, and usage-log updates ride every publish. Bump the `?b=` cache version in index.html once per run that changes any file.
-6. Log records to P0 per slot (`task_type` as usual). The /usage page is public — the cadence is visible proof the newsroom runs itself.
+5. Section pages and RSS ride every publish. Bump the `?b=` cache version in index.html once per run that changes any file.
+6. Do not hand-write a usage-ledger row. `newsroom/runner/log_usage.py` measures every run from its own transcript and appends the row after you exit (see `newsroom/OPERATING_LAW.md` Law 3) — a self-reported row with token counts you cannot see is the exact failure that froze the public cost figure for a month. State what you did per slot (`task_type` as usual) in your run summary; the /usage page is public, and it stays honest because the harness, not the agent, writes it.
 
 ## Story budget discipline
 

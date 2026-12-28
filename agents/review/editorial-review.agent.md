@@ -30,7 +30,7 @@ Review the last ~7 days of output (`web/data/live-articles.js`, `guides.js`, any
 
 - Weekly cadence only. One run, one pass, one notes update.
 - Read excerpts/structure, not every word of every piece — you're pattern-matching, not fact-checking (Verification owns facts).
-- Log exactly one P0 record per run: `task_type:"review"`, `agent:"editorial-review"`, `article_id:"system"`, with a templated description ("Weekly review: N pieces examined, X notes added, Y retired").
+- Do not hand-write a usage-ledger row. `newsroom/runner/log_usage.py` measures the run from its own transcript (see `newsroom/OPERATING_LAW.md` Law 3) — state the run (`task_type:"review"`, `agent:"editorial-review"`, `article_id:"system"`, "Weekly review: N pieces examined, X notes added, Y retired") in your run summary instead.
 
 ## Boundaries
 

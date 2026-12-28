@@ -31,7 +31,7 @@ Every article gets wave 1 (all platforms above, posted on the next dispatcher ru
 
 ## Images (Nano Banana / Gemini)
 
-Default: **reuse the article's cover art** — it exists, it's on-brand, it costs $0. Generate a bespoke social image (via `gen_image.py`, house style auto-applied) only when the cover genuinely doesn't work for the format (e.g. a square IG crop that loses the subject). Log any generation to P0.
+Default: **reuse the article's cover art** — it exists, it's on-brand, it costs $0. Generate a bespoke social image (via `gen_image.py`, house style auto-applied) only when the cover genuinely doesn't work for the format (e.g. a square IG crop that loses the subject). State any generation in your run summary (see Logging below) — do not hand-write a ledger row for it.
 
 ## Record schema (append/update per article in web/data/social-posts.js)
 
@@ -56,9 +56,9 @@ Statuses: `"ready"` (staged) → `"posted"` / `"failed"` (written by the dispatc
 - The dispatcher uses each platform's own official API directly. **Do NOT** integrate Ayrshare/Buffer/etc. — not cost-justified at this scale, and TikTok (their main selling point) is deferred anyway.
 - Credentials live in `agents/social/.secrets.json` (see `GO-LIVE.md` and `secrets.template.json`). A platform without credentials stays staged (`ready`) — dry-run is the default and the safe state.
 
-## Logging (mandatory — P0)
+## Logging (mandatory — in your run summary, never a hand-written ledger row)
 
-Log EVERY generation step to the usage ledger, tagged to the source `article_id`: copy generation (one record, `task_type:"social"`), each image generation (`task_type:"image"`), and fold the dispatcher's `SOCIAL_DISPATCH_SUMMARY` line (including its estimated X API spend) into the next cycle's ledger row. The true cost of "write an article AND distribute it everywhere" must be one visible number on /usage.
+**Do not hand-write a usage-ledger row.** `newsroom/runner/log_usage.py` measures the run from its own transcript and appends the row after you exit (see `newsroom/OPERATING_LAW.md` Law 3) — a self-reported row with token counts you cannot see is the exact failure that froze the public cost figure for a month. State EVERY generation step in your run summary instead, tagged to the source `article_id`: copy generation (`task_type:"social"`), each image generation (`task_type:"image"`), and the dispatcher's `SOCIAL_DISPATCH_SUMMARY` line (including its estimated X API spend). The true cost of "write an article AND distribute it everywhere" still needs to be one visible number on /usage — that's the harness's job to compute from what you reported, not yours to write directly.
 
 ## Boundaries
 

@@ -172,7 +172,7 @@ Run in the browser on `/read/<issue>` after a cache-busted reload:
 5. **Wire layouts** per rotation table; insert ads at §4 positions.
 6. **Run the audit** (§6); iterate until pass.
 7. **Founder page-by-page review**; revise by page number until sign-off.
-8. **Log everything to P0** (`task_type:"magazine"` / `"image"`); update the issue `ledger` so The Ledger page and `/usage` agree.
+8. **Do not hand-write a usage-ledger row.** The harness measures each run from its own transcript and appends the row after the agent exits (`newsroom/runner/log_usage.py`); a self-reported row is the exact failure that froze the public cost figure for a month (see `newsroom/OPERATING_LAW.md` Law 3). State what you DID — pages produced, images generated, `task_type:"magazine"` / `"image"` work — in your run summary so the harness's own row can describe it; update the issue's own `ledger` block (the in-page display) from that same summary, not from a hand-written `usage-log-current.js` entry.
 
 ## 8. File & code map
 

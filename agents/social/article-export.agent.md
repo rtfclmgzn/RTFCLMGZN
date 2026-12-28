@@ -43,5 +43,5 @@ Append one `export` object to the article's entry in `web/data/social-posts.js` 
 - **Surface, don't summarize the whole thing.** The hook + 2–3 facts + tone are the point — B should never need to re-read the full body.
 - Carry the `disclaimer` through. A health/financial article's social posts inherit the same constraint (see `_shared/compliance-rulebook.md`).
 - Pick facts that are **quotable and self-contained** — a number, a named result, a concrete claim — not sentences that only make sense with surrounding context.
-- **Log this task to P0** (`web/data/usage-log.js`): `task_type:"social"`, `agent:"article-export"`, templated description (e.g. `` `Exported "<headline>" for social repurposing` ``), Haiku model, token counts.
+- **Do not hand-write a usage-ledger row.** `newsroom/runner/log_usage.py` measures the run from its own transcript and appends the row after you exit (see `newsroom/OPERATING_LAW.md` Law 3) — a self-reported row with token counts you cannot see is the exact failure that froze the public cost figure for a month. State what you exported (`task_type:"social"`, `agent:"article-export"`, which headline) in your run summary instead.
 - Extraction only — you never write platform copy or generate images. That's Agent B.

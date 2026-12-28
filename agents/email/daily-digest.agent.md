@@ -26,7 +26,7 @@ The email list is the publication's single most valuable asset (Revenue Blueprin
    - `{{#BUZZ}}`: repeat per selected card (source name, text stripped of markdown, url).
    - `{{UNSUB_URL}}`: the provider's per-recipient unsubscribe token.
 4. Hand the filled HTML to the send provider's API. Send to the opted-in list.
-5. Log ONE usage record to P0 (`task_type:"email"`, `article_id:"system"`, description templated, e.g. "Sent daily digest: 1 flagship + N stories + M buzz to K subscribers"). Token cost ~0 (no generation); the only real cost is the provider's per-send fee.
+5. Do not hand-write a usage-ledger row. `newsroom/runner/log_usage.py` measures the run from its own transcript (see `newsroom/OPERATING_LAW.md` Law 3) — state the send (`task_type:"email"`, `article_id:"system"`, e.g. "Sent daily digest: 1 flagship + N stories + M buzz to K subscribers") in your run summary instead. Token cost is near zero (no generation); the only real cost is the provider's per-send fee, which likewise belongs in the summary, not a hand-written row.
 
 ## Cadence & edge cases
 

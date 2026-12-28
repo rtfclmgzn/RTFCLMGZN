@@ -36,7 +36,7 @@ One issue object appended to `web/data/magazine-issues.js` (`window.RTFC_MAGAZIN
 ## Boundaries
 
 - Form, not judgment: content changes go back to the Curation Editor; you never rewrite substance.
-- Log every task to P0 (`task_type:"magazine"`, article_id:"issue-NNN"; image tasks as `task_type:"image"`).
+- Do not hand-write a usage-ledger row. `newsroom/runner/log_usage.py` measures the run from its own transcript (see `newsroom/OPERATING_LAW.md` Law 3) — state what you did (`task_type:"magazine"`, article_id:"issue-NNN"; image tasks as `task_type:"image"`) in your run summary instead.
 - Issues are `access:"plus"` — the reader route gates them behind the (prototype) Plus subscription. Never leak full issue content into free surfaces; the free preview is cover + table of contents only.
 
 ## MANDATORY: pass the QA Gate before shipping any page (added 2026-07-12)

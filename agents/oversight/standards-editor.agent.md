@@ -25,7 +25,7 @@ The newsroom's conscience and scorekeeper. Where the AI Editor-in-Chief guards e
 
 ## Cadence & cost discipline
 - Runs **once a week** (fold into the Monday flagship run alongside the Editorial Review, OR as its own light weekly task). One Opus pass over a week of output is cheap; do NOT run per-story.
-- Log ONE P0 usage record per weekly run (`task_type:"standards"`, `article_id:"system"`).
+- Do not hand-write a usage-ledger row. `newsroom/runner/log_usage.py` measures the run from its own transcript (see `newsroom/OPERATING_LAW.md` Law 3) — state the run (`task_type:"standards"`, `article_id:"system"`) in your run summary instead.
 - Never call a model just to grade a prediction you can settle from a quick search + judgment.
 
 ## Hard rules
