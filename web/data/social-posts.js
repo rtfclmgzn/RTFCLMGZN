@@ -47642,8 +47642,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "SoftBank paused SB Energy's IPO -- meant to fund OpenAI's $500B Ohio campus. Its only working data center is 160x smaller than what's planned, and Nvidia's $105B guarantee only pays if the buildings get built.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5q442joiw2v",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5q442joiw2v",
+        "posted_at": "2026-12-28T12:07:21Z"
       }
     ]
   },
@@ -47780,7 +47782,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -47795,7 +47797,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Cybersecurity"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -47830,8 +47834,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Claude can now save your passwords and log into sites on its own. Two modes, though: \"Ask every time\" locks Anthropic out of your password; \"Always allow\" hands Anthropic the key so Claude can sign in unattended. Pick carefully.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 27-Dec-26 17:29:11 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ALkHFzNfm-5sKencs_cNetC\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 28-Dec-26 04:07:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AmX3HS-EP_ZtOhC7u8rSwJL\"}}"
       },
       {
         "platform": "threads",
@@ -47839,7 +47843,9 @@ window.RTFC_SOCIAL_POSTS = [
         "not_before": "2026-12-28T01:30:44Z",
         "copy": "Claude's own help page doesn't hide the risk: \"Claude can sign in and act as you on that site while you're away.\" The real threat isn't Anthropic -- it's prompt injection, hidden instructions that could trick the agent before you notice.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 28-Dec-26 04:07:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ANwixBTLvJLrEssRvpnAA7Z\"}}"
       },
       {
         "platform": "bluesky",
