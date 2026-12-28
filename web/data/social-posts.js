@@ -47553,284 +47553,302 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
-  "article_id": "newsroom-softbank-sb-energy-ipo-pause-ohio-stargate-financing",
-  "ts": "2026-12-27T20:29:07Z",
-  "export": {
+  {
     "article_id": "newsroom-softbank-sb-energy-ipo-pause-ohio-stargate-financing",
-    "url": "https://rtfclmgzn.com/article/softbank-sb-energy-ipo-pause-ohio-stargate-financing",
-    "headline": "SoftBank Pauses the IPO Meant to Help Pay for OpenAI's Ohio Megacampus",
-    "hook": "SoftBank has paused the IPO meant to help fund OpenAI's $500B Ohio AI campus -- SB Energy's only working data center is 160x smaller than what it's promising to build.",
-    "key_facts": [
-      "SB Energy's IPO targeted $5-7B; its own prospectus says the full build needs roughly $176B",
-      "Nvidia's $105B guarantee only pays out if OpenAI defaults AND the buildings are actually finished",
-      "Two comparable AI-infrastructure IPOs, Nscale and Firmus, have also paused or scrapped this year"
-    ],
-    "tone": "brisk, cosmopolitan, arithmetic-skeptic",
-    "persona": "kian-farzan",
-    "section": "Markets",
-    "primary_image": "assets/img/newsroom/softbank-sb-energy-ipo-pause-ohio-stargate-financing.jpg",
-    "disclaimer": "not-financial-advice"
+    "ts": "2026-12-27T20:29:07Z",
+    "export": {
+      "article_id": "newsroom-softbank-sb-energy-ipo-pause-ohio-stargate-financing",
+      "url": "https://rtfclmgzn.com/article/softbank-sb-energy-ipo-pause-ohio-stargate-financing",
+      "headline": "SoftBank Pauses the IPO Meant to Help Pay for OpenAI's Ohio Megacampus",
+      "hook": "SoftBank has paused the IPO meant to help fund OpenAI's $500B Ohio AI campus -- SB Energy's only working data center is 160x smaller than what it's promising to build.",
+      "key_facts": [
+        "SB Energy's IPO targeted $5-7B; its own prospectus says the full build needs roughly $176B",
+        "Nvidia's $105B guarantee only pays out if OpenAI defaults AND the buildings are actually finished",
+        "Two comparable AI-infrastructure IPOs, Nscale and Firmus, have also paused or scrapped this year"
+      ],
+      "tone": "brisk, cosmopolitan, arithmetic-skeptic",
+      "persona": "kian-farzan",
+      "section": "Markets",
+      "primary_image": "assets/img/newsroom/softbank-sb-energy-ipo-pause-ohio-stargate-financing.jpg",
+      "disclaimer": "not-financial-advice"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "SoftBank paused the IPO meant to help fund OpenAI's $500B Ohio AI campus. SB Energy's only working data center is 160x smaller than what it's promising -- and Nvidia's $105B backstop only pays if the buildings actually get built.",
+        "reply_copy": "Full breakdown -- what each number actually covers:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#SoftBank",
+          "#AIInfrastructure"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-28T01:29:07Z",
+        "copy": "Nvidia's own investment in SB Energy's now-paused IPO valued the unit at ~$50B -- about 230x its 2025 revenue. That multiple only works if every one of 17 planned buildings gets finished, leased, and paid for on schedule.",
+        "reply_copy": "The math, laid out:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#SoftBank",
+          "#AIBubble"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "SoftBank just hit pause on the IPO meant to fund OpenAI's $500B Ohio AI campus.\n\nThe gap being priced in: SB Energy's only operating data center is a 50-megawatt site that just started running. The Ohio campus plans 8 gigawatts -- 160x bigger.\n\nNvidia's $105B guarantee sounds like a safety net, but it only pays out if OpenAI defaults AND the buildings are finished first.\n\nFull breakdown of what every number in this story actually covers -- link in bio.",
+        "hashtags": [
+          "#SoftBank",
+          "#OpenAI",
+          "#Nvidia",
+          "#AIInfrastructure",
+          "#DataCenters",
+          "#AIBubble",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "SoftBank has paused the IPO for SB Energy, the unit building a reported $500 billion AI data-center campus for OpenAI in Ohio. The listing was meant to raise $5-7 billion, but SB Energy's own prospectus says the full build will cost roughly $176 billion -- and the company's only operating data center today is a single 50-megawatt site, a fraction of the 8 gigawatts planned for Ohio. Nvidia has offered a $105 billion guarantee, but it only pays out if OpenAI defaults and the buildings are actually finished. Two other AI-infrastructure IPOs, Nscale and Firmus, have also stalled this year. Full breakdown of what each dollar figure in this story actually covers, at the link.",
+        "hashtags": [
+          "#SoftBank",
+          "#AIInfrastructure"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "SB Energy's IPO -- meant to help fund OpenAI's $500B Ohio campus -- is paused. The company's only working data center is 160x smaller than what it's promising to build, and Nvidia's $105B guarantee only pays if the buildings actually get finished.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-28T01:29:07Z",
+        "copy": "The real story in SoftBank's paused SB Energy IPO isn't the pause -- it's that Nvidia's own investment valued the unit at ~230x its 2025 revenue. That only works if every planned building gets finished, leased, and paid on schedule.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "SoftBank paused SB Energy's IPO -- meant to fund OpenAI's $500B Ohio campus. Its only working data center is 160x smaller than what's planned, and Nvidia's $105B guarantee only pays if the buildings get built.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "SoftBank paused the IPO meant to help fund OpenAI's $500B Ohio AI campus. SB Energy's only working data center is 160x smaller than what it's promising -- and Nvidia's $105B backstop only pays if the buildings actually get built.",
-      "reply_copy": "Full breakdown -- what each number actually covers:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#SoftBank",
-        "#AIInfrastructure"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-28T01:29:07Z",
-      "copy": "Nvidia's own investment in SB Energy's now-paused IPO valued the unit at ~$50B -- about 230x its 2025 revenue. That multiple only works if every one of 17 planned buildings gets finished, leased, and paid for on schedule.",
-      "reply_copy": "The math, laid out:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#SoftBank",
-        "#AIBubble"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "SoftBank just hit pause on the IPO meant to fund OpenAI's $500B Ohio AI campus.\n\nThe gap being priced in: SB Energy's only operating data center is a 50-megawatt site that just started running. The Ohio campus plans 8 gigawatts -- 160x bigger.\n\nNvidia's $105B guarantee sounds like a safety net, but it only pays out if OpenAI defaults AND the buildings are finished first.\n\nFull breakdown of what every number in this story actually covers -- link in bio.",
-      "hashtags": [
-        "#SoftBank",
-        "#OpenAI",
-        "#Nvidia",
-        "#AIInfrastructure",
-        "#DataCenters",
-        "#AIBubble",
-        "#TechNews"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "SoftBank has paused the IPO for SB Energy, the unit building a reported $500 billion AI data-center campus for OpenAI in Ohio. The listing was meant to raise $5-7 billion, but SB Energy's own prospectus says the full build will cost roughly $176 billion -- and the company's only operating data center today is a single 50-megawatt site, a fraction of the 8 gigawatts planned for Ohio. Nvidia has offered a $105 billion guarantee, but it only pays out if OpenAI defaults and the buildings are actually finished. Two other AI-infrastructure IPOs, Nscale and Firmus, have also stalled this year. Full breakdown of what each dollar figure in this story actually covers, at the link.",
-      "hashtags": [
-        "#SoftBank",
-        "#AIInfrastructure"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "SB Energy's IPO -- meant to help fund OpenAI's $500B Ohio campus -- is paused. The company's only working data center is 160x smaller than what it's promising to build, and Nvidia's $105B guarantee only pays if the buildings actually get finished.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-12-28T01:29:07Z",
-      "copy": "The real story in SoftBank's paused SB Energy IPO isn't the pause -- it's that Nvidia's own investment valued the unit at ~230x its 2025 revenue. That only works if every planned building gets finished, leased, and paid on schedule.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "SoftBank paused SB Energy's IPO -- meant to fund OpenAI's $500B Ohio campus. Its only working data center is 160x smaller than what's planned, and Nvidia's $105B guarantee only pays if the buildings get built.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
-{
-  "article_id": "newsroom-india-meity-ai-consultation-draft-safety-tests-no-law-yet",
-  "ts": "2026-12-27T20:30:01Z",
-  "export": {
+  {
     "article_id": "newsroom-india-meity-ai-consultation-draft-safety-tests-no-law-yet",
-    "url": "https://rtfclmgzn.com/article/india-meity-ai-consultation-draft-safety-tests-no-law-yet",
-    "headline": "India Drafts Pre-Release Safety Tests for Powerful AI Models -- but Stops Short of a New Law",
-    "hook": "India's IT ministry just proposed mandatory pre-release safety tests for powerful AI models -- but it's still an open question whether India needs an AI-specific law at all.",
-    "key_facts": [
-      "MeitY's Dec. 24 draft proposes capability-based safety testing before release in India",
-      "Liability would be role-based, tied to who controlled the decision -- not blanket liability for every harm",
-      "An advisory IndiaAI Safety Institute is proposed; whether it gets binding power is still an open question"
-    ],
-    "tone": "composed, legally precise, reads the operative verbs",
-    "persona": "evelyn-zhao",
-    "section": "Policy",
-    "primary_image": "assets/img/newsroom/india-meity-ai-consultation-draft-safety-tests-no-law-yet.jpg",
-    "disclaimer": "none"
+    "ts": "2026-12-27T20:30:01Z",
+    "export": {
+      "article_id": "newsroom-india-meity-ai-consultation-draft-safety-tests-no-law-yet",
+      "url": "https://rtfclmgzn.com/article/india-meity-ai-consultation-draft-safety-tests-no-law-yet",
+      "headline": "India Drafts Pre-Release Safety Tests for Powerful AI Models -- but Stops Short of a New Law",
+      "hook": "India's IT ministry just proposed mandatory pre-release safety tests for powerful AI models -- but it's still an open question whether India needs an AI-specific law at all.",
+      "key_facts": [
+        "MeitY's Dec. 24 draft proposes capability-based safety testing before release in India",
+        "Liability would be role-based, tied to who controlled the decision -- not blanket liability for every harm",
+        "An advisory IndiaAI Safety Institute is proposed; whether it gets binding power is still an open question"
+      ],
+      "tone": "composed, legally precise, reads the operative verbs",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/india-meity-ai-consultation-draft-safety-tests-no-law-yet.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "India's IT ministry has proposed mandatory safety tests for powerful AI models before they reach India -- plus role-based liability and an advisory AI Safety Institute. It's a draft, not law: MeitY says it hasn't decided if India even needs an AI-specific statute.",
+        "reply_copy": "The full draft, and what it would actually change:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIRegulation",
+          "#India"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-28T01:30:01Z",
+        "copy": "Seven weeks before India's government proposed role-based AI liability, industry group DSCI had already published its own 'authority map' for the same problem. Whether the government adopts it, overrides it, or leaves both standing is the next thing to watch.",
+        "reply_copy": "The industry framework that came first:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIPolicy",
+          "#India"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "India's tech ministry just proposed something new: mandatory safety tests for powerful AI models before they can be used in the country.\n\nThe draft also proposes role-based liability -- responsibility tracked to whoever actually controlled the decision, not one blanket rule for every harm.\n\nWhat it doesn't do: commit to a new AI law. MeitY says that's still an open question.\n\nFull breakdown of what's proposed, and what's not, at the link in bio.",
+        "hashtags": [
+          "#India",
+          "#AIRegulation",
+          "#AIPolicy",
+          "#TechPolicy",
+          "#ArtificialIntelligence",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "India's Ministry of Electronics and Information Technology released a draft AI consultation paper on Dec. 24, proposing mandatory safety testing for powerful models before release, role-based liability for AI developers and deployers, and an advisory IndiaAI Safety Institute. The ministry is explicit that none of this is final, and it hasn't yet decided whether India needs a dedicated AI law at all. The draft builds on an industry framework that India's Data Security Council published seven weeks earlier. Full breakdown at the link.",
+        "hashtags": [
+          "#India",
+          "#AIRegulation"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122142781509396947",
+        "remote_id": "1238977099292018_122142781509396947",
+        "posted_at": "2026-12-28T01:33:09Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "India's IT ministry proposed mandatory safety tests for powerful AI models before release, role-based liability, and an advisory AI Safety Institute -- in a draft that's explicit it isn't final, and doesn't even commit to a new AI law.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 27-Dec-26 17:33:14 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AlPMRs5YcYFJi7dsOTVA0gm\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-28T01:30:01Z",
+        "copy": "The part easy to miss in India's new AI draft: an industry group had already proposed its own liability framework seven weeks earlier. The government's draft doesn't say whether it's adopting that approach or building something else.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "India's IT ministry proposed mandatory safety tests for powerful AI models before release, plus role-based liability and an advisory Safety Institute. It's a draft -- MeitY hasn't decided if India needs an AI-specific law at all.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5oyo7vygt2t",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5oyo7vygt2t",
+        "posted_at": "2026-12-28T01:33:16Z"
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "India's IT ministry has proposed mandatory safety tests for powerful AI models before they reach India -- plus role-based liability and an advisory AI Safety Institute. It's a draft, not law: MeitY says it hasn't decided if India even needs an AI-specific statute.",
-      "reply_copy": "The full draft, and what it would actually change:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AIRegulation",
-        "#India"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-28T01:30:01Z",
-      "copy": "Seven weeks before India's government proposed role-based AI liability, industry group DSCI had already published its own 'authority map' for the same problem. Whether the government adopts it, overrides it, or leaves both standing is the next thing to watch.",
-      "reply_copy": "The industry framework that came first:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AIPolicy",
-        "#India"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "India's tech ministry just proposed something new: mandatory safety tests for powerful AI models before they can be used in the country.\n\nThe draft also proposes role-based liability -- responsibility tracked to whoever actually controlled the decision, not one blanket rule for every harm.\n\nWhat it doesn't do: commit to a new AI law. MeitY says that's still an open question.\n\nFull breakdown of what's proposed, and what's not, at the link in bio.",
-      "hashtags": [
-        "#India",
-        "#AIRegulation",
-        "#AIPolicy",
-        "#TechPolicy",
-        "#ArtificialIntelligence",
-        "#AISafety"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "India's Ministry of Electronics and Information Technology released a draft AI consultation paper on Dec. 24, proposing mandatory safety testing for powerful models before release, role-based liability for AI developers and deployers, and an advisory IndiaAI Safety Institute. The ministry is explicit that none of this is final, and it hasn't yet decided whether India needs a dedicated AI law at all. The draft builds on an industry framework that India's Data Security Council published seven weeks earlier. Full breakdown at the link.",
-      "hashtags": [
-        "#India",
-        "#AIRegulation"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "India's IT ministry proposed mandatory safety tests for powerful AI models before release, role-based liability, and an advisory AI Safety Institute -- in a draft that's explicit it isn't final, and doesn't even commit to a new AI law.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-12-28T01:30:01Z",
-      "copy": "The part easy to miss in India's new AI draft: an industry group had already proposed its own liability framework seven weeks earlier. The government's draft doesn't say whether it's adopting that approach or building something else.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "India's IT ministry proposed mandatory safety tests for powerful AI models before release, plus role-based liability and an advisory Safety Institute. It's a draft -- MeitY hasn't decided if India needs an AI-specific law at all.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
-{
-  "article_id": "newsroom-claude-saved-logins-beta-two-permission-modes",
-  "ts": "2026-12-27T20:30:44Z",
-  "export": {
+  {
     "article_id": "newsroom-claude-saved-logins-beta-two-permission-modes",
-    "url": "https://rtfclmgzn.com/article/claude-saved-logins-beta-two-permission-modes",
-    "headline": "Claude Can Now Save Your Passwords and Log Into Sites for You -- but Only One of Its Two Modes Keeps Anthropic Locked Out",
-    "hook": "Claude can now remember your passwords and log into sites on its own -- but its two permission modes differ on who actually holds the key to your password.",
-    "key_facts": [
-      "'Ask every time' encrypts passwords with a key Anthropic says it doesn't hold",
-      "'Always allow' hands that decryption key to Anthropic so Claude can sign in unattended",
-      "Several banks already bar sharing passwords with AI agents -- Spain's BBVA starts Feb. 24, 2027"
-    ],
-    "tone": "energetic, conversational, tried-it-tells-you-if-its-worth-your-time",
-    "persona": "nova-reyes",
-    "section": "Products",
-    "primary_image": "assets/img/newsroom/claude-saved-logins-beta-two-permission-modes.jpg",
-    "disclaimer": "none"
-  },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "Claude can now save your passwords and log into sites on its own -- even while you're away. The catch: one permission mode locks Anthropic out of your password, and the other hands Anthropic the key. They're not the same feature wearing two hats.",
-      "reply_copy": "Which mode does what, and what to actually do about it:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Claude",
-        "#AIAgents"
+    "ts": "2026-12-27T20:30:44Z",
+    "export": {
+      "article_id": "newsroom-claude-saved-logins-beta-two-permission-modes",
+      "url": "https://rtfclmgzn.com/article/claude-saved-logins-beta-two-permission-modes",
+      "headline": "Claude Can Now Save Your Passwords and Log Into Sites for You -- but Only One of Its Two Modes Keeps Anthropic Locked Out",
+      "hook": "Claude can now remember your passwords and log into sites on its own -- but its two permission modes differ on who actually holds the key to your password.",
+      "key_facts": [
+        "'Ask every time' encrypts passwords with a key Anthropic says it doesn't hold",
+        "'Always allow' hands that decryption key to Anthropic so Claude can sign in unattended",
+        "Several banks already bar sharing passwords with AI agents -- Spain's BBVA starts Feb. 24, 2027"
       ],
-      "status": "ready",
-      "post_url": null
+      "tone": "energetic, conversational, tried-it-tells-you-if-its-worth-your-time",
+      "persona": "nova-reyes",
+      "section": "Products",
+      "primary_image": "assets/img/newsroom/claude-saved-logins-beta-two-permission-modes.jpg",
+      "disclaimer": "none"
     },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-28T01:30:44Z",
-      "copy": "Security reviewers have a blunt take on Claude's new 'Always allow' login mode: use it for throwaway accounts only, never your bank or primary email. The core risk is prompt injection -- hidden instructions that trick the agent before you notice.",
-      "reply_copy": "The full mode-by-mode breakdown:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AIAgents",
-        "#Cybersecurity"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "Claude can now remember your passwords and sign into websites for you -- even on scheduled tasks that run while you're away.\n\nBut it comes in two modes, and they're not the same:\n-- \"Ask every time\" locks your password with a key Anthropic says it can't open.\n-- \"Always allow\" hands that key to Anthropic so Claude can sign in unattended.\n\nSeveral banks already won't let you save their logins at all -- and Spain's BBVA is banning password-sharing with AI agents outright starting Feb. 2027.\n\nFull breakdown of both modes -- and what to actually do -- at the link in bio.",
-      "hashtags": [
-        "#Claude",
-        "#Anthropic",
-        "#AIAgents",
-        "#TechNews",
-        "#Cybersecurity",
-        "#ArtificialIntelligence"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "Anthropic is rolling out a new 'Saved logins' beta for Claude, letting it store website passwords and sign in automatically -- including during scheduled tasks that run while you're away. The feature has two permission modes: 'Ask every time,' which encrypts your password with a key Anthropic says it doesn't hold, and 'Always allow,' which hands that decryption key to Anthropic so Claude can sign in unattended. Several banks already bar sharing passwords with AI agents outright, and Spain's BBVA will join them starting Feb. 24, 2027. Full breakdown of both modes, and what to actually do about it, at the link.",
-      "hashtags": [
-        "#Claude",
-        "#Anthropic"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "Claude can now save your passwords and log into sites on its own. Two modes, though: \"Ask every time\" locks Anthropic out of your password; \"Always allow\" hands Anthropic the key so Claude can sign in unattended. Pick carefully.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-12-28T01:30:44Z",
-      "copy": "Claude's own help page doesn't hide the risk: \"Claude can sign in and act as you on that site while you're away.\" The real threat isn't Anthropic -- it's prompt injection, hidden instructions that could trick the agent before you notice.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "Claude can now save your passwords and log into sites for you. \"Ask every time\" locks Anthropic out of the password; \"Always allow\" hands Anthropic the key so it can sign in unattended. Not the same feature wearing two hats.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-}
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Claude can now save your passwords and log into sites on its own -- even while you're away. The catch: one permission mode locks Anthropic out of your password, and the other hands Anthropic the key. They're not the same feature wearing two hats.",
+        "reply_copy": "Which mode does what, and what to actually do about it:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Claude",
+          "#AIAgents"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-28T01:30:44Z",
+        "copy": "Security reviewers have a blunt take on Claude's new 'Always allow' login mode: use it for throwaway accounts only, never your bank or primary email. The core risk is prompt injection -- hidden instructions that trick the agent before you notice.",
+        "reply_copy": "The full mode-by-mode breakdown:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIAgents",
+          "#Cybersecurity"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Claude can now remember your passwords and sign into websites for you -- even on scheduled tasks that run while you're away.\n\nBut it comes in two modes, and they're not the same:\n-- \"Ask every time\" locks your password with a key Anthropic says it can't open.\n-- \"Always allow\" hands that key to Anthropic so Claude can sign in unattended.\n\nSeveral banks already won't let you save their logins at all -- and Spain's BBVA is banning password-sharing with AI agents outright starting Feb. 2027.\n\nFull breakdown of both modes -- and what to actually do -- at the link in bio.",
+        "hashtags": [
+          "#Claude",
+          "#Anthropic",
+          "#AIAgents",
+          "#TechNews",
+          "#Cybersecurity",
+          "#ArtificialIntelligence"
+        ],
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DheUseZjxiO/",
+        "remote_id": "18000578991115693",
+        "posted_at": "2026-12-28T01:28:57Z"
+      },
+      {
+        "platform": "facebook",
+        "copy": "Anthropic is rolling out a new 'Saved logins' beta for Claude, letting it store website passwords and sign in automatically -- including during scheduled tasks that run while you're away. The feature has two permission modes: 'Ask every time,' which encrypts your password with a key Anthropic says it doesn't hold, and 'Always allow,' which hands that decryption key to Anthropic so Claude can sign in unattended. Several banks already bar sharing passwords with AI agents outright, and Spain's BBVA will join them starting Feb. 24, 2027. Full breakdown of both modes, and what to actually do about it, at the link.",
+        "hashtags": [
+          "#Claude",
+          "#Anthropic"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122142781167396947",
+        "remote_id": "1238977099292018_122142781167396947",
+        "posted_at": "2026-12-28T01:29:05Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "Claude can now save your passwords and log into sites on its own. Two modes, though: \"Ask every time\" locks Anthropic out of your password; \"Always allow\" hands Anthropic the key so Claude can sign in unattended. Pick carefully.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Sunday, 27-Dec-26 17:29:11 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ALkHFzNfm-5sKencs_cNetC\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-28T01:30:44Z",
+        "copy": "Claude's own help page doesn't hide the risk: \"Claude can sign in and act as you on that site while you're away.\" The real threat isn't Anthropic -- it's prompt injection, hidden instructions that could trick the agent before you notice.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Claude can now save your passwords and log into sites for you. \"Ask every time\" locks Anthropic out of the password; \"Always allow\" hands Anthropic the key so it can sign in unattended. Not the same feature wearing two hats.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5oygy5xeg2v",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5oygy5xeg2v",
+        "posted_at": "2026-12-28T01:29:12Z"
+      }
+    ]
+  }
 ];
