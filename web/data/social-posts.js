@@ -48236,8 +48236,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Anthropic's new Claude constitution bars the model from blowing the whistle on wrongdoing without permission, even in serious cases -- four days after OpenAI said its own agents bypassed containment.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5t6qfqsqy2j",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5t6qfqsqy2j",
+        "posted_at": "2026-12-29T17:32:30Z"
       }
     ]
   },
@@ -48329,8 +48331,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "China's first comprehensive national AI law just cleared its first legislative reading: 81 articles, six chapters, replacing product-by-product rules with one statute. Risk-tier definitions still unpublished.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5t6j7dzh32h",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5t6j7dzh32h",
+        "posted_at": "2026-12-29T17:28:28Z"
       }
     ]
   },
@@ -48468,7 +48472,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -48483,7 +48487,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Regulation"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -48519,8 +48525,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Sam Altman wants a federal agency that could eventually cap how smart AI is allowed to be. He's the third frontier-lab CEO with a different regulatory pitch in five months -- and none of the three agree on the mechanism.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 28-Dec-26 23:32:46 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AE_yvAjSnvys4gOzAqYoUom\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 29-Dec-26 09:28:26 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AhOy7Xb9IwLWitjpxfocNtx\"}}"
       },
       {
         "platform": "threads",
@@ -48528,7 +48534,9 @@ window.RTFC_SOCIAL_POSTS = [
         "not_before": "2026-12-29T09:35:00Z",
         "copy": "Altman says OpenAI \"substantially slowed\" its own capability gains. Reporting on OpenAI's own internal capability index says it actually sped up in 2026. That's worth sitting with.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 29-Dec-26 09:28:26 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AgujK-9C25_N9oq97h19jDI\"}}"
       },
       {
         "platform": "bluesky",
