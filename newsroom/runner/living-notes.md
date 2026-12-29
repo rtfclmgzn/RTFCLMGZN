@@ -732,3 +732,17 @@
   several rows (Gemini 4 Neon, Kimi K3.1 Pro, GLM-5.3-Flash, Muse Ember 1.1, Mistral Large 4)
   were deliberately left unchanged this scan for exactly that reason, and still need a same-mode
   reading next time.
+
+- **2026-12-29** (publishing cycle, two operational lessons): (1) When two `WebFetch` calls go out
+  in parallel to different URLs on the same research thread, don't assume which result belongs to
+  which call from memory alone -- re-trace the actual tool-call/result pairing before citing. This
+  cycle's Trump export-bill research sent parallel fetches to `stockanalysis.com` and `axios.com`;
+  the axios.com call had actually returned "403 Forbidden," and all the rich quoted content
+  (Trump's quotes, Scott/Warren reactions, bill provisions) had come back from the stockanalysis.com
+  call instead -- a near-miss caught only on a deliberate re-check before shipping, since both
+  calls "look like" they could have produced that content from the tool-result list alone. (2) A
+  `synthesis`-format article needs at least one component from the specific sub-set {chart, compare,
+  ledger, range} -- `component_audit.py` hard-fails on a synthesis piece that only uses other
+  component types (e.g. keyfacts + scorecard + stakes) even though it satisfies the general
+  "2-4 components" count. This is easy to miss skimming `agents/_shared/visual-components.md`'s
+  summary table; check the synthesis-specific sub-rule explicitly, not just the overall count.
