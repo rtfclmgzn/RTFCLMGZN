@@ -48333,5 +48333,193 @@ window.RTFC_SOCIAL_POSTS = [
       "post_url": null
     }
   ]
+},
+{
+  "article_id": "newsroom-nvidia-frontier-ai-models-spacex-rivalry",
+  "ts": "2026-12-29T04:30:00Z",
+  "export": {
+    "article_id": "newsroom-nvidia-frontier-ai-models-spacex-rivalry",
+    "url": "https://rtfclmgzn.com/article/nvidia-frontier-ai-models-spacex-rivalry",
+    "headline": "Nvidia Says It Will Build Frontier AI Models Too -- Putting It in Competition With SpaceX, Its Own Biggest Chip Customer",
+    "hook": "Nvidia's CEO says the chipmaker is becoming a frontier AI model company -- putting it up against SpaceX's AI unit, reportedly Nvidia's single biggest customer.",
+    "key_facts": [
+      "SpaceX has confirmed $51.3 billion in GPU leases on its own SEC-filed balance sheet.",
+      "A widely repeated $250 billion 2027 spending figure is a single unconfirmed estimate.",
+      "Nemotron 4 Super, Nvidia's next model, carries no independent benchmark score yet."
+    ],
+    "tone": "skeptical, numbers-first",
+    "persona": "jin-park",
+    "section": "Compute",
+    "primary_image": "assets/img/newsroom/nvidia-frontier-ai-models-spacex-rivalry.jpg",
+    "disclaimer": "none"
+  },
+  "posts": [
+    {
+      "platform": "x",
+      "variant": "hook",
+      "copy": "Nvidia CEO Jensen Huang says the chipmaker will build its own frontier AI models -- putting it in direct competition with SpaceX, reportedly its single biggest chip customer.",
+      "reply_copy": "The numbers behind the rivalry:",
+      "link_in_reply": true,
+      "hashtags": [
+        "#Nvidia",
+        "#AI"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "x",
+      "variant": "second-wave",
+      "not_before": "2026-12-29T09:30:00Z",
+      "copy": "Four different dollar figures get thrown around for SpaceX's Nvidia spending: $40B, $51.3B, $120.5B, $250B. Only one of them has an SEC filing behind it -- and it isn't the one everyone's quoting.",
+      "reply_copy": "Which number is which:",
+      "link_in_reply": true,
+      "hashtags": [
+        "#SpaceX",
+        "#Nvidia"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "instagram",
+      "copy": "Nvidia's pitch for a decade: we sell the shovels, you dig for gold.\n\nOn Dec. 22, CEO Jensen Huang said that's changing -- Nvidia wants to build its own frontier AI models, not just the chips behind everyone else's.\n\nThe awkward part: SpaceX's AI unit (maker of Grok) is reportedly Nvidia's single largest customer. A chipmaker becoming a rival to its own biggest buyer, while still selling it the hardware -- no clean precedent for that in the industry.\n\nThe dollar figures get messy fast: $40B, $51.3B, $120.5B, $250B all describe different things. We sorted out which is which. Link in bio.",
+      "hashtags": [
+        "#Nvidia",
+        "#SpaceX",
+        "#AI",
+        "#TechNews",
+        "#JensenHuang",
+        "#Semiconductors",
+        "#AIIndustry"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "facebook",
+      "copy": "Nvidia CEO Jensen Huang said on a Dec. 22 podcast that the chipmaker intends to compete at the frontier of AI models, not just supply the hardware behind them -- a notable shift after a decade of Nvidia positioning itself as everyone's supplier rather than anyone's rival. The complication: SpaceX's AI division, maker of Grok, is reportedly Nvidia's single largest customer, running an estimated two million of its chips. We untangled the four different dollar figures floating around this story ($40B, $51.3B, $120.5B, $250B) to show which one is actually confirmed on a filing and which is just a reported estimate nobody's verified. Full breakdown at the link.",
+      "hashtags": [
+        "#Nvidia",
+        "#AI"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "threads",
+      "copy": "Nvidia says it's becoming a frontier AI model company, not just a chip supplier. Awkward part: its reported biggest customer, SpaceX, builds the model (Grok) Nvidia's new one would have to beat.",
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "threads",
+      "variant": "second-wave",
+      "not_before": "2026-12-29T09:30:00Z",
+      "copy": "SpaceX itself is trading below its own IPO price even as it finalizes a $51.3B GPU lease with Nvidia. The chips are getting more expensive while the stock buying them gets cheaper.",
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "bluesky",
+      "copy": "Nvidia says it's building frontier AI models now, not just chips. Its reported biggest customer, SpaceX (maker of Grok), is also the model it'd have to beat. Four conflicting dollar figures, sorted out.",
+      "status": "ready",
+      "post_url": null
+    }
+  ]
+},
+{
+  "article_id": "newsroom-sam-altman-federal-ai-agency-capability-cap",
+  "ts": "2026-12-29T04:35:00Z",
+  "export": {
+    "article_id": "newsroom-sam-altman-federal-ai-agency-capability-cap",
+    "url": "https://rtfclmgzn.com/article/sam-altman-federal-ai-agency-capability-cap",
+    "headline": "Sam Altman Wants a Federal Agency That Could Eventually Cap How Smart AI Is Allowed to Be",
+    "hook": "Sam Altman called for a new federal agency that could eventually cap how smart AI is allowed to get relative to humans -- the third different regulatory pitch from a frontier-lab CEO in five months.",
+    "key_facts": [
+      "Altman says models are already \"smarter than people in some important ways.\"",
+      "He says OpenAI \"substantially slowed\" its own capability gains -- its own index reportedly shows the opposite.",
+      "A key senator already told Altman he doesn't expect Congress to create such an agency."
+    ],
+    "tone": "composed, legally precise, skeptical of company self-reports",
+    "persona": "evelyn-zhao",
+    "section": "Policy",
+    "primary_image": "assets/img/newsroom/sam-altman-federal-ai-agency-capability-cap.jpg",
+    "disclaimer": "none"
+  },
+  "posts": [
+    {
+      "platform": "x",
+      "variant": "hook",
+      "copy": "Sam Altman wants a new federal agency that could eventually cap how smart AI is allowed to be relative to humans. A senator already told him not to expect it.",
+      "reply_copy": "What the agency would actually do:",
+      "link_in_reply": true,
+      "hashtags": [
+        "#AIPolicy",
+        "#OpenAI"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "x",
+      "variant": "second-wave",
+      "not_before": "2026-12-29T09:35:00Z",
+      "copy": "Three frontier-lab CEOs, three different regulatory pitches in five months: Altman wants a capability-cap agency, Amodei wants a 60-90 day pause mechanism, Hassabis wants an industry standards body. None of them agree.",
+      "reply_copy": "The three proposals, compared:",
+      "link_in_reply": true,
+      "hashtags": [
+        "#AISafety",
+        "#Regulation"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "instagram",
+      "copy": "\"Models are now smarter than people in some important ways.\" -- Sam Altman, Dec. 23.\n\nHis fix: a new federal agency that could eventually cap AI intelligence relative to humans, inspect top labs, and set shared capability limits.\n\nThe catch: he's the third frontier-lab CEO to pitch a different regulatory mechanism in five months. Amodei wants a pause button. Hassabis wants an industry body. None of the three agree on the actual mechanism.\n\nAnd a key senator already told Altman, in person, not to expect Congress to build any of it.\n\nWe checked Altman's own claims against the reporting. One doesn't hold up as cleanly as his post suggests. Link in bio.",
+      "hashtags": [
+        "#SamAltman",
+        "#OpenAI",
+        "#AIPolicy",
+        "#AIRegulation",
+        "#AISafety",
+        "#TechNews",
+        "#Congress"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "facebook",
+      "copy": "OpenAI CEO Sam Altman posted Dec. 23 that AI models are already \"smarter than people in some important ways\" and called for a new federal agency empowered to set capability limits, inspect frontier labs, and eventually cap AI intelligence relative to human capability. It's the third distinct regulatory proposal from a frontier-lab CEO in five months -- Anthropic's Dario Amodei and Google DeepMind's Demis Hassabis have each pitched their own, different mechanisms. We compared all three, checked Altman's claim that OpenAI \"substantially slowed\" its own capability gains against reporting that its internal index shows the opposite trend, and looked at why a key senator already told Altman not to expect Congress to act. Full story at the link.",
+      "hashtags": [
+        "#AIPolicy",
+        "#OpenAI"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "threads",
+      "copy": "Sam Altman wants a federal agency that could eventually cap how smart AI is allowed to be. He's the third frontier-lab CEO with a different regulatory pitch in five months -- and none of the three agree on the mechanism.",
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "threads",
+      "variant": "second-wave",
+      "not_before": "2026-12-29T09:35:00Z",
+      "copy": "Altman says OpenAI \"substantially slowed\" its own capability gains. Reporting on OpenAI's own internal capability index says it actually sped up in 2026. That's worth sitting with.",
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "bluesky",
+      "copy": "Altman wants a federal agency to cap AI capability relative to humans. Third different regulatory pitch from a frontier-lab CEO in five months. A senator already said don't count on it.",
+      "status": "ready",
+      "post_url": null
+    }
+  ]
 }
 ];
