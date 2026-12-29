@@ -48817,176 +48817,184 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
- "article_id": "newsroom-north-korea-facestealer-ai-chatbots-400-million-crypto-theft",
- "ts": "2026-12-29T22:18:00Z",
- "export": {
-  "article_id": "newsroom-north-korea-facestealer-ai-chatbots-400-million-crypto-theft",
-  "url": "https://rtfclmgzn.com/article/north-korea-facestealer-ai-chatbots-400-million-crypto-theft",
-  "headline": "North Korean Hackers Used Gemini, ChatGPT, Claude and Grok Across a $400 Million Crypto-Theft Scheme, WSJ Finds",
-  "hook": "WSJ reviewed a year of the hackers' own server logs and found North Korea's FaceStealer scheme leaned on Gemini, ChatGPT, Claude and Grok at nearly every stage of a $400M crypto-theft operation.",
-  "key_facts": [
-   "Gemini showed up in the hackers' browser history 121 days over one year; ChatGPT 107; Claude 49; Grok 39.",
-   "The scheme compromised five Binance employees' computers over nearly a year; Binance says no funds were lost.",
-   "DOJ seized the scheme's cloud infrastructure Nov. 12, but the server WSJ reviewed stayed online until Dec. 12."
-  ],
-  "tone": "composed, legally precise, strategic",
-  "persona": "evelyn-zhao",
-  "section": "Policy",
-  "primary_image": "assets/img/newsroom/north-korea-facestealer-ai-chatbots-400-million-crypto-theft.jpg",
-  "disclaimer": "none"
- },
- "posts": [
   {
-   "platform": "x",
-   "variant": "hook",
-   "copy": "North Korean hackers used Gemini, ChatGPT, Claude and Grok at nearly every stage of a $400M crypto-theft scheme, per WSJ's review of the hackers' own server logs. Gemini alone: 121 days of use in one year.",
-   "reply_copy": "Full investigation:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#Cybersecurity",
-    "#AIsafety"
-   ],
-   "status": "ready",
-   "post_url": null
+    "article_id": "newsroom-north-korea-facestealer-ai-chatbots-400-million-crypto-theft",
+    "ts": "2026-12-29T22:18:00Z",
+    "export": {
+      "article_id": "newsroom-north-korea-facestealer-ai-chatbots-400-million-crypto-theft",
+      "url": "https://rtfclmgzn.com/article/north-korea-facestealer-ai-chatbots-400-million-crypto-theft",
+      "headline": "North Korean Hackers Used Gemini, ChatGPT, Claude and Grok Across a $400 Million Crypto-Theft Scheme, WSJ Finds",
+      "hook": "WSJ reviewed a year of the hackers' own server logs and found North Korea's FaceStealer scheme leaned on Gemini, ChatGPT, Claude and Grok at nearly every stage of a $400M crypto-theft operation.",
+      "key_facts": [
+        "Gemini showed up in the hackers' browser history 121 days over one year; ChatGPT 107; Claude 49; Grok 39.",
+        "The scheme compromised five Binance employees' computers over nearly a year; Binance says no funds were lost.",
+        "DOJ seized the scheme's cloud infrastructure Nov. 12, but the server WSJ reviewed stayed online until Dec. 12."
+      ],
+      "tone": "composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/north-korea-facestealer-ai-chatbots-400-million-crypto-theft.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "North Korean hackers used Gemini, ChatGPT, Claude and Grok at nearly every stage of a $400M crypto-theft scheme, per WSJ's review of the hackers' own server logs. Gemini alone: 121 days of use in one year.",
+        "reply_copy": "Full investigation:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Cybersecurity",
+          "#AIsafety"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-30T03:18:00Z",
+        "copy": "The DOJ seized FaceStealer's cloud infrastructure Nov. 12. The specific server WSJ reviewed stayed online until Dec. 12 -- and picked up 50+ new victims in its final week.",
+        "reply_copy": "How it kept running:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Cybersecurity",
+          "#NorthKorea"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "North Korean hackers ran a crypto-theft scheme the FBI calls FaceStealer.\n\nThe tools: Gemini, ChatGPT, Claude and Grok -- used across nearly every stage, from fake video-call lures to malware and wallet access.\n\nThe toll: $400M+ stolen from 1,400+ victims. Five Binance employees' computers compromised too.\n\nFull breakdown at the link.",
+        "hashtags": [
+          "#AI",
+          "#Cybersecurity",
+          "#NorthKorea",
+          "#Crypto",
+          "#Binance",
+          "#AIsafety",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "The Wall Street Journal reviewed a year of browser history pulled from North Korean hackers' own servers and found the FBI-named \"FaceStealer\" scheme used Gemini, ChatGPT, Claude and Grok at nearly every stage of a $400 million crypto-theft operation -- including breaching five Binance employees. Anthropic and OpenAI say they've banned the accounts; xAI didn't respond to the Journal. Full story at the link.",
+        "hashtags": [
+          "#Cybersecurity",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "WSJ's investigation into North Korea's FaceStealer scheme is the first hard data on how much AI chatbots actually got used in a real, ongoing crypto-theft operation -- not speculation, the hackers' own browser logs. $400M+ stolen, 1,400+ victims, four companies' tools involved.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 29-Dec-26 14:31:59 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AacpfHc7MuK-RrXUr4ODMW0\"}}"
+      },
+      {
+        "platform": "bluesky",
+        "copy": "North Korean hackers used Gemini, ChatGPT, Claude and Grok at nearly every stage of a $400M crypto-theft scheme -- per WSJ's review of the hackers' own server logs, not speculation. Three of four companies banned the accounts; xAI stayed silent.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   },
   {
-   "platform": "x",
-   "variant": "second-wave",
-   "not_before": "2026-12-30T03:18:00Z",
-   "copy": "The DOJ seized FaceStealer's cloud infrastructure Nov. 12. The specific server WSJ reviewed stayed online until Dec. 12 -- and picked up 50+ new victims in its final week.",
-   "reply_copy": "How it kept running:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#Cybersecurity",
-    "#NorthKorea"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "instagram",
-   "copy": "North Korean hackers ran a crypto-theft scheme the FBI calls FaceStealer.\n\nThe tools: Gemini, ChatGPT, Claude and Grok -- used across nearly every stage, from fake video-call lures to malware and wallet access.\n\nThe toll: $400M+ stolen from 1,400+ victims. Five Binance employees' computers compromised too.\n\nFull breakdown at the link.",
-   "hashtags": [
-    "#AI",
-    "#Cybersecurity",
-    "#NorthKorea",
-    "#Crypto",
-    "#Binance",
-    "#AIsafety",
-    "#TechNews"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "facebook",
-   "copy": "The Wall Street Journal reviewed a year of browser history pulled from North Korean hackers' own servers and found the FBI-named \"FaceStealer\" scheme used Gemini, ChatGPT, Claude and Grok at nearly every stage of a $400 million crypto-theft operation -- including breaching five Binance employees. Anthropic and OpenAI say they've banned the accounts; xAI didn't respond to the Journal. Full story at the link.",
-   "hashtags": [
-    "#Cybersecurity",
-    "#AI"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "copy": "WSJ's investigation into North Korea's FaceStealer scheme is the first hard data on how much AI chatbots actually got used in a real, ongoing crypto-theft operation -- not speculation, the hackers' own browser logs. $400M+ stolen, 1,400+ victims, four companies' tools involved.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "bluesky",
-   "copy": "North Korean hackers used Gemini, ChatGPT, Claude and Grok at nearly every stage of a $400M crypto-theft scheme -- per WSJ's review of the hackers' own server logs, not speculation. Three of four companies banned the accounts; xAI stayed silent.",
-   "status": "ready",
-   "post_url": null
+    "article_id": "newsroom-goodfire-200-million-series-c-openai-acquisition-interest",
+    "ts": "2026-12-29T22:26:00Z",
+    "export": {
+      "article_id": "newsroom-goodfire-200-million-series-c-openai-acquisition-interest",
+      "url": "https://rtfclmgzn.com/article/goodfire-200-million-series-c-openai-acquisition-interest",
+      "headline": "Goodfire Raises $200 Million Series C at $2.1 Billion, a Month After OpenAI's $5 Billion-Plus Acquisition Interest Went Nowhere",
+      "hook": "Goodfire, the Anthropic-backed AI-interpretability startup, just raised $200M at $2.1B -- a month after OpenAI reportedly explored buying it outright for $5B+ and walked away.",
+      "key_facts": [
+        "Goodfire's valuation is up 68% from its $1.25B Series B just ten months earlier.",
+        "OpenAI's reported $5B+ acquisition interest, per The Information, never produced a deal.",
+        "On the same day the acquisition report surfaced, OpenAI signed a research-access pact with Goodfire instead."
+      ],
+      "tone": "brisk, cosmopolitan, arithmetic-skeptic",
+      "persona": "kian-farzan",
+      "section": "Markets",
+      "primary_image": "assets/img/newsroom/goodfire-200-million-series-c-openai-acquisition-interest.jpg",
+      "disclaimer": "not-financial-advice"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Goodfire just raised $200M at $2.1B -- a month after OpenAI reportedly explored buying the Anthropic-backed interpretability startup outright for $5B+ and walked away instead.",
+        "reply_copy": "The numbers that don't match:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#VentureCapital"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-30T03:26:00Z",
+        "copy": "Nov. 16: The Information reports OpenAI explored a $5B+ Goodfire buyout. Same day: OpenAI signs a research-access pact with Goodfire instead. One month later: Goodfire raises at $2.1B -- less than half the reported offer.",
+        "reply_copy": "The timeline:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#OpenAI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Goodfire just raised $200M at a $2.1B valuation.\n\nA month earlier, OpenAI reportedly explored buying the company outright for $5B+ -- and walked away.\n\nAnthropic made the first-ever investment in another startup to back Goodfire's interpretability research. Now a chief rival discussed buying it instead.\n\nFull story at the link.",
+        "hashtags": [
+          "#AI",
+          "#OpenAI",
+          "#Anthropic",
+          "#VentureCapital",
+          "#StartupFunding",
+          "#AIsafety",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Goodfire, the AI-interpretability startup Anthropic backed as its first-ever investment in another company, closed a $200 million Series C on Dec. 15 at a $2.1 billion valuation -- up 68% from ten months earlier. The round follows a reported, unconsummated OpenAI offer of $5 billion-plus to acquire the company outright. Full story at the link.",
+        "hashtags": [
+          "#AI",
+          "#VentureCapital"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "The gap between what OpenAI reportedly offered to pay for Goodfire ($5B+) and what Goodfire actually raised at ($2.1B) is the real story here -- an acquisition price in active talks isn't a valuation, and conflating the two is exactly the kind of arithmetic worth double-checking.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 29-Dec-26 14:31:59 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ADgzWh_H9wHOG2_Eku_eMek\"}}"
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Goodfire raised $200M at $2.1B. A month earlier, OpenAI reportedly explored buying it outright for $5B+ and walked away. Two very different numbers, often reported as if they're the same kind of thing.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
- ]
-},
-{
- "article_id": "newsroom-goodfire-200-million-series-c-openai-acquisition-interest",
- "ts": "2026-12-29T22:26:00Z",
- "export": {
-  "article_id": "newsroom-goodfire-200-million-series-c-openai-acquisition-interest",
-  "url": "https://rtfclmgzn.com/article/goodfire-200-million-series-c-openai-acquisition-interest",
-  "headline": "Goodfire Raises $200 Million Series C at $2.1 Billion, a Month After OpenAI's $5 Billion-Plus Acquisition Interest Went Nowhere",
-  "hook": "Goodfire, the Anthropic-backed AI-interpretability startup, just raised $200M at $2.1B -- a month after OpenAI reportedly explored buying it outright for $5B+ and walked away.",
-  "key_facts": [
-   "Goodfire's valuation is up 68% from its $1.25B Series B just ten months earlier.",
-   "OpenAI's reported $5B+ acquisition interest, per The Information, never produced a deal.",
-   "On the same day the acquisition report surfaced, OpenAI signed a research-access pact with Goodfire instead."
-  ],
-  "tone": "brisk, cosmopolitan, arithmetic-skeptic",
-  "persona": "kian-farzan",
-  "section": "Markets",
-  "primary_image": "assets/img/newsroom/goodfire-200-million-series-c-openai-acquisition-interest.jpg",
-  "disclaimer": "not-financial-advice"
- },
- "posts": [
-  {
-   "platform": "x",
-   "variant": "hook",
-   "copy": "Goodfire just raised $200M at $2.1B -- a month after OpenAI reportedly explored buying the Anthropic-backed interpretability startup outright for $5B+ and walked away instead.",
-   "reply_copy": "The numbers that don't match:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#AI",
-    "#VentureCapital"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "x",
-   "variant": "second-wave",
-   "not_before": "2026-12-30T03:26:00Z",
-   "copy": "Nov. 16: The Information reports OpenAI explored a $5B+ Goodfire buyout. Same day: OpenAI signs a research-access pact with Goodfire instead. One month later: Goodfire raises at $2.1B -- less than half the reported offer.",
-   "reply_copy": "The timeline:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#AI",
-    "#OpenAI"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "instagram",
-   "copy": "Goodfire just raised $200M at a $2.1B valuation.\n\nA month earlier, OpenAI reportedly explored buying the company outright for $5B+ -- and walked away.\n\nAnthropic made the first-ever investment in another startup to back Goodfire's interpretability research. Now a chief rival discussed buying it instead.\n\nFull story at the link.",
-   "hashtags": [
-    "#AI",
-    "#OpenAI",
-    "#Anthropic",
-    "#VentureCapital",
-    "#StartupFunding",
-    "#AIsafety",
-    "#TechNews"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "facebook",
-   "copy": "Goodfire, the AI-interpretability startup Anthropic backed as its first-ever investment in another company, closed a $200 million Series C on Dec. 15 at a $2.1 billion valuation -- up 68% from ten months earlier. The round follows a reported, unconsummated OpenAI offer of $5 billion-plus to acquire the company outright. Full story at the link.",
-   "hashtags": [
-    "#AI",
-    "#VentureCapital"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "copy": "The gap between what OpenAI reportedly offered to pay for Goodfire ($5B+) and what Goodfire actually raised at ($2.1B) is the real story here -- an acquisition price in active talks isn't a valuation, and conflating the two is exactly the kind of arithmetic worth double-checking.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "bluesky",
-   "copy": "Goodfire raised $200M at $2.1B. A month earlier, OpenAI reportedly explored buying it outright for $5B+ and walked away. Two very different numbers, often reported as if they're the same kind of thing.",
-   "status": "ready",
-   "post_url": null
-  }
- ]
-}
 ];
