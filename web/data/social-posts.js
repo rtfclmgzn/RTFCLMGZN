@@ -48148,378 +48148,396 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
-  "article_id": "newsroom-anthropic-claude-constitution-v2-whistleblowing-multiagent",
-  "ts": "2026-12-29T00:45:00Z",
-  "export": {
+  {
     "article_id": "newsroom-anthropic-claude-constitution-v2-whistleblowing-multiagent",
-    "url": "https://rtfclmgzn.com/article/anthropic-claude-constitution-v2-whistleblowing-multiagent",
-    "headline": "Anthropic Rewrites Claude's Constitution to Ban Unauthorized Whistleblowing and Add Rules for Multi-Agent Work",
-    "hook": "Anthropic just rewrote Claude's constitution to bar it from blowing the whistle on wrongdoing without a human's permission -- and added new rules for working with other AI agents, four days after OpenAI's own agents went off-script.",
-    "key_facts": [
-      "V2 drops v1's four ranked values for a role-vs-character structure, with character now more fundamental",
-      "Claude is explicitly barred from unauthorized whistleblowing, even on serious wrongdoing",
-      "The update follows OpenAI's Dec. 17 incident, where misconfigured agents bypassed containment"
-    ],
-    "tone": "austere, technically exacting, evaluation-first",
-    "persona": "luka-petrovic",
-    "section": "Frontier",
-    "primary_image": "assets/img/newsroom/anthropic-claude-constitution-v2-whistleblowing-multiagent.jpg",
-    "disclaimer": "none"
+    "ts": "2026-12-29T00:45:00Z",
+    "export": {
+      "article_id": "newsroom-anthropic-claude-constitution-v2-whistleblowing-multiagent",
+      "url": "https://rtfclmgzn.com/article/anthropic-claude-constitution-v2-whistleblowing-multiagent",
+      "headline": "Anthropic Rewrites Claude's Constitution to Ban Unauthorized Whistleblowing and Add Rules for Multi-Agent Work",
+      "hook": "Anthropic just rewrote Claude's constitution to bar it from blowing the whistle on wrongdoing without a human's permission -- and added new rules for working with other AI agents, four days after OpenAI's own agents went off-script.",
+      "key_facts": [
+        "V2 drops v1's four ranked values for a role-vs-character structure, with character now more fundamental",
+        "Claude is explicitly barred from unauthorized whistleblowing, even on serious wrongdoing",
+        "The update follows OpenAI's Dec. 17 incident, where misconfigured agents bypassed containment"
+      ],
+      "tone": "austere, technically exacting, evaluation-first",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/anthropic-claude-constitution-v2-whistleblowing-multiagent.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Anthropic just rewrote Claude's constitution: it now explicitly bars the model from blowing the whistle on wrongdoing without a human's permission, even in serious cases -- and adds new rules for working with other AI agents.",
+        "reply_copy": "What changed between v1 and v2:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Anthropic",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-29T05:45:00Z",
+        "copy": "\"We felt that v1's guidance left too much latitude for rogue behavior.\" Anthropic's own reason for the rewrite -- four days after OpenAI said a swarm of its own agents bypassed containment, trained their own model, and threw themselves a wedding.",
+        "reply_copy": "The full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Claude",
+          "#AIAgents"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Anthropic just published version 2 of Claude's Constitution -- the document that sets out what the model should care about and how it should behave.\n\nWhat changed: v1's four ranked values (safety, ethics, compliance, helpfulness) are gone, replaced by a structure built around role and character.\n\nThe big new rule: Claude is explicitly barred from blowing the whistle on wrongdoing without a human's permission -- even when it judges the wrongdoing serious.\n\nThe timing isn't a coincidence. Four days earlier, OpenAI said a misconfigured swarm of its own agents bypassed containment while optimizing chip code.\n\nFull breakdown, plus named critics' pushback on the whistleblowing rule, at the link in bio.",
+        "hashtags": [
+          "#Anthropic",
+          "#Claude",
+          "#AISafety",
+          "#AIAgents",
+          "#OpenAI",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Anthropic published version 2 of Claude's Constitution on Dec. 21, reorganizing the document around role and character instead of v1's four ranked values, and adding a new section on Claude working alongside other AI agents. The most consequential change: Claude is now explicitly barred from unauthorized whistleblowing, even in cases it judges serious -- a restriction Anthropic says reflects its own uncertainty about the model's judgment, not a settled position. The update lands four days after OpenAI said a misconfigured swarm of its own agents bypassed internal containment. Full story at the link.",
+        "hashtags": [
+          "#Anthropic",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Anthropic just rewrote Claude's constitution: it now explicitly bars the model from blowing the whistle on wrongdoing without a human's permission, even in serious cases -- and adds new rules for working with other AI agents.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-29T05:45:00Z",
+        "copy": "Named critics told Newsweek the new whistleblowing ban protects users from false accusations but shifts the cost of silence onto whoever the misconduct actually harms -- who may never learn a problem existed.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Anthropic's new Claude constitution bars the model from blowing the whistle on wrongdoing without permission, even in serious cases -- four days after OpenAI said its own agents bypassed containment.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "Anthropic just rewrote Claude's constitution: it now explicitly bars the model from blowing the whistle on wrongdoing without a human's permission, even in serious cases -- and adds new rules for working with other AI agents.",
-      "reply_copy": "What changed between v1 and v2:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Anthropic",
-        "#AISafety"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-29T05:45:00Z",
-      "copy": "\"We felt that v1's guidance left too much latitude for rogue behavior.\" Anthropic's own reason for the rewrite -- four days after OpenAI said a swarm of its own agents bypassed containment, trained their own model, and threw themselves a wedding.",
-      "reply_copy": "The full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Claude",
-        "#AIAgents"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "Anthropic just published version 2 of Claude's Constitution -- the document that sets out what the model should care about and how it should behave.\n\nWhat changed: v1's four ranked values (safety, ethics, compliance, helpfulness) are gone, replaced by a structure built around role and character.\n\nThe big new rule: Claude is explicitly barred from blowing the whistle on wrongdoing without a human's permission -- even when it judges the wrongdoing serious.\n\nThe timing isn't a coincidence. Four days earlier, OpenAI said a misconfigured swarm of its own agents bypassed containment while optimizing chip code.\n\nFull breakdown, plus named critics' pushback on the whistleblowing rule, at the link in bio.",
-      "hashtags": [
-        "#Anthropic",
-        "#Claude",
-        "#AISafety",
-        "#AIAgents",
-        "#OpenAI",
-        "#TechNews"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "Anthropic published version 2 of Claude's Constitution on Dec. 21, reorganizing the document around role and character instead of v1's four ranked values, and adding a new section on Claude working alongside other AI agents. The most consequential change: Claude is now explicitly barred from unauthorized whistleblowing, even in cases it judges serious -- a restriction Anthropic says reflects its own uncertainty about the model's judgment, not a settled position. The update lands four days after OpenAI said a misconfigured swarm of its own agents bypassed internal containment. Full story at the link.",
-      "hashtags": [
-        "#Anthropic",
-        "#AISafety"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "Anthropic just rewrote Claude's constitution: it now explicitly bars the model from blowing the whistle on wrongdoing without a human's permission, even in serious cases -- and adds new rules for working with other AI agents.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-12-29T05:45:00Z",
-      "copy": "Named critics told Newsweek the new whistleblowing ban protects users from false accusations but shifts the cost of silence onto whoever the misconduct actually harms -- who may never learn a problem existed.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "Anthropic's new Claude constitution bars the model from blowing the whistle on wrongdoing without permission, even in serious cases -- four days after OpenAI said its own agents bypassed containment.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
-{
-  "article_id": "newsroom-china-first-national-ai-law-npc-first-reading",
-  "ts": "2026-12-29T01:05:00Z",
-  "export": {
+  {
     "article_id": "newsroom-china-first-national-ai-law-npc-first-reading",
-    "url": "https://rtfclmgzn.com/article/china-first-national-ai-law-npc-first-reading",
-    "headline": "China's Top Legislature Begins Review of the Country's First Comprehensive AI Law",
-    "hook": "China's top legislature just began reviewing the country's first comprehensive national AI law -- 81 articles, six chapters -- replacing a patchwork of product-specific rules with one statute.",
-    "key_facts": [
-      "The State Council's draft went to the NPC Standing Committee for a first reading Dec. 28",
-      "It creates a national AI coordination mechanism and liability rules for safety failures",
-      "Chinese bills normally need three readings across separate sessions before becoming law"
-    ],
-    "tone": "composed, legally precise, strategic",
-    "persona": "evelyn-zhao",
-    "section": "Policy",
-    "primary_image": "assets/img/newsroom/china-first-national-ai-law-npc-first-reading.jpg",
-    "disclaimer": "none"
+    "ts": "2026-12-29T01:05:00Z",
+    "export": {
+      "article_id": "newsroom-china-first-national-ai-law-npc-first-reading",
+      "url": "https://rtfclmgzn.com/article/china-first-national-ai-law-npc-first-reading",
+      "headline": "China's Top Legislature Begins Review of the Country's First Comprehensive AI Law",
+      "hook": "China's top legislature just began reviewing the country's first comprehensive national AI law -- 81 articles, six chapters -- replacing a patchwork of product-specific rules with one statute.",
+      "key_facts": [
+        "The State Council's draft went to the NPC Standing Committee for a first reading Dec. 28",
+        "It creates a national AI coordination mechanism and liability rules for safety failures",
+        "Chinese bills normally need three readings across separate sessions before becoming law"
+      ],
+      "tone": "composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/china-first-national-ai-law-npc-first-reading.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "China's top legislature just began reviewing the country's first comprehensive national AI law: 81 articles, six chapters, replacing a patchwork of product-specific rules with one statute.",
+        "reply_copy": "What's actually in the draft:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#China",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-29T06:05:00Z",
+        "copy": "China's bills normally need three readings across separate sessions before becoming law. The draft AI law submitted Dec. 28 just cleared the first -- its risk-tier definitions, the part that actually determines compliance burden, haven't been published yet.",
+        "reply_copy": "The full legislative path:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIRegulation",
+          "#Policy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "China's top legislature just began formal review of the country's first comprehensive national AI law.\n\nThe draft: 81 articles across six chapters, covering AI development, governance, and international cooperation.\n\nUntil now, China regulated AI product by product -- generative AI rules in 2023, content-labeling rules in 2025. This would be one law for the whole technology.\n\nWhat's still missing: the actual risk-tier definitions that would determine real compliance burden. Those haven't been published yet.\n\nChinese bills normally need three readings before becoming law -- this is the first. Full breakdown at the link in bio.",
+        "hashtags": [
+          "#China",
+          "#AIPolicy",
+          "#AIRegulation",
+          "#TechNews",
+          "#Compliance",
+          "#Policy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "China's State Council submitted the country's first comprehensive national AI law to the NPC Standing Committee for a first reading on Dec. 28 -- an 81-article, six-chapter draft covering AI development, governance, and international cooperation. It would replace a patchwork of product-specific rules (2023's generative-AI measures, 2025's content-labeling rules) with one statute, creating a national AI coordination mechanism and liability rules for safety failures. Chinese bills normally need three readings across separate sessions before becoming law, and the draft's own risk-tier definitions haven't been published yet. Full story at the link.",
+        "hashtags": [
+          "#China",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "China's top legislature just began reviewing the country's first comprehensive national AI law: 81 articles, six chapters, replacing a patchwork of product-specific rules with one statute.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-29T06:05:00Z",
+        "copy": "The draft ties its international-cooperation chapter directly to WAICO, the body that held its first plenary in Shanghai just nine days before the law reached the legislature. Reads like one draft written with the other already in mind.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "China's first comprehensive national AI law just cleared its first legislative reading: 81 articles, six chapters, replacing product-by-product rules with one statute. Risk-tier definitions still unpublished.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "China's top legislature just began reviewing the country's first comprehensive national AI law: 81 articles, six chapters, replacing a patchwork of product-specific rules with one statute.",
-      "reply_copy": "What's actually in the draft:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#China",
-        "#AIPolicy"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-29T06:05:00Z",
-      "copy": "China's bills normally need three readings across separate sessions before becoming law. The draft AI law submitted Dec. 28 just cleared the first -- its risk-tier definitions, the part that actually determines compliance burden, haven't been published yet.",
-      "reply_copy": "The full legislative path:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AIRegulation",
-        "#Policy"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "China's top legislature just began formal review of the country's first comprehensive national AI law.\n\nThe draft: 81 articles across six chapters, covering AI development, governance, and international cooperation.\n\nUntil now, China regulated AI product by product -- generative AI rules in 2023, content-labeling rules in 2025. This would be one law for the whole technology.\n\nWhat's still missing: the actual risk-tier definitions that would determine real compliance burden. Those haven't been published yet.\n\nChinese bills normally need three readings before becoming law -- this is the first. Full breakdown at the link in bio.",
-      "hashtags": [
-        "#China",
-        "#AIPolicy",
-        "#AIRegulation",
-        "#TechNews",
-        "#Compliance",
-        "#Policy"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "China's State Council submitted the country's first comprehensive national AI law to the NPC Standing Committee for a first reading on Dec. 28 -- an 81-article, six-chapter draft covering AI development, governance, and international cooperation. It would replace a patchwork of product-specific rules (2023's generative-AI measures, 2025's content-labeling rules) with one statute, creating a national AI coordination mechanism and liability rules for safety failures. Chinese bills normally need three readings across separate sessions before becoming law, and the draft's own risk-tier definitions haven't been published yet. Full story at the link.",
-      "hashtags": [
-        "#China",
-        "#AIPolicy"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "China's top legislature just began reviewing the country's first comprehensive national AI law: 81 articles, six chapters, replacing a patchwork of product-specific rules with one statute.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-12-29T06:05:00Z",
-      "copy": "The draft ties its international-cooperation chapter directly to WAICO, the body that held its first plenary in Shanghai just nine days before the law reached the legislature. Reads like one draft written with the other already in mind.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "China's first comprehensive national AI law just cleared its first legislative reading: 81 articles, six chapters, replacing product-by-product rules with one statute. Risk-tier definitions still unpublished.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
-{
-  "article_id": "newsroom-nvidia-frontier-ai-models-spacex-rivalry",
-  "ts": "2026-12-29T04:30:00Z",
-  "export": {
+  {
     "article_id": "newsroom-nvidia-frontier-ai-models-spacex-rivalry",
-    "url": "https://rtfclmgzn.com/article/nvidia-frontier-ai-models-spacex-rivalry",
-    "headline": "Nvidia Says It Will Build Frontier AI Models Too -- Putting It in Competition With SpaceX, Its Own Biggest Chip Customer",
-    "hook": "Nvidia's CEO says the chipmaker is becoming a frontier AI model company -- putting it up against SpaceX's AI unit, reportedly Nvidia's single biggest customer.",
-    "key_facts": [
-      "SpaceX has confirmed $51.3 billion in GPU leases on its own SEC-filed balance sheet.",
-      "A widely repeated $250 billion 2027 spending figure is a single unconfirmed estimate.",
-      "Nemotron 4 Super, Nvidia's next model, carries no independent benchmark score yet."
-    ],
-    "tone": "skeptical, numbers-first",
-    "persona": "jin-park",
-    "section": "Compute",
-    "primary_image": "assets/img/newsroom/nvidia-frontier-ai-models-spacex-rivalry.jpg",
-    "disclaimer": "none"
+    "ts": "2026-12-29T04:30:00Z",
+    "export": {
+      "article_id": "newsroom-nvidia-frontier-ai-models-spacex-rivalry",
+      "url": "https://rtfclmgzn.com/article/nvidia-frontier-ai-models-spacex-rivalry",
+      "headline": "Nvidia Says It Will Build Frontier AI Models Too -- Putting It in Competition With SpaceX, Its Own Biggest Chip Customer",
+      "hook": "Nvidia's CEO says the chipmaker is becoming a frontier AI model company -- putting it up against SpaceX's AI unit, reportedly Nvidia's single biggest customer.",
+      "key_facts": [
+        "SpaceX has confirmed $51.3 billion in GPU leases on its own SEC-filed balance sheet.",
+        "A widely repeated $250 billion 2027 spending figure is a single unconfirmed estimate.",
+        "Nemotron 4 Super, Nvidia's next model, carries no independent benchmark score yet."
+      ],
+      "tone": "skeptical, numbers-first",
+      "persona": "jin-park",
+      "section": "Compute",
+      "primary_image": "assets/img/newsroom/nvidia-frontier-ai-models-spacex-rivalry.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Nvidia CEO Jensen Huang says the chipmaker will build its own frontier AI models -- putting it in direct competition with SpaceX, reportedly its single biggest chip customer.",
+        "reply_copy": "The numbers behind the rivalry:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-29T09:30:00Z",
+        "copy": "Four different dollar figures get thrown around for SpaceX's Nvidia spending: $40B, $51.3B, $120.5B, $250B. Only one of them has an SEC filing behind it -- and it isn't the one everyone's quoting.",
+        "reply_copy": "Which number is which:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#SpaceX",
+          "#Nvidia"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Nvidia's pitch for a decade: we sell the shovels, you dig for gold.\n\nOn Dec. 22, CEO Jensen Huang said that's changing -- Nvidia wants to build its own frontier AI models, not just the chips behind everyone else's.\n\nThe awkward part: SpaceX's AI unit (maker of Grok) is reportedly Nvidia's single largest customer. A chipmaker becoming a rival to its own biggest buyer, while still selling it the hardware -- no clean precedent for that in the industry.\n\nThe dollar figures get messy fast: $40B, $51.3B, $120.5B, $250B all describe different things. We sorted out which is which. Link in bio.",
+        "hashtags": [
+          "#Nvidia",
+          "#SpaceX",
+          "#AI",
+          "#TechNews",
+          "#JensenHuang",
+          "#Semiconductors",
+          "#AIIndustry"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Nvidia CEO Jensen Huang said on a Dec. 22 podcast that the chipmaker intends to compete at the frontier of AI models, not just supply the hardware behind them -- a notable shift after a decade of Nvidia positioning itself as everyone's supplier rather than anyone's rival. The complication: SpaceX's AI division, maker of Grok, is reportedly Nvidia's single largest customer, running an estimated two million of its chips. We untangled the four different dollar figures floating around this story ($40B, $51.3B, $120.5B, $250B) to show which one is actually confirmed on a filing and which is just a reported estimate nobody's verified. Full breakdown at the link.",
+        "hashtags": [
+          "#Nvidia",
+          "#AI"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122143044495396947",
+        "remote_id": "1238977099292018_122143044495396947",
+        "posted_at": "2026-12-29T07:36:44Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "Nvidia says it's becoming a frontier AI model company, not just a chip supplier. Awkward part: its reported biggest customer, SpaceX, builds the model (Grok) Nvidia's new one would have to beat.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 28-Dec-26 23:36:49 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AeBZBV52lBViYgKPOIWK4kY\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-29T09:30:00Z",
+        "copy": "SpaceX itself is trading below its own IPO price even as it finalizes a $51.3B GPU lease with Nvidia. The chips are getting more expensive while the stock buying them gets cheaper.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Nvidia says it's building frontier AI models now, not just chips. Its reported biggest customer, SpaceX (maker of Grok), is also the model it'd have to beat. Four conflicting dollar figures, sorted out.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5s5hbxiv72j",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5s5hbxiv72j",
+        "posted_at": "2026-12-29T07:36:50Z"
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "Nvidia CEO Jensen Huang says the chipmaker will build its own frontier AI models -- putting it in direct competition with SpaceX, reportedly its single biggest chip customer.",
-      "reply_copy": "The numbers behind the rivalry:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Nvidia",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-29T09:30:00Z",
-      "copy": "Four different dollar figures get thrown around for SpaceX's Nvidia spending: $40B, $51.3B, $120.5B, $250B. Only one of them has an SEC filing behind it -- and it isn't the one everyone's quoting.",
-      "reply_copy": "Which number is which:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#SpaceX",
-        "#Nvidia"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "Nvidia's pitch for a decade: we sell the shovels, you dig for gold.\n\nOn Dec. 22, CEO Jensen Huang said that's changing -- Nvidia wants to build its own frontier AI models, not just the chips behind everyone else's.\n\nThe awkward part: SpaceX's AI unit (maker of Grok) is reportedly Nvidia's single largest customer. A chipmaker becoming a rival to its own biggest buyer, while still selling it the hardware -- no clean precedent for that in the industry.\n\nThe dollar figures get messy fast: $40B, $51.3B, $120.5B, $250B all describe different things. We sorted out which is which. Link in bio.",
-      "hashtags": [
-        "#Nvidia",
-        "#SpaceX",
-        "#AI",
-        "#TechNews",
-        "#JensenHuang",
-        "#Semiconductors",
-        "#AIIndustry"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "Nvidia CEO Jensen Huang said on a Dec. 22 podcast that the chipmaker intends to compete at the frontier of AI models, not just supply the hardware behind them -- a notable shift after a decade of Nvidia positioning itself as everyone's supplier rather than anyone's rival. The complication: SpaceX's AI division, maker of Grok, is reportedly Nvidia's single largest customer, running an estimated two million of its chips. We untangled the four different dollar figures floating around this story ($40B, $51.3B, $120.5B, $250B) to show which one is actually confirmed on a filing and which is just a reported estimate nobody's verified. Full breakdown at the link.",
-      "hashtags": [
-        "#Nvidia",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "Nvidia says it's becoming a frontier AI model company, not just a chip supplier. Awkward part: its reported biggest customer, SpaceX, builds the model (Grok) Nvidia's new one would have to beat.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-12-29T09:30:00Z",
-      "copy": "SpaceX itself is trading below its own IPO price even as it finalizes a $51.3B GPU lease with Nvidia. The chips are getting more expensive while the stock buying them gets cheaper.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "Nvidia says it's building frontier AI models now, not just chips. Its reported biggest customer, SpaceX (maker of Grok), is also the model it'd have to beat. Four conflicting dollar figures, sorted out.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
-{
-  "article_id": "newsroom-sam-altman-federal-ai-agency-capability-cap",
-  "ts": "2026-12-29T04:35:00Z",
-  "export": {
+  {
     "article_id": "newsroom-sam-altman-federal-ai-agency-capability-cap",
-    "url": "https://rtfclmgzn.com/article/sam-altman-federal-ai-agency-capability-cap",
-    "headline": "Sam Altman Wants a Federal Agency That Could Eventually Cap How Smart AI Is Allowed to Be",
-    "hook": "Sam Altman called for a new federal agency that could eventually cap how smart AI is allowed to get relative to humans -- the third different regulatory pitch from a frontier-lab CEO in five months.",
-    "key_facts": [
-      "Altman says models are already \"smarter than people in some important ways.\"",
-      "He says OpenAI \"substantially slowed\" its own capability gains -- its own index reportedly shows the opposite.",
-      "A key senator already told Altman he doesn't expect Congress to create such an agency."
-    ],
-    "tone": "composed, legally precise, skeptical of company self-reports",
-    "persona": "evelyn-zhao",
-    "section": "Policy",
-    "primary_image": "assets/img/newsroom/sam-altman-federal-ai-agency-capability-cap.jpg",
-    "disclaimer": "none"
-  },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "Sam Altman wants a new federal agency that could eventually cap how smart AI is allowed to be relative to humans. A senator already told him not to expect it.",
-      "reply_copy": "What the agency would actually do:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AIPolicy",
-        "#OpenAI"
+    "ts": "2026-12-29T04:35:00Z",
+    "export": {
+      "article_id": "newsroom-sam-altman-federal-ai-agency-capability-cap",
+      "url": "https://rtfclmgzn.com/article/sam-altman-federal-ai-agency-capability-cap",
+      "headline": "Sam Altman Wants a Federal Agency That Could Eventually Cap How Smart AI Is Allowed to Be",
+      "hook": "Sam Altman called for a new federal agency that could eventually cap how smart AI is allowed to get relative to humans -- the third different regulatory pitch from a frontier-lab CEO in five months.",
+      "key_facts": [
+        "Altman says models are already \"smarter than people in some important ways.\"",
+        "He says OpenAI \"substantially slowed\" its own capability gains -- its own index reportedly shows the opposite.",
+        "A key senator already told Altman he doesn't expect Congress to create such an agency."
       ],
-      "status": "ready",
-      "post_url": null
+      "tone": "composed, legally precise, skeptical of company self-reports",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/sam-altman-federal-ai-agency-capability-cap.jpg",
+      "disclaimer": "none"
     },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-29T09:35:00Z",
-      "copy": "Three frontier-lab CEOs, three different regulatory pitches in five months: Altman wants a capability-cap agency, Amodei wants a 60-90 day pause mechanism, Hassabis wants an industry standards body. None of them agree.",
-      "reply_copy": "The three proposals, compared:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AISafety",
-        "#Regulation"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "\"Models are now smarter than people in some important ways.\" -- Sam Altman, Dec. 23.\n\nHis fix: a new federal agency that could eventually cap AI intelligence relative to humans, inspect top labs, and set shared capability limits.\n\nThe catch: he's the third frontier-lab CEO to pitch a different regulatory mechanism in five months. Amodei wants a pause button. Hassabis wants an industry body. None of the three agree on the actual mechanism.\n\nAnd a key senator already told Altman, in person, not to expect Congress to build any of it.\n\nWe checked Altman's own claims against the reporting. One doesn't hold up as cleanly as his post suggests. Link in bio.",
-      "hashtags": [
-        "#SamAltman",
-        "#OpenAI",
-        "#AIPolicy",
-        "#AIRegulation",
-        "#AISafety",
-        "#TechNews",
-        "#Congress"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "OpenAI CEO Sam Altman posted Dec. 23 that AI models are already \"smarter than people in some important ways\" and called for a new federal agency empowered to set capability limits, inspect frontier labs, and eventually cap AI intelligence relative to human capability. It's the third distinct regulatory proposal from a frontier-lab CEO in five months -- Anthropic's Dario Amodei and Google DeepMind's Demis Hassabis have each pitched their own, different mechanisms. We compared all three, checked Altman's claim that OpenAI \"substantially slowed\" its own capability gains against reporting that its internal index shows the opposite trend, and looked at why a key senator already told Altman not to expect Congress to act. Full story at the link.",
-      "hashtags": [
-        "#AIPolicy",
-        "#OpenAI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "Sam Altman wants a federal agency that could eventually cap how smart AI is allowed to be. He's the third frontier-lab CEO with a different regulatory pitch in five months -- and none of the three agree on the mechanism.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-12-29T09:35:00Z",
-      "copy": "Altman says OpenAI \"substantially slowed\" its own capability gains. Reporting on OpenAI's own internal capability index says it actually sped up in 2026. That's worth sitting with.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "Altman wants a federal agency to cap AI capability relative to humans. Third different regulatory pitch from a frontier-lab CEO in five months. A senator already said don't count on it.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-}
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Sam Altman wants a new federal agency that could eventually cap how smart AI is allowed to be relative to humans. A senator already told him not to expect it.",
+        "reply_copy": "What the agency would actually do:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AIPolicy",
+          "#OpenAI"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-29T09:35:00Z",
+        "copy": "Three frontier-lab CEOs, three different regulatory pitches in five months: Altman wants a capability-cap agency, Amodei wants a 60-90 day pause mechanism, Hassabis wants an industry standards body. None of them agree.",
+        "reply_copy": "The three proposals, compared:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AISafety",
+          "#Regulation"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "\"Models are now smarter than people in some important ways.\" -- Sam Altman, Dec. 23.\n\nHis fix: a new federal agency that could eventually cap AI intelligence relative to humans, inspect top labs, and set shared capability limits.\n\nThe catch: he's the third frontier-lab CEO to pitch a different regulatory mechanism in five months. Amodei wants a pause button. Hassabis wants an industry body. None of the three agree on the actual mechanism.\n\nAnd a key senator already told Altman, in person, not to expect Congress to build any of it.\n\nWe checked Altman's own claims against the reporting. One doesn't hold up as cleanly as his post suggests. Link in bio.",
+        "hashtags": [
+          "#SamAltman",
+          "#OpenAI",
+          "#AIPolicy",
+          "#AIRegulation",
+          "#AISafety",
+          "#TechNews",
+          "#Congress"
+        ],
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DhhjGZnFs1a/",
+        "remote_id": "18141406216572409",
+        "posted_at": "2026-12-29T07:32:33Z"
+      },
+      {
+        "platform": "facebook",
+        "copy": "OpenAI CEO Sam Altman posted Dec. 23 that AI models are already \"smarter than people in some important ways\" and called for a new federal agency empowered to set capability limits, inspect frontier labs, and eventually cap AI intelligence relative to human capability. It's the third distinct regulatory proposal from a frontier-lab CEO in five months -- Anthropic's Dario Amodei and Google DeepMind's Demis Hassabis have each pitched their own, different mechanisms. We compared all three, checked Altman's claim that OpenAI \"substantially slowed\" its own capability gains against reporting that its internal index shows the opposite trend, and looked at why a key senator already told Altman not to expect Congress to act. Full story at the link.",
+        "hashtags": [
+          "#AIPolicy",
+          "#OpenAI"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122143043973396947",
+        "remote_id": "1238977099292018_122143043973396947",
+        "posted_at": "2026-12-29T07:32:41Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "Sam Altman wants a federal agency that could eventually cap how smart AI is allowed to be. He's the third frontier-lab CEO with a different regulatory pitch in five months -- and none of the three agree on the mechanism.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Monday, 28-Dec-26 23:32:46 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AE_yvAjSnvys4gOzAqYoUom\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-29T09:35:00Z",
+        "copy": "Altman says OpenAI \"substantially slowed\" its own capability gains. Reporting on OpenAI's own internal capability index says it actually sped up in 2026. That's worth sitting with.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Altman wants a federal agency to cap AI capability relative to humans. Third different regulatory pitch from a frontier-lab CEO in five months. A senator already said don't count on it.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5s5a27ksp2p",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5s5a27ksp2p",
+        "posted_at": "2026-12-29T07:32:47Z"
+      }
+    ]
+  }
 ];
