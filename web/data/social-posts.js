@@ -48547,5 +48547,264 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-29T07:32:47Z"
       }
     ]
+  },
+{
+    "article_id": "newsroom-google-gemini-code-theft-christmas-breach-sec-filing",
+    "ts": "2026-12-29T18:10:00Z",
+    "export": {
+      "article_id": "newsroom-google-gemini-code-theft-christmas-breach-sec-filing",
+      "url": "https://rtfclmgzn.com/article/google-gemini-code-theft-christmas-breach-sec-filing",
+      "headline": "A Hacker Broke Into Google's Gemini Testing Environment Over Christmas. The Company Won't Say How Much Code Was Taken.",
+      "hook": "A hacker breached a standalone Gemini testing environment over Christmas using a compromised employee credential and copied code from two shipped models -- Google says no customer data was touched and no unreleased model was reached, a claim that for now rests entirely on its own investigation.",
+      "key_facts": [
+        "The Dec. 24-25 breach hit a standalone cloud testing environment, not production, per Google's Dec. 29 Form 8-K.",
+        "Code was copied from two already-shipped models: Gemini 4 Hydrogen (launched Nov. 12) and Gemini 4 Carbon (Oct. 28).",
+        "Google reports no sign of tampering and no reach into unreleased models -- for now, an unverified company claim."
+      ],
+      "tone": "austere, evaluation-first, skeptical of unverified company claims",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/google-gemini-code-theft-christmas-breach-sec-filing.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A hacker breached a standalone Gemini testing environment over Christmas using a stolen employee credential, copying code from two shipped models. Google says no customer data was touched -- a claim resting entirely on its own investigation.",
+        "reply_copy": "What was actually taken:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Google",
+          "#Gemini"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-29T23:10:00Z",
+        "copy": "This is Google's second disclosed Gemini intrusion in four months. The first, reported in September, involved three companies and a fourth, oddly-behaving lab reaching into Gemini. This one reverses the direction: someone reached into Google.",
+        "reply_copy": "The two breaches, compared:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Cybersecurity",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Google says a hacker got into a standalone Gemini testing environment over Christmas -- using a single compromised employee credential.\n\nWhat was taken: code from two already-shipped models, Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nWhat Google says wasn't taken: customer data, and nothing from its unreleased models. That claim rests entirely on Google's own investigation -- there's no independent confirmation yet.\n\nFull breakdown at the link.",
+        "hashtags": [
+          "#Google",
+          "#Gemini",
+          "#AI",
+          "#Cybersecurity",
+          "#DataBreach",
+          "#TechNews",
+          "#AISecurity"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Alphabet disclosed in a Dec. 29 Form 8-K that a hacker breached a standalone Gemini testing environment on Dec. 24-25 using a compromised employee credential, copying code from two already-shipped models -- Gemini 4 Hydrogen and Gemini 4 Carbon. Google says there's no sign of tampering, no customer data was accessed, and its unreleased models weren't reached. For now that's Google's own account; there's no independent confirmation. It's the company's second disclosed Gemini-related security incident in four months. Full story at the link.",
+        "hashtags": [
+          "#Google",
+          "#Cybersecurity"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "A hacker got into a standalone Gemini testing environment over Christmas with one compromised employee credential, and copied code from two shipped models. Google says customer data wasn't touched and its unreleased models weren't reached -- but that's Google grading its own breach, for now.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-29T23:10:00Z",
+        "copy": "Four months ago it was three companies, plus one oddly-behaving lab, breaking into Gemini. This time the direction reversed: someone broke into Google.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Hacker breached a standalone Gemini testing environment over Christmas with one stolen credential, copied code from two shipped models. Google says customer data and unreleased models weren't touched -- not yet independently confirmed.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+{
+    "article_id": "newsroom-anthropic-claude-desktop-fraud-prevention-test-privacy-backlash",
+    "ts": "2026-12-29T18:15:00Z",
+    "export": {
+      "article_id": "newsroom-anthropic-claude-desktop-fraud-prevention-test-privacy-backlash",
+      "url": "https://rtfclmgzn.com/article/anthropic-claude-desktop-fraud-prevention-test-privacy-backlash",
+      "headline": "Anthropic Ran a Hidden Device-Scanning Test on Claude Desktop for Two Weeks. It's Now Deleting What It Collected.",
+      "hook": "Anthropic ran a hidden fraud-prevention test on Claude Desktop for two weeks, scanning hardware IDs, security-chip keys, and antivirus/VPN status on under 10% of accounts without telling those users, and admits its own code \"was broader than the test required.\"",
+      "key_facts": [
+        "The test ran Dec. 15-27 on fewer than 10% of Free, Pro, Max, and Ultra Claude Desktop accounts, undisclosed to those users.",
+        "It queried hardware serial numbers, security-chip keys, and antivirus/VPN status -- Anthropic says it never read chats or typed input.",
+        "Anthropic has disabled the test and is deleting what it collected, admitting the code \"was broader than the test required.\""
+      ],
+      "tone": "principled, specific, evidence-led, centers affected users",
+      "persona": "samira-nasser",
+      "section": "Ethics",
+      "primary_image": "assets/img/newsroom/anthropic-claude-desktop-fraud-prevention-test-privacy-backlash.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Anthropic secretly scanned hardware IDs, security-chip keys, and antivirus/VPN status on some Claude Desktop users for two weeks, without telling them. It's now deleting what it collected and admits the code \"was broader than the test required.\"",
+        "reply_copy": "What it actually collected:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Anthropic",
+          "#Claude"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-29T23:15:00Z",
+        "copy": "This isn't Anthropic's first Claude Desktop privacy scare. In April, researchers called an earlier version 'spyware'-like for how much device data it touched. Nine months later, a different, undisclosed scan is why some users are canceling.",
+        "reply_copy": "The April precedent:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Privacy",
+          "#AIEthics"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Anthropic ran a hidden test on Claude Desktop for two weeks -- Dec. 15 to 27 -- scanning hardware serial numbers, security-chip keys, and antivirus/VPN status on under 10% of accounts.\n\nUsers weren't told.\n\nAnthropic says it never read chats or typed input, and is now deleting what it collected. Its own admission: the code \"was broader than the test required.\"\n\nSome users are canceling anyway. We looked at why -- and at a similar scare in April. Link in bio.",
+        "hashtags": [
+          "#Anthropic",
+          "#Claude",
+          "#Privacy",
+          "#DataPrivacy",
+          "#AIEthics",
+          "#TechNews",
+          "#DigitalRights"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Anthropic disclosed that a fraud-prevention test quietly ran on Claude Desktop from Dec. 15 to 27, querying hardware serial numbers, security-chip keys, and antivirus/VPN status on fewer than 10% of Free, Pro, Max, and Ultra accounts -- without telling those users. The company says it never read chats or typed input, has disabled the test, and is deleting what it collected, admitting its own code \"was broader than the test required.\" It's not the first privacy scare tied to Claude Desktop: an earlier version drew 'spyware'-like criticism in April. Some users are canceling their subscriptions over this one. Full story at the link.",
+        "hashtags": [
+          "#Anthropic",
+          "#Privacy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Anthropic ran a hidden device-scanning test on Claude Desktop for two weeks without telling the users affected. It's since disabled the test and is deleting what it collected -- admitting the code \"was broader than the test required.\" Some users are canceling anyway.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-29T23:15:00Z",
+        "copy": "This is the second Claude Desktop privacy scare in nine months. An earlier version got called 'spyware'-like in April. This time it's a secret two-week scan of hardware IDs and security software, undisclosed to the accounts it ran on.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Anthropic secretly scanned hardware IDs and antivirus status on some Claude Desktop users for two weeks. It's now deleting what it collected, admitting the code \"was broader than the test required.\" Some users are canceling anyway.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+{
+    "article_id": "newsroom-trump-export-controls-act-becomes-law-without-signature",
+    "ts": "2026-12-29T18:20:00Z",
+    "export": {
+      "article_id": "newsroom-trump-export-controls-act-becomes-law-without-signature",
+      "url": "https://rtfclmgzn.com/article/trump-export-controls-act-becomes-law-without-signature",
+      "headline": "Trump Won't Sign the AI Chip Export Bill He Promised to Sign Three Days Earlier. It Becomes Law Anyway on Jan. 1.",
+      "hook": "President Trump said he won't sign the AI chip export bill he told reporters three days earlier he'd sign -- it becomes law without his signature anyway on Jan. 1, only the third time that's happened in his two terms.",
+      "key_facts": [
+        "Trump called the Export Controls Modernization Act of 2026 \"hostile and insulting\" in a Dec. 27 post, despite saying Dec. 24 he'd sign it.",
+        "Congress passed it 331-0 in the House and without objection in the Senate.",
+        "It becomes law without his signature on Jan. 1 -- only the third time that's happened in Trump's two terms."
+      ],
+      "tone": "composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/trump-export-controls-act-becomes-law-without-signature.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Trump said Dec. 24 he'd sign the AI chip export bill. On Dec. 27 he called it \"hostile and insulting\" and refused. It becomes law without his signature anyway on Jan. 1 -- only the third time that's happened in his two terms.",
+        "reply_copy": "Why it becomes law regardless:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#ExportControls",
+          "#Policy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Dec. 24: Trump tells reporters he'll sign the AI chip export bill.\n\nDec. 27: he calls it \"hostile and insulting\" and says he won't.\n\nJan. 1: it becomes law anyway -- without his signature -- only the third time that's happened in his two terms.\n\nCongress passed it 331-0 in the House, without objection in the Senate. Full story at the link.",
+        "hashtags": [
+          "#Trump",
+          "#ExportControls",
+          "#AIChips",
+          "#Congress",
+          "#Policy",
+          "#TechPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "President Trump posted Dec. 27 that he won't sign the Export Controls Modernization Act of 2026, calling it \"hostile and insulting\" -- three days after telling reporters he would. It becomes law without his signature on Jan. 1 regardless, only the third time that's happened across Trump's two terms. Congress passed the bill 331-0 in the House and without objection in the Senate. Full story at the link.",
+        "hashtags": [
+          "#ExportControls",
+          "#Policy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Trump told reporters Dec. 24 he'd sign the AI chip export bill. On Dec. 27 he called it \"hostile and insulting\" and refused. It becomes law without his signature anyway on Jan. 1 -- only the third time that's happened in his two terms.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Trump said he'd sign the AI chip export bill Dec. 24. By Dec. 27 he called it \"hostile and insulting\" and refused. It becomes law without his signature anyway on Jan. 1 -- only the third time in his two terms.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];

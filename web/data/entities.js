@@ -107,6 +107,10 @@ window.RTFC_ENTITIES = {
     // --- Google ---
     { re:/\bGemini 4 Argon\b/i, name:"Gemini 4 Argon", maker:"Google DeepMind", makerKey:"google",
       kind:"enterprise/cybersecurity frontier model", access:"closed" },
+    { re:/\bGemini 4 Carbon\b/i, name:"Gemini 4 Carbon", maker:"Google DeepMind", makerKey:"google",
+      kind:"frontier model, cybersecurity/coding-focused", access:"closed" },
+    { re:/\bGemini 4 Hydrogen\b/i, name:"Gemini 4 Hydrogen", maker:"Google DeepMind", makerKey:"google",
+      kind:"fast agentic/coding model, adapted from Gemini 4 Carbon", access:"closed" },
     { re:/\bGemini 4 Neon\b/i, name:"Gemini 4 Neon", maker:"Google DeepMind", makerKey:"google",
       kind:"frontier model, on the Scoreboard with no independent Intelligence Index score yet", access:"closed" },
     { re:/\bGemini 3\.8 Live Extended Thinking\b/i, name:"Gemini 3.8 Live Extended Thinking", maker:"Google DeepMind", makerKey:"google",
