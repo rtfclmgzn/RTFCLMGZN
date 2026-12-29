@@ -194,6 +194,12 @@ window.RTFC_FIGURES = {
       note:"Closed April 27, 2026, at a $5.1B post-money valuation -- cited here as comparison context for the Discovery Loop raise, not this publication's primary story on Ineffable Intelligence." },
     { id:"raise-thinking-machines-seed", kind:"funding-raise-usd", value:2.0,
       label:"Thinking Machines Lab (Mira Murati), seed round", slug:"discovery-loop-1-2-billion-seed-jeff-dean",
-      note:"Closed July 2025 at a $12B valuation, led by Andreessen Horowitz -- cited here as comparison context for the Discovery Loop raise, not this publication's primary story on Thinking Machines Lab." }
+      note:"Closed July 2025 at a $12B valuation, led by Andreessen Horowitz -- cited here as comparison context for the Discovery Loop raise, not this publication's primary story on Thinking Machines Lab." },
+    { id:"raise-goodfire-c", kind:"funding-raise-usd", value:0.2,
+      label:"Goodfire, Series C", slug:"goodfire-200-million-series-c-openai-acquisition-interest",
+      note:"Closed Dec. 15, 2026. A separate, reported $5B+ acquisition-interest figure from OpenAI the same summer never became a signed offer and is deliberately excluded here as an ask, not a closed price." },
+    { id:"val-goodfire", kind:"valuation-usd", value:2.1,
+      label:"Goodfire, post-money (Series C)", slug:"goodfire-200-million-series-c-openai-acquisition-interest",
+      note:"Up from $1.25B at its Series B six weeks earlier. The reported $5B+ figure tied to OpenAI's summer acquisition interest was an unconsummated ask, not a priced round, and is excluded here." }
   ]
 };

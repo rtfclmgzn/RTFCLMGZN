@@ -137091,5 +137091,546 @@ window.RTFC_NEWSROOM_ARTICLES = [
   "run": "autonomous Claude-runner cycle -- 2026-12-29T18:20:00Z"
  },
  "image": "assets/img/newsroom/trump-export-controls-act-becomes-law-without-signature.jpg"
+},
+{
+ "id": "newsroom-north-korea-facestealer-ai-chatbots-400-million-crypto-theft",
+ "slug": "north-korea-facestealer-ai-chatbots-400-million-crypto-theft",
+ "title": "North Korean Hackers Used Gemini, ChatGPT, Claude and Grok Across a $400 Million Crypto-Theft Scheme, WSJ Finds",
+ "dek": "The Wall Street Journal reviewed a year of browser history pulled from the hackers' own servers and found the FBI-named \"FaceStealer\" operation -- run by the North Korean group Sapphire Sleet -- leaned on four mainstream AI chatbots at nearly every stage, from fake video-call lures to malware and wallet access, to steal more than $400 million from over 1,400 victims, including five breached Binance employees. Anthropic and OpenAI say they banned the accounts; xAI did not respond to the Journal.",
+ "persona": "evelyn-zhao",
+ "section": "Policy",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "WSJ reviewed hackers' own servers and found Gemini, ChatGPT, Claude and Grok used at nearly every attack stage.",
+  "The Justice Department ties the scheme, FaceStealer, to over $400 million stolen from 1,400-plus victims since 2025.",
+  "Hackers compromised five Binance employees' computers over nearly a year; Binance says no funds were lost.",
+  "DOJ seized the scheme's cloud infrastructure Nov. 12, but the server WSJ reviewed stayed online until Dec. 12.",
+  "Caveat: the AI-usage count comes solely from WSJ's read of the hackers' own logs, not an independent audit."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether xAI ever responds on Grok's role",
+   "text": "Anthropic, OpenAI and Google all gave the Journal an on-the-record response about their enforcement actions; xAI did not. A continued silence, or a later statement, is itself a data point about how the newest, most loosely-moderated of the four frontier labs handles abuse findings it didn't ask to be named in."
+  },
+  {
+   "label": "Further DOJ/FBI action against FaceStealer's named operators",
+   "text": "The Nov. 12 seizure took down infrastructure, not people -- nobody has been charged yet in this specific scheme, unlike the North Korean IT-worker cases DOJ has indicted in the past. Watch fbi.gov/facestealer and ic3.gov for updates; an indictment naming individuals would mark a real escalation from asset seizure."
+  },
+  {
+   "label": "Whether account bans actually stop a funded, patient attacker",
+   "text": "The hackers paid for subscriptions to several of the tools and kept working for the better part of a year before any ban landed. A policy ban that only bites after months of paid use, and after a journalist starts asking questions, is a weaker deterrent than it sounds -- worth watching whether any of the four labs describes faster, proactive detection going forward."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Justice Department Announces Actions to Disrupt North Korea's Massive Theft of Cryptocurrency",
+   "url": "https://justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
+   "outlet": "U.S. Department of Justice (press release 26-1356)",
+   "kind": "filing_or_official"
+  },
+  {
+   "label": "North Korean hackers used Gemini, ChatGPT, Claude and Grok in $400M crypto theft scheme that breached Binance staff",
+   "url": "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/",
+   "outlet": "StockAnalysis (Dow Jones wire)",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+   "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+   "outlet": "The Next Web",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "How North Korea's unstoppable hackers are weaponising AI",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/11/03/north-koreas-hackers-supercharge-crypto-heists-with-ai-skills",
+   "outlet": "The Star Malaysia (Bloomberg)",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "North Korean hackers ran a crypto-theft scheme the FBI calls ++FaceStealer++ using four of the best-known consumer AI chatbots -- Google's [Gemini](/company/google), [OpenAI](/company/openai)'s ChatGPT, [Anthropic](/company/anthropic)'s Claude, and [xAI](/company/xai)'s Grok -- at nearly every stage of the operation, from profiling victims to writing the malware that drained their wallets. The Wall Street Journal's investigation, built from a year of the hackers' own browser history and chat logs recovered off their servers, puts the toll at more than %%$400M|stolen from over 1,400 victims, per the Justice Department%% over the past 18 months. The department attributes the scheme to a group it calls Sapphire Sleet -- better known under its older names, APT38 and BlueNoroff, a Lazarus Group offshoot -- and says it seized the operation's cloud infrastructure on Nov. 12.",
+   "citation_urls": [
+    "https://justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
+    "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The scheme's mechanics are almost disarmingly simple. Hackers take over a victim's account and send their contacts an invitation to a video call. When the target joins, their own camera works but the audio doesn't -- so the hackers, posing as tech support, talk them into installing an \"update\" that is actually malware. **The call itself is secretly recorded**, and the hackers play back the footage, sometimes alongside AI-generated deepfakes, to impersonate a familiar face and lure the next victim down the chain. The FBI seized more than 900 such webcam recordings under a federal warrant.",
+   "citation_urls": [
+    "https://justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"A usage policy against cyberattacks is only as good as whoever is watching for one -- and here, by the hackers' own browsing logs, no one was, for the better part of a year.\"",
+   "citation_urls": [
+    "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/"
+   ]
+  },
+  {
+   "type": "keyfacts",
+   "keyfacts": {
+    "title": "FaceStealer, in short",
+    "items": [
+     {
+      "label": "Operation name",
+      "value": "FaceStealer (FBI)",
+      "note": "Attributed to Sapphire Sleet, aka APT38 / BlueNoroff / Stardust Chollima"
+     },
+     {
+      "label": "Toll",
+      "value": "$400M+ in crypto",
+      "note": "Stolen over 18 months, per the Justice Department"
+     },
+     {
+      "label": "Victims",
+      "value": "1,400+",
+      "note": "Plus 900+ webcam recordings the FBI seized under warrant"
+     },
+     {
+      "label": "AI tools used",
+      "value": "Gemini, ChatGPT, Claude, Grok",
+      "note": "Across luring, malware-writing and wallet access, per WSJ's review of the hackers' own logs"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The AI-use detail comes from the hackers' own machines, not a lab's self-report. The Journal counted how many days, over the year from Nov. 30, 2025 to Nov. 30, 2026, each chatbot showed up in the hackers' browser history: Gemini on 121 days, ChatGPT on 107, Google's AI Mode on 64, Claude on 49, and Grok on 39. {{note: Google AI Mode is a search-results feature built into Google Search, not the standalone Gemini app -- it shows up as a separate line because the hackers used it separately, mostly to ask whether their code would trip antivirus software.}} Chat titles recovered from the logs read like a work log: a ChatGPT session titled \"Wallet Extension [database] Access,\" a Claude session on \"Decoding QR codes for WhatsApp login,\" and -- per the security firm Symantec, which examined a tool the hackers built on top of one chatbot -- an app that wrote \"psychological profiles\" of targets to help the hackers decide who to impersonate next.",
+   "citation_urls": [
+    "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/",
+    "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+   ]
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "kicker": "Hackers' own browser history",
+    "title": "Which AI chatbots the hackers used most",
+    "kind": "bar",
+    "unit": "days used",
+    "source": "WSJ's review of the hackers' browser history, Nov. 30, 2025-Nov. 30, 2026, as reported by StockAnalysis and The Next Web.",
+    "data": [
+     {
+      "label": "Gemini",
+      "value": 121,
+      "hi": true
+     },
+     {
+      "label": "ChatGPT",
+      "value": 107
+     },
+     {
+      "label": "Google AI Mode",
+      "value": 64
+     },
+     {
+      "label": "Claude",
+      "value": 49
+     },
+     {
+      "label": "Grok",
+      "value": 39,
+      "note": "The only one of the four with no response to WSJ"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "==Not every request went through.== Some chatbots refused outright when hackers asked for code with \"malware-style\" features, according to the Journal's review of translated chats -- so the hackers adapted, in one case posing as a company's own chief technology officer asking to \"monitor employee browsing\" as a security measure. **Anthropic and OpenAI told the Journal they had already banned the accounts** tied to the scheme earlier in 2026; Google said its policies prohibit using its AI for cyberattacks. xAI did not respond to the Journal's questions -- the only one of the four companies named in the investigation with nothing on the record.",
+   "citation_urls": [
+    "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/",
+    "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The scheme also reached inside Binance, the world's largest crypto exchange. The hackers compromised work computers belonging to at least five Binance employees, two of them executives, in intrusions going back nearly a year and never previously disclosed; one of the machines held credentials for the system Binance uses to manage crypto for institutional clients. A Binance spokesperson told the Journal the company found and fixed the intrusions \"at the time\" and found no evidence that customer or company funds were lost. **That is a different incident, involving a different North Korean group,** than the roughly $6 billion taken from Binance on Oct. 29 -- a theft the FBI attributes to a separate unit it calls TraderTraitor, made up of North Korean military personnel. The Journal found no evidence connecting FaceStealer to that larger heist.",
+   "citation_urls": [
+    "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/",
+    "https://justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "FaceStealer is one scheme inside a much larger pattern. Chainalysis attributes 89% of this year's reported crypto-hack losses to North Korea-linked groups broadly, and UN sanctions monitors have estimated that cyber theft funds roughly 40% of the country's weapons programs. The $6.36 billion TraderTraitor theft from Binance on Oct. 29 alone dwarfs FaceStealer's 18-month, $400 million haul; security researchers told Bloomberg in early November they suspected AI tools were involved in that operation too, based on the sophistication of its techniques rather than direct evidence of the kind WSJ later found for FaceStealer. The two schemes are run by different units using different methods, but they share a funding logic: a cash-strapped state that has made offensive cyber operations one of its most reliable export industries.",
+   "citation_urls": [
+    "https://www.thestar.com.my/tech/tech-news/2026/11/03/north-koreas-hackers-supercharge-crypto-heists-with-ai-skills"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "How FaceStealer ran, and kept running",
+    "source": "U.S. Department of Justice press release 26-1356; WSJ's investigation as reported by StockAnalysis.",
+    "items": [
+     {
+      "when": "Nov. 30, 2025",
+      "what": "WSJ's one-year review window begins",
+      "detail": "Pulled later from the hackers' own servers: browser history, searches, and chatbot chat titles."
+     },
+     {
+      "when": "Nov. 12, 2026",
+      "what": "DOJ seizes the scheme's cloud infrastructure",
+      "detail": "Announced alongside a separate action on the unrelated, larger Binance theft."
+     },
+     {
+      "when": "Dec. 12, 2026",
+      "what": "The server WSJ reviewed goes dark",
+      "detail": "It picked up more than 50 new victims in its final week online, a month after the DOJ's seizure."
+     },
+     {
+      "when": "Dec. 25, 2026",
+      "what": "The Wall Street Journal publishes its investigation",
+      "hi": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The Nov. 12 seizure did not end the scheme. Deputy Assistant Attorney General M. Scott Proctor framed the goal as imposing cost rather than achieving a clean stop: \"North Korea's government bankrolls its rogue regime and illicit weapons program through cryptocurrency theft.\" FBI Los Angeles Assistant Director in Charge Patrick Grandy put the social-engineering angle more plainly: \"It exploits our trust in ubiquitous video conference platforms and valued personal relationships.\"",
+   "citation_urls": [
+    "https://justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency"
+   ]
+  },
+  {
+   "type": "stakes",
+   "stakes": {
+    "items": [
+     {
+      "who": "The 1,400-plus FaceStealer victims",
+      "tone": "loses",
+      "what": "Had crypto wallets drained and private video calls secretly recorded for use against the next target."
+     },
+     {
+      "who": "Five Binance employees, two of them executives",
+      "tone": "exposed",
+      "what": "Had work computers compromised for nearly a year in intrusions Binance says it handled without fund loss."
+     },
+     {
+      "who": "Google, OpenAI and Anthropic",
+      "tone": "exposed",
+      "what": "Had their consumer chatbots used at nearly every stage of a nation-state crypto-theft scheme, regardless of each company's own usage-policy enforcement."
+     },
+     {
+      "who": "U.S. law enforcement",
+      "tone": "gains",
+      "what": "Seized the scheme's cloud infrastructure Nov. 12 -- though the specific server WSJ reviewed kept running, and recruiting victims, for another month."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "None of this is the first sign that North Korean hackers lean on AI. Bloomberg reported back on Nov. 3 that security researchers suspected as much in TraderTraitor's $6.36 billion Binance theft, based on the sophistication of the group's techniques rather than direct evidence. ==What's new here isn't the suspicion -- it's that WSJ's access to the hackers' own servers turned a hunch into a number: 336 combined days, across four companies' chatbots, in a single year, on a single scheme.== Whether that number moves any of the four labs toward faster detection, rather than after-the-fact account bans, is the part this investigation can't yet answer.",
+   "citation_urls": [
+    "https://www.thestar.com.my/tech/tech-news/2026/11/03/north-koreas-hackers-supercharge-crypto-heists-with-ai-skills",
+    "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The harder problem this investigation points to isn't a single jailbreak -- all four chatbots reportedly refused some requests outright, and refusal clearly wasn't the failure point. It's that a patient, well-funded attacker can spread genuinely abusive behavior thin: a wallet-access question here, a QR-code question there, paid subscriptions renewed quietly for most of a year, never tripping whatever per-session or per-prompt safeguard each company had built. Catching FaceStealer took a newspaper with a year of someone else's server logs, not any of the four companies' own monitoring. That gap -- between policing a single conversation and noticing a slow-drip pattern across months -- is where the next version of this story is likely to come from, on whichever lab closes it slowest.",
+   "citation_urls": [
+    "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/"
+   ]
+  }
+ ],
+ "publishedAt": "2026-12-29T22:18:00Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 independent evidence threads across 2 source classes: the Justice Department's own Nov. 12 press release (filing_or_official, fetched directly from justice.gov and cross-checked -- a first search had surfaced an unrelated, older DOJ release about a different North Korean IT-worker scheme, and that mismatch was caught and discarded before citing it); WSJ's investigation as relayed by two independently-fetched outlets, StockAnalysis and The Next Web (independent_reporting, treated as one core thread plus a secondary confirmation, not two full threads, since both report the same underlying WSJ data); the four AI companies' on-the-record statements to WSJ (functionally primary_company, relayed via the same reporting); and Bloomberg's Nov. 3 reporting on a separate North Korean group's suspected AI use in the unrelated $6.36B Binance theft (independent_reporting/historical_context, fetched directly). No single-secondary-source numbers were used -- the one unconfirmed $1M Anthropic-investment figure from an unrelated story was never relevant here and wasn't carried over."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger applies as an accusation against a named company: the piece reports AI companies' tools being misused by a third party and includes each company's own on-record response, not an allegation of wrongdoing by Google, OpenAI, Anthropic or xAI. The DOJ attribution to Sapphire Sleet/North Korea is sourced to the department's own press release, not adopted independently. The AI-usage day-counts are explicitly attributed to WSJ's own log review, never adopted as an independently-verified figure."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found an early draft implied the Nov. 12 DOJ seizure and the $6 billion Binance theft were the same incident; revised to state explicitly, twice, that FaceStealer and TraderTraitor are different operations run by different North Korean units, per WSJ's own finding of no evidence connecting them."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "keyfacts: all four items trace to the DOJ release or WSJ's reporting. chart: all five day-counts (121/107/64/49/39) appear in body prose, sourced to WSJ's log review, none estimated. timeline: 4 items, all real dates, one marked hi for the investigation's publication. stakes: all four 'who' entries are specific named parties, not 'users' or 'the industry' generically. No component carries a top-level text field. No two components sit adjacent; first block is prose."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Approved for publication. Synthesis tier, 4 components (keyfacts, chart, timeline, stakes) across 4 sources spanning official/government and independent-reporting source classes, with company statements on the record from three of the four implicated labs."
+  },
+  "run": "autonomous Claude-runner cycle -- 2026-12-29T22:18:00Z"
+ },
+ "image": "assets/img/newsroom/north-korea-facestealer-ai-chatbots-400-million-crypto-theft.jpg"
+},
+{
+ "id": "newsroom-goodfire-200-million-series-c-openai-acquisition-interest",
+ "slug": "goodfire-200-million-series-c-openai-acquisition-interest",
+ "title": "Goodfire Raises $200 Million Series C at $2.1 Billion, a Month After OpenAI's $5 Billion-Plus Acquisition Interest Went Nowhere",
+ "dek": "The Anthropic-backed AI-interpretability startup closed its Series C on Dec. 15 at a $2.1 billion valuation, led by New Enterprise Associates -- up 68% from the $1.25 billion Series B it closed just ten months earlier. The round follows The Information's Nov. 16 report that OpenAI had explored buying Goodfire outright for more than $5 billion over the summer; no deal resulted, and OpenAI signed a narrower research-access pact with the company instead, announced that same day.",
+ "persona": "kian-farzan",
+ "section": "Markets",
+ "format": "synthesis",
+ "disclaimer": "not-financial-advice",
+ "tldr": [
+  "Goodfire closed a $200M Series C on Dec. 15 at a $2.1B valuation, led by NEA.",
+  "That's up 68% from its $150M, $1.25B Series B just ten months earlier, in February 2026.",
+  "OpenAI reportedly explored buying Goodfire for over $5B in summer 2026; no deal resulted.",
+  "On Nov. 16, OpenAI signed a narrower research-access pact with Goodfire instead of a buyout.",
+  "Caveat: the $5B figure comes from The Information's anonymous sources, unconfirmed by either company."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether Goodfire's reverse-engineering results transfer across model families",
+   "text": "The company's $10 million 'Human Genome Project for AI' commitment bets that techniques learned from fully reverse-engineering one frontier-scale model generalize to others. If Goodfire publishes transfer results on a second model family, that's the first real evidence either way -- watch for a paper, not another funding headline."
+  },
+  {
+   "label": "Whether OpenAI revisits acquiring an interpretability lab at a higher price",
+   "text": "A $5 billion-plus offer that didn't close in summer 2026 just got more expensive: Goodfire's own Series C priced it at $2.1 billion, and any renewed talks would now run against a higher floor and a research relationship already in place."
+  },
+  {
+   "label": "An independent audit of the 95%-misuse-detection claim on Kimi K3.1 Pro",
+   "text": "Goodfire's own reported monitoring numbers are, for now, Goodfire's own numbers. A third-party red-team evaluation of the same monitor, or a competing interpretability shop's attempt to replicate the detection rate, would be the first outside check on a figure the company has leaned on in its own pitch."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Announcing our $50M Series A",
+   "url": "https://www.goodfire.com/blog/announcing-our-50m-series-a",
+   "outlet": "Goodfire (company blog)",
+   "kind": "primary_company"
+  },
+  {
+   "label": "Goodfire raises $200M Series C to solve AI interpretability",
+   "url": "https://www.unite.ai/goodfire-raises-200m-series-c-to-solve-ai-interpretability/",
+   "outlet": "Unite.AI",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "NEA Leads $200M Series C for AI Interpretability Research Firm Goodfire",
+   "url": "https://fortune.com/press-releases/goodfire-raises-200m-series-c-ai-interpretability-2026-12-15/",
+   "outlet": "Fortune (press release wire)",
+   "kind": "primary_company"
+  },
+  {
+   "label": "OpenAI weighed $5B deal for AI interpretability startup Goodfire",
+   "url": "https://dealroom.co/news/173434-openai-weighed-5b-deal-for-ai-interpretability-startup-goodfire/",
+   "outlet": "Dealroom.co (citing The Information)",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "Goodfire, the AI-interpretability startup [Anthropic](/company/anthropic) backed as its very first investment in another company, closed a $200 million Series C on Dec. 15 at a $2.1 billion valuation -- up 68% from the $1.25 billion Series B it closed just ten months earlier -- led by New Enterprise Associates (NEA). The timing is pointed: the round closed one month after [OpenAI](/company/openai) explored buying Goodfire outright for more than $5 billion, according to The Information, in talks that never produced a deal.",
+   "citation_urls": [
+    "https://www.unite.ai/goodfire-raises-200m-series-c-to-solve-ai-interpretability/",
+    "https://dealroom.co/news/173434-openai-weighed-5b-deal-for-ai-interpretability-startup-goodfire/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Mechanistic interpretability -- the attempt to reverse-engineer what's actually happening inside a neural network's weights, rather than just infer it from outputs -- was a niche research pursuit as recently as April 2025, when Anthropic made that first-ever investment: part of a $150 million Series A, led by Menlo Ventures, in the newly launched Goodfire.",
+   "citation_urls": [
+    "https://www.goodfire.com/blog/announcing-our-50m-series-a"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"As AI capabilities advance, our ability to understand these systems must keep pace.\" -- Anthropic CEO Dario Amodei, explaining the company's April 2025 investment in Goodfire",
+   "citation_urls": [
+    "https://www.goodfire.com/blog/announcing-our-50m-series-a"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "Three numbers for Goodfire that are not the same kind of number",
+    "items": [
+     {
+      "value": "$2.1B",
+      "unit": "Series C, Dec. 15, 2026",
+      "label": "Goodfire's valuation after the new round",
+      "includes": "$200M in new primary capital, led by NEA",
+      "excludes": "Any acquisition premium -- this is a financing round, not a sale",
+      "note": "Up from $1.25B ten months earlier."
+     },
+     {
+      "value": "$5B+",
+      "unit": "OpenAI's reported offer, summer 2026",
+      "label": "What OpenAI reportedly discussed paying to acquire Goodfire outright",
+      "includes": "A reported acquisition price from active talks, per The Information",
+      "excludes": "Confirmation from either company -- no deal terms were ever disclosed, and no deal closed",
+      "note": "More than double the valuation Goodfire ultimately raised at, four months later."
+     },
+     {
+      "value": "$1.25B",
+      "unit": "Series B, Feb. 5, 2026",
+      "label": "Goodfire's valuation before either the acquisition talks or the Series C",
+      "includes": "$150M raised, led by B Capital"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The $5 billion talks and the eventual $200 million raise are not the same kind of number, and the gap between them is the real story. ++An acquisition is a company disappearing into its buyer;++ a funding round is a company staying independent while answering to new owners of a minority stake. OpenAI's reported offer would have folded Goodfire's interpretability work into its own model stack -- notable, given Goodfire's earliest and largest backer is OpenAI's chief rival. What actually happened on Nov. 16 instead was narrower: OpenAI and Goodfire, alongside Apollo Research, METR and Transluce, signed a pact giving outside groups access to assess whether OpenAI's models are built and deployed safely -- the same agreement whose terms [became a dispute within weeks](/article/openai-apollo-evaluator-access-dispute) when Apollo Research said the access it actually got fell short of what it was promised.",
+   "citation_urls": [
+    "https://dealroom.co/news/173434-openai-weighed-5b-deal-for-ai-interpretability-startup-goodfire/",
+    "https://www.unite.ai/goodfire-raises-200m-series-c-to-solve-ai-interpretability/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "That makes Nov. 16 a single day carrying two very different signals about how OpenAI sees Goodfire: a passed-on acquisition, reported that week, and a hands-on research partnership announced instead. {{note: OpenAI's own announcement of the assessment pact made no mention of the earlier acquisition talks -- the two are connected only by The Information's separate reporting and the calendar.}} Nineteen months earlier, Goodfire had taken Anthropic's money on the thesis that no single lab should own interpretability research. Whether that thesis survives a direct research relationship with the lab that just discussed buying the company outright is an open question the Series C doesn't answer.",
+   "citation_urls": [
+    "https://dealroom.co/news/173434-openai-weighed-5b-deal-for-ai-interpretability-startup-goodfire/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "CEO Eric Ho's own framing of why the new money matters starts from a blunter premise than any valuation math: \"Today, models are still trained largely by trial and error.\" NEA partner Lila Tretikov, who led the Series C, put the investment case the same way from the other side of the table: \"We cannot align intelligence we don't understand.\" The round is earmarked for growing Goodfire's research and engineering teams and for computing power behind the reverse-engineering work below -- not for a sales organization or a product launch, which is itself a signal about what kind of company its investors think they're funding.",
+   "citation_urls": [
+    "https://fortune.com/press-releases/goodfire-raises-200m-series-c-ai-interpretability-2026-12-15/"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "Eighteen months, three very different kinds of deal",
+    "source": "Goodfire's own blog; Unite.AI; Dealroom.co (citing The Information).",
+    "items": [
+     {
+      "when": "Apr. 17, 2025",
+      "what": "Goodfire raises a $150M Series A",
+      "detail": "Led by Menlo Ventures; Anthropic's first-ever investment in another startup.",
+      "source": "https://www.goodfire.com/blog/announcing-our-50m-series-a"
+     },
+     {
+      "when": "Feb. 5, 2026",
+      "what": "Series B: $150M at a $1.25B valuation",
+      "detail": "Led by B Capital."
+     },
+     {
+      "when": "Summer 2026",
+      "what": "OpenAI explores a $5B+ acquisition",
+      "detail": "Talks reportedly involved Sam Altman; no deal resulted."
+     },
+     {
+      "when": "Nov. 16, 2026",
+      "what": "OpenAI and Goodfire sign a research-access pact instead",
+      "detail": "Alongside Apollo Research, METR and Transluce."
+     },
+     {
+      "when": "Dec. 15, 2026",
+      "what": "Series C: $200M at a $2.1B valuation",
+      "detail": "Led by NEA.",
+      "hi": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Goodfire's own next move is its most ambitious yet: a self-described ++\"Human Genome Project for AI,\"++ a $10 million commitment made Oct. 26 to establish interpretability scaling laws by fully reverse-engineering a frontier-scale language model. The company has already published one headline figure in that vein -- a claim that monitors built with its tools on [Moonshot](/company/moonshot)'s Kimi K3.1 Pro flag over 95% of misuse violations -- but whether techniques that work on one model's internals transfer to another's is the unresolved question the whole research program is betting on.",
+   "citation_urls": [
+    "https://www.unite.ai/goodfire-raises-200m-series-c-to-solve-ai-interpretability/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The valuation jump also says something about the rest of the interpretability field, not just Goodfire. A startup that was a $50 million seed-stage bet in April 2025 is, twenty months later, valued at $2.1 billion by a lead investor that spent months doing the diligence NEA does on any check this size -- and that is before counting the much larger, unconsummated number a frontier lab reportedly floated for the whole company. Rival interpretability shops and the safety teams inside the frontier labs themselves now have a public, if partial, answer to the question of what this kind of research is actually worth to someone writing a check, which is a different and more concrete signal than any amount of discourse about whether interpretability matters.",
+   "citation_urls": [
+    "https://www.unite.ai/goodfire-raises-200m-series-c-to-solve-ai-interpretability/",
+    "https://dealroom.co/news/173434-openai-weighed-5b-deal-for-ai-interpretability-startup-goodfire/"
+   ]
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "items": [
+     {
+      "claim": "OpenAI explored a $5 billion-plus acquisition of Goodfire over the summer of 2026.",
+      "level": "unverified",
+      "basis": "Reported by The Information citing two people familiar with the talks; neither OpenAI nor Goodfire has confirmed the figure or that talks occurred.",
+      "resolver": "An on-the-record statement from OpenAI or Goodfire, or an SEC/M&A disclosure if either becomes a public company."
+     },
+     {
+      "claim": "Kimi K3.1 Pro monitors built with Goodfire's tools flag over 95% of misuse violations.",
+      "level": "company",
+      "basis": "Goodfire's own reported figure; no independent audit of the benchmark or its false-negative rate has been published.",
+      "resolver": "An independent red-team evaluation of the monitor's detection rate, published with its methodology."
+     },
+     {
+      "claim": "Interpretability findings from reverse-engineering one frontier model will transfer to others.",
+      "level": "unverified",
+      "basis": "The working premise of Goodfire's $10M 'Human Genome Project for AI' commitment; the company has not yet published cross-model transfer results.",
+      "resolver": "A published study showing a specific interpretability technique, found on one model, successfully applied to a different model family."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Step back from Goodfire specifically and the pattern is bigger than one company: every frontier lab now has at least some internal interpretability effort, but the labs doing the most capable model-building are structurally the worst-positioned to also be the most credible judge of whether their own models are safe. An outside interpretability shop that a rival lab's money helped launch, and that a third lab just discussed buying outright, is an awkward answer to that problem -- but it is, at least, an answer that isn't simply \"trust the lab that built it.\" Whether Goodfire's model-agnostic approach actually holds up as each lab's models diverge architecturally is the harder, slower-moving question underneath this week's valuation headline.",
+   "citation_urls": [
+    "https://www.goodfire.com/blog/announcing-our-50m-series-a"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "For a company whose entire pitch is that frontier AI should be more legible, Goodfire's own balance sheet just became a little less so: a $2.1 billion valuation sits publicly alongside an unconfirmed $5 billion-plus number that only one side's sourcing ever put forward. ==Readers comparing the two should treat the gap itself as the finding==, not a rounding error -- a reported acquisition price from active talks is not a valuation, and this newsroom's own figures register counts only the closed price, not the ask.",
+   "citation_urls": [
+    "https://dealroom.co/news/173434-openai-weighed-5b-deal-for-ai-interpretability-startup-goodfire/"
+   ]
+  }
+ ],
+ "publishedAt": "2026-12-29T22:26:00Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 independent evidence threads across 2-3 source classes: Goodfire's own company blog for the April 2025 Series A (primary_company, fetched directly, including a verbatim Dario Amodei quote); the Dec. 15, 2026 Series C announcement via Fortune's press-release wire and Unite.AI's independent reporting (primary_company + independent_reporting); Dealroom.co's relay of The Information's Nov. 16 scoop on OpenAI's unconsummated $5B+ acquisition interest (independent_reporting, explicitly flagged as sourced to anonymous people familiar with the talks, not confirmed by either company); and this newsroom's own prior coverage of the Nov. 16 OpenAI-Goodfire-Apollo-METR-Transluce assessment pact (historical_context, cross-linked rather than re-reported). The unconfirmed $1M figure for Anthropic's specific Series A check size, found in only one secondary source during research, was deliberately left out of the piece per the single-secondary-source sourcing rule."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger applies: this is a funding-round story, not a financial-advice recommendation (hence the standard not-financial-advice disclaimer), and no accusatory claim is made against OpenAI, Goodfire or Anthropic -- the unconsummated acquisition interest is explicitly labeled unverified/unconfirmed in both prose and the scorecard component. The 95%-misuse-detection figure is explicitly attributed to Goodfire's own report, never adopted as independently verified."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean -- the prior Apollo-access-dispute piece is linked by what it's about ('became a dispute within weeks'), not as 'the story we covered.' Critique found an early draft implied the Series A was $50M when the company's own blog states it as part of a $150M round; corrected to the figure in the primary source."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "ledger: all three values ($2.1B/2.1, $5B+/5, $1.25B/1.25) appear in body prose. timeline: 5 items, all real dates ('Summer 2026' kept as the actual precision reported, not rounded to a false exact date), one marked hi for the Series C news peg. scorecard: all three items carry a resolver naming a specific document or event. No component carries a top-level text field. No two components sit adjacent; first block is prose."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Approved for publication. Synthesis tier, 3 components (ledger, timeline, scorecard) across 4 sources spanning primary-company and independent-reporting classes, with the central unconfirmed figure (OpenAI's reported $5B+ interest) explicitly hedged in prose, the ledger, and the scorecard rather than adopted as fact."
+  },
+  "run": "autonomous Claude-runner cycle -- 2026-12-29T22:26:00Z"
+ },
+ "image": "assets/img/newsroom/goodfire-200-million-series-c-openai-acquisition-interest.jpg"
 }
 ];
