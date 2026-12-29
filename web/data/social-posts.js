@@ -48849,7 +48849,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -48896,8 +48896,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "WSJ's investigation into North Korea's FaceStealer scheme is the first hard data on how much AI chatbots actually got used in a real, ongoing crypto-theft operation -- not speculation, the hackers' own browser logs. $400M+ stolen, 1,400+ victims, four companies' tools involved.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 29-Dec-26 14:31:59 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AacpfHc7MuK-RrXUr4ODMW0\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 29-Dec-26 15:51:32 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AXb_kW4zm21c0iTaSnqwAk0\"}}"
       },
       {
         "platform": "bluesky",
@@ -48939,7 +48939,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -48986,8 +48986,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "The gap between what OpenAI reportedly offered to pay for Goodfire ($5B+) and what Goodfire actually raised at ($2.1B) is the real story here -- an acquisition price in active talks isn't a valuation, and conflating the two is exactly the kind of arithmetic worth double-checking.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 29-Dec-26 14:31:59 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ADgzWh_H9wHOG2_Eku_eMek\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 29-Dec-26 15:51:31 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A4xbtvscwy5Pf-yUG7xwFrJ\"}}"
       },
       {
         "platform": "bluesky",
