@@ -48548,7 +48548,7 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
+  {
     "article_id": "newsroom-google-gemini-code-theft-christmas-breach-sec-filing",
     "ts": "2026-12-29T18:10:00Z",
     "export": {
@@ -48642,7 +48642,7 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
+  {
     "article_id": "newsroom-anthropic-claude-desktop-fraud-prevention-test-privacy-backlash",
     "ts": "2026-12-29T18:15:00Z",
     "export": {
@@ -48673,7 +48673,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Claude"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -48718,7 +48720,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "Anthropic ran a hidden device-scanning test on Claude Desktop for two weeks without telling the users affected. It's since disabled the test and is deleting what it collected -- admitting the code \"was broader than the test required.\" Some users are canceling anyway.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 29-Dec-26 10:20:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AyEJwmD5L3j0k5GINJ5V42k\"}}"
       },
       {
         "platform": "threads",
@@ -48736,7 +48740,7 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
+  {
     "article_id": "newsroom-trump-export-controls-act-becomes-law-without-signature",
     "ts": "2026-12-29T18:20:00Z",
     "export": {
@@ -48767,7 +48771,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Policy"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -48797,13 +48803,17 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "Trump told reporters Dec. 24 he'd sign the AI chip export bill. On Dec. 27 he called it \"hostile and insulting\" and refused. It becomes law without his signature anyway on Jan. 1 -- only the third time that's happened in his two terms.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 29-Dec-26 10:20:10 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A9k4Fs94wMz1Ybk8e6kmGST\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "Trump said he'd sign the AI chip export bill Dec. 24. By Dec. 27 he called it \"hostile and insulting\" and refused. It becomes law without his signature anyway on Jan. 1 -- only the third time in his two terms.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5tbfphgqd26",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5tbfphgqd26",
+        "posted_at": "2026-12-29T18:20:13Z"
       }
     ]
   }
