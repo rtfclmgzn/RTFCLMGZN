@@ -49209,244 +49209,254 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
-  "article_id": "newsroom-spacex-grok-anthropic-claude-distillation",
-  "ts": "2026-12-30T17:42:58Z",
-  "export": {
+  {
     "article_id": "newsroom-spacex-grok-anthropic-claude-distillation",
-    "url": "https://rtfclmgzn.com/article/spacex-grok-anthropic-claude-distillation",
-    "headline": "SpaceX Secretly Used Anthropic's Claude to Train Grok for Over a Year, the New York Times Finds",
-    "hook": "SpaceX engineers used Anthropic's Claude to help train Grok for over a year without telling Anthropic -- a technique Anthropic's own terms explicitly bar. Anthropic is also SpaceX's largest cloud customer, at roughly $3 billion a month.",
-    "key_facts": [
-      "One project aimed to collect 1 million examples of Claude's coding answers; it stopped at about 100,000.",
-      "Anthropic complained last month and cut off SpaceX and Tesla access; Tesla's was restored within days.",
-      "It's the third distillation dispute touching Musk's companies or Anthropic's models within a year."
-    ],
-    "tone": "austere, technically exacting, evaluation-first",
-    "persona": "luka-petrovic",
-    "section": "Frontier",
-    "primary_image": "assets/img/newsroom/spacex-grok-anthropic-claude-distillation.jpg",
-    "disclaimer": "none"
+    "ts": "2026-12-30T17:42:58Z",
+    "export": {
+      "article_id": "newsroom-spacex-grok-anthropic-claude-distillation",
+      "url": "https://rtfclmgzn.com/article/spacex-grok-anthropic-claude-distillation",
+      "headline": "SpaceX Secretly Used Anthropic's Claude to Train Grok for Over a Year, the New York Times Finds",
+      "hook": "SpaceX engineers used Anthropic's Claude to help train Grok for over a year without telling Anthropic -- a technique Anthropic's own terms explicitly bar. Anthropic is also SpaceX's largest cloud customer, at roughly $3 billion a month.",
+      "key_facts": [
+        "One project aimed to collect 1 million examples of Claude's coding answers; it stopped at about 100,000.",
+        "Anthropic complained last month and cut off SpaceX and Tesla access; Tesla's was restored within days.",
+        "It's the third distillation dispute touching Musk's companies or Anthropic's models within a year."
+      ],
+      "tone": "austere, technically exacting, evaluation-first",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/spacex-grok-anthropic-claude-distillation.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "SpaceX engineers used Anthropic's Claude to help train Grok for over a year without telling Anthropic, the NYT reports -- a technique Anthropic's terms explicitly bar. Anthropic is also SpaceX's largest cloud customer, at ~$3B/month.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Anthropic",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-30T22:45:00Z",
+        "copy": "One SpaceX project aimed to collect 1 million examples of Claude's coding answers -- it stopped at about 100,000. Anthropic cut off access last month and won the right to audit how SpaceX uses its models going forward.",
+        "reply_copy": "The pattern:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Grok",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "SpaceX engineers used Anthropic's Claude to help train Grok -- for over a year, without telling Anthropic.\n\nThe technique is called distillation, and Anthropic's own terms explicitly bar using Claude's outputs to train a competing model.\n\nThe twist: Anthropic is also SpaceX's largest cloud customer, renting its data-center capacity at roughly $3 billion a month.\n\nFull story at the link.",
+        "hashtags": [
+          "#AI",
+          "#Anthropic",
+          "#SpaceX",
+          "#Grok",
+          "#TechNews",
+          "#xAI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "SpaceX engineers used Anthropic's Claude to help train Grok for more than a year without disclosing it, the New York Times reports -- a technique called distillation that Anthropic's own terms explicitly prohibit when the target is a competing model. Anthropic, which is also SpaceX's largest cloud customer at roughly $3 billion a month, complained last month and cut off SpaceX and Tesla staff. Full story at the link.",
+        "hashtags": [
+          "#AI",
+          "#Anthropic"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "SpaceX used Anthropic's Claude to train Grok for over a year without telling Anthropic -- a practice Anthropic's own terms bar. The awkward part: Anthropic depends on SpaceX for billions in compute, which is exactly why the response looked like a quiet contract fix, not a public takedown.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "SpaceX secretly trained Grok on Anthropic's Claude for over a year, per the NYT -- a technique Anthropic's terms explicitly bar. Anthropic is also SpaceX's biggest cloud customer, at ~$3B/month. Awkward doesn't begin to cover it.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "SpaceX engineers used Anthropic's Claude to help train Grok for over a year without telling Anthropic, the NYT reports -- a technique Anthropic's terms explicitly bar. Anthropic is also SpaceX's largest cloud customer, at ~$3B/month.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Anthropic",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-30T22:45:00Z",
-      "copy": "One SpaceX project aimed to collect 1 million examples of Claude's coding answers -- it stopped at about 100,000. Anthropic cut off access last month and won the right to audit how SpaceX uses its models going forward.",
-      "reply_copy": "The pattern:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Grok",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "SpaceX engineers used Anthropic's Claude to help train Grok -- for over a year, without telling Anthropic.\n\nThe technique is called distillation, and Anthropic's own terms explicitly bar using Claude's outputs to train a competing model.\n\nThe twist: Anthropic is also SpaceX's largest cloud customer, renting its data-center capacity at roughly $3 billion a month.\n\nFull story at the link.",
-      "hashtags": [
-        "#AI",
-        "#Anthropic",
-        "#SpaceX",
-        "#Grok",
-        "#TechNews",
-        "#xAI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "SpaceX engineers used Anthropic's Claude to help train Grok for more than a year without disclosing it, the New York Times reports -- a technique called distillation that Anthropic's own terms explicitly prohibit when the target is a competing model. Anthropic, which is also SpaceX's largest cloud customer at roughly $3 billion a month, complained last month and cut off SpaceX and Tesla staff. Full story at the link.",
-      "hashtags": [
-        "#AI",
-        "#Anthropic"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "SpaceX used Anthropic's Claude to train Grok for over a year without telling Anthropic -- a practice Anthropic's own terms bar. The awkward part: Anthropic depends on SpaceX for billions in compute, which is exactly why the response looked like a quiet contract fix, not a public takedown.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "SpaceX secretly trained Grok on Anthropic's Claude for over a year, per the NYT -- a technique Anthropic's terms explicitly bar. Anthropic is also SpaceX's biggest cloud customer, at ~$3B/month. Awkward doesn't begin to cover it.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
-{
-  "article_id": "newsroom-singapore-charges-megaspeed-criminal-proceeds-nvidia-servers",
-  "ts": "2026-12-30T17:43:03Z",
-  "export": {
+  {
     "article_id": "newsroom-singapore-charges-megaspeed-criminal-proceeds-nvidia-servers",
-    "url": "https://rtfclmgzn.com/article/singapore-charges-megaspeed-criminal-proceeds-nvidia-servers",
-    "headline": "Singapore Files the First Criminal Charges Against Megaspeed -- but Not for Chip Smuggling",
-    "hook": "Singapore just filed the first criminal charges anywhere against Megaspeed, the firm at the center of the Jensen Huang affair. But the charge is about handling criminal proceeds under Singapore law -- not a US export-control violation.",
-    "key_facts": [
-      "Prosecutors allege Megaspeed conspired to transfer 576 Nvidia-chip servers worth $161.8 million.",
-      "Megaspeed is the seventh company, alongside five individuals, charged in the same investigation.",
-      "The case was adjourned to Feb. 22, 2027 -- nothing about guilt or innocence is decided yet."
-    ],
-    "tone": "composed, legally precise, strategic",
-    "persona": "evelyn-zhao",
-    "section": "Policy",
-    "primary_image": "assets/img/newsroom/singapore-charges-megaspeed-criminal-proceeds-nvidia-servers.jpg",
-    "disclaimer": "none"
+    "ts": "2026-12-30T17:43:03Z",
+    "export": {
+      "article_id": "newsroom-singapore-charges-megaspeed-criminal-proceeds-nvidia-servers",
+      "url": "https://rtfclmgzn.com/article/singapore-charges-megaspeed-criminal-proceeds-nvidia-servers",
+      "headline": "Singapore Files the First Criminal Charges Against Megaspeed -- but Not for Chip Smuggling",
+      "hook": "Singapore just filed the first criminal charges anywhere against Megaspeed, the firm at the center of the Jensen Huang affair. But the charge is about handling criminal proceeds under Singapore law -- not a US export-control violation.",
+      "key_facts": [
+        "Prosecutors allege Megaspeed conspired to transfer 576 Nvidia-chip servers worth $161.8 million.",
+        "Megaspeed is the seventh company, alongside five individuals, charged in the same investigation.",
+        "The case was adjourned to Feb. 22, 2027 -- nothing about guilt or innocence is decided yet."
+      ],
+      "tone": "composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/singapore-charges-megaspeed-criminal-proceeds-nvidia-servers.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Singapore just filed the first criminal charges anywhere against Megaspeed, the firm at the center of the Jensen Huang affair. But it's a Singapore proceeds-of-crime charge -- not a US export-control violation. Most coverage conflates the two.",
+        "reply_copy": "What it actually covers:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-30T22:45:00Z",
+        "copy": "It took Commerce two declined blacklist votes and almost two years, then a different country, using a law never written for export control, to bring the first actual criminal case against Megaspeed. The US side is still just an open investigation.",
+        "reply_copy": "The timeline:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Megaspeed",
+          "#Policy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Singapore just filed the first-ever criminal charges against Megaspeed -- the firm at the center of the Jensen Huang affair.\n\nBut here's the twist most headlines miss: this charge is about handling criminal proceeds under Singapore law. It is NOT a US export-control violation.\n\nProsecutors allege 576 Nvidia-chip servers worth $161.8 million were illegally transferred. Megaspeed is the 7th company charged in this case.\n\nFull story at the link.",
+        "hashtags": [
+          "#AI",
+          "#Nvidia",
+          "#Megaspeed",
+          "#TechNews",
+          "#Policy",
+          "#Singapore"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Singapore prosecutors charged Megaspeed International on Dec. 28 -- the first criminal case anywhere against the company at the center of Nvidia's chip-diversion scandal. But the charge is about handling criminal proceeds under Singapore law, not a US export-control violation, and five individuals and six other companies have already been charged in the same case. Full story at the link.",
+        "hashtags": [
+          "#AI",
+          "#Nvidia"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Singapore charged Megaspeed with handling criminal proceeds over 576 Nvidia-chip servers worth $161.8M -- the first criminal case anywhere against the company. Most coverage treats this as a US export-control story. It isn't. That's a separate, still-unresolved investigation.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 30-Dec-26 09:55:50 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AY3eqVy_BWJf4EZL3N8pgWn\"}}"
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Singapore just filed the first criminal charges against Megaspeed. It's a proceeds-of-crime charge under Singapore law, not a US export-control violation -- a distinction most coverage of this saga keeps missing.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "Singapore just filed the first criminal charges anywhere against Megaspeed, the firm at the center of the Jensen Huang affair. But it's a Singapore proceeds-of-crime charge -- not a US export-control violation. Most coverage conflates the two.",
-      "reply_copy": "What it actually covers:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Nvidia",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-30T22:45:00Z",
-      "copy": "It took Commerce two declined blacklist votes and almost two years, then a different country, using a law never written for export control, to bring the first actual criminal case against Megaspeed. The US side is still just an open investigation.",
-      "reply_copy": "The timeline:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Megaspeed",
-        "#Policy"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "Singapore just filed the first-ever criminal charges against Megaspeed -- the firm at the center of the Jensen Huang affair.\n\nBut here's the twist most headlines miss: this charge is about handling criminal proceeds under Singapore law. It is NOT a US export-control violation.\n\nProsecutors allege 576 Nvidia-chip servers worth $161.8 million were illegally transferred. Megaspeed is the 7th company charged in this case.\n\nFull story at the link.",
-      "hashtags": [
-        "#AI",
-        "#Nvidia",
-        "#Megaspeed",
-        "#TechNews",
-        "#Policy",
-        "#Singapore"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "Singapore prosecutors charged Megaspeed International on Dec. 28 -- the first criminal case anywhere against the company at the center of Nvidia's chip-diversion scandal. But the charge is about handling criminal proceeds under Singapore law, not a US export-control violation, and five individuals and six other companies have already been charged in the same case. Full story at the link.",
-      "hashtags": [
-        "#AI",
-        "#Nvidia"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "Singapore charged Megaspeed with handling criminal proceeds over 576 Nvidia-chip servers worth $161.8M -- the first criminal case anywhere against the company. Most coverage treats this as a US export-control story. It isn't. That's a separate, still-unresolved investigation.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "Singapore just filed the first criminal charges against Megaspeed. It's a proceeds-of-crime charge under Singapore law, not a US export-control violation -- a distinction most coverage of this saga keeps missing.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
-{
-  "article_id": "newsroom-alexandr-wang-meta-leaked-audio-apology",
-  "ts": "2026-12-30T17:43:13Z",
-  "export": {
+  {
     "article_id": "newsroom-alexandr-wang-meta-leaked-audio-apology",
-    "url": "https://rtfclmgzn.com/article/alexandr-wang-meta-leaked-audio-apology",
-    "headline": "Meta's AI Chief Apologized After the Times Published His Leaked Remarks Calling Humans \"So Stupid\"",
-    "hook": "Meta's chief AI officer apologized after the NYT published leaked audio of him calling humans \"so stupid\" at a private retreat. The venture firm that hosted the event says the recording was made unlawfully.",
-    "key_facts": [
-      "Wang called the leaked language \"totally dumb and wrong\" in his own apology on X.",
-      "He says the excerpts were taken out of context from a discussion on \"provocative scenarios.\"",
-      "No party disputes what was said -- only how it should be read."
-    ],
-    "tone": "principled, specific, evidence-led",
-    "persona": "samira-nasser",
-    "section": "Ethics",
-    "primary_image": "assets/img/newsroom/alexandr-wang-meta-leaked-audio-apology.jpg",
-    "disclaimer": "none"
-  },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "Meta's chief AI officer apologized after the NYT published leaked audio of him calling humans \"so stupid\" at a private retreat. He says it was taken out of context. The venture firm that hosted the event says the recording was made unlawfully.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Meta",
-        "#AI"
+    "ts": "2026-12-30T17:43:13Z",
+    "export": {
+      "article_id": "newsroom-alexandr-wang-meta-leaked-audio-apology",
+      "url": "https://rtfclmgzn.com/article/alexandr-wang-meta-leaked-audio-apology",
+      "headline": "Meta's AI Chief Apologized After the Times Published His Leaked Remarks Calling Humans \"So Stupid\"",
+      "hook": "Meta's chief AI officer apologized after the NYT published leaked audio of him calling humans \"so stupid\" at a private retreat. The venture firm that hosted the event says the recording was made unlawfully.",
+      "key_facts": [
+        "Wang called the leaked language \"totally dumb and wrong\" in his own apology on X.",
+        "He says the excerpts were taken out of context from a discussion on \"provocative scenarios.\"",
+        "No party disputes what was said -- only how it should be read."
       ],
-      "status": "ready",
-      "post_url": null
+      "tone": "principled, specific, evidence-led",
+      "persona": "samira-nasser",
+      "section": "Ethics",
+      "primary_image": "assets/img/newsroom/alexandr-wang-meta-leaked-audio-apology.jpg",
+      "disclaimer": "none"
     },
-    {
-      "platform": "instagram",
-      "copy": "Meta's chief AI officer just apologized for leaked remarks calling humans \"so stupid\" at a private founders' retreat.\n\nHis response: \"totally dumb and wrong, and that's on me.\" He says the NYT took it out of context.\n\nThe venture firm that hosted the event says the recording itself was made unlawfully.\n\nFull story at the link.",
-      "hashtags": [
-        "#AI",
-        "#Meta",
-        "#TechNews",
-        "#AIEthics",
-        "#AlexandrWang"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "Alexandr Wang, Meta's chief AI officer, apologized Dec. 29 after the New York Times published excerpts of a 45-minute recording from a private founders' retreat in which he reportedly called humans \"so stupid.\" Wang called the language \"totally dumb and wrong\"; the event's host, venture firm Greenoaks, says the recording was made unlawfully and the comments were taken out of context. Full story at the link.",
-      "hashtags": [
-        "#AI",
-        "#Meta"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "Meta's AI chief apologized after leaked audio had him calling humans \"so stupid\" at a private retreat. He says it's out of context; the venture firm that hosted the talk says the recording was made unlawfully. Nobody disputes what was actually said.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "Meta's chief AI officer apologized after leaked audio had him calling humans \"so stupid\" at a private retreat. \"Totally dumb and wrong,\" he says -- and also says it's out of context. Nobody disputes the words themselves.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-}
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Meta's chief AI officer apologized after the NYT published leaked audio of him calling humans \"so stupid\" at a private retreat. He says it was taken out of context. The venture firm that hosted the event says the recording was made unlawfully.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Meta",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "instagram",
+        "copy": "Meta's chief AI officer just apologized for leaked remarks calling humans \"so stupid\" at a private founders' retreat.\n\nHis response: \"totally dumb and wrong, and that's on me.\" He says the NYT took it out of context.\n\nThe venture firm that hosted the event says the recording itself was made unlawfully.\n\nFull story at the link.",
+        "hashtags": [
+          "#AI",
+          "#Meta",
+          "#TechNews",
+          "#AIEthics",
+          "#AlexandrWang"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Alexandr Wang, Meta's chief AI officer, apologized Dec. 29 after the New York Times published excerpts of a 45-minute recording from a private founders' retreat in which he reportedly called humans \"so stupid.\" Wang called the language \"totally dumb and wrong\"; the event's host, venture firm Greenoaks, says the recording was made unlawfully and the comments were taken out of context. Full story at the link.",
+        "hashtags": [
+          "#AI",
+          "#Meta"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Meta's AI chief apologized after leaked audio had him calling humans \"so stupid\" at a private retreat. He says it's out of context; the venture firm that hosted the talk says the recording was made unlawfully. Nobody disputes what was actually said.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 30-Dec-26 09:55:42 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Az2XUPGrTDMXARiKg-4DExu\"}}"
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Meta's chief AI officer apologized after leaked audio had him calling humans \"so stupid\" at a private retreat. \"Totally dumb and wrong,\" he says -- and also says it's out of context. Nobody disputes the words themselves.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5vqiurev52r",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5vqiurev52r",
+        "posted_at": "2026-12-30T17:55:44Z"
+      }
+    ]
+  }
 ];
