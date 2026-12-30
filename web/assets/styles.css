@@ -5583,3 +5583,10 @@ html{scrollbar-gutter:stable}
 .ml-item .bignum i,.mg-item .bignum i,.tl-t .bignum i{ display:inline !important; font-size:1em !important; margin-left:.25em; }
 /* auto pull quote on short runover sheets */
 .tp-runover .tp-ro-pull-auto{ font-size:2.1cqh; padding:7% 4%; margin:4% 0 2%; }
+/* timeline labels ("THE CHANGE", "BEFORE IT LANDED") get a real column instead of a
+   52px box they spill out of into the text */
+.mpage .tl-row>.tl-d{ width:auto !important; flex:0 0 18% !important; min-width:18% !important; white-space:normal; overflow-wrap:normal; }
+/* face-off table: row padding in sheet units (it was % of the reader track's width,
+   which pushed the verdict strip off the bottom of the sheet) */
+.mpage.hasband .mfaceoff td{ padding-top:2.6cqh !important; padding-bottom:2.6cqh !important; }
+.mpage.hasband .mfaceoff th{ padding-bottom:1.2cqh !important; }
