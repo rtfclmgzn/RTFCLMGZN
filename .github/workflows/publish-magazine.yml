@@ -62,8 +62,10 @@ jobs:
           import re, urllib.error
           n = sys.argv[1]
           tok = re.sub(r"\s+", "", os.environ["CF_TOKEN"])  # a pasted key often carries a stray space or newline
-          if tok.lower().startswith("bearer"):
-              tok = tok[6:]
+          m = re.search(r"Bearer(\S+?)(?:[\"'\\]|$)", tok) or re.search(r"(cfut_[A-Za-z0-9_\-]+)", tok)
+          if m:  # the whole "Example usage" curl line was pasted - take the key out of it
+              tok = m.group(1)
+          tok = tok.strip("\"'")
           print("key length %d, starts %s..." % (len(tok), tok[:4]))
           def api(method, path, data=None, ctype=None):
               h = {"Authorization": "Bearer " + tok}
