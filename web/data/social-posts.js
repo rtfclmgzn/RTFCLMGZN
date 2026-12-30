@@ -49459,7 +49459,7 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
+  {
     "article_id": "newsroom-mistral-5-nano-flash-nvidia-open-weight-preview",
     "ts": "2026-12-30T22:05:28Z",
     "export": {
@@ -49485,7 +49485,10 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Mistral previewed two open-weight models built with Nvidia: Nano runs on a single GPU, Flash targets China's best open models. Mistral's own page cites Intelligence Index scores of 40.4/35.6 -- the live board already reads them at 37/34.",
         "reply_copy": "The gap:",
         "link_in_reply": true,
-        "hashtags": ["#Mistral", "#OpenSource"],
+        "hashtags": [
+          "#Mistral",
+          "#OpenSource"
+        ],
         "status": "ready",
         "post_url": null
       },
@@ -49496,21 +49499,34 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Mistral's preview pricing: Flash $0.21/$0.60 per million tokens, Nano $0.105/$0.30 -- roughly half, tracking the active-parameter ratio. Both still previews; outside red-teaming results are due in early January.",
         "reply_copy": "The pricing:",
         "link_in_reply": true,
-        "hashtags": ["#Nvidia", "#AI"],
+        "hashtags": [
+          "#Nvidia",
+          "#AI"
+        ],
         "status": "ready",
         "post_url": null
       },
       {
         "platform": "instagram",
         "copy": "Mistral just previewed two new open-weight AI models, built with Nvidia.\n\nNano: 95B parameters, runs on ONE GPU.\nFlash: 422B parameters, aimed at China's best open models.\n\nMistral calls them \"pound-for-pound the best open models ever released.\" The independent scoreboard reads a few points lower.\n\nFull story at the link.",
-        "hashtags": ["#AI", "#Mistral", "#OpenSource", "#Nvidia", "#TechNews", "#MachineLearning"],
+        "hashtags": [
+          "#AI",
+          "#Mistral",
+          "#OpenSource",
+          "#Nvidia",
+          "#TechNews",
+          "#MachineLearning"
+        ],
         "status": "ready",
         "post_url": null
       },
       {
         "platform": "facebook",
         "copy": "Mistral AI previewed two new open-weight models Dec. 17, built jointly with Nvidia: Mistral 5 Nano (95B parameters, runs on a single GPU) and Mistral 5 Flash (422B parameters). Mistral's own launch page calls them the best open models ever released and cites benchmark scores the independent Artificial Analysis board already reads several points lower. Full story at the link.",
-        "hashtags": ["#AI", "#Mistral"],
+        "hashtags": [
+          "#AI",
+          "#Mistral"
+        ],
         "status": "ready",
         "post_url": null
       },
@@ -49554,9 +49570,14 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "A Dutch court ordered Meta to immediately stop selling its camera glasses in the Netherlands -- and barred training AI on the footage. Meta disputes the finding and will appeal, but the ban is already in effect.",
         "reply_copy": "What's actually banned:",
         "link_in_reply": true,
-        "hashtags": ["#Meta", "#Privacy"],
+        "hashtags": [
+          "#Meta",
+          "#Privacy"
+        ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -49565,21 +49586,34 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "The ruling runs against Meta's Irish entity, not a Dutch subsidiary -- which is exactly why it reaches AI training, not just retail sales. A GDPR finding like this applies everywhere in the EU, not just the Netherlands.",
         "reply_copy": "Why it matters:",
         "link_in_reply": true,
-        "hashtags": ["#GDPR", "#AI"],
+        "hashtags": [
+          "#GDPR",
+          "#AI"
+        ],
         "status": "ready",
         "post_url": null
       },
       {
         "platform": "instagram",
         "copy": "A Dutch court just ordered Meta to stop selling its camera glasses in the Netherlands.\n\nThe ruling found the glasses enable a \"large-scale and structural\" privacy violation -- and separately barred Meta from training AI on footage of Dutch residents.\n\nMeta disputes it and will appeal. The ban is already in effect regardless.\n\nFull story at the link.",
-        "hashtags": ["#AI", "#Meta", "#Privacy", "#GDPR", "#TechNews", "#SmartGlasses"],
+        "hashtags": [
+          "#AI",
+          "#Meta",
+          "#Privacy",
+          "#GDPR",
+          "#TechNews",
+          "#SmartGlasses"
+        ],
         "status": "ready",
         "post_url": null
       },
       {
         "platform": "facebook",
         "copy": "An Amsterdam court ruled Dec. 24 that Meta's camera-equipped smart glasses enable a 'large-scale and structural' violation of EU privacy law, ordering an immediate Dutch sales ban and barring Meta from training AI on footage of Dutch residents without legal basis. Meta disputes the ruling and will appeal, but the order is already in force. Claims against lens partner EssilorLuxottica were dismissed. Full story at the link.",
-        "hashtags": ["#AI", "#Meta"],
+        "hashtags": [
+          "#AI",
+          "#Meta"
+        ],
         "status": "ready",
         "post_url": null
       },
@@ -49587,7 +49621,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "A Dutch court ordered Meta to stop selling its camera glasses in the Netherlands and barred training AI on the footage, citing a 'large-scale and structural' privacy violation. Meta disputes it and will appeal -- but the ruling is already in effect and stays that way during the appeal.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 30-Dec-26 14:20:51 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ATxzIhiKrQLTV-gazHHvQj3\"}}"
       },
       {
         "platform": "bluesky",
@@ -49623,9 +49659,14 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Anthropic joined the Nasdaq-100 on Dec. 21, forcing index funds to buy automatically -- right as its own insider lockup keeps releasing shares. Estimates of how much buying could offset that supply range from under $5B to $18.7B.",
         "reply_copy": "The math:",
         "link_in_reply": true,
-        "hashtags": ["#Anthropic", "#Markets"],
+        "hashtags": [
+          "#Anthropic",
+          "#Markets"
+        ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -49634,21 +49675,34 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "303M Anthropic insider shares became sellable Dec. 15. Jan. 5, Jan. 19 and Feb. 2 could add roughly 1.3B more. Not financial advice -- just a calendar nobody's pricing the same way twice.",
         "reply_copy": "The dates:",
         "link_in_reply": true,
-        "hashtags": ["#Nasdaq100", "#AI"],
+        "hashtags": [
+          "#Nasdaq100",
+          "#AI"
+        ],
         "status": "ready",
         "post_url": null
       },
       {
         "platform": "instagram",
         "copy": "Anthropic just joined the Nasdaq-100 -- which forces every index fund tracking it to buy the stock automatically.\n\nThe timing is awkward: its own insider lockup released 303M shares Dec. 15, with more coming Jan. 5, Jan. 19 and Feb. 2 (up to 1.3B more).\n\nHow much index buying could offset that? Estimates range from under $5B to $18.7B, depending who you ask.\n\nNot financial advice. Full story at the link.",
-        "hashtags": ["#Anthropic", "#AI", "#Markets", "#Nasdaq", "#Investing", "#TechNews"],
+        "hashtags": [
+          "#Anthropic",
+          "#AI",
+          "#Markets",
+          "#Nasdaq",
+          "#Investing",
+          "#TechNews"
+        ],
         "status": "ready",
         "post_url": null
       },
       {
         "platform": "facebook",
         "copy": "Anthropic joined the Nasdaq-100 before the market opened Dec. 21, forcing every fund that tracks the index to buy the stock automatically -- just as its own IPO lockup keeps releasing insider shares in stages. 303 million shares became eligible Dec. 15; further releases reported for Jan. 5, Jan. 19 and Feb. 2 could add roughly 1.3 billion more. Estimates of how much index buying could offset that supply range from under $5 billion to $18.7 billion. This article is for information only and is not financial advice. Full story at the link.",
-        "hashtags": ["#Anthropic", "#AI"],
+        "hashtags": [
+          "#Anthropic",
+          "#AI"
+        ],
         "status": "ready",
         "post_url": null
       },
@@ -49656,7 +49710,9 @@ window.RTFC_SOCIAL_POSTS = [
         "platform": "threads",
         "copy": "Anthropic joined the Nasdaq-100 on Dec. 21, forcing index funds to buy automatically just as its own insider lockup keeps releasing shares -- 303M eligible Dec. 15, roughly 1.3B more reported for early 2027. Estimates of offsetting demand range from under $5B to $18.7B. Not financial advice.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 30-Dec-26 14:20:50 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AIDQlaJ6638_9_eUyrSeXJ7\"}}"
       },
       {
         "platform": "bluesky",
