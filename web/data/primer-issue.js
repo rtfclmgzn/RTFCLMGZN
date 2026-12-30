@@ -1171,8 +1171,11 @@ window.RTFC_MAGAZINE_ISSUES.push({
     "end": true,
     "body": [
       "That ask-back line flips everything: instead of guessing at what you didn't say — where the generic mush comes from — the model surfaces the gaps first, the same way a sharp new hire would ask a clarifying question before disappearing to do the work wrong.",
-      "Then never accept draft one. React to it: 'Warmer.' 'Half as long.' 'More like the second example, less like the first.' Three quick reactions beat an hour crafting the perfect prompt — you're not grading an exam, you're giving a new hire feedback on their first pass, and the second pass is always the one that counts."
-    ]
+      "Then never accept draft one. React to it: 'Warmer.' 'Half as long.' 'More like the second example, less like the first.' Three quick reactions beat an hour crafting the perfect prompt — you're not grading an exam, you're giving a new hire feedback on their first pass, and the second pass is always the one that counts.",
+      "Here is the whole thing on one screen, ready to paste: 'You're an experienced email marketer. Write a launch email for our budgeting app. The audience is freelancers who hate spreadsheets; keep it friendly, not corporate. Under 150 words, one call to action. Ask me up to three questions before you start if anything's unclear.' Swap the details and the same five lines brief a cover letter, a lesson plan or a tricky reply to your landlord."
+    ],
+    "pull": "You're not grading an exam. You're giving a new hire feedback on their first pass.",
+    "fact": { "n": "3 reactions", "label": "Warmer. Shorter. More like the second example. That's how a first draft becomes yours." }
   },
   {
     "kind": "text",
@@ -1265,6 +1268,8 @@ window.RTFC_MAGAZINE_ISSUES.push({
     "layout": "runover",
     "cont": "What not to paste, and how to stay in control, continued",
     "crosshead": "Verify what matters, every time it counts",
+    "pull": "Is anyone going to act on this? If yes, check the source.",
+    "fact": { "n": "1 question", "label": "'What are you basing that on?' Ask it alongside the answer, not after you've trusted it." },
     "body": [
       "**Verify what matters.** For anything load-bearing — a number, a legal or medical claim, a citation — ask for the source and check it. Low-stakes brainstorming needs none of this; a decision someone acts on needs all of it.",
       "The line between the two is usually obvious once you say it out loud: is anyone going to act on this? A restaurant recommendation, a first draft, a brainstormed list of gift ideas — none of it needs verifying, because getting it slightly wrong costs nothing. A dosage, a filing deadline, a case citation, a statistic that goes in front of a client — that's the load-bearing kind, and it's exactly the kind Act I already showed you these systems can get wrong while sounding completely sure of themselves.",
@@ -1277,6 +1282,7 @@ window.RTFC_MAGAZINE_ISSUES.push({
     "layout": "runover",
     "cont": "What not to paste, and how to stay in control, continued",
     "crosshead": "Stay the decider",
+    "fact": { "n": "3 habits", "label": "Keep private things out. Check what someone will act on. Make the final call yourself." },
     "end": true,
     "body": [
       "**Stay the decider.** These tools draft, explain and propose. They are not accountable for the outcome — you are. ==You bring the judgement; it brings the horsepower.==",

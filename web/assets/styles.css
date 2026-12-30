@@ -5583,6 +5583,8 @@ html{scrollbar-gutter:stable}
 .ml-item .bignum i,.mg-item .bignum i,.tl-t .bignum i{ display:inline !important; font-size:1em !important; margin-left:.25em; }
 /* auto pull quote on short runover sheets */
 .tp-runover .tp-ro-pull-auto{ font-size:2.1cqh; padding:7% 4%; margin:4% 0 2%; }
+/* a very short continuation: the lifted line spans both columns under the copy */
+.tp-runover .tp-ro-pull-span{ column-span:all; font-size:2.5cqh; padding:5% 8%; margin:6% 4% 0; }
 /* timeline labels ("THE CHANGE", "BEFORE IT LANDED") get a real column instead of a
    52px box they spill out of into the text */
 .mpage .tl-row>.tl-d{ width:auto !important; flex:0 0 18% !important; min-width:18% !important; white-space:normal; overflow-wrap:normal; }
@@ -5628,3 +5630,10 @@ details.prov-fold > summary.head::-webkit-details-marker{ display:none; }
 details.prov-fold .prov-sum{ font-weight:500; letter-spacing:.02em; text-transform:none; opacity:.7; font-size:12px; }
 details.prov-fold[open] .prov-sum{ opacity:.45; }
 details.prov-fold .prov-run{ font-size:11px; opacity:.6; margin:8px 0 4px; letter-spacing:.06em; }
+/* A continuation that ends in a fact box: the columns take the free height and the
+   box sits at the foot, so the fitter can fill the sheet (2026-12-30). */
+.tp-runover .tp-ro-cols:has(+ .tp-fact){ flex:1 1 auto; column-fill:balance; }
+.tp-runover > .tp-fact{ margin-top:2.4%; }
+/* headers never run together ("SCOREPRICE TIER") once the table is set a size up */
+.mfaceoff th{ padding-right:.9em; }
+.mfaceoff th:last-child{ padding-right:0; }

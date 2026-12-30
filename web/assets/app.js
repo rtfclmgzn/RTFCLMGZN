@@ -7353,7 +7353,36 @@
         [].forEach.call(x.getClientRects(),function(r){ if(r.bottom>bot) bot=r.bottom; }); });
       var pg=el.closest(".mpage"); return (b.bottom-bot)/((pg&&pg.clientHeight)||1);
     }
+    function pullSentence(el){
+      var t=[].map.call(el.querySelectorAll("p"),function(p){ return p.textContent; }).join(" ").replace(/\s+/g," ");
+      var ss=t.match(/[^.!?]+[.!?]+['\u2019"\u201d]?/g)||[], best="", bs=-1;
+      ss.forEach(function(x,i){ x=x.trim(); var n=x.length; if(n<50||n>170||/^[a-z'\u2018\u201c"]/.test(x)||x.split(" ").length<9) return;
+        var sc=(/['\u2018\u201c"]/.test(x)?3:0)+(/[\u2014:]/.test(x)?1:0)+(i>0?1:0)-Math.abs(n-105)/60;
+        if(sc>bs){ bs=sc; best=x; } });
+      return best;
+    }
+    // A comparison table with three rows left a quarter of the sheet blank above
+    // its verdict box (2026-12-30): set it a size up, then let the rows breathe
+    // until the gap above the verdict is a normal paragraph space.
+    function fillTable(pg){
+      var t=pg.querySelector("table.mfaceoff"); if(!t||!pg.clientHeight) return;
+      t.style.zoom=""; [].forEach.call(t.rows,function(r){ r.style.height=""; });   // re-fit from scratch on resize
+      var H=pg.clientHeight, v=pg.querySelector(".fo-verdict"), foot=pg.querySelector(".mfolio-bot");
+      var limit=(v?v.getBoundingClientRect().top:(foot?foot.getBoundingClientRect().top:pg.getBoundingClientRect().bottom-H*.06))-H*0.035;
+      function lastBottom(){ var b=0, n=t; while(n&&n!==v){ if(n.getBoundingClientRect) b=Math.max(b,n.getBoundingClientRect().bottom); n=n.nextElementSibling; } return b; }
+      function ok(){ return lastBottom()<=limit && (!v||v.getBoundingClientRect().bottom<=(foot?foot.getBoundingClientRect().top:1e9)) && t.scrollWidth<=t.clientWidth+1; }
+      if(!ok()) return;
+      var lo=1,hi=1.3; for(var i=0;i<6;i++){ var m=(lo+hi)/2; t.style.zoom=String(m); if(ok()) lo=m; else hi=m; }
+      t.style.zoom=lo>1.02?String(Math.floor(lo*100)/100):"";
+      var extra=limit-lastBottom(), rows=[].slice.call(t.rows,1), z=parseFloat(t.style.zoom)||1;
+      if(extra>H*0.02 && rows.length){
+        var add=extra/rows.length/z;
+        rows.forEach(function(r){ r.style.height=(r.getBoundingClientRect().height/z+add).toFixed(1)+"px"; });
+        if(!ok()) rows.forEach(function(r){ r.style.height=""; });
+      }
+    }
     [].forEach.call(root.querySelectorAll(".mpage"),function(pg){
+      try{ fillTable(pg); }catch(e){}
       [].forEach.call(pg.querySelectorAll(SEL),function(el){
         var ro=el.classList.contains("tp-ro-cols");
         // body copy stays close to the issue's type size; lists can lift more
@@ -7363,13 +7392,17 @@
         if(ro && !el.querySelector(".tp-ro-pull") && slack(el)>0.12){
           var mk=el.querySelector("mark.mk")||el.querySelector("b");
           var txt=mk&&mk.textContent.trim();
+          if(!(txt&&txt.length>40)) txt=pullSentence(el);   // no highlight on the page: lift its best sentence
           if(txt&&txt.length>40){
-            var q=document.createElement("div"); q.className="tp-ro-pull tp-ro-pull-auto"; q.textContent=txt;
+            var big=slack(el)>0.2;
+            var q=document.createElement("div"); q.className="tp-ro-pull tp-ro-pull-auto"+(big?" tp-ro-pull-span":""); q.textContent=txt;
             el.appendChild(q);
             if(el.scrollWidth>el.clientWidth+1||el.scrollHeight>el.clientHeight+1) el.removeChild(q);
           }
         }
-        if((ro||el.classList.contains("mp-body")) && slack(el)>0.08) fitBlock(el,1.6);   // still short: set the copy at book size
+        // still short: set the copy a size up (book size only for a small hole;
+        // a very short page at 1.6x read as a children's book, 2026-12-30)
+        if((ro||el.classList.contains("mp-body")) && slack(el)>0.08) fitBlock(el, slack(el)>0.2?1.4:1.6);
         // Last few percent: open the leading a touch so the column ends at the foot
         // of the sheet, not three quarters of the way down.
         if((ro||el.classList.contains("mp-body")) && slack(el)>0.04){
