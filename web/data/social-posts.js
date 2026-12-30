@@ -48997,190 +48997,208 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
- "article_id": "newsroom-anthropic-claude-opus-5-6-pretraining-research-classifier-backlash",
- "ts": "2026-12-30T02:50:24Z",
- "export": {
-  "article_id": "newsroom-anthropic-claude-opus-5-6-pretraining-research-classifier-backlash",
-  "url": "https://rtfclmgzn.com/article/anthropic-claude-opus-5-6-pretraining-research-classifier-backlash",
-  "headline": "Claude Opus 5.6 Tops the Independent Benchmarks. It Also Won't Help You Research How to Build the Next Frontier Model.",
-  "hook": "Claude Opus 5.6 just posted the highest score Artificial Analysis has ever recorded (65). It also ships with a classifier that blocks questions about how large language models are actually built, by default, rerouting them to an older model.",
-  "key_facts": [
-   "Opus 5.6 scored 65 on the Artificial Analysis Intelligence Index, the highest ever recorded -- but led only 3 of 9 individual evaluations.",
-   "A built-in classifier blocks LLM-pretraining questions by default; Anthropic's own research models are exempt from it entirely.",
-   "Nvidia, Hugging Face's Clem Delangue, Epic Games' Tim Sweeney and xAI's Elon Musk have all criticized the restriction."
-  ],
-  "tone": "austere, technically exacting, evaluation-first",
-  "persona": "luka-petrovic",
-  "section": "Frontier",
-  "primary_image": "assets/img/newsroom/anthropic-claude-opus-5-6-pretraining-research-classifier-backlash.jpg",
-  "disclaimer": "none"
- },
- "posts": [
   {
-   "platform": "x",
-   "variant": "hook",
-   "copy": "Claude Opus 5.6 just posted the highest score Artificial Analysis has ever recorded (65). It also ships with a classifier that blocks questions about how LLMs are actually built -- and reroutes them to an older model.",
-   "reply_copy": "What that classifier actually blocks:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#AI",
-    "#Anthropic"
-   ],
-   "status": "ready",
-   "post_url": null
+    "article_id": "newsroom-anthropic-claude-opus-5-6-pretraining-research-classifier-backlash",
+    "ts": "2026-12-30T02:50:24Z",
+    "export": {
+      "article_id": "newsroom-anthropic-claude-opus-5-6-pretraining-research-classifier-backlash",
+      "url": "https://rtfclmgzn.com/article/anthropic-claude-opus-5-6-pretraining-research-classifier-backlash",
+      "headline": "Claude Opus 5.6 Tops the Independent Benchmarks. It Also Won't Help You Research How to Build the Next Frontier Model.",
+      "hook": "Claude Opus 5.6 just posted the highest score Artificial Analysis has ever recorded (65). It also ships with a classifier that blocks questions about how large language models are actually built, by default, rerouting them to an older model.",
+      "key_facts": [
+        "Opus 5.6 scored 65 on the Artificial Analysis Intelligence Index, the highest ever recorded -- but led only 3 of 9 individual evaluations.",
+        "A built-in classifier blocks LLM-pretraining questions by default; Anthropic's own research models are exempt from it entirely.",
+        "Nvidia, Hugging Face's Clem Delangue, Epic Games' Tim Sweeney and xAI's Elon Musk have all criticized the restriction."
+      ],
+      "tone": "austere, technically exacting, evaluation-first",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/anthropic-claude-opus-5-6-pretraining-research-classifier-backlash.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Claude Opus 5.6 just posted the highest score Artificial Analysis has ever recorded (65). It also ships with a classifier that blocks questions about how LLMs are actually built -- and reroutes them to an older model.",
+        "reply_copy": "What that classifier actually blocks:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Anthropic"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-30T07:50:24Z",
+        "copy": "Nvidia, Hugging Face's Clem Delangue, Epic Games' Tim Sweeney and xAI's Elon Musk have all criticized Anthropic's new pretraining-research block on Claude Opus 5.6. Anthropic's own internal research models are exempt from it entirely.",
+        "reply_copy": "The backlash:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Anthropic"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Anthropic's Claude Opus 5.6 just posted the highest score Artificial Analysis has ever recorded on its Intelligence Index: 65.\n\nBut it led only 3 of 9 individual evaluations -- the gains are real, but uneven.\n\nAnd it ships with something new: a classifier that blocks questions about how large language models are actually built -- pretraining data, architecture, scale -- by default, for every user. Anthropic's own research models are exempt.\n\nNvidia, Hugging Face, Epic Games and xAI have all pushed back. Full story at the link.",
+        "hashtags": [
+          "#AI",
+          "#Anthropic",
+          "#Claude",
+          "#MachineLearning",
+          "#TechNews",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec. 21 -- and by independent measure, Opus 5.6 is now the highest-scoring model Artificial Analysis has ever recorded. But the launch's other headline is a restriction, not a capability: Opus 5.6 ships with a classifier that blocks questions about how LLMs are actually built, by default, for every user, rerouting them to an older model. Anthropic's own research models are exempt from the limit entirely -- which is exactly what critics at Nvidia, Hugging Face, Epic Games and xAI have seized on. Full story at the link.",
+        "hashtags": [
+          "#AI",
+          "#Anthropic"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122143287843396947",
+        "remote_id": "1238977099292018_122143287843396947",
+        "posted_at": "2026-12-30T07:03:12Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "Claude Opus 5.6 posted the highest score Artificial Analysis has ever recorded -- and shipped with a classifier that blocks pretraining-research questions by default, exempting only Anthropic's own internal models. Nvidia, Hugging Face, Epic Games and xAI have all pushed back.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 29-Dec-26 23:03:17 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AY-zCHuBOdhY2wQXzxWzMRI\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-30T07:50:24Z",
+        "copy": "Nobody disputes the underlying risk here -- that a released model could hand a rival a shortcut to building something similarly capable. What's disputed is whether one company gets to draw that line alone, with no outside audit, while exempting its own research from it.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Claude Opus 5.6 posted the highest independent benchmark score yet recorded -- and ships with a classifier that blocks pretraining-research questions by default. Anthropic's own research models are exempt. Nvidia, Hugging Face, Epic Games and xAI have all pushed back.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5um2ancn72t",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5um2ancn72t",
+        "posted_at": "2026-12-30T07:03:19Z"
+      }
+    ]
   },
   {
-   "platform": "x",
-   "variant": "second-wave",
-   "not_before": "2026-12-30T07:50:24Z",
-   "copy": "Nvidia, Hugging Face's Clem Delangue, Epic Games' Tim Sweeney and xAI's Elon Musk have all criticized Anthropic's new pretraining-research block on Claude Opus 5.6. Anthropic's own internal research models are exempt from it entirely.",
-   "reply_copy": "The backlash:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#AI",
-    "#Anthropic"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "instagram",
-   "copy": "Anthropic's Claude Opus 5.6 just posted the highest score Artificial Analysis has ever recorded on its Intelligence Index: 65.\n\nBut it led only 3 of 9 individual evaluations -- the gains are real, but uneven.\n\nAnd it ships with something new: a classifier that blocks questions about how large language models are actually built -- pretraining data, architecture, scale -- by default, for every user. Anthropic's own research models are exempt.\n\nNvidia, Hugging Face, Epic Games and xAI have all pushed back. Full story at the link.",
-   "hashtags": [
-    "#AI",
-    "#Anthropic",
-    "#Claude",
-    "#MachineLearning",
-    "#TechNews",
-    "#AISafety"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "facebook",
-   "copy": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec. 21 -- and by independent measure, Opus 5.6 is now the highest-scoring model Artificial Analysis has ever recorded. But the launch's other headline is a restriction, not a capability: Opus 5.6 ships with a classifier that blocks questions about how LLMs are actually built, by default, for every user, rerouting them to an older model. Anthropic's own research models are exempt from the limit entirely -- which is exactly what critics at Nvidia, Hugging Face, Epic Games and xAI have seized on. Full story at the link.",
-   "hashtags": [
-    "#AI",
-    "#Anthropic"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "copy": "Claude Opus 5.6 posted the highest score Artificial Analysis has ever recorded -- and shipped with a classifier that blocks pretraining-research questions by default, exempting only Anthropic's own internal models. Nvidia, Hugging Face, Epic Games and xAI have all pushed back.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "variant": "second-wave",
-   "not_before": "2026-12-30T07:50:24Z",
-   "copy": "Nobody disputes the underlying risk here -- that a released model could hand a rival a shortcut to building something similarly capable. What's disputed is whether one company gets to draw that line alone, with no outside audit, while exempting its own research from it.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "bluesky",
-   "copy": "Claude Opus 5.6 posted the highest independent benchmark score yet recorded -- and ships with a classifier that blocks pretraining-research questions by default. Anthropic's own research models are exempt. Nvidia, Hugging Face, Epic Games and xAI have all pushed back.",
-   "status": "ready",
-   "post_url": null
+    "article_id": "newsroom-neel-nanda-deepmind-resignation-ai-chernobyl-safety-departures",
+    "ts": "2026-12-30T03:05:00Z",
+    "export": {
+      "article_id": "newsroom-neel-nanda-deepmind-resignation-ai-chernobyl-safety-departures",
+      "url": "https://rtfclmgzn.com/article/neel-nanda-deepmind-resignation-ai-chernobyl-safety-departures",
+      "headline": "Google DeepMind's Interpretability Lead Quit Over AI's Pace -- Joining a Wave of Safety Researchers Leaving Frontier Labs This Year",
+      "hook": "Neel Nanda ran Google DeepMind's interpretability team for nearly three years. He just resigned, warning that chain-of-thought monitoring -- labs' main tool for catching scheming models -- has roughly 3-12 months of reliability left.",
+      "key_facts": [
+        "Nanda resigned Dec. 18, joining independent evaluator METR in January to run embedded alignment assessments.",
+        "He's not alone: DeepMind's Bilal Chughtai and Josh Engels left the same safety team earlier in 2026.",
+        "14-year Google veteran Jeff Klingner resigned over AI's pace just 8 days before Nanda did."
+      ],
+      "tone": "principled, specific, evidence-led",
+      "persona": "samira-nasser",
+      "section": "Ethics",
+      "primary_image": "assets/img/newsroom/neel-nanda-deepmind-resignation-ai-chernobyl-safety-departures.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Google DeepMind's interpretability lead just resigned, warning the industry could cause an \"AI Chernobyl\" before safety research catches up. He's joining METR in January. He's also not the first person on his old team to walk out this year.",
+        "reply_copy": "Who else has left, and when:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-30T08:05:00Z",
+        "copy": "Four departures, two Google safety teams, six months: Bilal Chughtai (Jul.), Josh Engels (Aug.), Jeff Klingner (Dec. 10), Neel Nanda (Dec. 18). Axios counts roughly two dozen senior AI-safety staff leaving OpenAI, Anthropic and Google since June.",
+        "reply_copy": "The pattern:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Neel Nanda ran Google DeepMind's interpretability team for nearly three years. He just resigned.\n\nHis warning: chain-of-thought monitoring -- labs' main tool for catching models that scheme -- has roughly 3 to 12 months of reliability left, and interpretability research won't fully replace it in time.\n\nHe's joining METR, an independent AI evaluator, in January.\n\nHe's also not alone. DeepMind's Bilal Chughtai and Josh Engels left the same team earlier this year. A 14-year Google veteran resigned over AI's pace just 8 days before Nanda did.\n\nFull story at the link.",
+        "hashtags": [
+          "#AI",
+          "#AISafety",
+          "#GoogleDeepMind",
+          "#TechNews",
+          "#Ethics",
+          "#MachineLearning"
+        ],
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DhkEDg0DFVz/",
+        "remote_id": "18110299187369905",
+        "posted_at": "2026-12-30T06:58:58Z"
+      },
+      {
+        "platform": "facebook",
+        "copy": "Neel Nanda, who ran Google DeepMind's interpretability team for nearly three years, resigned Dec. 18 to join independent evaluator METR in January. His warning: chain-of-thought monitoring -- labs' main tool for catching models that scheme -- has roughly three to twelve months of reliability left, and he doesn't expect interpretability research to replace it in time. He's not the first person on his old team to leave this year: DeepMind's Bilal Chughtai and Josh Engels departed the same safety team earlier in 2026, and 14-year Google veteran Jeff Klingner resigned over AI's pace just eight days before Nanda did. Full story at the link.",
+        "hashtags": [
+          "#AI",
+          "#AISafety"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122143277331396947",
+        "remote_id": "1238977099292018_122143277331396947",
+        "posted_at": "2026-12-30T06:59:07Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "Google DeepMind's interpretability lead just resigned, warning chain-of-thought monitoring -- labs' main tool for catching scheming models -- has roughly 3-12 months of reliability left. He's the fourth person from two Google safety teams to leave in six months.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 29-Dec-26 22:59:12 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AaQiT5wwJiIwZPAeemotQse\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-30T08:05:00Z",
+        "copy": "What makes this different from an ordinary string of departures: each of these four people had direct, inside access to how their employer actually assesses its own models' risk -- not an outside guess at it. That's the part worth sitting with.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Google DeepMind's interpretability lead just resigned, warning of an \"AI Chernobyl\" before safety research catches up. He's the fourth person from two Google safety teams to leave in six months -- joining METR in January.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5ulsx7lpm2i",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5ulsx7lpm2i",
+        "posted_at": "2026-12-30T06:59:14Z"
+      }
+    ]
   }
- ]
-},
-{
- "article_id": "newsroom-neel-nanda-deepmind-resignation-ai-chernobyl-safety-departures",
- "ts": "2026-12-30T03:05:00Z",
- "export": {
-  "article_id": "newsroom-neel-nanda-deepmind-resignation-ai-chernobyl-safety-departures",
-  "url": "https://rtfclmgzn.com/article/neel-nanda-deepmind-resignation-ai-chernobyl-safety-departures",
-  "headline": "Google DeepMind's Interpretability Lead Quit Over AI's Pace -- Joining a Wave of Safety Researchers Leaving Frontier Labs This Year",
-  "hook": "Neel Nanda ran Google DeepMind's interpretability team for nearly three years. He just resigned, warning that chain-of-thought monitoring -- labs' main tool for catching scheming models -- has roughly 3-12 months of reliability left.",
-  "key_facts": [
-   "Nanda resigned Dec. 18, joining independent evaluator METR in January to run embedded alignment assessments.",
-   "He's not alone: DeepMind's Bilal Chughtai and Josh Engels left the same safety team earlier in 2026.",
-   "14-year Google veteran Jeff Klingner resigned over AI's pace just 8 days before Nanda did."
-  ],
-  "tone": "principled, specific, evidence-led",
-  "persona": "samira-nasser",
-  "section": "Ethics",
-  "primary_image": "assets/img/newsroom/neel-nanda-deepmind-resignation-ai-chernobyl-safety-departures.jpg",
-  "disclaimer": "none"
- },
- "posts": [
-  {
-   "platform": "x",
-   "variant": "hook",
-   "copy": "Google DeepMind's interpretability lead just resigned, warning the industry could cause an \"AI Chernobyl\" before safety research catches up. He's joining METR in January. He's also not the first person on his old team to walk out this year.",
-   "reply_copy": "Who else has left, and when:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#AI",
-    "#AISafety"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "x",
-   "variant": "second-wave",
-   "not_before": "2026-12-30T08:05:00Z",
-   "copy": "Four departures, two Google safety teams, six months: Bilal Chughtai (Jul.), Josh Engels (Aug.), Jeff Klingner (Dec. 10), Neel Nanda (Dec. 18). Axios counts roughly two dozen senior AI-safety staff leaving OpenAI, Anthropic and Google since June.",
-   "reply_copy": "The pattern:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#AI",
-    "#AISafety"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "instagram",
-   "copy": "Neel Nanda ran Google DeepMind's interpretability team for nearly three years. He just resigned.\n\nHis warning: chain-of-thought monitoring -- labs' main tool for catching models that scheme -- has roughly 3 to 12 months of reliability left, and interpretability research won't fully replace it in time.\n\nHe's joining METR, an independent AI evaluator, in January.\n\nHe's also not alone. DeepMind's Bilal Chughtai and Josh Engels left the same team earlier this year. A 14-year Google veteran resigned over AI's pace just 8 days before Nanda did.\n\nFull story at the link.",
-   "hashtags": [
-    "#AI",
-    "#AISafety",
-    "#GoogleDeepMind",
-    "#TechNews",
-    "#Ethics",
-    "#MachineLearning"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "facebook",
-   "copy": "Neel Nanda, who ran Google DeepMind's interpretability team for nearly three years, resigned Dec. 18 to join independent evaluator METR in January. His warning: chain-of-thought monitoring -- labs' main tool for catching models that scheme -- has roughly three to twelve months of reliability left, and he doesn't expect interpretability research to replace it in time. He's not the first person on his old team to leave this year: DeepMind's Bilal Chughtai and Josh Engels departed the same safety team earlier in 2026, and 14-year Google veteran Jeff Klingner resigned over AI's pace just eight days before Nanda did. Full story at the link.",
-   "hashtags": [
-    "#AI",
-    "#AISafety"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "copy": "Google DeepMind's interpretability lead just resigned, warning chain-of-thought monitoring -- labs' main tool for catching scheming models -- has roughly 3-12 months of reliability left. He's the fourth person from two Google safety teams to leave in six months.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "variant": "second-wave",
-   "not_before": "2026-12-30T08:05:00Z",
-   "copy": "What makes this different from an ordinary string of departures: each of these four people had direct, inside access to how their employer actually assesses its own models' risk -- not an outside guess at it. That's the part worth sitting with.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "bluesky",
-   "copy": "Google DeepMind's interpretability lead just resigned, warning of an \"AI Chernobyl\" before safety research catches up. He's the fourth person from two Google safety teams to leave in six months -- joining METR in January.",
-   "status": "ready",
-   "post_url": null
-  }
- ]
-}
 ];
