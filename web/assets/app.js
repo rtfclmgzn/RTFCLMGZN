@@ -1385,7 +1385,25 @@
     facebook:{label:"Facebook", glyph:"f"}
   };
   function socialFor(articleId){ for(var i=0;i<SOCIAL.length;i++) if(SOCIAL[i].article_id===articleId) return SOCIAL[i]; return null; }
+  /* social-posts.js is 2.7 MB and only the article foot and /admin read it, so it
+     no longer rides every page load (2026-12-30): fetched on demand, then the
+     article's distribution panel is filled in place. */
+  var SOCIAL_STATE=window.RTFC_SOCIAL_POSTS?"full":"none";
+  function loadSocial(cb){
+    if(SOCIAL_STATE==="full"){ cb&&cb(); return; }
+    (loadSocial.q=loadSocial.q||[]).push(cb);
+    if(SOCIAL_STATE==="loading") return;
+    SOCIAL_STATE="loading";
+    var ix=document.querySelector('script[src*="newsroom-index.js"]'), bm=ix&&/[?&]b=([0-9a-f]+)/.exec(ix.getAttribute("src")||"");
+    var sc=document.createElement("script"); sc.src="/data/social-posts.js"+(bm?("?b="+bm[1]):"");
+    function done(){ SOCIAL=window.RTFC_SOCIAL_POSTS||[]; SOCIAL_STATE="full"; var q=loadSocial.q; loadSocial.q=[]; q.forEach(function(f){ try{ f&&f(); }catch(e){} }); }
+    sc.onload=done; sc.onerror=done; document.head.appendChild(sc);
+  }
   function distributionHTML(a){
+    if(SOCIAL_STATE!=="full"){
+      loadSocial(function(){ var el=document.getElementById("dist-slot"); if(el&&el.getAttribute("data-id")===String(a.id)) el.outerHTML=distributionHTML(a); });
+      return '<div id="dist-slot" data-id="'+escAttr(String(a.id))+'"></div>';
+    }
     var s=socialFor(a.id); if(!s||!s.posts||!s.posts.length) return "";
     var anyPosted=s.posts.some(function(p){return p.status==="posted";});
     var statusPill=anyPosted?'<span class="dist-live">Live</span>':'<span class="dist-dry">Dry-run · staged</span>';
@@ -3550,6 +3568,7 @@
       ((d.byDevice&&d.byDevice.length)?('<div class="kicker" style="margin-top:18px"><span class="dotc" style="background:var(--accent2)"></span>Devices</div><table class="adm-table">'+
         d.byDevice.slice(0,4).map(function(r){ return '<tr><td>'+esc(r.device)+'</td><td style="text-align:right">'+fmtNum(r.pageviews)+'</td></tr>'; }).join("")+'</table>'):"")+'</div>';
     h+='</div>';
+    if(SOCIAL_STATE!=="full") loadSocial(route);
     var sp=(window.RTFC_SOCIAL_POSTS||[]).length;
     h+='<p class="adm-mut" style="margin-top:20px">Elsewhere on the record: <a href="/usage">cost per story</a> \u00b7 <a href="/pulse">the control room</a> \u00b7 '+fmtNum(sp)+' social posts queued or sent \u00b7 sponsor slots: <a href="/advertise">'+(sponsorFor("home")?"filled":"open")+'</a> \u00b7 Plus revenue lives in the Stripe dashboard.</p>';
     h+='</div>';

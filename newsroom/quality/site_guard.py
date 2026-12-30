@@ -1073,7 +1073,9 @@ def check_scripts_and_globals():
                                              io.open(p, encoding="utf-8").read()))
     # Globals the app reads but nothing in index.html defines. RTFC_WORLDMAP is
     # deliberately lazy-loaded by the map code; everything else must be shipped.
-    lazy = {"RTFC_WORLDMAP"}
+    # RTFC_SOCIAL_POSTS (2.7 MB) is fetched on demand by loadSocial() since
+    # 2026-12-30; the article foot and /admin fill in once it arrives.
+    lazy = {"RTFC_WORLDMAP", "RTFC_SOCIAL_POSTS"}
     on_disk = {}
     for p in sorted(DATA.glob("*.js")):
         try:

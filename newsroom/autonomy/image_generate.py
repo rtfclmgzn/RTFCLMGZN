@@ -135,7 +135,10 @@ def generate_cover_image(
         try:
             from PIL import Image
 
-            Image.open(io.BytesIO(raw_bytes)).convert("RGB").save(out_path, quality=85, optimize=True)
+            im = Image.open(io.BytesIO(raw_bytes)).convert("RGB")
+            if im.width > 1600:   # web covers never need more; keeps them ~200-350 KB
+                im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
+            im.save(out_path, "JPEG", quality=80, optimize=True, progressive=True)
         except ImportError:
             out_path.write_bytes(raw_bytes)
     else:

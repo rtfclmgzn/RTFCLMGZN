@@ -26,10 +26,14 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with: { ref: main }
+      - name: Shrink new story images (some runners save raw PNG bytes as .jpg)
+        run: |
+          python3 -m pip install -q pillow
+          python3 newsroom/runner/compress_images.py
       - name: Rebuild if stale
         id: gen
         run: |
-          if python3 newsroom/runner/gen_article_index.py --check; then
+          if python3 newsroom/runner/gen_article_index.py --check && git diff --quiet -- web/assets/img; then
             echo "fresh=true" >> "$GITHUB_OUTPUT"
           else
             python3 newsroom/runner/gen_article_index.py
@@ -43,17 +47,17 @@ jobs:
           git config user.name "rtfclmgzn-pipeline"
           git config user.email "rtfclmgzn-pipeline@users.noreply.github.com"
           git add -u
-          git add web/data/newsroom-index.js web/data/a web/index.html
+          git add web/data/newsroom-index.js web/data/a web/index.html web/assets/img
           git diff --cached --quiet && exit 0
-          git commit -m "article index: rebuilt from the store"
+          git commit -m "article index: rebuilt from the store; new images compressed"
           for i in 1 2 3 4; do
             git pull --rebase origin main && git push origin main && exit 0
             # the store moved again under us: rebuild on top of it and retry
             git rebase --abort 2>/dev/null || true
             git reset -q --hard origin/main
-            python3 newsroom/runner/gen_article_index.py && python3 ship_preflight.py bump && rm -f .newb
+            python3 newsroom/runner/compress_images.py && python3 newsroom/runner/gen_article_index.py && python3 ship_preflight.py bump && rm -f .newb
             git add -u
-            git add web/data/newsroom-index.js web/data/a web/index.html
+            git add web/data/newsroom-index.js web/data/a web/index.html web/assets/img
             git diff --cached --quiet && exit 0
             git commit -q -m "article index: rebuilt from the store"
             sleep 8
