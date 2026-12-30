@@ -7395,15 +7395,18 @@
       var H=pg.clientHeight, v=pg.querySelector(".fo-verdict"), foot=pg.querySelector(".mfolio-bot");
       var limit=(v?v.getBoundingClientRect().top:(foot?foot.getBoundingClientRect().top:pg.getBoundingClientRect().bottom-H*.06))-H*0.035;
       function lastBottom(){ var b=0, n=t; while(n&&n!==v){ if(n.getBoundingClientRect) b=Math.max(b,n.getBoundingClientRect().bottom); n=n.nextElementSibling; } return b; }
-      function ok(){ return lastBottom()<=limit && (!v||v.getBoundingClientRect().bottom<=(foot?foot.getBoundingClientRect().top:1e9)) && t.scrollWidth<=t.clientWidth+1; }
-      if(!ok()) return;
+      // width: never make it wider than it already is (some tables start a few px over)
+      var w0=Math.max(t.clientWidth,t.scrollWidth);
+      function okH(){ return lastBottom()<=limit && (!v||v.getBoundingClientRect().bottom<=(foot?foot.getBoundingClientRect().top:1e9)); }
+      function ok(){ return okH() && t.scrollWidth<=w0+1; }
+      if(!okH()) return;
       var lo=1,hi=1.3; for(var i=0;i<6;i++){ var m=(lo+hi)/2; t.style.zoom=String(m); if(ok()) lo=m; else hi=m; }
       t.style.zoom=lo>1.02?String(Math.floor(lo*100)/100):"";
       var extra=limit-lastBottom(), rows=[].slice.call(t.rows,1), z=parseFloat(t.style.zoom)||1;
       if(extra>H*0.02 && rows.length){
         var add=extra/rows.length/z;
         rows.forEach(function(r){ r.style.height=(r.getBoundingClientRect().height/z+add).toFixed(1)+"px"; });
-        if(!ok()) rows.forEach(function(r){ r.style.height=""; });
+        if(!okH()) rows.forEach(function(r){ r.style.height=""; });
       }
     }
     [].forEach.call(root.querySelectorAll(".mpage"),function(pg){
