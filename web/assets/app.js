@@ -1356,8 +1356,13 @@
        2026-08-13, now applied to this function permanently: a store field written
        by an autonomous agent can be absent, and the renderer never assumes. The
        gate row simply doesn't render when the record has no gate. */
-    var h='<div class="provenance"><div class="head">⚙ Pipeline provenance · run '+esc(pl.run||"")+
-      '<span class="pill live livepill">Live</span></div><div class="stages">';
+    /* Collapsed by default (2026-12-30): the full stage log runs to several phone
+       screens of internal check names. It stays one tap away for anyone who wants
+       to audit the story; everyone else sees one line saying it was checked. */
+    var nStages=(pl.stages||[]).length;
+    var h='<details class="provenance prov-fold"><summary class="head">\u2699 How this story was made'+
+      '<span class="prov-sum">'+nStages+' checked stage'+(nStages===1?'':'s')+(pl.gate&&pl.gate.decision?(' \u00b7 '+esc(pl.gate.decision)):'')+' \u00b7 show the log</span></summary>'+
+      '<div class="prov-run">Run '+esc(pl.run||"")+'</div><div class="stages">';
     h+=(pl.stages||[]).map(function(s){
       return '<div class="pstage"><span class="tick'+(s.hold?' gatehold':'')+'">'+(s.hold?'⛔':'✓')+'</span>'+
         '<span class="sname">'+esc(s.name||"")+'</span><span class="sagent">'+esc(s.agent||"")+'</span>'+
@@ -1365,7 +1370,7 @@
     }).join("");
     h+='</div>'+
       (pl.gate?('<div class="gaterow"><b>'+esc(pl.gate.decision||"")+'</b>'+(pl.gate.note?' — '+esc(pl.gate.note):'')+'</div>'):'')+
-      '</div>';
+      '</details>';
     return h;
   }
   // richer body text: fmt() + tasteful auto-emphasis of the figures that carry a story

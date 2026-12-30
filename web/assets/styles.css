@@ -5621,3 +5621,10 @@ html{scrollbar-gutter:stable}
 html.has-mobkit body:has(#cookiebar) #mobkit{ display:none !important; }
 /* mobile: the nav rail scrolls, so Subscribe leads it instead of hiding past the edge */
 @media (max-width:760px){ #nav .nav-plus{ order:-1; margin:0 8px 0 0; } }
+
+/* provenance log folds away (2026-12-30) */
+details.prov-fold > summary.head{ cursor:pointer; list-style:none; display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 12px; }
+details.prov-fold > summary.head::-webkit-details-marker{ display:none; }
+details.prov-fold .prov-sum{ font-weight:500; letter-spacing:.02em; text-transform:none; opacity:.7; font-size:12px; }
+details.prov-fold[open] .prov-sum{ opacity:.45; }
+details.prov-fold .prov-run{ font-size:11px; opacity:.6; margin:8px 0 4px; letter-spacing:.06em; }
