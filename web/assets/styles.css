@@ -5590,3 +5590,34 @@ html{scrollbar-gutter:stable}
    which pushed the verdict strip off the bottom of the sheet) */
 .mpage.hasband .mfaceoff td{ padding-top:2.6cqh !important; padding-bottom:2.6cqh !important; }
 .mpage.hasband .mfaceoff th{ padding-bottom:1.2cqh !important; }
+
+/* ============ /plus landing page (2026-12-30) ============ */
+.plus-hero h1{ font-size:clamp(34px,5.2vw,58px); letter-spacing:-.02em; }
+.plus-hero p{ max-width:62ch; }
+.plus-benefits{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:8px; }
+.plus-b{ background:var(--card,rgba(255,255,255,.03)); border:1px solid var(--hairline); border-radius:14px; padding:18px 18px 20px; }
+.plus-b b{ display:block; font-family:var(--serif); font-size:19px; margin-bottom:6px; }
+.plus-b span{ color:var(--muted); font-size:14px; line-height:1.55; }
+.plus-covers{ display:grid; grid-template-columns:repeat(6,1fr); gap:12px; }
+.plus-cover{ position:relative; display:block; aspect-ratio:3/4; border-radius:10px; overflow:hidden; background:#151020; box-shadow:0 10px 28px rgba(0,0,0,.35); transition:transform .2s; text-decoration:none; }
+.plus-cover:hover{ transform:translateY(-4px); }
+.plus-cover-img{ position:absolute; inset:0; background-size:cover; background-position:center; }
+.plus-cover-t{ position:absolute; left:0; right:0; bottom:0; padding:28px 10px 10px; background:linear-gradient(0deg,rgba(8,5,16,.92),transparent); color:#fff; font-family:var(--serif); font-size:13px; line-height:1.2; }
+.plus-cover-t i{ display:block; font-style:normal; font-family:Inter,system-ui,sans-serif; font-size:9.5px; letter-spacing:.18em; opacity:.75; margin-bottom:3px; }
+.plus-faq{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:30px 0 10px; }
+.plus-faq b{ display:block; font-size:15px; margin-bottom:4px; }
+.plus-faq span{ color:var(--muted); font-size:13.5px; line-height:1.55; }
+.plus-have{ font-size:15px; }
+@media (max-width:760px){
+  .plus-benefits,.plus-faq{ grid-template-columns:1fr; }
+  .plus-covers{ grid-template-columns:repeat(3,1fr); }
+}
+
+.nav-plus{ margin-left:10px; padding:5px 13px; border-radius:999px; font-weight:700; font-size:12.5px; color:#120d1d !important;
+  background:linear-gradient(135deg,var(--accent),var(--accent2)); text-decoration:none; white-space:nowrap; box-shadow:0 4px 14px rgba(139,108,255,.35); }
+.nav-plus:hover{ filter:brightness(1.08); }
+/* mobile: the view-control buttons wait until the privacy notice is answered,
+   instead of floating over the headline above it (2026-12-30) */
+html.has-mobkit body:has(#cookiebar) #mobkit{ display:none !important; }
+/* mobile: the nav rail scrolls, so Subscribe leads it instead of hiding past the edge */
+@media (max-width:760px){ #nav .nav-plus{ order:-1; margin:0 8px 0 0; } }

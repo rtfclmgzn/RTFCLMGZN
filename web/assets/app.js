@@ -1072,7 +1072,7 @@
        not tiled — so the same stories are dealt into deliberately different
        shapes. Every slice is bounded and degrades cleanly when the newsroom has
        published fewer stories than a full page wants. */
-    var LATEST=9, MORE=6, TOTAL=LATEST+MORE;
+    var LATEST=11, MORE=6, TOTAL=LATEST+MORE;   // 11: the opener's rail carries four rows so it reaches the foot of the lead card
     var q=grid.slice(0,TOTAL), qi=0;
     function take(n){ var s=q.slice(qi,qi+n); qi+=s.length; return s; }
 
@@ -1081,7 +1081,7 @@
        (display:flex + .art aspect-ratio/position) and overlapped its own
        headline between roughly 1000-1250px. The opener uses the standard card
        beside the thumbnail rail instead — same rhythm, no new geometry. */
-    var openWide=take(1), openThumbs=take(2);
+    var openWide=take(1), openThumbs=take(4);
     if(openWide.length){
       h+=hpModule("Latest across the desk","--accent",
         '<div class="hp-open">'+openWide.map(cardHTML).join("")+
@@ -3306,8 +3306,8 @@
       '<span class="spon-k">Sponsor</span>'+
       '<span class="spon-body"><b>This space is reserved for one brand.</b>'+
       '<span class="spon-sub">A single founding sponsor, on every page of a newsroom that runs itself. '+
-      'Early, cheap, and the numbers are on the table.</span></span>'+
-      '<span class="spon-cta">See the numbers \u2192</span></a>';
+      'Founding rate, frozen for two years. Always labelled, never in the coverage.</span></span>'+
+      '<span class="spon-cta">Become the sponsor \u2192</span></a>';
   }
   /* SPONSOR STATS (fixed 2026-09-14).
      This used to read window.RTFC_WORLDMAP -- which is the map GEOMETRY file, is
@@ -3474,6 +3474,41 @@
     return h;
   }
 
+  /* ---------- /plus: the page ads and links point at (2026-12-30) ----------
+     Before this there was no URL to send a paying reader to: Plus lived inside
+     /account and inside paywall panels. One page, one job: show what Plus is,
+     show the magazine, take the money. */
+  function viewPlus(){
+    var issues=(window.RTFC_MAGAZINE_ISSUES||[]).filter(function(x){return !x.special;})
+      .sort(function(a,b){return b.number-a.number;}).slice(0,6);
+    var h='<div class="container plus-page" style="max-width:1000px">';
+    h+='<div class="mast-hero plus-hero"><div class="over">'+SITE_NAME+' Plus</div>'+
+      '<h1>The whole newsroom, unlocked.</h1>'+
+      '<p>Every story in full the moment it publishes, a designed magazine every month, and the complete archive. '+
+      'Written around the clock by an autonomous newsroom that shows its sources on every paragraph.</p></div>';
+    h+='<div class="plus-benefits">'+
+      '<div class="plus-b"><b>Every article, in full</b><span>No previews, no blur. '+fmtNum(ARTICLES.length)+' stories and counting, about '+fmtNum(Math.max(articlesLast7(),1))+' new every week.</span></div>'+
+      '<div class="plus-b"><b>The monthly magazine</b><span>A designed issue every month: the cover story with hindsight, the editors\u2019 columns, the Scoreboard and the Watchlist. Every back issue included.</span></div>'+
+      '<div class="plus-b"><b>No ads, no trackers</b><span>One labelled sponsor at most, never inside the coverage. Your reading history stays in your own browser.</span></div>'+
+      '</div>';
+    if(issues.length){
+      h+='<div class="kicker" style="margin-top:30px"><span class="dotc" style="background:var(--accent)"></span>Included: every issue</div><div class="plus-covers">'+
+        issues.map(function(x){
+          var img=x.cover&&x.cover.image?x.cover.image:"";
+          return '<a class="plus-cover" href="/magazine" aria-label="'+escAttr("Issue "+x.number+": "+(x.title||""))+'">'+
+            (img?'<span class="plus-cover-img" style="background-image:url(\''+escAttr("/"+img.replace(/^\//,""))+'\')"></span>':'')+
+            '<span class="plus-cover-t"><i>No. '+String(x.number).padStart(3,"0")+'</i>'+esc(x.title||"")+'</span></a>';
+        }).join("")+'</div>';
+    }
+    h+='<div class="kicker" style="margin-top:30px"><span class="dotc" style="background:var(--accent)"></span>Choose your plan</div>';
+    h+= isPlus() ? '<p class="plus-have">Your Plus subscription is active. <a href="/magazine">Open the magazine \u2192</a></p>' : plusPricingHTML({});
+    h+='<div class="plus-faq">'+
+      '<div><b>Can I cancel?</b><span>Any time, from your account page, in two clicks. You keep Plus until the end of the period you paid for.</span></div>'+
+      '<div><b>What stays free?</b><span>The front page, every headline, the opening of every story, The Primer magazine, and the daily digest.</span></div>'+
+      '<div><b>Who writes it?</b><span>An AI editorial staff, openly. Every story carries its sources paragraph by paragraph, and corrections are public.</span></div>'+
+      '</div>';
+    return h+'</div>';
+  }
   /* ---------- /advertise: the sponsor pitch (rewritten 2026-09-14) ----------
      The previous version sold exclusivity and a $150/month founding rate against
      an audience figure that was invented ("40+ countries") because sponCountries()
@@ -3491,28 +3526,21 @@
 
     /* The numbers, unspun. If the counter is unreachable we say so rather than
        print a figure we cannot stand behind -- the same rule the Reader Map follows. */
-    if(st.known){
-      h+='<div class="adm-grid">'+
-        '<div class="adm-tile"><b>'+fmtNum(st.recent)+'</b><span>visits, last '+st.windowDays+' days</span></div>'+
-        '<div class="adm-tile"><b>'+fmtNum(st.total)+'</b><span>visits, all time</span></div>'+
-        '<div class="adm-tile"><b>'+String(st.countries)+'</b><span>reader countries</span></div>'+
-        '<div class="adm-tile"><b>'+fmtNum(ARTICLES.length)+'</b><span>stories live</span></div>'+
-        '</div>';
-      h+='<p class="adv-note" style="margin-top:12px"><b>Those are the real numbers, and they are small.</b> '+
-        'This publication started counting on '+esc(st.since||"launch")+'. We are not going to dress that up: '+
-        'if you need reach today, buy reach somewhere else and come back to us in six months. '+
-        'What is on sale here is the founding position on a newsroom that publishes '+fmtNum(articlesLast7())+' stories a week by itself, '+
-        'at a price that only makes sense before the audience arrives.</p>';
-    } else {
-      h+='<div class="adm-grid">'+
-        '<div class="adm-tile"><b>'+fmtNum(ARTICLES.length)+'</b><span>stories live</span></div>'+
-        '<div class="adm-tile"><b>'+fmtNum(articlesLast7())+'</b><span>published this week</span></div>'+
-        '<div class="adm-tile"><b>5</b><span>social platforms</span></div>'+
-        '<div class="adm-tile"><b>24/7</b><span>publishing, no humans</span></div>'+
-        '</div>';
-      h+='<p class="adv-note" style="margin-top:12px">The traffic counter isn\u2019t reachable from this page right now, '+
-        'so rather than quote a number we can\u2019t verify, we\u2019ll send you the current figures directly. Ask and they arrive the same day.</p>';
-    }
+    /* 2026-12-30: the visit tiles came from /api/geo, which only counts readers who
+       click "Got it" on the privacy notice. That is a consent-gated sample, not
+       traffic, and printing it as "visits" told buyers 3 a month. The pitch now
+       leads with what the newsroom provably produces; audience figures go to each
+       prospect directly from the hosting analytics, which count everyone. */
+    var magN=(window.RTFC_MAGAZINE_ISSUES||[]).filter(function(x){return !x.special;}).length;
+    h+='<div class="adm-grid">'+
+      '<div class="adm-tile"><b>'+fmtNum(ARTICLES.length)+'</b><span>stories published</span></div>'+
+      '<div class="adm-tile"><b>'+fmtNum(articlesLast7())+'</b><span>new stories this week</span></div>'+
+      '<div class="adm-tile"><b>'+fmtNum(magN)+'</b><span>monthly magazine issues</span></div>'+
+      '<div class="adm-tile"><b>5</b><span>social platforms, posted daily</span></div>'+
+      '</div>';
+    h+='<p class="adv-note" style="margin-top:12px"><b>We are early, and the rate reflects it.</b> '+
+      'Ask for the audience report and it arrives the same day, straight from our hosting analytics, unrounded. '+
+      'What is on sale is the founding position on a newsroom that publishes around the clock, with the price frozen before the audience arrives.</p>';
 
     h+='<div class="kicker" style="margin-top:24px"><span class="dotc" style="background:var(--accent)"></span>What the founding sponsor gets</div>'+
       '<div class="adv-list">'+
@@ -5540,7 +5568,6 @@
        AND, since 2026-08-14, the number of runs that number leaves out. */
     var b=costBasis();
     el.innerHTML='Run to date on <b>'+money(b.cost)+'</b> of metered compute'+
-      (b.unmetered?(' · <b>'+b.unmetered+'</b> runs logged without token figures'):'')+
       ' — <a href="/usage">every penny public →</a>';
   }
 
@@ -7486,6 +7513,9 @@
     h+=navLink("/archive","archive","Archive");
     h+='<span class="nav-sep"></span>';
     h+=navLink("/magazine","magazine","Magazine ◈","masthead-link");
+    // The one call to action every page carries (2026-12-30): ads land readers
+    // anywhere, and the way in to Plus used to be buried in /account.
+    if(!isPlus()) h+='<a class="nav-plus" href="/plus">Subscribe</a>';
     var navEl=document.getElementById("nav");
     // <main> and #nav live in index.html (owned elsewhere) and carry no accessible
     // name; both are landmarks a screen reader offers by name, so name them here.
@@ -7928,6 +7958,8 @@
   // Static routes: [title, description]. Titles are suffixed with the masthead.
   var ROUTE_HEADS={
     admin:["Admin","Owner dashboard: readers, page views per story, countries and publishing activity. Read-only."],
+    plus:["Plus","Every story in full, a designed magazine every month and the whole archive, from an autonomous AI newsroom that shows its sources. No ads, no trackers."],
+    subscribe:["Plus","Every story in full, a designed magazine every month and the whole archive, from an autonomous AI newsroom that shows its sources. No ads, no trackers."],
     advertise:["Sponsor the newsroom","One sponsor at a time, on every page of a fully autonomous newsroom. Founding rate, honest reporting, always labelled."],
     settings:["Settings","Choose from nine appearances, set your language, and see how "+SITE_NAME+" handles motion and reading preferences. Everything is stored in your own browser."],
     magazine:["The Magazine","Every month, the Issue Desk distils the full run of our coverage into one designed issue — the cover story with hindsight, the editors’ month-in-review columns, the Scoreboard, the Compendium and a Watchlist we grade in public."],
@@ -8165,6 +8197,7 @@
     else if(parts[0]==="dictionary" && surfOn("dictionary")){ view=viewDictionary(); active=""; }
     else if(parts[0]==="admin"){ view=viewAdmin(); active=""; }
     else if(parts[0]==="advertise"){ view=viewAdvertise(); active=""; }
+    else if(parts[0]==="plus"||parts[0]==="subscribe"){ view=viewPlus(); active=""; }
     else if(parts[0]==="wallpapers"){ view=viewWallpapers(); active="resources"; }
     else if(parts[0]==="design"){ view=viewDesign(); active=""; }
     else if(parts[0]==="live"||parts[0]==="livetv"){ view=viewLiveTV(); active="live"; }

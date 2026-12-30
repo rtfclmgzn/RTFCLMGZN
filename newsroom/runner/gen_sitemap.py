@@ -92,6 +92,7 @@ STATIC = [  # (path, changefreq, priority)
     ("/wallpapers", "monthly", "0.4"),
     ("/contact", "monthly", "0.3"),
     ("/advertise", "monthly", "0.4"),
+    ("/plus", "weekly", "0.8"),
     ("/privacy", "yearly", "0.2"),
     ("/terms", "yearly", "0.2"),
     ("/rss.xml", "hourly", "0.8"),

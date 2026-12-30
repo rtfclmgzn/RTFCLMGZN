@@ -50,7 +50,7 @@ const EXACT = new Set([
   "claims", "ledger-claims", "predictions", "ledger", "corrections", "design",
   "live", "livetv", "events",
   "library", "account", "settings", "admin",
-  "contact", "connect", "privacy", "terms", "advertise",
+  "contact", "connect", "privacy", "terms", "advertise", "plus", "subscribe",
 ]);
 
 // Prefixes that own everything beneath them: /read/primer, /company/openai ...
