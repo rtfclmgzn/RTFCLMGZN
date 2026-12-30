@@ -376,7 +376,8 @@
     // config not answered yet → say so rather than offer a button that will fail;
     // checkout not live → the price stands, the button doesn't pretend.
     function buy(plan,label){
-      if(!l.account) return '<a class="cta pp-buy" href="/account">Create a free account first</a>';
+      // Guest checkout (2026-12-30): no account needed to pay; it is made from the
+      // email given at checkout. Only gated when checkout itself isn't live.
       if(!st.known)  return '<button class="cta pp-buy" disabled>Checking with the newsroom…</button>';
       if(!st.enabled) return '<button class="cta pp-buy" disabled>'+esc(label)+'</button>';
       return '<button class="cta pp-buy" data-plan="'+escAttr(plan)+'" onclick="rtfcCheckout(\''+escAttr(plan)+'\',event)">'+esc(label)+'</button>';
@@ -509,7 +510,24 @@
     var sq=stripQueryParam(location.search,"checkout");
     var clean=location.pathname+(sq?("?"+sq):"")+"#"+path+(hq?("?"+hq):"");
     if(window.history && history.replaceState){ try{ history.replaceState(null,"",clean); }catch(e){} }
-    if(v==="success"){
+    var cs=queryParam(location.search,"cs")||queryParam(hashQuery,"cs");
+    if(cs){   // guest checkout: take the session id out of the address bar too
+      var sq2=stripQueryParam(sq,"cs");
+      var clean2=location.pathname+(sq2?("?"+sq2):"")+"#"+path+(hq?("?"+hq):"");
+      if(window.history && history.replaceState){ try{ history.replaceState(null,"",clean2); }catch(e){} }
+    }
+    if(v==="success" && cs){
+      gtToast("Payment received — setting up your Plus account…");
+      fetch("/api/billing/claim",{method:"POST",credentials:"same-origin",
+        headers:{"content-type":"application/json"},body:JSON.stringify({cs:cs})})
+        .then(function(r){ return r.json().catch(function(){ return {}; }); })
+        .then(function(d){
+          if(d&&d.ok&&d.signedIn){ gtToast("Welcome to Plus. You\u2019re signed in as "+(d.email||"your email")+"."); }
+          else if(d&&d.ok&&d.emailed){ gtToast("Plus is on. That email already had an account, so we sent it a sign-in link."); }
+          else { gtToast("Payment received. Sign in with the email you paid with and Plus will be there."); }
+          syncAccount();
+        }).catch(function(){ syncAccount(); });
+    } else if(v==="success"){
       gtToast("Payment received — welcome to Plus. Opening your account…");
       syncAccount();            // the server, not the redirect, is what turns Plus on
     } else if(v==="cancel"){

@@ -84,11 +84,20 @@ async function handle(env, event) {
     if (obj.payment_status !== "paid" && obj.status !== "complete") return;
 
     const meta = obj.metadata || {};
-    const uid = await userIdFor(env, {
+    let uid = await userIdFor(env, {
       userId: meta.user_id, customerId: obj.customer,
       email: (obj.customer_details && obj.customer_details.email) || obj.customer_email,
     });
-    if (!uid) { console.log("checkout completed for unknown user", obj.id); return; }
+    if (!uid) {
+      // Guest checkout: the account is created from the email the buyer gave Stripe.
+      const email = String((obj.customer_details && obj.customer_details.email) || obj.customer_email || "").trim().toLowerCase();
+      if (!email) { console.log("checkout completed with no email", obj.id); return; }
+      await env.DB.prepare("INSERT INTO users (id, email) VALUES (?, ?) ON CONFLICT(email) DO NOTHING")
+        .bind(crypto.randomUUID(), email).run();
+      const made = await env.DB.prepare("SELECT id FROM users WHERE email=?").bind(email).first();
+      if (!made) { console.log("guest account could not be created", obj.id); return; }
+      uid = made.id;
+    }
 
     if (obj.customer) {
       await env.DB.prepare("UPDATE users SET stripe_customer_id=? WHERE id=?").bind(obj.customer, uid).run();

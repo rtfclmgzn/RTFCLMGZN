@@ -19,10 +19,12 @@ export async function onRequestPost(context) {
     return json({ ok: false, error: "not-configured", message: "Checkout isn't live yet." }, 503);
   }
 
+  // GUEST CHECKOUT (2026-12-30). A reader who arrives from an ad used to be told
+  // "create an account first", which meant leaving the site for a sign-in email
+  // before they could pay. Now they can pay straight away: Stripe collects the
+  // email, the webhook creates the account from it, and /api/billing/claim signs
+  // them in on the way back (only when the account is new; see claim.js).
   const user = await getSessionUser(request, env);
-  if (!user) {
-    return json({ ok: false, error: "signed-out", message: "Sign in first — Plus is tied to your account." }, 401);
-  }
 
   let body = {};
   try { body = await request.json(); } catch { /* empty body handled below */ }
@@ -36,7 +38,7 @@ export async function onRequestPost(context) {
     return json({ ok: false, error: "price-missing", message: "That plan isn't set up yet." }, 503);
   }
 
-  if (user.plan === "plus") {
+  if (user && user.plan === "plus") {
     return json({ ok: false, error: "already-plus", message: "You already have Plus." }, 400);
   }
 
@@ -71,32 +73,38 @@ export async function onRequestPost(context) {
   // Reuse the Stripe customer if we know it, so a returning reader keeps one billing
   // history instead of accumulating duplicate customers.
   let customerId = null;
-  const row = await env.DB.prepare("SELECT stripe_customer_id FROM users WHERE id=?").bind(user.id).first();
-  if (row && row.stripe_customer_id) customerId = row.stripe_customer_id;
+  if (user) {
+    const row = await env.DB.prepare("SELECT stripe_customer_id FROM users WHERE id=?").bind(user.id).first();
+    if (row && row.stripe_customer_id) customerId = row.stripe_customer_id;
+  }
 
   const origin = new URL(request.url).origin;
+  const uid = user ? String(user.id) : "";
   const payload = {
     mode: plan === "lifetime" ? "payment" : "subscription",
     line_items: [{ price: priceId, quantity: 1 }],
-    success_url: `${origin}/#/account?checkout=success`,
-    cancel_url: `${origin}/#/account?checkout=cancel`,
-    client_reference_id: String(user.id),
+    success_url: user
+      ? `${origin}/account?checkout=success`
+      : `${origin}/account?checkout=success&cs={CHECKOUT_SESSION_ID}`,
+    cancel_url: `${origin}/plus?checkout=cancel`,
     // metadata rides through to the webhook, which is where access is actually granted
-    metadata: { user_id: String(user.id), plan, price_id: priceId },
+    metadata: user ? { user_id: uid, plan, price_id: priceId } : { guest: "1", plan, price_id: priceId },
     allow_promotion_codes: discounts ? undefined : true,
   };
+  if (user) payload.client_reference_id = uid;
   if (customerId) payload.customer = customerId;
-  else payload.customer_email = user.email;
+  else if (user) payload.customer_email = user.email;
+  else if (plan === "lifetime") payload.customer_creation = "always";   // subscriptions always create one
   if (discounts) payload.discounts = discounts;
-  if (plan !== "lifetime") payload.subscription_data = { metadata: { user_id: String(user.id) } };
-  else payload.payment_intent_data = { metadata: { user_id: String(user.id), plan: "lifetime" } };
+  if (plan !== "lifetime") payload.subscription_data = { metadata: user ? { user_id: uid } : { guest: "1" } };
+  else payload.payment_intent_data = { metadata: user ? { user_id: uid, plan: "lifetime" } : { guest: "1", plan: "lifetime" } };
 
   try {
     const session = await stripeCall(env, "checkout/sessions", payload);
     if (!session || !session.url) throw new Error("no url in session");
     return json({ ok: true, url: session.url });
   } catch (err) {
-    console.log("checkout failed", user.id, plan, err && err.message);
+    console.log("checkout failed", user ? user.id : "guest", plan, err && err.message);
     return json({ ok: false, error: "stripe-error", message: "Couldn't reach checkout. Try again in a moment." }, 502);
   }
 }
