@@ -54,6 +54,7 @@ import primer from "./_data/primer.json";
 const CATALOG = {
   "issue-001": { access: "plus", kv: true },   // "The First Half" — July 2026
   "issue-002": { access: "plus", kv: true },   // "The Reckoning" — August 2026
+  "issue-003": { access: "plus", kv: true },   // 2026-09
   primer: { access: "free", bundled: primer },
 };
 
