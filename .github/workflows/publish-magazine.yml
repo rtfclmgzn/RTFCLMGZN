@@ -50,10 +50,8 @@ jobs:
       - name: Page audit - no white-space rivers, empty columns or broken text (founder, 2026-12-30)
         run: |
           python3 -m pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
-          git stash -u -q -- web 2>/dev/null || true   # render with main's reader code
           python3 agents/magazine/page_audit.py "issue-${{ github.event.inputs.issue }}" || {
             echo "::error title=Pages need fixing::the audit above lists the pages; fix them before this issue goes live"; exit 1; }
-          git stash pop -q 2>/dev/null || true
 
       - name: Put the paid pages in Cloudflare (private store)
         env:
