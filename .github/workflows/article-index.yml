@@ -1,0 +1,59 @@
+name: Article Index
+# Rebuilds web/data/newsroom-index.js and web/data/a/<slug>.json from the full
+# article store (newsroom/runner/gen_article_index.py) so the site's pages load a
+# ~230 KB index instead of the 9 MB store (2026-12-30). Runs after every workflow
+# that can publish a story, on a direct push of the store, and every 30 minutes
+# as a safety net. Does nothing when the index is already fresh.
+on:
+  workflow_run:
+    workflows: ["Newsroom Cycle", "Breaking Scan", "Pulse Scan", "Weekly Evolution", "Repair Covers", "Resources Refresh"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["web/data/newsroom-articles.js", "web/data/companies.js", "newsroom/runner/gen_article_index.py"]
+  schedule:
+    - cron: "11,41 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: article-index
+  cancel-in-progress: false
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with: { ref: main }
+      - name: Rebuild if stale
+        id: gen
+        run: |
+          if python3 newsroom/runner/gen_article_index.py --check; then
+            echo "fresh=true" >> "$GITHUB_OUTPUT"
+          else
+            python3 newsroom/runner/gen_article_index.py
+            python3 ship_preflight.py bump
+            rm -f .newb
+            echo "fresh=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Publish
+        if: steps.gen.outputs.fresh == 'false'
+        run: |
+          git config user.name "rtfclmgzn-pipeline"
+          git config user.email "rtfclmgzn-pipeline@users.noreply.github.com"
+          git add web/data/newsroom-index.js web/data/a web/index.html
+          git diff --cached --quiet && exit 0
+          git commit -m "article index: rebuilt from the store"
+          for i in 1 2 3 4; do
+            git pull --rebase origin main && git push origin main && exit 0
+            # the store moved again under us: rebuild on top of it and retry
+            git rebase --abort 2>/dev/null || true
+            git reset -q --hard origin/main
+            python3 newsroom/runner/gen_article_index.py && python3 ship_preflight.py bump && rm -f .newb
+            git add web/data/newsroom-index.js web/data/a web/index.html
+            git diff --cached --quiet && exit 0
+            git commit -q -m "article index: rebuilt from the store"
+            sleep 8
+          done
+          exit 1

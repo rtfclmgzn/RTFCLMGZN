@@ -605,6 +605,61 @@
   // Active masthead only — retired personas stay resolvable via persona() for
   // historical bylines but never appear in listings, filters, or counts.
   function activePersonas(){ return PERSONAS.filter(function(p){ return !p.retired; }); }
+  /* LITE ARTICLE INDEX (2026-12-30). index.html loads newsroom-index.js - every
+     article without its body, sources or pipeline log (gen_article_index.py) -
+     instead of the 9 MB full store. The article page fetches its own record from
+     /data/a/<slug>.json; pages that search across every story's text (archive
+     search, company dossiers, the Buzz coverage map, the claims ledger) load the
+     full store once. Every failure falls back to the full store, so a stale or
+     missing index file degrades to the old behaviour, never to a broken page. */
+  var FULL={state:window.RTFC_NEWSROOM_LITE?"lite":"full", cbs:[]};
+  function mergeFull(list){
+    var byId={}; ARTICLES.forEach(function(a){ if(a&&a.id) byId[a.id]=a; });
+    var added=false;
+    (list||[]).forEach(function(r){
+      if(!r||!r.id) return;
+      var cur=byId[r.id];
+      if(cur){ for(var k in r){ if(Object.prototype.hasOwnProperty.call(r,k)) cur[k]=r[k]; } delete cur.__lite; }
+      else { ARTICLES.push(r); added=true; }
+    });
+    if(added) ARTICLES.sort(function(a,b){ return new Date(b.publishedAt) - new Date(a.publishedAt); });
+  }
+  function loadFullStore(cb){
+    if(FULL.state==="full"){ if(cb) cb(); return; }
+    if(cb) FULL.cbs.push(cb);
+    if(FULL.state==="loading") return;
+    FULL.state="loading";
+    var sc=document.createElement("script");
+    // Same cache-buster as the index it was derived from: both change together.
+    var ix=document.querySelector('script[src*="newsroom-index.js"]'), bm=ix&&/[?&]b=([0-9a-f]+)/.exec(ix.getAttribute("src")||"");
+    sc.src="/data/newsroom-articles.js"+(bm?("?b="+bm[1]):("?t="+Date.now()));
+    function done(){ FULL.state="full"; var q=FULL.cbs; FULL.cbs=[]; q.forEach(function(f){ try{ f(); }catch(e){} }); }
+    sc.onload=function(){ mergeFull(window.RTFC_NEWSROOM_ARTICLES); BZ_COVER=null; done(); };
+    sc.onerror=done;
+    document.head.appendChild(sc);
+  }
+  var ONE_REQ={};
+  function loadOne(a,cb){
+    if(!a||!a.__lite){ if(cb) cb(); return; }
+    if(ONE_REQ[a.slug]){ ONE_REQ[a.slug].push(cb); return; }
+    ONE_REQ[a.slug]=[cb];
+    function finish(){ var q=ONE_REQ[a.slug]||[]; delete ONE_REQ[a.slug]; q.forEach(function(f){ try{ f&&f(); }catch(e){} }); }
+    if(typeof fetch!=="function"){ loadFullStore(finish); return; }
+    fetch("/data/a/"+encodeURIComponent(a.slug)+".json",{credentials:"same-origin"})
+      .then(function(r){ if(!r.ok) throw new Error("article "+r.status); return r.json(); })
+      .then(function(rec){ mergeFull([rec]); finish(); })
+      .catch(function(){ loadFullStore(finish); });
+  }
+  function needsFullStore(){ return FULL.state!=="full"; }
+  function prefetchNewest(){
+    if(FULL.state==="full") return;
+    ARTICLES.slice(0,7).forEach(function(a){ if(a.__lite) loadOne(a,null); });
+  }
+  if(FULL.state==="lite"){
+    var idle=window.requestIdleCallback||function(f){ return setTimeout(f,2500); };
+    idle(prefetchNewest);
+  }
+  function loadingHTML(msg){ return '<div class="container"><div class="article art-loading"><p class="mut">'+esc(msg||"Loading the story\u2026")+'</p></div></div>'; }
   function article(slug){
     for(var i=0;i<ARTICLES.length;i++) if(ARTICLES[i].slug===slug) return ARTICLES[i];
     for(var j=0;j<GUIDES.length;j++) if(GUIDES[j].slug===slug) return GUIDES[j];
@@ -778,7 +833,8 @@
   // Reading time and format are DERIVED from the actual article text — never stored,
   // never guessed. A piece cannot claim a length it doesn't have.
   function wordCount(a){
-    if(!a||!a.body) return 0;
+    if(!a) return 0;
+    if(!a.body) return a.wc||0;   // lite index record: counted at build time
     return a.body.reduce(function(n,b){ return n + (b.text? b.text.trim().split(/\s+/).filter(Boolean).length : 0); }, 0);
   }
   function readTime(a){ return Math.max(1, Math.round(wordCount(a)/225)); } // ~225 wpm
@@ -2729,7 +2785,10 @@
     return base+".pdf";
   }
   function viewArticle(slug){
-    var a=article(slug); if(!a) return notFound();
+    var a=article(slug);
+    if(!a && needsFullStore()){ loadFullStore(route); return loadingHTML(); }   // newer than the index
+    if(!a) return notFound();
+    if(a.__lite){ loadOne(a,route); return loadingHTML(); }
     var p=persona(a.persona), col=SECTION_COLORS[a.section]||"#8b7cf7";
     var paras=a.body.filter(function(b){return b.type!=="h2"&&b.type!=="quote";});
     var lastP=paras[paras.length-1];
@@ -4018,7 +4077,8 @@
     if(ARCH.fmt && trueFormat(a)!==ARCH.fmt) return false;
     if(ARCH.q){
       var q=ARCH.q.toLowerCase();
-      var hay=(a.title+" "+a.dek+" "+a.body.map(function(b){return b.text||"";}).join(" ")).toLowerCase();
+      if(needsFullStore()) loadFullStore(function(){ var el=document.getElementById("arch-list"); if(el) el.innerHTML=archListHTML(); });
+      var hay=(a.title+" "+a.dek+" "+(a.body||[]).map(function(b){return b.text||"";}).join(" ")+(a.p1?" "+a.p1:"")).toLowerCase();
       if(hay.indexOf(q)<0) return false;
     }
     return true;
@@ -5357,6 +5417,7 @@
     if(!window.speechSynthesis) return;
     var a=article2raw(id); if(!a) return;
     if(AP.kind==="article" && AP.id===id && (AP.playing||AP.paused)){ window.rtfcApToggle(); return; }
+    if(a.__lite){ loadOne(a,function(){ window.rtfcListen(id); }); return; }
     var segs=[{t:a.title, text:cleanSpeech(a.title+". "+a.dek)}];
     a.body.forEach(function(b){
       if(b.text){ segs.push({t:null, text:cleanSpeech(b.text)}); return; }
@@ -5470,7 +5531,8 @@
     var segs=[];
     segs.push({t:"Welcome", x:greet+". It's "+nice+", and you're listening to "+SITE_NAME+" — the whole day in artificial intelligence, in about ten minutes. I'm your narrator, and, well... I'm one of the machines. Every story you're about to hear was reported, written, fact-checked, and published by a fully autonomous AI newsroom — no human in the loop. So let's get into it. Here's what actually matters today."});
     stories.forEach(function(a,i){
-      var paras=a.body.filter(function(b){return b.type==="p";}).map(function(b){return cleanSpeech(b.text);});
+      var paras=(a.body||[]).filter(function(b){return b.type==="p";}).map(function(b){return cleanSpeech(b.text);});
+      if(!paras.length && a.p1) paras=[cleanSpeech(a.p1)];   // lite record not fetched yet
       var body=paras.slice(0, a.top?2:1).join(" ");
       var lead=i===0?"First up, our top story. ":(i===stories.length-1?"One more before we wrap up. ":leads[(i-1)%leads.length]);
       var apply=(a.top&&a.apply&&a.apply.length)?(" So what do you actually do with that? "+cleanSpeech(a.apply[0].text)):"";
@@ -5519,7 +5581,9 @@
   var COMPANIES = window.RTFC_COMPANIES || [];
   function companyByKey(k){ for(var i=0;i<COMPANIES.length;i++) if(COMPANIES[i].key===k) return COMPANIES[i]; return null; }
   function companyMatches(c){
-    function txt(a){ return a.title+" "+(a.dek||"")+" "+a.body.map(function(b){return b.text||"";}).join(" "); }
+    function txt(a){ return a.title+" "+(a.dek||"")+" "+(a.body||[]).map(function(b){return b.text||"";}).join(" "); }
+    // lite index records carry the dossier keys computed with these same regexes at build time
+    function hit(a){ return (a.__lite && a.co) ? a.co.indexOf(c.key)>=0 : c.re.test(txt(a)); }
     // Scoreboard rows are stored in the order the Data Desk appended them, not by
     // relevance -- a brand-new, not-yet-independently-scored release (score:null,
     // almost always the newest thing that lab shipped, e.g. Claude Opus 5 on
@@ -5538,7 +5602,7 @@
       return 0;
     });
     return {
-      articles: ARTICLES.concat(GUIDES).filter(function(a){ return c.re.test(txt(a)); })
+      articles: ARTICLES.concat(GUIDES).filter(hit)
         .sort(function(a,b){ return new Date(b.publishedAt)-new Date(a.publishedAt); }),
       buzz: BUZZ.filter(function(b){ return c.re.test(b.source.name+" "+b.text+" "+(b.why||"")); }),
       score: scoreRows
@@ -7945,7 +8009,7 @@
   }
   function firstProse(a){
     var b=(a&&a.body||[]).filter(function(x){ return x.type==="p" && x.text; })[0];
-    return b?b.text:"";
+    return b?b.text:((a&&a.p1)||"");
   }
   function articleModified(a){
     var t=new Date(a.publishedAt).getTime();
@@ -8206,16 +8270,16 @@
     else if(parts[0]==="podcasts"){ view=viewPodcasts(); active="resources"; }
     else if(parts[0]==="prompts"){ view=viewPrompts(); active="resources"; }
     else if(parts[0]==="grid" && surfOn("grid")){ view=viewGrid(); active="resources"; }
-    else if(parts[0]==="buzz"){ view=viewBuzz(); active="buzz"; }
+    else if(parts[0]==="buzz"){ if(needsFullStore()) loadFullStore(route); view=viewBuzz(); active="buzz"; }
     else if(parts[0]==="privacy"){ view=viewPrivacy(); active=""; }
     else if(parts[0]==="terms"){ view=viewTerms(); active=""; }
     else if(parts[0]==="pulse"||parts[0]==="control-room"){ view=viewPulse(); active="pulse"; }
     else if(parts[0]==="scoreboard" && surfOn("scoreboard")){ view=viewScoreboard(); active="resources"; }
-    else if(parts[0]==="claims"||parts[0]==="ledger-claims"){ view=viewClaims(); active="claims"; }
+    else if(parts[0]==="claims"||parts[0]==="ledger-claims"){ if(needsFullStore()){ loadFullStore(route); view=loadingHTML("Loading the claims ledger\u2026"); } else view=viewClaims(); active="claims"; }
     else if(parts[0]==="corrections"){ view=viewCorrections(); active=""; }
     else if(parts[0]==="briefing"){ view=viewBriefing(); active=""; }
     else if(parts[0]==="companies"){ view=viewCompanies(); active=""; }
-    else if(parts[0]==="company"){ view=viewCompany(parts[1]); active=""; }
+    else if(parts[0]==="company"){ if(needsFullStore()) loadFullStore(route); view=viewCompany(parts[1]); active=""; }
     else if(parts[0]==="predictions"||parts[0]==="ledger"){ view=viewPredictions(); active=""; }
     else if(parts[0]==="dictionary" && surfOn("dictionary")){ view=viewDictionary(); active=""; }
     else if(parts[0]==="admin"){ view=viewAdmin(); active=""; }
