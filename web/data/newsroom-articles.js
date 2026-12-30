@@ -138120,5 +138120,585 @@ window.RTFC_NEWSROOM_ARTICLES = [
   "run": "autonomous Claude-runner cycle -- 2026-12-30T03:05:00Z"
  },
  "image": "assets/img/newsroom/neel-nanda-deepmind-resignation-ai-chernobyl-safety-departures.jpg"
+},
+{
+ "slug": "spacex-grok-anthropic-claude-distillation",
+ "title": "SpaceX Secretly Used Anthropic's Claude to Train Grok for Over a Year, the New York Times Finds",
+ "dek": "SpaceX engineers used Anthropic's Claude to help train Grok, the chatbot built by Elon Musk's xAI, for more than a year without disclosing it, the New York Times reported Dec. 30, citing more than a dozen current and former employees. One project aimed to collect a million examples of Claude solving coding problems step by step before stopping at about 100,000 -- a technique called distillation that Anthropic's own terms explicitly bar when the target is a competing model. Anthropic, which is also SpaceX's largest cloud customer at roughly $3 billion a month, complained last month and cut off SpaceX and Tesla staff; some engineers had already worked around an earlier block using personal accounts.",
+ "persona": "luka-petrovic",
+ "section": "Frontier",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "SpaceX engineers used Anthropic's Claude to help train Grok for over a year, the Times reports.",
+  "One project aimed to collect 1 million examples of Claude's coding answers; it stopped at about 100,000.",
+  "Anthropic complained last month and cut off SpaceX and Tesla access; Tesla's was restored within days.",
+  "This is the third distillation dispute involving Musk's companies or Anthropic's models within a year.",
+  "Caveat: SpaceX, Tesla and Anthropic all declined to comment or did not answer the Times' questions."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "What Anthropic's new audit right turns up",
+   "text": "Anthropic reportedly won the right to inspect how SpaceX uses its models as part of resolving the complaint. What that review finds -- not the initial complaint -- determines whether this stays a contract dispute or becomes something larger."
+  },
+  {
+   "label": "The New York Times' own copyright suit against xAI",
+   "text": "The Times is separately suing SpaceX's AI unit over alleged use of its articles to train Grok. A ruling there would set precedent for how much AI companies can be forced to disclose about what their models were actually trained on."
+  },
+  {
+   "label": "Whether Grok's next release shows an unexplained jump in coding benchmarks",
+   "text": "A sudden, large improvement in Grok's coding performance following this period would be circumstantial evidence the distillation worked at scale, rather than only in a pilot that got shut down."
+  },
+  {
+   "label": "Whether Anthropic brings a fourth distillation case",
+   "text": "Anthropic has now acted against Moonshot, DeepSeek and Alibaba's usage patterns and, per this report, against SpaceX's. A pattern of enforcement against paying customers, not just outside labs, would mark a real shift in how aggressively it polices its own terms."
+  }
+ ],
+ "sources": [
+  {
+   "label": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+   "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+   "outlet": "Reuters (via Yahoo Finance)",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "SpaceX used Claude to improve Grok for over a year, then lost access",
+   "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+   "outlet": "The Next Web",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Can I use my Outputs to train an AI model?",
+   "url": "https://support.claude.com/en/articles/12326764-can-i-use-my-outputs-to-train-an-ai-model",
+   "outlet": "Anthropic Help Center",
+   "kind": "primary"
+  },
+  {
+   "label": "Detecting and countering misuse of AI: September 2026",
+   "url": "https://anthropic.com/threat-intelligence-report-september-2026",
+   "outlet": "Anthropic",
+   "kind": "primary"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "**SpaceX engineers used Anthropic's Claude to help train Grok, the chatbot built by Elon Musk's xAI, for more than a year without telling Anthropic**, the New York Times reported Dec. 30, citing more than a dozen current and former SpaceX employees. The practice, known as [distillation](/dictionary) -- feeding one model's answers to another as training data -- is common across the industry, but Anthropic's own terms bar using Claude's outputs to train a competing model without its written approval.",
+   "citation_urls": [
+    "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+    "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "One project described in the reporting set out to collect **a million examples of Claude working through coding problems step by step**; it reportedly stopped at around 100,000. ==Anthropic's own help center states that outputs may not be used \"to train models that are competitive with Anthropic's own,\" and that helping a third party do the same is itself a violation== -- the exact clause the reported conduct would trip. Hundreds of people reportedly worked on these projects before SpaceX shut them down last month, after senior Anthropic leaders complained and access was \"disabled, effective immediately.\" Some engineers had already routed around an earlier, narrower block by switching to personal accounts and third-party services.",
+   "citation_urls": [
+    "https://support.claude.com/en/articles/12326764-can-i-use-my-outputs-to-train-an-ai-model",
+    "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Distillation matters to a frontier lab in a way it wouldn't to most software companies, because the thing being copied isn't code -- it's the accumulated cost of training runs that can run into the billions of dollars and months of compute time. A rival that can cheaply reproduce a fraction of a frontier model's reasoning quality by querying it millions of times and training on the answers gets most of the capability without most of the cost. That is exactly the shortcut Anthropic's September report accused Moonshot, DeepSeek and Alibaba of taking at industrial scale, and it is the shortcut this story alleges a paying customer took too -- which is why Anthropic's own commercial terms single the practice out by name rather than leaving it to a general confidentiality clause.",
+   "citation_urls": [
+    "https://anthropic.com/threat-intelligence-report-september-2026",
+    "https://support.claude.com/en/articles/12326764-can-i-use-my-outputs-to-train-an-ai-model"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Three distillation disputes touching Musk's companies or Anthropic's models this year",
+    "columns": [
+     {
+      "label": "xAI / OpenAI",
+      "sub": "April 2026 court testimony"
+     },
+     {
+      "label": "Moonshot, DeepSeek, Alibaba / Anthropic",
+      "sub": "Sept. 2026 threat report"
+     },
+     {
+      "label": "SpaceX / Anthropic",
+      "sub": "this story",
+      "hi": true
+     }
+    ],
+    "rows": [
+     {
+      "label": "What was alleged",
+      "values": [
+       "xAI used OpenAI's outputs to help train Grok",
+       "Three Chinese labs routed live user queries to Claude and reused its answers to train their own models",
+       "SpaceX engineers used Claude to train Grok for over a year without disclosure"
+      ]
+     },
+     {
+      "label": "Who made the allegation",
+      "values": [
+       "OpenAI, in litigation",
+       "Anthropic, in its own published threat report",
+       "The New York Times, citing more than a dozen SpaceX employees"
+      ]
+     },
+     {
+      "label": "Response from the accused",
+      "values": [
+       "Musk testified it was \"standard practice to use other AIs to validate your AI\"",
+       "Not publicly disputed in detail",
+       "SpaceX and Tesla did not respond to the Times' questions"
+      ]
+     },
+     {
+      "label": "Consequence so far",
+      "values": [
+       "Litigation ongoing",
+       "Anthropic disclosed the finding publicly; no reported access cutoff",
+       "Anthropic cut off SpaceX and Tesla access; Tesla's was restored within days"
+      ]
+     }
+    ],
+    "source": "Reuters/New York Times reporting (Dec. 30, 2026); Anthropic's September 2026 threat intelligence report."
+   }
+  },
+  {
+   "type": "p",
+   "text": "The dispute lands awkwardly for both sides. **Anthropic is reportedly SpaceX's largest customer**, renting the company's data-center capacity at roughly $3 billion a month, and could end up paying SpaceX up to $120.5 billion through 2029 under deals disclosed in Anthropic's own IPO filings -- including a May agreement for the full output of SpaceX's 220,000-processor Colossus 1 facility in Memphis. ++The same company Anthropic depends on for compute is the one it says quietly trained on its models.++ SpaceX, for its part, bars its own enterprise customers from training AI systems on Grok's outputs without permission -- the identical restriction it is now accused of ignoring on the other side of the deal.",
+   "citation_urls": [
+    "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"No one I met at Anthropic set off my evil detector.\" -- Elon Musk, at the New York Times DealBook Summit in November, before calling the company \"misanthropic and evil\" on X after this story broke",
+   "citation_urls": [
+    "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "{{note: Musk testified in April, in xAI's own court fight with OpenAI, that it was \"standard practice to use other AIs to validate your AI\" when asked why xAI had used OpenAI's models to help train Grok -- the same defense now available, in principle, to this dispute.}} As part of resolving the complaint, Anthropic reportedly won the right to audit how SpaceX actually uses its models going forward -- a concession that turns what was a one-time cutoff into ongoing oversight of a customer relationship worth billions. SpaceX has also tightened its own house rules since the complaint: it has restricted most staff from using OpenAI's models at work and warned that using OpenAI's or Anthropic's models without authorization could bring disciplinary action.",
+   "citation_urls": [
+    "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+    "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+   ]
+  },
+  {
+   "type": "stakes",
+   "stakes": {
+    "items": [
+     {
+      "who": "Anthropic",
+      "tone": "exposed",
+      "what": "Depends on SpaceX for billions of dollars of compute capacity while now policing SpaceX's use of its models -- a leverage problem a smaller customer wouldn't create."
+     },
+     {
+      "who": "xAI / Grok",
+      "tone": "loses",
+      "what": "Loses a training shortcut just as it needs to close a coding-capability gap with rivals, and faces a second distillation accusation within a year."
+     },
+     {
+      "who": "OpenAI and other model makers",
+      "tone": "gains",
+      "what": "Gains a template -- Anthropic's own September threat report and this complaint -- for treating distillation-by-customer as an enforceable contract breach, not just an outside-lab problem."
+     },
+     {
+      "who": "Enterprise AI customers generally",
+      "tone": "unclear",
+      "what": "Face more scrutiny of internal model usage if vendors start asserting audit rights the way Anthropic reportedly did here."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "What makes this case different from Anthropic's dispute with Moonshot, DeepSeek and Alibaba is who is on the other side of it. Those were outside labs Anthropic caught routing live customer traffic through Claude -- a security and abuse problem the company could disclose publicly with little commercial downside. **SpaceX is a paying customer whose data-center capacity Anthropic itself depends on**, which is why the response looks like a contract fix -- an audit right, a cutoff, a quiet complaint -- rather than the kind of public report Anthropic issued against the Chinese labs in September. Whether that's proportionate or whether a customer this large gets treated more gently than a competitor is the open question this story doesn't answer.",
+   "citation_urls": [
+    "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "It also lands in the middle of a broader fight over what AI companies owe each other when their products increasingly depend on buying capacity from the same small set of suppliers. SpaceX rents compute to Anthropic and to Google; Anthropic leases the physical infrastructure Grok could not otherwise afford to build fast enough. ++Every one of these companies is simultaneously a supplier, a customer and a competitor to every other one++, which is precisely the structure that makes a quiet contract violation this hard to punish cleanly -- cutting off a vendor's engineers is a different decision than cutting off the vendor itself.",
+   "citation_urls": [
+    "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
+   ]
+  }
+ ],
+ "id": "newsroom-spacex-grok-anthropic-claude-distillation",
+ "publishedAt": "2026-12-30T17:42:58Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 sources: Reuters' Dec. 30 wire story (independent_reporting, fetched via its Yahoo Finance syndication) and The Next Web's same-day piece (independent_reporting, fetched directly), both reporting on a New York Times investigation this newsroom could not fetch directly (nytimes.com returns 403 to this runner's tools); Anthropic's own Help Center page stating its no-competitor-training policy (primary, fetched directly) and Anthropic's September 2026 threat intelligence report (primary, fetched directly, confirmed live) for the Moonshot/DeepSeek/Alibaba comparison row. The NYT URL itself was not included in sources since it could not be independently verified to load from this runner."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny trigger 4 (negative/accusatory claim about a named company) applies: SpaceX, Tesla and xAI are accused of violating Anthropic's terms. Framed sourced-neutral throughout -- attributed to the Times' reporting via Reuters/TNW, not asserted as this newsroom's own finding -- and both companies' non-response is stated plainly rather than implying guilt. No health, financial-advice, or legal-proceedings content; Musk's quotes are drawn from his own public X posts, a DealBook Summit appearance, and April court testimony, all independently reported by multiple outlets."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found one gap, revised: the compare table's Moonshot/DeepSeek/Alibaba column initially understated the finding as a single company (Moonshot); corrected to name all three labs the September report covers and added Anthropic's own report as a second primary source so the comparison row isn't built from secondary paraphrase alone."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "compare: all values for the SpaceX/Anthropic and OpenAI/xAI columns appear in body prose; the Moonshot/DeepSeek/Alibaba column's claims (routed queries, reused answers, no detailed public dispute) are stated in the paragraph introducing the table and sourced to Anthropic's own report. stakes: all four 'who' entries are named specifically, none generic. No component carries a top-level text field. No two components sit adjacent; first block is prose."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Approved for publication. Synthesis tier, 2 components (compare, stakes) across 4 sources including 2 primary (Anthropic's own policy page and its September threat report); the accusation against SpaceX/xAI is attributed throughout to the Times/Reuters reporting rather than stated as fact, and the piece names the awkward commercial dependency (Anthropic needs SpaceX's compute) rather than smoothing past it."
+  },
+  "run": "autonomous Claude-runner cycle -- 2026-12-30T17:42:58Z"
+ },
+ "image": "assets/img/newsroom/spacex-grok-anthropic-claude-distillation.jpg"
+},
+{
+ "slug": "singapore-charges-megaspeed-criminal-proceeds-nvidia-servers",
+ "title": "Singapore Files the First Criminal Charges Against Megaspeed -- but Not for Chip Smuggling",
+ "dek": "Singapore prosecutors charged Megaspeed International on Dec. 28 with two counts under a law covering proceeds of serious crime, alleging it conspired with Aperia International to transfer 576 Nvidia-chip-laden servers worth $161.8 million to a third firm, Superphi. It's the first criminal case anywhere against the company at the center of the Jensen Huang affair -- but the charge is about handling criminal proceeds under Singapore law, not a US export-control violation, and five individuals and six other companies have already been charged in the same investigation.",
+ "persona": "evelyn-zhao",
+ "section": "Policy",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "Singapore charged Megaspeed Dec. 28 over an alleged $161.8M transfer of 576 Nvidia-chip servers.",
+  "The charges are under a proceeds-of-crime law, not a US export-control statute -- a different legal track.",
+  "Megaspeed is the seventh company and part of a group with five individuals charged in this case.",
+  "It's the first criminal charge anywhere against Megaspeed, which the US has probed since 2024.",
+  "Caveat: Megaspeed denies wrongdoing; the case was adjourned to Feb. 22 and nothing is decided yet."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "The Feb. 22, 2027 court date",
+   "text": "That's when the adjourned case resumes. A guilty plea, a contested trial, or a further adjournment will tell readers whether Singapore's prosecutors have evidence beyond the charge sheet's allegations."
+  },
+  {
+   "label": "Whether the US Justice Department files its own charges",
+   "text": "Singapore's case rests on its own proceeds-of-crime law and says nothing about US export-control violations. A separate US indictment -- which prosecutors have had since at least 2024 to build -- would be the harder-hitting development for Megaspeed specifically."
+  },
+  {
+   "label": "Whether Commerce finally adds Megaspeed to its export blacklist",
+   "text": "Four federal agencies have pushed for this twice already and been declined. A criminal charge in Singapore is exactly the kind of new fact that could change Commerce's calculus -- or, if it still doesn't, that itself becomes the story."
+  },
+  {
+   "label": "What the newly appointed Singapore inspector's review finds",
+   "text": "Singapore's finance ministry gave an inspector expanded legal powers to examine Megaspeed and three related companies on Dec. 20, eight days before the charges. That review, not this charge sheet, is positioned to produce the fuller picture."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+   "outlet": "Al Jazeera",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Singapore formally charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+   "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+   "outlet": "NBC News",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+   "url": "https://www.khaleejtimes.com/world/asia/singapore-prosecutors-charge-megaspeed-nvidia-chips-case",
+   "outlet": "Reuters (via Khaleej Times)",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "**Singapore prosecutors charged [Megaspeed](/company/megaspeed) International on Dec. 28** with two criminal counts -- the first time any jurisdiction has brought charges against the company that has sat at the center of [Nvidia's](/company/nvidia) chip-diversion scandal since Jensen Huang's affair with one of its executives became public. Police allege Megaspeed conspired with Aperia International to transfer 576 servers containing Nvidia H800 chips, worth roughly $161.8 million, to a third Singapore firm, Superphi, between January and May 2024.",
+   "citation_urls": [
+    "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+    "https://www.khaleejtimes.com/world/asia/singapore-prosecutors-charge-megaspeed-nvidia-chips-case"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What this charge actually covers, against what it doesn't",
+    "items": [
+     {
+      "value": "$161.8M",
+      "unit": "576 servers",
+      "label": "The transfer Singapore charged Megaspeed over",
+      "includes": "512 Dell H800 servers ($142.8M) and 64 Asustek H800 servers ($19.04M), allegedly moved to Superphi via Aperia between Jan.-May 2024",
+      "excludes": "Any claim about where the chips ended up after Superphi, or whether they reached China",
+      "note": "Figures as charged; some outlets round to $162M or $161.84M."
+     },
+     {
+      "value": "Proceeds-of-crime charge",
+      "unit": "Singapore law",
+      "label": "The actual legal basis",
+      "includes": "Acquiring, possessing, using, concealing or transferring benefits from criminal conduct, under Singapore's Corruption, Drug Trafficking and Other Serious Crimes Act",
+      "excludes": "Any finding or allegation that Megaspeed violated US export-control law -- that is a separate, still-unresolved US investigation",
+      "note": "Maximum penalty: a fine of S$1 million (about US$770,000) or twice the criminal proceeds, whichever is higher."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Of the 576 servers at issue, prosecutors allege 512 were Dell H800 units worth $142.8 million and 64 were Asustek H800 units worth $19.04 million. That distinction matters because most coverage of Megaspeed since 2024 has been about US export controls -- whether advanced Nvidia chips reached China in violation of American rules. ==This charge is not that.== It's a domestic Singaporean financial-crimes case about false declarations made to buy servers, brought under the same statute used to confiscate the proceeds of ordinary fraud. The US side of the investigation -- run by the Justice Department since at least 2024, with the SEC and Commerce Department now also involved per Nvidia's own recent disclosures -- remains open and separate, and has not produced charges against Megaspeed itself -- a gap of more than two years between the first US scrutiny and any jurisdiction actually filing paper in court.",
+   "citation_urls": [
+    "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Megaspeed isn't charged alone. Aperia International and an affiliate were charged earlier in 2026 over false declarations made while buying the servers; Superphi was charged Nov. 13 over allegedly acquiring them illegally. Police say **five individuals and seven companies, including Megaspeed, have now been charged** in the broader case, with investigations continuing. A separate December US indictment charges a Chinese national, Shuwei \"Sam\" Shao, and two co-defendants with conspiring to violate export controls by diverting restricted servers for Megaspeed and Chinese customers -- a claim Megaspeed disputes, saying Shao was never its employee.",
+   "citation_urls": [
+    "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+    "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Nvidia's own exposure here is reputational and regulatory rather than criminal -- it is not a defendant in any of these cases, and it blocked sales to Megaspeed in June 2025, before any government agency took action. But the company disclosed earlier this month that the SEC and the Commerce Department have both opened inquiries touching the same facts: whether Nvidia's customer-screening and disclosure practices around Megaspeed and similar accounts were adequate, and whether Jensen Huang's own conduct during his relationship with the Megaspeed executive affected the company's decisions or its public statements about chip diversion. Those probes, not Singapore's case, are the ones that could reach Nvidia directly. Commerce's own blacklist decision -- the step four federal agencies have now pushed for twice without success -- is the one lever still sitting unused; nothing in this week's charges requires Commerce to revisit it, but a formal criminal case naming Megaspeed's conduct in court is a harder fact for the agency to wave past a third time.",
+   "citation_urls": [
+    "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "How a Nvidia customer became a criminal defendant",
+    "source": "This newsroom's prior reporting; Al Jazeera; NBC News.",
+    "items": [
+     {
+      "when": "Jun. 2025",
+      "what": "Nvidia itself cuts off sales to Megaspeed",
+      "detail": "Before any government export action was taken."
+     },
+     {
+      "when": "Oct.-Dec. 2025",
+      "what": "Jensen Huang's affair with a Megaspeed executive becomes public",
+      "detail": "US intelligence agencies suspected her of ties to Chinese intelligence; triggers board upheaval at Nvidia."
+     },
+     {
+      "when": "Dec. 2025-Mar. 2026",
+      "what": "Commerce twice declines to blacklist Megaspeed",
+      "detail": "Despite four federal agencies -- State, Energy, Treasury, Defense -- pushing for it."
+     },
+     {
+      "when": "Nov. 19, 2026",
+      "what": "Commerce's remote-access chip rule takes effect",
+      "detail": "Closes the loophole letting firms rent restricted compute abroad instead of importing chips directly."
+     },
+     {
+      "when": "Dec. 3, 2026",
+      "what": "Huang testifies to the Senate Banking Committee",
+      "detail": "Discloses the affair in detail; disputes claims he lied about chip diversion."
+     },
+     {
+      "when": "Dec. 20, 2026",
+      "what": "Singapore's finance ministry empowers an inspector",
+      "detail": "To examine Megaspeed and three related companies."
+     },
+     {
+      "when": "Dec. 28, 2026",
+      "what": "Singapore charges Megaspeed",
+      "detail": "First criminal charges anywhere against the company itself.",
+      "hi": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "A conviction, if it comes, would be a comparatively small financial event for a company that has moved hundreds of millions of dollars in hardware -- a fine capped at roughly $770,000 or twice the criminal proceeds is not the kind of number that changes a business's calculus on its own. Its real weight is evidentiary: a Singapore court record establishing, under oath and subject to cross-examination, what actually happened to those 576 servers would be the first fact in this entire saga that isn't a leaked filing, an anonymous source, or a politician's characterization. That's a different kind of proof than anything the US investigation, the Senate hearing, or the Bloomberg-reported sighting of Blackwell chips in Shanghai has produced so far.",
+   "citation_urls": [
+    "https://www.khaleejtimes.com/world/asia/singapore-prosecutors-charge-megaspeed-nvidia-chips-case"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Megaspeed has denied any wrongdoing throughout, and its court-appointed lawyer declined to comment on the new charges; Aperia and Superphi did not respond to requests for comment. ++The case was adjourned to Feb. 22, 2027++, which means nothing about guilt or innocence has actually been established -- a charge sheet states an allegation prosecutors believe they can prove, not a verdict. What the charges do establish is procedural: after nearly two years of US agencies pushing Commerce to act and being turned down twice, {{note: it took a different country, using a law never written with export control in mind, to bring the first actual criminal case.}} Whether that pressures Washington to move on its own, slower-moving investigation is the question this filing leaves open rather than answers.",
+   "citation_urls": [
+    "https://www.khaleejtimes.com/world/asia/singapore-prosecutors-charge-megaspeed-nvidia-chips-case",
+    "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
+   ]
+  }
+ ],
+ "id": "newsroom-singapore-charges-megaspeed-criminal-proceeds-nvidia-servers",
+ "publishedAt": "2026-12-30T17:43:03Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "3 sources, all independent_reporting, all fetched directly and cross-checked against each other for the dollar-figure and charge-count details: Al Jazeera (Dec. 28), NBC News (Dec. 28), and Reuters' wire copy as republished by Khaleej Times (Dec. 28, byline confirmed as Reuters). A Washington Post piece on the same charges returned a 403 to this runner's fetch tool and was left out rather than cited unread. Cross-referenced against this newsroom's own four prior articles on the Megaspeed/Huang saga (bis-remote-access-ai-chips-rule-megaspeed-southeast-asia, jensen-huang-house-testimony-megaspeed-china-diversion, jensen-huang-senate-hearing-board-subpoenas, nvidia-blackwell-chips-shanghai-megaspeed-export-controls) for the timeline component's earlier dates, not re-sourced from scratch."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny trigger 3 (legal proceedings) applies directly -- this is an active criminal case. Reported as a charge, not a finding of guilt; Megaspeed's denial and the Feb. 22, 2027 adjournment (meaning the case is unresolved) are stated explicitly and early. Trigger 4 (accusatory claims about a named company) also applies -- the ledger component exists specifically to separate what is actually charged from the broader, unproven diversion narrative around the company, rather than let the two blur together. No health or financial-advice content."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean (cross-links to prior coverage are phrased about the Megaspeed saga's events, not about this newsroom's coverage of them). Critique found one gap, revised: the first draft didn't clearly separate the Singapore proceeds-of-crime charge from the US export-control question, which is exactly the conflation most wire coverage makes -- added the ledger component and a dedicated paragraph to make the distinction explicit rather than implicit."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "ledger: both items' values and the includes/excludes scoping appear in body prose. timeline: all 7 dates appear in body text or are drawn from this newsroom's own previously published, already-sourced reporting (cited by slug in the Research stage note), none vague. No component carries a top-level text field. No two components sit adjacent; first block is prose."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Approved for publication. Synthesis tier, 2 components (ledger, timeline) across 3 independent_reporting sources plus this newsroom's own four prior Megaspeed articles for continuity; the piece's main original contribution is separating the Singapore proceeds-of-crime charge from the US export-control question that most coverage runs together."
+  },
+  "run": "autonomous Claude-runner cycle -- 2026-12-30T17:43:03Z"
+ },
+ "image": "assets/img/newsroom/singapore-charges-megaspeed-criminal-proceeds-nvidia-servers.jpg"
+},
+{
+ "slug": "alexandr-wang-meta-leaked-audio-apology",
+ "title": "Meta's AI Chief Apologized After the Times Published His Leaked Remarks Calling Humans \"So Stupid\"",
+ "dek": "Alexandr Wang, Meta's chief AI officer, apologized Dec. 29 after the New York Times published excerpts of a 45-minute recording from a private founders' retreat in which he reportedly used a slur for intellectual disability and said AI would soon outperform humans at building businesses. Wang called the language \"totally dumb and wrong\"; the event's host, venture firm Greenoaks, says the recording was made unlawfully and the comments were taken out of context.",
+ "persona": "samira-nasser",
+ "section": "Ethics",
+ "format": "brief",
+ "disclaimer": "none",
+ "tldr": [
+  "The Times published excerpts of Alexandr Wang's leaked remarks from a private retreat last summer.",
+  "He reportedly said \"humans are so stupid\" and used a slur for intellectual disability.",
+  "Wang apologized on X, called the language \"totally dumb and wrong,\" and said it lacked context.",
+  "Greenoaks, the venture firm that hosted the event, says the recording was made unlawfully.",
+  "Caveat: no party disputes what was said -- the disagreement is over context, not the words themselves."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether Meta issues its own statement beyond pointing to Wang's post",
+   "text": "So far the company has let Wang's personal apology stand in for an institutional response. Silence from Zuckerberg specifically, versus a direct comment, is itself a signal of how seriously Meta's board is treating this."
+  },
+  {
+   "label": "The Feb. 9, 2027 congressional hearing on AI",
+   "text": "Zuckerberg and other AI-company chief executives are scheduled to testify before the House Energy and Commerce Committee. Whether lawmakers raise Wang's remarks directly is a concrete test of whether this story has staying power beyond one news cycle."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Meta AI chief says 'humans are so stupid' in leaked comments",
+   "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+   "outlet": "Engadget",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Meta AI chief Alexandr Wang apologizes for leaked 'Humans are so stupid' remarks",
+   "url": "https://fortune.com/2026/12/30/alexandr-wang-meta-apology-humans-so-stupid-leaked-audio/",
+   "outlet": "Fortune",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "'Dumb and Wrong': Meta AI Chief Alexandr Wang Scrambles to Apologise After Leaked Remark Sparks Outrage",
+   "url": "https://www.ibtimes.co.uk/alexandr-wang-apologises-leaked-ai-recording-1841806",
+   "outlet": "IBTimes UK",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "**The New York Times published excerpts Dec. 29 of a 45-minute recording of [Meta](/company/meta) chief AI officer Alexandr Wang** speaking at a private founders' retreat hosted by venture firm Greenoaks last summer. In the recording, Wang reportedly said \"we're such [slur for intellectual disability]. Humans are so stupid. A.I. is definitely going to be better at building businesses than humans,\" and separately predicted that a small number of AI labs -- Meta among them -- would soon control the global economy.",
+   "citation_urls": [
+    "https://www.ibtimes.co.uk/alexandr-wang-apologises-leaked-ai-recording-1841806",
+    "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "He also reportedly described moving quickly after joining Meta to \"completely disempower\" the people running its existing AI work, which he called a \"shit show,\" and predicted governments would eventually redistribute the wealth AI creates. ==Wang apologized the same day on X==: \"I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me.\" He added that the Times's excerpts were \"clearly taken out of context\" and that he had been asked to explore \"provocative scenarios\" in a small, private setting.",
+   "citation_urls": [
+    "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+   ]
+  },
+  {
+   "type": "sourcecheck",
+   "sourcecheck": {
+    "items": [
+     {
+      "question": "Did the published excerpts fairly represent what Wang actually meant?",
+      "claims": [
+       {
+        "who": "The New York Times",
+        "kind": "reporting",
+        "says": "Published the remarks as direct excerpts of a recorded talk, without additional characterization of intent",
+        "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+       },
+       {
+        "who": "Alexandr Wang",
+        "kind": "primary",
+        "says": "The excerpts are \"clearly taken out of context\"; he was asked to explore provocative scenarios",
+        "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+       },
+       {
+        "who": "Greenoaks (event host)",
+        "kind": "primary",
+        "says": "The conversation was confidential and the recording was made unlawfully",
+        "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "trusted": true
+       }
+      ],
+      "ruling": "No party disputes the words were said -- only their framing. Greenoaks' account is the only one that speaks to how the recording came to exist at all, which is a narrower and more checkable claim than a dispute over 'context'; it's marked trusted for that reason, not because it resolves whether Wang's underlying views are accurately conveyed."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Meta has issued no separate company statement; a spokesperson only pointed reporters back to Wang's own \"taken out of context\" line. The episode lands eight months after Meta paid $14.3 billion for a stake in Wang's former company, Scale AI, to bring him in to run its AI efforts -- a hire Mark Zuckerberg's staff once called \"the most impressive founder of his generation\" -- and in the same stretch that Meta cut about 8,000 jobs while guiding toward $135-145 billion in 2026 capital spending. ++Wang's own public position++ has otherwise run the opposite direction from the leaked remarks: he wrote in November that \"we should not be okay with a 'handover' of society to AI,\" a line now sitting uneasily next to what the recording has him saying in private.",
+   "citation_urls": [
+    "https://fortune.com/2026/12/30/alexandr-wang-meta-apology-humans-so-stupid-leaked-audio/",
+    "https://www.ibtimes.co.uk/alexandr-wang-apologises-leaked-ai-recording-1841806"
+   ]
+  }
+ ],
+ "id": "newsroom-alexandr-wang-meta-leaked-audio-apology",
+ "publishedAt": "2026-12-30T17:43:13Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "3 sources, all independent_reporting, all fetched directly: Engadget (citing the New York Times original, which this runner's tools cannot fetch from nytimes.com directly -- confirmed via Engadget's own citation of the NYT URL, not linked here since it could not be independently verified to load), Fortune, and IBTimes UK, which carries the verbatim slur Engadget paraphrased. The NYT original was deliberately left out of the sources array per house practice for paywalled/blocked originals -- cited via the outlets that quoted it directly instead."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny triggers 4 and 5 both apply: this is a negative/accusatory report about a named real person, built on quotes attributed to him. Handled by: (1) every quote is cross-confirmed across at least two of the three outlets rather than taken from one; (2) Wang's own apology and his and Greenoaks' context dispute are given equal, direct space rather than only the leaked lines; (3) the slur itself is described rather than reproduced, a deliberate editorial choice distinct from how some source outlets handled it. No health, financial, or legal-proceedings content."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found nothing requiring revision -- the draft already gave Wang's and Greenoaks' context objections direct, early placement rather than burying them under the leaked quotes, which was the main risk for a story built on an accusatory leak."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "sourcecheck: all three claims and the slur/quote language they reference appear in body prose; exactly one claim marked trusted, with a ruling stating why (it resolves a narrower, more checkable question than the broader context dispute). No component carries a top-level text field. No two components sit adjacent; first block is prose."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Approved for publication. Brief tier, 1 component (sourcecheck) across 3 sources; the piece reports Wang's and Greenoaks' own rebuttal alongside the leaked material rather than only the more viral quotes, and declines to reproduce the slur verbatim as an editorial choice."
+  },
+  "run": "autonomous Claude-runner cycle -- 2026-12-30T17:43:13Z"
+ },
+ "image": "assets/img/newsroom/alexandr-wang-meta-leaked-audio-apology.jpg"
 }
 ];
