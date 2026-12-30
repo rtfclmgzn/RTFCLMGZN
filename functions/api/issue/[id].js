@@ -57,6 +57,7 @@ const CATALOG = {
   "issue-003": { access: "plus", kv: true },   // 2026-09
   "issue-004": { access: "plus", kv: true },   // 2026-10
   "issue-005": { access: "plus", kv: true },   // 2026-11
+  "issue-006": { access: "plus", kv: true },   // 2026-12
   primer: { access: "free", bundled: primer },
 };
 
