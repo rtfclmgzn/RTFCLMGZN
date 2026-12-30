@@ -48902,8 +48902,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "North Korean hackers used Gemini, ChatGPT, Claude and Grok at nearly every stage of a $400M crypto-theft scheme -- per WSJ's review of the hackers' own server logs, not speculation. Three of four companies banned the accounts; xAI stayed silent.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5voee7zlu22",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5voee7zlu22",
+        "posted_at": "2026-12-30T17:17:25Z"
       }
     ]
   },
@@ -48992,8 +48994,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Goodfire raised $200M at $2.1B. A month earlier, OpenAI reportedly explored buying it outright for $5B+ and walked away. Two very different numbers, often reported as if they're the same kind of thing.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5vo55g5yc2i",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5vo55g5yc2i",
+        "posted_at": "2026-12-30T17:13:23Z"
       }
     ]
   },
@@ -49130,7 +49134,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -49145,7 +49149,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AISafety"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -49180,8 +49186,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "Google DeepMind's interpretability lead just resigned, warning chain-of-thought monitoring -- labs' main tool for catching scheming models -- has roughly 3-12 months of reliability left. He's the fourth person from two Google safety teams to leave in six months.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Tuesday, 29-Dec-26 22:59:12 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AaQiT5wwJiIwZPAeemotQse\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 30-Dec-26 09:13:21 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Aj-BwEikRYguZHUEf5QNXhG\"}}"
       },
       {
         "platform": "threads",
@@ -49189,7 +49195,9 @@ window.RTFC_SOCIAL_POSTS = [
         "not_before": "2026-12-30T08:05:00Z",
         "copy": "What makes this different from an ordinary string of departures: each of these four people had direct, inside access to how their employer actually assesses its own models' risk -- not an outside guess at it. That's the part worth sitting with.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 30-Dec-26 09:13:21 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AOkme7GmxA1PKKdt0wlfjIw\"}}"
       },
       {
         "platform": "bluesky",
