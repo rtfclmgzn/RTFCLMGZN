@@ -7193,7 +7193,7 @@
       [].forEach.call(pg.querySelectorAll(SEL),function(el){
         var ro=el.classList.contains("tp-ro-cols");
         // body copy stays close to the issue's type size; lists can lift more
-        fitBlock(el, ro||el.classList.contains("mp-body") ? 1.28 : 1.45);
+        fitBlock(el, ro||el.classList.contains("mp-body") ? 1.28 : el.classList.contains("mplayers") ? 1.18 : 1.45);
         // A short continuation still leaves a hole: lift its own highlighted line
         // into a pull quote, the way a magazine fills a short column.
         if(ro && !el.querySelector(".tp-ro-pull") && slack(el)>0.12){
@@ -7206,6 +7206,17 @@
           }
         }
         if((ro||el.classList.contains("mp-body")) && slack(el)>0.08) fitBlock(el,1.6);   // still short: set the copy at book size
+        // Last few percent: open the leading a touch so the column ends at the foot
+        // of the sheet, not three quarters of the way down.
+        if((ro||el.classList.contains("mp-body")) && slack(el)>0.04){
+          var ps=[].slice.call(el.querySelectorAll("p"));
+          if(ps.length){
+            var base=parseFloat(getComputedStyle(ps[0]).lineHeight)/parseFloat(getComputedStyle(ps[0]).fontSize)||1.6;
+            function lead(k){ ps.forEach(function(p){ p.style.lineHeight=(base*k).toFixed(3); p.style.marginBottom=(0.95*k*k).toFixed(2)+"em"; }); }
+            function overL(){ return el.scrollHeight>el.clientHeight+1||el.scrollWidth>el.clientWidth+1; }
+            var a=1,b=1.3; for(var j=0;j<6;j++){ var m=(a+b)/2; lead(m); if(overL()) b=m; else a=m; } lead(a);
+          }
+        }
       });
     });
   }
