@@ -59,13 +59,26 @@ jobs:
           fi
           python3 - "$N" <<'PY'
           import json, os, sys, urllib.request
-          n = sys.argv[1]; tok = os.environ["CF_TOKEN"]
-          def api(method, path, data=None, ctype="application/json"):
-              req = urllib.request.Request("https://api.cloudflare.com/client/v4" + path, data=data, method=method,
-                                           headers={"Authorization": "Bearer " + tok, "Content-Type": ctype})
-              with urllib.request.urlopen(req, timeout=60) as r:
-                  return json.loads(r.read() or b"{}")
-          accts = api("GET", "/accounts?per_page=50")["result"]
+          import re, urllib.error
+          n = sys.argv[1]
+          tok = re.sub(r"\s+", "", os.environ["CF_TOKEN"])  # a pasted key often carries a stray space or newline
+          if tok.lower().startswith("bearer"):
+              tok = tok[6:]
+          print("key length %d, starts %s..." % (len(tok), tok[:4]))
+          def api(method, path, data=None, ctype=None):
+              h = {"Authorization": "Bearer " + tok}
+              if ctype: h["Content-Type"] = ctype
+              req = urllib.request.Request("https://api.cloudflare.com/client/v4" + path, data=data, method=method, headers=h)
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      raw = r.read() or b"{}"
+              except urllib.error.HTTPError as e:
+                  sys.exit("::error title=Cloudflare said %s::%s %s -> %s" % (e.code, method, path.split("/values/")[0], e.read(400).decode("utf-8", "replace")))
+              try:
+                  return json.loads(raw)
+              except ValueError:
+                  return raw
+          accts = api("GET", "/accounts")["result"]
           ns_id, acct = os.environ.get("CF_NS", "").strip(), None
           for a in accts:
               spaces = api("GET", "/accounts/%s/storage/kv/namespaces?per_page=100" % a["id"])["result"]
