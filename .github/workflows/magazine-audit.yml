@@ -1,0 +1,32 @@
+name: Magazine Audit
+# Renders every page of the given issues and reports empty bands, one-column
+# sheets and junk text (agents/magazine/page_audit.py). Run by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      months:
+        description: "comma list of YYYY-MM drafts to audit"
+        required: true
+        default: "2026-09,2026-10,2026-11,2026-12"
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: { contents: read, actions: read }
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 -m pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+      - name: Bring back the drafts
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          for M in $(echo "${{ github.event.inputs.months }}" | tr ',' ' '); do
+            python3 newsroom/runner/magazine_work.py restore "$M"
+          done
+          git checkout -- web || true   # keep main's reader code; payloads are under functions/
+          ls functions/api/issue/_data/
+      - name: Audit
+        run: |
+          ids=$(ls functions/api/issue/_data/ | grep -E '^issue-[0-9]+\.json$' | sed 's/\.json$//' | sort | tail -4)
+          python3 agents/magazine/page_audit.py $ids --shots shots || true
+      - uses: actions/upload-artifact@v4
+        with: { name: audit-shots, path: shots, if-no-files-found: ignore, retention-days: 7 }
