@@ -138700,5 +138700,603 @@ window.RTFC_NEWSROOM_ARTICLES = [
   "run": "autonomous Claude-runner cycle -- 2026-12-30T17:43:13Z"
  },
  "image": "assets/img/newsroom/alexandr-wang-meta-leaked-audio-apology.jpg"
+},
+{
+ "slug": "mistral-5-nano-flash-nvidia-open-weight-preview",
+ "title": "Mistral Previews Two Open-Weight Models Built With Nvidia -- One Small Enough to Run on a Single GPU",
+ "dek": "Mistral AI released Mistral 5 Nano and Mistral 5 Flash as open-weight public previews on Dec. 17, co-trained with Nvidia's Nemotron team on Nvidia's own infrastructure. Nano, at 95 billion parameters with 7 billion active, is tuned to run on a single Nvidia Hopper-class GPU; Flash, at 422 billion parameters, aims at matching the latest open models out of China at a fraction of the usual size. Mistral's own launch page calls them \"pound-for-pound the best open models ever released\" and cites Artificial Analysis Intelligence Index scores of 40.4 and 35.6 -- figures the independent board itself now lists several points lower, at 37 and 34.",
+ "persona": "luka-petrovic",
+ "section": "Frontier",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "Mistral previewed Nano (95B params, 7B active) and Flash (422B params, 24B active) as open-weight models Dec. 17.",
+  "Built jointly with Nvidia's Nemotron team; Nano is tuned to run on a single Nvidia Hopper-class GPU.",
+  "Mistral's launch page cites Artificial Analysis Intelligence Index scores of 40.4 for Flash and 35.6 for Nano.",
+  "Both ship under a modified-MIT license, free except for model hosts and high-revenue companies.",
+  "Caveat: Artificial Analysis's own live board now scores both models lower, at 37 and 34."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether the Intelligence Index gap narrows or widens",
+   "text": "Artificial Analysis's board already reads several points below what Mistral's own launch page cites for both models. The next scheduled index update will show whether that's a one-time snapshot difference or a real, lasting gap."
+  },
+  {
+   "label": "The external red-teaming results Mistral promised for early January",
+   "text": "Mistral says outside safety testing is still running and results are due in early January -- before any move from preview to general availability, that report is the thing to check."
+  },
+  {
+   "label": "Mistral's next flagship-scale release, not just the small end",
+   "text": "Nano and Flash sit below Mistral Large 4 in capability, not above it. A 5-series update to Mistral's actual flagship is the release that would show whether Mistral can compete at the top of the board, not just the efficient middle."
+  },
+  {
+   "label": "Which cloud providers sign hosting deals rather than just running the open weights",
+   "text": "The license's exemption is for model hosts and large companies, not casual users. Watch which named cloud providers announce a specific Mistral 5 hosting agreement -- that's where the license's revenue carve-out actually gets tested."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Mistral 5",
+   "url": "https://mistral.ai/news/mistral-5",
+   "outlet": "Mistral AI",
+   "kind": "primary"
+  },
+  {
+   "label": "Mistral 5 Nano and Flash: Public Preview",
+   "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+   "outlet": "Mistral AI (docs)",
+   "kind": "primary"
+  },
+  {
+   "label": "Mistral — Models, Intelligence, Performance & Price",
+   "url": "https://artificialanalysis.ai/providers/mistral",
+   "outlet": "Artificial Analysis",
+   "kind": "primary"
+  },
+  {
+   "label": "Mistral previews Mistral 5, two open-weight models built with Nvidia",
+   "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia",
+   "outlet": "The Next Web",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Mistral AI launches Mistral 5 family with Nvidia as godfather",
+   "url": "https://itdaily.com/news/software/mistral-5-nano-flash-open-models/",
+   "outlet": "ITdaily",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "**Mistral AI previewed two new open-weight models on Dec. 17**, built jointly with Nvidia: Mistral 5 Nano, a 95-billion-parameter model with 7 billion active per request that Mistral says runs on a single Nvidia Hopper-class GPU, and Mistral 5 Flash, a larger 422-billion-parameter model with 24 billion active, pitched against the latest open models out of China at a fraction of their size. ==Both are public previews, pretrained jointly by Mistral and Nvidia's Nemotron team on Nvidia's own DSX AI Factory infrastructure== -- Mistral says it handled the post-training stage alone.",
+   "citation_urls": [
+    "https://mistral.ai/news/mistral-5",
+    "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The weights ship under Mistral's own **Mistral Ecosystem Open-Weight 5 license**, a modified version of the MIT license: free to use, modify and redistribute for most purposes, with the exemption aimed at companies that host the models as a paid service or build large revenue on top of them directly. {{note: ITdaily reports the carve-out as a specific $1 billion revenue threshold; Mistral's own license page describes the exemption only in qualitative terms, so treat the exact dollar figure as a third-party read of the license rather than Mistral's own stated number.}} Neither model has a general-availability date yet -- both remain labeled preview.",
+   "citation_urls": [
+    "https://mistral.ai/news/mistral-5",
+    "https://itdaily.com/news/software/mistral-5-nano-flash-open-models/"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Nano and Flash against Mistral's own prior flagship",
+    "columns": [
+     {"label": "Mistral 5 Nano"},
+     {"label": "Mistral 5 Flash", "hi": true},
+     {"label": "Mistral Large 4", "sub": "prior flagship"}
+    ],
+    "rows": [
+     {"label": "Total / active parameters", "values": ["95B / 7B", "422B / 24B", "1T (not disclosed active)"]},
+     {"label": "Minimum hardware", "values": ["1 Nvidia Hopper-class GPU", "Not disclosed", "Not disclosed"]},
+     {"label": "License", "values": ["Mistral Ecosystem Open-Weight 5", "Mistral Ecosystem Open-Weight 5", "Open-weights (pending wider release)"]},
+     {"label": "Artificial Analysis Intelligence Index (live board, today)", "values": ["34", "37", "24"]},
+     {"label": "Status", "values": ["Public preview", "Public preview", "Released"]}
+    ],
+    "source": "Mistral's Dec. 17 launch page and release notes; Artificial Analysis's provider page, read today."
+   }
+  },
+  {
+   "type": "p",
+   "text": "Mistral's own benchmark claims lean hardest on coding and competitive win rates rather than the __Artificial Analysis Intelligence Index__ -- a composite score built from coding, reasoning and knowledge tests, run independently of any model vendor -- alone. On an internal test of 200 held-out monorepo pull requests, Mistral says Flash solves **77% of tasks against 60% for Mistral Large 4**, and that Nano beats Large 4 outright while running more than 15 times faster. In blind evaluations run by Surge AI, Mistral says Flash wins 68% of head-to-head comparisons against Moonshot's [Kimi K3.1](/company/moonshot) and 64% against a DeepSeek model it calls DeepSeek-Flash-4.1-1214. On cybersecurity evaluations, Mistral says Flash posts the highest Artificial Analysis Cyber Index score of any open model and Nano ties Kimi K3.1, and on the CyberSecEval 4 refusal test -- which checks whether a model declines to help with malicious code requests -- Mistral reports refusal rates of **82.3% for Flash and 81.8% for Nano**. Mistral also says Flash is the top-scoring open model on CritPt, a physics-reasoning benchmark, though none of these figures carry an independent reading the way the Intelligence Index does.",
+   "citation_urls": [
+    "https://mistral.ai/news/mistral-5"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"Mistral 5 Nano and Mistral 5 Flash are pound-for-pound the best open models ever released.\" -- Mistral AI, in its Dec. 17 launch announcement",
+   "citation_urls": [
+    "https://mistral.ai/news/mistral-5"
+   ]
+  },
+  {
+   "type": "sourcecheck",
+   "sourcecheck": {
+    "items": [
+     {
+      "question": "What do Flash and Nano actually score on the Artificial Analysis Intelligence Index?",
+      "claims": [
+       {"who": "Mistral's own launch page", "kind": "primary", "says": "Flash 40.4, Nano 35.6", "url": "https://mistral.ai/news/mistral-5"},
+       {"who": "Artificial Analysis's live provider page", "kind": "primary", "says": "Flash 37, Nano 34", "url": "https://artificialanalysis.ai/providers/mistral", "trusted": true}
+      ],
+      "ruling": "Using the live board: the independent index takes precedence over a vendor's own citation of it, even when the vendor is quoting the same benchmark rather than a self-run one. A several-point drop across both models together is consistent with an index recalibration of the kind Artificial Analysis has made before, not evidence either model actually underperforms. Neither Mistral nor Artificial Analysis has published a dated snapshot explaining the gap."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "That gap matters beyond this one launch because it is the exact comparison a reader cannot make from a company's own announcement alone -- Mistral is citing a real third-party benchmark, not inventing a number, but the board that benchmark lives on has already moved since Mistral took its reading. ++Mistral sits in an unusual position among the open-weight labs that keep publishing frontier-adjacent models at a fraction of Chinese labs' scale++: Moonshot's Kimi K3.1, [DeepSeek](/company/deepseek)'s latest release and [Alibaba](/company/alibaba)'s Qwen family are all open-weight competitors Mistral names directly in its own comparisons, and Flash's own Intelligence Index placement -- whichever reading is used -- puts it closer to that tier than to the very largest closed frontier models. That Mistral is measuring itself against Chinese open-weight labs rather than against the closed frontier of OpenAI, Anthropic and Google is itself a choice: it concedes the very top of the capability ladder for now and competes instead on **who gives away the most capable model per gigabyte of weights and per dollar of inference**, a market Chinese labs have largely defined on price since DeepSeek's own releases reset expectations industry-wide.",
+   "citation_urls": [
+    "https://mistral.ai/news/mistral-5",
+    "https://artificialanalysis.ai/providers/mistral"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The preview pricing follows the same roughly-half ratio as the parameter counts: Mistral is charging $0.21 per million input tokens and $0.60 per million output tokens for Flash, against $0.105 input and $0.30 output for Nano, with cached input tokens billed separately at $0.025 and $0.0125 per million respectively.",
+   "citation_urls": [
+    "https://mistral.ai/news/mistral-5"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What each preview price covers",
+    "items": [
+     {"value": "$0.21 / $0.60", "unit": "Mistral 5 Flash", "label": "Input / output price per million tokens",
+      "includes": "Standard (non-cached) input tokens and generated output tokens",
+      "excludes": "Cached input tokens, billed separately at $0.025 per million",
+      "note": "Preview API pricing; Mistral has not stated whether it changes at general availability."},
+     {"value": "$0.105 / $0.30", "unit": "Mistral 5 Nano", "label": "Input / output price per million tokens",
+      "includes": "Standard (non-cached) input tokens and generated output tokens",
+      "excludes": "Cached input tokens, billed separately at $0.0125 per million",
+      "note": "Half of Flash's rate on both input and output, consistent with roughly a third of the active-parameter count."}
+    ],
+    "source": "Mistral's Dec. 17 launch page."
+   }
+  },
+  {
+   "type": "p",
+   "text": "The more durable story is Nvidia's role. Nvidia is no longer only the chip supplier here -- its Nemotron team co-trained both models from the start, on Nvidia's own DSX AI Factory infrastructure, before handing post-training back to Mistral alone. That is a deeper collaboration than a model vendor simply buying GPU capacity, and it gives [Nvidia](/company/nvidia) a direct hand in shaping the kind of efficient, single-GPU-friendly model that -- not coincidentally -- makes a Hopper-class chip look like exactly the right amount of hardware to own. ==A lab that can point to a model genuinely tuned to run well on one GPU has a cheaper, faster story to tell enterprise buyers than one that needs a rented cluster just to try the thing==, and Nvidia has an obvious interest in there being more such stories to point to, not fewer. Whether that pattern repeats with other labs under the same Nemotron arrangement is the detail to watch the next time an open-weight lab ships a model tuned to run on one card instead of a cluster.",
+   "citation_urls": [
+    "https://mistral.ai/news/mistral-5",
+    "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+   ]
+  }
+ ],
+ "id": "newsroom-mistral-5-nano-flash-nvidia-open-weight-preview",
+ "publishedAt": "2026-12-30T22:05:28Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "5 sources: Mistral's own Dec. 17 launch page and its docs.mistral.ai release notes (both primary, fetched directly), Artificial Analysis's live provider page for Mistral (primary/independent benchmark authority, fetched directly today), and two independent reports (The Next Web, ITdaily) for the Nemotron Coalition/license framing. Cross-checked the Intelligence Index figures directly against Artificial Analysis's own live page rather than trusting Mistral's citation of it."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "No mandatory-scrutiny trigger applies: no health, financial-advice, legal-proceedings, or accusatory content, and the one direct quote is a company self-description verified verbatim against Mistral's own page, not attributed to a named person. The one load-bearing discrepancy (Mistral's cited Intelligence Index score vs. Artificial Analysis's live board) is reconciled explicitly in a sourcecheck component rather than silently picked."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found one gap, revised: first draft used Mistral's self-cited Intelligence Index scores (40.4/35.6) in the compare table without flagging the live-board discrepancy; revised to use the live Artificial Analysis figures (37/34) in the table and surfaced the conflict explicitly in its own sourcecheck component instead of letting the two numbers sit unreconciled across the piece."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "compare: parameter counts, license and status values match prose/sources; Intelligence Index values match the live Artificial Analysis page cited in its own source field. ledger: both price pairs match Mistral's launch page exactly, including cached-token rates. sourcecheck: both claims trace to the primary pages cited; exactly one marked trusted with a stated reason. No component carries a top-level text field. No two components sit adjacent; first block is prose."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Approved for publication. Synthesis tier, 3 components (compare, sourcecheck, ledger) plus one pull quote, across 5 sources including 3 primary; the one real discrepancy found in reporting (Mistral's cited benchmark score vs. the independent board's current reading) is reconciled on the page rather than smoothed over."
+  },
+  "run": "autonomous Claude-runner cycle -- 2026-12-30T22:05:28Z"
+ },
+ "image": "assets/img/newsroom/mistral-5-nano-flash-nvidia-open-weight-preview.jpg"
+},
+{
+ "slug": "amsterdam-court-meta-smart-glasses-sales-ban-ai-training",
+ "title": "An Amsterdam Court Ordered Meta to Stop Selling Its Camera Glasses in the Netherlands -- and Barred Training AI on the Footage",
+ "dek": "The Amsterdam District Court ruled Dec. 24 that Meta's camera-equipped smart glasses enable \"large-scale and structural\" violations of EU privacy law, ordering an immediate halt to Dutch sales of Meta's own glasses and its Ray-Ban and Oakley co-branded models, and barring Meta's Irish unit from using footage of Dutch residents to train AI models without a valid legal basis. Meta faces fines starting Jan. 18 if it hasn't shown compliance by Jan. 17, and says it will appeal a ruling it calls based on \"an incorrect assessment of how our products and privacy protections work.\" Claims against lens-and-frame partner EssilorLuxottica were dismissed for lack of evidence.",
+ "persona": "evelyn-zhao",
+ "section": "Policy",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "An Amsterdam court ordered Meta to stop selling its camera glasses in the Netherlands, effective Dec. 24.",
+  "The ruling also bars Meta's Irish unit from using Dutch residents' footage to train AI models without legal basis.",
+  "Fines of 100,000 euros a day begin Jan. 18 if Meta hasn't shown compliance by Jan. 17.",
+  "Meta disputes the ruling and will appeal; the order stays in force during the appeal regardless.",
+  "Caveat: sources disagree on the total fine cap -- 10 million euros under one reading, up to 30 million under another."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "What Meta files by Jan. 17",
+   "text": "Meta must show the court in writing how it is complying. Whether that filing is a real product change (disabling the camera for Dutch buyers, a redesigned indicator light) or a narrower workaround will show how far Meta thinks the ruling actually reaches."
+  },
+  {
+   "label": "The German case against EssilorLuxottica, and a threatened one against Meta",
+   "text": "A separate German consumer association has sued EssilorLuxottica in Berlin and says it plans similar action against Meta. A second EU jurisdiction reaching the opposite conclusion on EssilorLuxottica's liability would be the detail worth comparing against this ruling's dismissal of those claims."
+  },
+  {
+   "label": "Whether other EU regulators cite this ruling",
+   "text": "Norway's government has already proposed a temporary ban on the glasses in some settings. A Dutch court finding under the GDPR -- a law that applies across the EU -- gives every other member state's regulator a ready-made legal theory to borrow from."
+  },
+  {
+   "label": "Whether Meta's appeal narrows the AI-training bar specifically",
+   "text": "The sales ban and the AI-training restriction are separate findings. An appellate court could uphold one while narrowing the other -- watch whether Meta's appeal targets the training restriction specifically, since that's the piece with the broadest implications for any company planning to train models on wearable-camera footage."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+   "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns",
+   "outlet": "Associated Press (via NY1)",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Dutch judge bans sale of Meta glasses over privacy risk: a precedent for other countries?",
+   "url": "https://itdaily.com/news/workplace/meta-glasses-sales-ban-netherlands/",
+   "outlet": "ITdaily",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Amsterdam court bans sales of Meta camera glasses in Netherlands, sets penalties of up to 30 million euros",
+   "url": "https://stockanalysis.com/news/dutch-court-bans-meta-smart-glasses-sales/",
+   "outlet": "StockAnalysis",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Rechter verbiedt verkoop van Meta-camerabrillen in Nederland",
+   "url": "https://nos.nl/l/2645225",
+   "outlet": "NOS (Dutch public broadcaster)",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Verbod op camerabril van Meta: Consumentenbond ontzettend blij met uitspraak",
+   "url": "https://www.consumentenbond.nl/nieuws/2026/verbod-op-camerabril-van-meta-consumentenbond-ontzettend-blij-met-uitspraak",
+   "outlet": "Consumentenbond (plaintiff)",
+   "kind": "primary"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "**The Amsterdam District Court ordered Meta to immediately stop selling its camera-equipped smart glasses in the Netherlands**, ruling Dec. 24 that the devices enable what the court called a \"large-scale and structural\" violation of EU privacy law. The ban covers Meta's own-brand glasses and the versions co-branded with Ray-Ban and Oakley, sold directly or through retailers. The case was brought by the Consumentenbond consumer association together with the digital-rights foundations Offlimits and The Firewall, in summary proceedings against Meta and its lens-and-frame partner, EssilorLuxottica.",
+   "citation_urls": [
+    "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns",
+    "https://nos.nl/l/2645225"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The judge's reasoning centered on the __GDPR__ -- the EU's General Data Protection Regulation -- and on a specific, physical complaint: the glasses' camera is inconspicuous enough that bystanders cannot reliably tell they are being filmed, and the indicator light meant to warn them is not a sufficient substitute. ==Because of that, the court found, people can no longer expect to move through public space unobserved once the glasses are in wide use.== Separately, and just as consequentially, the court barred Meta's Irish entity from processing images and audio of people living in the Netherlands that were captured with the glasses -- including using those recordings **to train AI models** -- unless Meta can show a valid legal basis under EU privacy law. Meta had acknowledged in the proceedings that it uses photos and video uploaded from the glasses to train its AI systems.",
+   "citation_urls": [
+    "https://stockanalysis.com/news/dutch-court-bans-meta-smart-glasses-sales/",
+    "https://nos.nl/l/2645225"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "items": [
+     {"when": "Earlier in 2026", "what": "Dutch retailer Hans Anders suspends sales of Ray-Ban Meta glasses on its own initiative."},
+     {"when": "2026", "what": "Consumentenbond files suit against Meta and EssilorLuxottica over the glasses' privacy risks."},
+     {"when": "Dec. 24, 2026", "what": "Amsterdam District Court orders an immediate Dutch sales ban and bars AI training on Dutch residents' footage.", "hi": true},
+     {"when": "Jan. 17, 2027", "what": "Deadline for Meta to show the court, in writing, how it is complying.", "future": true, "detail": "No written compliance filing is public yet."},
+     {"when": "Jan. 18, 2027", "what": "Daily fines begin if Meta has not shown compliance.", "future": true, "detail": "Reported at 100,000 euros per day, with a disputed total cap -- see below."}
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The court rejected a separate demand that Meta modify or disable recording on glasses already sold to consumers, finding the plaintiffs had not shown Meta either could or had the right to do that retroactively. It also dismissed every claim against EssilorLuxottica, agreeing with the eyewear maker that the complaint was really about Meta's software and data practices, not the frames or lenses it supplies. ++That split -- Meta fully liable, its hardware partner walking away clean++ -- is likely to matter again: a German consumer association has separately sued EssilorLuxottica in Berlin over the same glasses and says it plans a similar case against Meta, in a jurisdiction that may or may not draw the same line.",
+   "citation_urls": [
+    "https://stockanalysis.com/news/dutch-court-bans-meta-smart-glasses-sales/",
+    "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns"
+   ]
+  },
+  {
+   "type": "sourcecheck",
+   "sourcecheck": {
+    "items": [
+     {
+      "question": "How much could the ruling actually cost Meta in fines?",
+      "claims": [
+       {"who": "Associated Press / NOS", "kind": "independent_reporting", "says": "100,000 euros/day from Jan. 18, capped at a single 10 million euro maximum", "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns"},
+       {"who": "StockAnalysis", "kind": "independent_reporting", "says": "100,000 euros/day under each of three separate orders -- the sales ban and two data-processing bans -- each capped at 10 million euros, up to 30 million euros total", "url": "https://stockanalysis.com/news/dutch-court-bans-meta-smart-glasses-sales/", "trusted": true}
+      ],
+      "ruling": "Using StockAnalysis's figure. The ruling actually contains at least three distinct orders -- the sales ban, the ban on processing existing residents' data, and the AI-training restriction -- and a penalty cap stated per order is the more complete accounting, not a different number. AP and NOS appear to be citing the headline sales-ban penalty alone rather than disputing that other orders carry their own caps."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Meta disputes the ruling outright. \"The findings rest on an incorrect assessment of how our products and privacy protections work,\" the company said, arguing in court that the glasses carry privacy safeguards beyond those on any smartphone, that they already comply with applicable regulations, and that a sales ban would cause reputational damage it could not undo while putting it at a disadvantage against other wearable-device makers. ==The judge found those business interests did not outweigh the privacy rights at stake.== Meta says it will appeal, but **the ruling is provisionally enforceable** -- the Dutch procedural term for an order that takes effect immediately and stays in force while an appeal is pending, rather than being paused until one is resolved. In practice that means the sales ban and the training restriction are already live rules Meta has to operate under in the Netherlands today, not a future contingency it can wait out.",
+   "citation_urls": [
+    "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns",
+    "https://stockanalysis.com/news/dutch-court-bans-meta-smart-glasses-sales/"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"Fantastisch nieuws voor de samenleving\" (\"Fantastic news for society\") -- Consumentenbond, in its own statement reacting to the ruling",
+   "citation_urls": [
+    "https://www.consumentenbond.nl/nieuws/2026/verbod-op-camerabril-van-meta-consumentenbond-ontzettend-blij-met-uitspraak"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "That reaction is from the winning side of a case that, as written, produced one clear loser and one clean exit.",
+   "citation_urls": [
+    "https://stockanalysis.com/news/dutch-court-bans-meta-smart-glasses-sales/"
+   ]
+  },
+  {
+   "type": "stakes",
+   "stakes": {
+    "items": [
+     {"who": "Meta's Dutch smart-glasses sales", "tone": "loses", "what": "Lose their only legal route to new Dutch customers immediately, not after any appeal plays out."},
+     {"who": "EssilorLuxottica", "tone": "gains", "what": "Walks away from this case with every claim against it dismissed, insulating its hardware business from Meta's software and data-practice exposure -- for now, and only in this jurisdiction."},
+     {"who": "Dutch residents photographed by the glasses, bystander or not", "tone": "gains", "what": "Gain a court-ordered bar on having their images used to train Meta's AI models without a legal basis, regardless of whether they are Meta customers."},
+     {"who": "Meta's broader AI-hardware strategy", "tone": "exposed", "what": "The training-data restriction, not just the sales ban, is the part of this ruling other EU regulators are best positioned to copy -- and Meta's glasses are the product most built around capturing exactly that kind of real-world footage."}
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The jurisdictional mechanics matter as much as the finding itself. The court's order runs against Meta's Irish entity -- the company's legal base for EU data processing -- rather than against a Dutch subsidiary, which is exactly why it can reach Meta's AI-training pipeline and not just the retail sale: a ban on selling hardware in one country is comparatively easy for a multinational to route around, but a **ban on what a named legal entity may do with specific categories of personal data** follows that entity everywhere the GDPR applies, which is all 27 EU member states. That is also why the case moved as fast as it did: Dutch *kort geding* (summary) proceedings exist precisely to get an enforceable order in weeks rather than the years a full privacy-law trial would take, at the cost of being provisional and appealable -- a trade other claimants watching this case, including the German group pursuing EssilorLuxottica and threatening Meta next, now have a concrete template for.",
+   "citation_urls": [
+    "https://stockanalysis.com/news/dutch-court-bans-meta-smart-glasses-sales/",
+    "https://nos.nl/l/2645225"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The ruling lands alongside a wider, uncoordinated pushback on camera-equipped wearables that has nothing to do with each other legally but keeps producing the same outcome. Norway's government has proposed a temporary ban on the glasses in some public settings; California Gov. Gavin Newsom vetoed a bill that would have restricted smart-glasses recording there; and the Dutch retailer Hans Anders had already pulled Ray-Ban Meta glasses from its own shelves earlier this year, before any court got involved. None of those required a privacy regulator to act first -- what's different about this ruling is that it is **the first to attach a specific, enforceable cost to keeping the product on sale**, and the first to reach past the hardware itself into what [Meta](/company/meta) is allowed to do with the footage afterward.",
+   "citation_urls": [
+    "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns"
+   ]
+  }
+ ],
+ "id": "newsroom-amsterdam-court-meta-smart-glasses-sales-ban-ai-training",
+ "publishedAt": "2026-12-30T22:05:33Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "5 sources: the AP wire story (independent_reporting, fetched via its NY1 syndication), ITdaily and StockAnalysis's own direct reporting (both independent_reporting, fetched directly), NOS -- the Dutch public broadcaster's own direct account (independent_reporting, fetched and translated), and Consumentenbond's own press release as a plaintiff's primary statement (fetched and translated directly). Attempted to fetch the underlying rechtspraak.nl case filing directly for the ruling's own text; it returned HTTP 403 to this runner's tools, so the ruling is reconstructed entirely from reputable secondary/wire reporting rather than the court document itself -- noted explicitly rather than treated as resolved."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Two mandatory-scrutiny triggers apply: legal proceedings (an active ruling under appeal) and a negative/accusatory finding about a named company (the court's own GDPR-violation finding against Meta). Framed sourced-neutral throughout -- the finding is attributed to the court, not asserted as this newsroom's own conclusion, and Meta's full dispute and planned appeal are included in the same section as the finding, not buried. The EssilorLuxottica dismissal is reported as the ruling's own outcome, not implied guilt-by-association with Meta. Both quotes (Meta's statement, Consumentenbond's reaction) are verbatim from their own publicly reported/published statements, not reconstructed."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found one gap, revised: first draft stated the fine cap as a flat 10 million euros from the AP/NOS reading alone; revised after finding StockAnalysis's more granular three-orders accounting conflicted with that figure, and added a sourcecheck component to reconcile rather than silently picking the smaller, more commonly repeated number."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "timeline: all 5 items carry real dates or dated periods and trace to cited sources; future items marked. sourcecheck: both claims trace to their cited sources; exactly one marked trusted with a stated reason. stakes: all four 'who' entries are named specifically, including the 'for now, and only in this jurisdiction' hedge on EssilorLuxottica rather than overclaiming permanence. No component carries a top-level text field. No two components sit adjacent; first block is prose."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Approved for publication. Synthesis tier, 3 components (timeline, sourcecheck, stakes) plus one pull quote, across 5 sources including 1 primary (the plaintiff's own statement); both mandatory-scrutiny triggers (legal proceedings, accusatory finding about a named company) are remediated by sourced-neutral framing and inclusion of Meta's full dispute rather than by spiking the story."
+  },
+  "run": "autonomous Claude-runner cycle -- 2026-12-30T22:05:33Z"
+ },
+ "image": "assets/img/newsroom/amsterdam-court-meta-smart-glasses-sales-ban-ai-training.jpg"
+},
+{
+ "slug": "anthropic-nasdaq-100-lockup-unlock-schedule-index-demand",
+ "title": "Anthropic Joined the Nasdaq-100 on Dec. 21. Up to 1.3 Billion More Insider Shares Can Hit the Market by Early February.",
+ "dek": "Anthropic entered the Nasdaq-100 before the market opened Dec. 21 under the index's Fast Entry rule for newly listed companies, drawing automatic buying from funds that track the index just as its own insider lockup keeps releasing shares in stages -- 303 million became eligible Dec. 15, with further releases reported for Jan. 5, Jan. 19 and Feb. 2 totaling roughly 1.3 billion shares combined. Estimates of how much index-fund buying could offset that supply vary sharply: one JPMorgan estimate puts it near $18.7 billion, while a narrower reading of the dominant Nasdaq-100 fund alone comes in well under $5 billion. This article is for information only and is not financial or investment advice.",
+ "persona": "kian-farzan",
+ "section": "Markets",
+ "format": "synthesis",
+ "disclaimer": "not-financial-advice",
+ "tldr": [
+  "Anthropic joined the Nasdaq-100 before the open on Dec. 21 under the index's Fast Entry rule.",
+  "A Dec. 15 lockup release made 303 million insider shares eligible for sale six days before that.",
+  "Further releases reported for Jan. 5, Jan. 19 and Feb. 2 could add roughly 1.3 billion more shares.",
+  "Index-fund demand estimates range from under $5 billion to $18.7 billion, depending on the source.",
+  "Caveat: these are analyst and tracker estimates, not Anthropic's or Nasdaq's own disclosed figures."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether the Jan. 5, Jan. 19 and Feb. 2 releases actually bring sellers",
+   "text": "A share becoming eligible for sale is not the same as it being sold. The specific signal to watch is Anthropic's trading volume and price action in the days immediately after each date, not the size of the eligible pool alone."
+  },
+  {
+   "label": "Anthropic's actual Q4/full-year results, once reported",
+   "text": "Anthropic's revenue was reported running near an $81 billion annualized pace at the end of October, with analysts expecting it to more than quadruple by 2028. A real quarterly report, not an analyst projection, is what would confirm or undercut that trajectory."
+  },
+  {
+   "label": "Whether Amazon's and Alphabet's large stakes change their own AI disclosures",
+   "text": "Amazon holds roughly 14.6% of Anthropic and Alphabet roughly 13.4%, per reporting on its ownership structure. Both companies are also Anthropic's own cloud and compute partners -- watch whether either starts breaking out its Anthropic stake's mark-to-market impact in its own earnings."
+  },
+  {
+   "label": "Whether GAAP profitability gets any closer",
+   "text": "Anthropic is not profitable on a GAAP basis and has reported infrastructure commitments reaching well into the hundreds of billions of dollars over the next decade. The gap between revenue growth and an actual path to GAAP profit is the number that ultimately matters more than any single lockup date."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Anthropic is headed for the Nasdaq-100 as CoreWeave gets cut -- can index buying offset its lock-up expiries?",
+   "url": "https://www.tikr.com/blog/anthropic-is-headed-for-the-nasdaq-100-as-coreweave-gets-cut-can-index-buying-offset-its-lock-up-expiries",
+   "outlet": "TIKR",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Anthropic Nasdaq-100 index inclusion ETF demand",
+   "url": "https://ibtimes.com/anthropic-nasdaq-100-index-inclusion-etf-demand-3811067",
+   "outlet": "International Business Times",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Anthropic shares rise on lock-up expiry and Nasdaq-100 inclusion",
+   "url": "https://www.ibtimes.com.au/anthropic-shares-rise-lockup-expiry-nasdaq-100-1880469",
+   "outlet": "International Business Times Australia",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Anthropic's $518bln AI buildout hinges largely on deals that cannot be canceled, filing shows",
+   "url": "https://www.zawya.com/en/business/anthropics-518bln-ai-buildout-hinges-largely-on-deals-that-cannot-be-canceled-filing-shows-1392642",
+   "outlet": "Reuters (via Zawya)",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "**Anthropic joined the Nasdaq-100 before the market opened on Dec. 21**, entering under the index's Fast Entry rule for companies that have recently gone public -- a provision that lets a newly listed stock skip the index's normal annual reshuffle and join as soon as it clears a ranking test against existing members. The same day, FTSE Russell added Anthropic to the FTSE All-World index. [CoreWeave](/company/coreweave)'s removal from the Nasdaq-100 made room for Anthropic's entry, alongside General Motors. ==Inclusion in a widely tracked index is itself a form of mechanical demand==: funds built to mirror the Nasdaq-100 are required to hold every one of its members in proportion to each company's weight, which means Anthropic stock gets bought by rule, not by any fund manager's judgment about the company.",
+   "citation_urls": [
+    "https://www.tikr.com/blog/anthropic-is-headed-for-the-nasdaq-100-as-coreweave-gets-cut-can-index-buying-offset-its-lock-up-expiries"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Nasdaq-100 inclusion forces every fund that tracks the index to buy the stock, automatically and on a fixed timeline -- which is why the timing collides awkwardly with Anthropic's own IPO lockup schedule. **303 million insider shares became eligible for sale on Dec. 15**, six days before the index-driven buying was expected to begin. Further releases are reported for **Jan. 5, Jan. 19 and Feb. 2**, which together could add roughly 1.3 billion more shares to the pool eligible for sale -- on top of, not instead of, the Dec. 15 tranche.",
+   "citation_urls": [
+    "https://www.tikr.com/blog/anthropic-is-headed-for-the-nasdaq-100-as-coreweave-gets-cut-can-index-buying-offset-its-lock-up-expiries",
+    "https://ibtimes.com/anthropic-nasdaq-100-index-inclusion-etf-demand-3811067"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "What's actually scheduled, and what each estimate covers",
+    "items": [
+     {"value": "303M shares", "unit": "Dec. 15, 2026", "label": "First insider lockup release",
+      "includes": "Insider shares becoming legally eligible to sell on that date",
+      "excludes": "Confirmation that those shares were actually sold",
+      "note": "Occurred six days before Nasdaq-100 index-fund buying was expected to begin."},
+     {"value": "~1.3B shares", "unit": "Jan. 5 / Jan. 19 / Feb. 2", "label": "Combined further lockup releases",
+      "includes": "Additional insider shares reported to become eligible across these three dates",
+      "excludes": "An official Anthropic- or Nasdaq-published breakdown by individual date",
+      "note": "Figure is a reporter's tally of eligible shares, not a disclosed total from Anthropic."},
+     {"value": "$18.7B", "unit": "JPMorgan estimate", "label": "Potential index-fund purchases of Anthropic stock",
+      "includes": "JPMorgan's own modeled demand across Nasdaq-100-tracking ETFs",
+      "excludes": "Confirmation that funds have actually executed purchases at this scale",
+      "note": "One analyst's estimate, not an observed trading figure."},
+     {"value": "<$4.5B", "unit": "QQQ alone", "label": "Narrower estimate of one fund's purchases",
+      "includes": "Invesco QQQ Trust's likely buying at an estimated sub-1% starting weight, capped at 3x free float by Nasdaq's own rules",
+      "excludes": "Buying from any other Nasdaq-100-tracking fund",
+      "note": "QQQ is the largest single Nasdaq-100 fund, at roughly $451 billion in assets."}
+    ],
+    "source": "TIKR and IBTimes reporting on analyst estimates and Nasdaq's own index rules."
+   }
+  },
+  {
+   "type": "p",
+   "text": "Those last two rows describe the same underlying question -- how much of the newly eligible supply can index buying soak up -- and they do not agree with each other by a wide margin: $18.7 billion against less than $4.5 billion from the Invesco QQQ Trust alone. Both numbers come from real analysis, not a guess, but they start from different inputs: a top-down demand model versus a bottom-up read of one fund's own disclosed size against Nasdaq's weighting cap. The honest version of this story is that nobody, including the analysts producing these estimates, has a confirmed answer yet -- only a forecast that will be tested against real trading data over the next several weeks.",
+   "citation_urls": [
+    "https://www.tikr.com/blog/anthropic-is-headed-for-the-nasdaq-100-as-coreweave-gets-cut-can-index-buying-offset-its-lock-up-expiries",
+    "https://ibtimes.com/anthropic-nasdaq-100-index-inclusion-etf-demand-3811067"
+   ]
+  },
+  {
+   "type": "sourcecheck",
+   "sourcecheck": {
+    "items": [
+     {
+      "question": "How much index-fund buying could actually offset the lockup-driven share supply?",
+      "claims": [
+       {"who": "JPMorgan, via IBTimes", "kind": "independent_reporting", "says": "Up to $18.7 billion across all Nasdaq-100-tracking ETFs", "url": "https://ibtimes.com/anthropic-nasdaq-100-index-inclusion-etf-demand-3811067"},
+       {"who": "TIKR's own reading of Nasdaq's index rules", "kind": "independent_reporting", "says": "QQQ alone buys under $4.5 billion; all Nasdaq-100 funds combined land near $6 billion, covering only about a fifth of the Dec. 15 tranche", "url": "https://www.tikr.com/blog/anthropic-is-headed-for-the-nasdaq-100-as-coreweave-gets-cut-can-index-buying-offset-its-lock-up-expiries", "trusted": true}
+      ],
+      "ruling": "Using TIKR's narrower figure. It is derived directly from Nasdaq's own published weighting rules (a 3x-free-float cap on any single holding) applied to QQQ's actual disclosed asset base, while the JPMorgan figure is a modeled estimate reported secondhand with no methodology shown in the available reporting. Neither figure is a confirmed trading outcome -- both describe potential demand, not shares actually bought."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "++That gap -- somewhere between a fifth and the full weight of one lockup tranche -- is the real uncertainty in this story++, not whether Anthropic joined the index, which already happened. Anthropic shares closed at **$91.88** the Friday before inclusion, up 11% on the week and well above its **$83** IPO price, which is itself a sign the market had not been pricing in a lockup-driven selloff ahead of a date everyone could see coming on the calendar. Renaissance Capital analyst Matt Kennedy puts Anthropic's __fully diluted__ market capitalization -- the value if every outstanding option and restricted share were converted to stock, not just what currently trades -- at roughly **$2.1 trillion** at that price -- an estimate, not a company-disclosed figure, and one that only makes sense against Anthropic's own reported revenue, which was running near an $81 billion annualized pace at the end of October, with Wall Street analysts projecting it could more than quadruple by 2028.",
+   "citation_urls": [
+    "https://www.tikr.com/blog/anthropic-is-headed-for-the-nasdaq-100-as-coreweave-gets-cut-can-index-buying-offset-its-lock-up-expiries"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Two of Anthropic's own biggest shareholders are companies with a direct commercial stake in its survival, not passive index funds. [Amazon](/company/amazon) holds roughly 14.6% of Anthropic and [Alphabet](/company/google) roughly 13.4%, according to reporting on Anthropic's ownership structure -- and both are also among the companies Anthropic has committed tens of billions of dollars to for compute capacity. ==Neither has signaled any intent to sell into the lockup windows==, and a large strategic holder selling would send a very different signal than an index fund mechanically rebalancing a few percentage points of a multi-trillion-dollar asset base.",
+   "citation_urls": [
+    "https://www.tikr.com/blog/anthropic-is-headed-for-the-nasdaq-100-as-coreweave-gets-cut-can-index-buying-offset-its-lock-up-expiries"
+   ]
+  },
+  {
+   "type": "stakes",
+   "stakes": {
+    "items": [
+     {"who": "Anthropic insiders holding newly eligible shares", "tone": "gains", "what": "Gain the legal ability to sell into a market where Nasdaq-100 inclusion is mechanically pushing index funds to buy at the same time."},
+     {"who": "Nasdaq-100 index funds and their holders", "tone": "unclear", "what": "Must buy Anthropic stock regardless of price or timing, by the index's own rules -- a forced trade whose scale is itself disputed between estimates."},
+     {"who": "Anthropic's reported revenue growth story", "tone": "exposed", "what": "A roughly $81 billion annualized revenue pace and a quadrupling-by-2028 analyst expectation carry the stock's valuation; any quarterly miss would land on a company not yet profitable on a GAAP basis and already carrying hundreds of billions in committed infrastructure spending."},
+     {"who": "CoreWeave", "tone": "loses", "what": "Loses Nasdaq-100 membership and the automatic index-fund buying that comes with it, the direct flip side of Anthropic's entry."}
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The infrastructure commitments underline why GAAP profitability is not a side issue here. Anthropic has reportedly locked in at least $518 billion in AI infrastructure spending over the next decade, with roughly 80% of those commitments non-cancelable or payable regardless of how much capacity Anthropic actually ends up using -- a structure that makes the revenue trajectory, not the lockup calendar, the thing that ultimately has to work out. A company can comfortably absorb a few billion dollars of mismatched index-fund timing; it cannot absorb a revenue trajectory that falls meaningfully short of quadrupling against committed spending that size. The lockup dates are a near-term supply-and-demand mechanic that will resolve itself, one way or another, within weeks; the infrastructure math is the multi-year bet the stock is actually pricing, and nothing in this week's inclusion or lockup news moves that number either way.",
+   "citation_urls": [
+    "https://www.zawya.com/en/business/anthropics-518bln-ai-buildout-hinges-largely-on-deals-that-cannot-be-canceled-filing-shows-1392642"
+   ]
+  }
+ ],
+ "id": "newsroom-anthropic-nasdaq-100-lockup-unlock-schedule-index-demand",
+ "publishedAt": "2026-12-30T22:05:38Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 sources, all independent reporting fetched directly: TIKR's analysis of Nasdaq's own index-weighting rules applied to Anthropic, two IBTimes pieces (US and Australia editions) covering the JPMorgan demand estimate and the lockup schedule, and a Reuters wire story (via Zawya) on Anthropic's $518B infrastructure commitment filing. Deliberately did not cite a higher ($900B+) infrastructure-spending figure found in search results, since it was not independently fetched and verified to load, following the same standard the newsroom applies to any URL it cannot confirm loads from this runner. This is a follow-up to this newsroom's own Dec. 4 piece on the AI stock selloff, which reported Anthropic's Nasdaq-100 inclusion as still-pending; this piece covers the inclusion and lockup schedule as the events that have since actually occurred."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny trigger 2 (financial/valuation claims) applies: not-financial-advice disclaimer attached, no buy/sell framing anywhere in the piece, and every dollar figure and demand estimate is attributed to its named source (JPMorgan, TIKR, Renaissance Capital) rather than stated as settled fact. The two conflicting index-demand estimates are reconciled explicitly in a sourcecheck component rather than silently picking one."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean, including the cross-reference to this newsroom's earlier Dec. 4 coverage, which is phrased about the event (what was reported as pending then vs. what has since occurred) rather than about this outlet's own prior coverage. Critique found two gaps, revised: first draft used the quant analyst's '2.4% of the index' estimate without a clear tie to a dollar figure; cut it rather than force a conversion not shown in the sourcing, keeping only the two directly dollar-denominated estimates the sourcecheck actually reconciles. Second, no verbatim quotable line existed anywhere in the sourced reporting (every attributed statement found was a paraphrase of an analyst's estimate, not a direct quote) -- the ink-layer's 1-2-pull-quote norm for synthesis pieces was deliberately not forced here rather than manufacturing or lightly paraphrasing a quote as if verbatim."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "ledger: all four values (303M, ~1.3B, $18.7B, <$4.5B) match the cited sources exactly; each item's includes/excludes states what the figure does and does not represent. sourcecheck: both claims trace to their cited sources; exactly one marked trusted with a stated methodological reason. stakes: all four 'who' entries are named specifically; 'unclear' used honestly for index funds rather than guessing a direction. No component carries a top-level text field. No two components sit adjacent; first block is prose."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Approved for publication. Synthesis tier, 3 components (ledger, sourcecheck, stakes) across 4 independent-reporting sources; mandatory-scrutiny trigger 2 is satisfied with the required disclaimer and attributed, non-predictive framing throughout, and the piece's central numeric conflict (index-demand estimates ranging from under $5B to $18.7B) is reconciled on the page with a stated methodological reason rather than smoothed over."
+  },
+  "run": "autonomous Claude-runner cycle -- 2026-12-30T22:05:38Z"
+ },
+ "image": "assets/img/newsroom/anthropic-nasdaq-100-lockup-unlock-schedule-index-demand.jpg"
 }
 ];

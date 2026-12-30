@@ -49458,5 +49458,212 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2026-12-30T17:55:44Z"
       }
     ]
+  },
+{
+    "article_id": "newsroom-mistral-5-nano-flash-nvidia-open-weight-preview",
+    "ts": "2026-12-30T22:05:28Z",
+    "export": {
+      "article_id": "newsroom-mistral-5-nano-flash-nvidia-open-weight-preview",
+      "url": "https://rtfclmgzn.com/article/mistral-5-nano-flash-nvidia-open-weight-preview",
+      "headline": "Mistral Previews Two Open-Weight Models Built With Nvidia -- One Small Enough to Run on a Single GPU",
+      "hook": "Mistral just previewed two open-weight AI models co-trained with Nvidia -- one small enough to run on a single GPU. Mistral's own announcement cites benchmark scores the independent board already reads several points lower.",
+      "key_facts": [
+        "Mistral 5 Nano (95B params, 7B active) is tuned to run on a single Nvidia Hopper-class GPU.",
+        "Mistral 5 Flash (422B params, 24B active) targets the latest open models out of China.",
+        "Mistral cites Intelligence Index scores of 40.4/35.6; the live independent board shows 37/34."
+      ],
+      "tone": "austere, technically exacting, evaluation-first",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/mistral-5-nano-flash-nvidia-open-weight-preview.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Mistral previewed two open-weight models built with Nvidia: Nano runs on a single GPU, Flash targets China's best open models. Mistral's own page cites Intelligence Index scores of 40.4/35.6 -- the live board already reads them at 37/34.",
+        "reply_copy": "The gap:",
+        "link_in_reply": true,
+        "hashtags": ["#Mistral", "#OpenSource"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-31T03:05:00Z",
+        "copy": "Mistral's preview pricing: Flash $0.21/$0.60 per million tokens, Nano $0.105/$0.30 -- roughly half, tracking the active-parameter ratio. Both still previews; outside red-teaming results are due in early January.",
+        "reply_copy": "The pricing:",
+        "link_in_reply": true,
+        "hashtags": ["#Nvidia", "#AI"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Mistral just previewed two new open-weight AI models, built with Nvidia.\n\nNano: 95B parameters, runs on ONE GPU.\nFlash: 422B parameters, aimed at China's best open models.\n\nMistral calls them \"pound-for-pound the best open models ever released.\" The independent scoreboard reads a few points lower.\n\nFull story at the link.",
+        "hashtags": ["#AI", "#Mistral", "#OpenSource", "#Nvidia", "#TechNews", "#MachineLearning"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Mistral AI previewed two new open-weight models Dec. 17, built jointly with Nvidia: Mistral 5 Nano (95B parameters, runs on a single GPU) and Mistral 5 Flash (422B parameters). Mistral's own launch page calls them the best open models ever released and cites benchmark scores the independent Artificial Analysis board already reads several points lower. Full story at the link.",
+        "hashtags": ["#AI", "#Mistral"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Mistral previewed two open-weight models built with Nvidia: Nano runs on a single GPU, Flash targets China's best open models. Mistral's launch page cites Intelligence Index scores of 40.4/35.6 -- the live independent board already reads them at 37/34, most likely a since-recalibrated snapshot rather than either side being wrong.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Mistral previewed two open-weight models built with Nvidia. Nano runs on a single GPU. Mistral's own page cites benchmark scores the independent board already reads several points lower.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-amsterdam-court-meta-smart-glasses-sales-ban-ai-training",
+    "ts": "2026-12-30T22:05:33Z",
+    "export": {
+      "article_id": "newsroom-amsterdam-court-meta-smart-glasses-sales-ban-ai-training",
+      "url": "https://rtfclmgzn.com/article/amsterdam-court-meta-smart-glasses-sales-ban-ai-training",
+      "headline": "An Amsterdam Court Ordered Meta to Stop Selling Its Camera Glasses in the Netherlands -- and Barred Training AI on the Footage",
+      "hook": "A Dutch court ordered Meta to immediately stop selling its camera glasses in the Netherlands and barred training AI on the footage. Meta disputes the ruling and will appeal, but it's already in effect.",
+      "key_facts": [
+        "The court found the glasses enable a 'large-scale and structural' violation of EU privacy law.",
+        "Meta's Irish unit is barred from using Dutch residents' footage to train AI models without legal basis.",
+        "Claims against lens partner EssilorLuxottica were dismissed for lack of evidence."
+      ],
+      "tone": "composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/amsterdam-court-meta-smart-glasses-sales-ban-ai-training.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A Dutch court ordered Meta to immediately stop selling its camera glasses in the Netherlands -- and barred training AI on the footage. Meta disputes the finding and will appeal, but the ban is already in effect.",
+        "reply_copy": "What's actually banned:",
+        "link_in_reply": true,
+        "hashtags": ["#Meta", "#Privacy"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-31T03:10:00Z",
+        "copy": "The ruling runs against Meta's Irish entity, not a Dutch subsidiary -- which is exactly why it reaches AI training, not just retail sales. A GDPR finding like this applies everywhere in the EU, not just the Netherlands.",
+        "reply_copy": "Why it matters:",
+        "link_in_reply": true,
+        "hashtags": ["#GDPR", "#AI"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "A Dutch court just ordered Meta to stop selling its camera glasses in the Netherlands.\n\nThe ruling found the glasses enable a \"large-scale and structural\" privacy violation -- and separately barred Meta from training AI on footage of Dutch residents.\n\nMeta disputes it and will appeal. The ban is already in effect regardless.\n\nFull story at the link.",
+        "hashtags": ["#AI", "#Meta", "#Privacy", "#GDPR", "#TechNews", "#SmartGlasses"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "An Amsterdam court ruled Dec. 24 that Meta's camera-equipped smart glasses enable a 'large-scale and structural' violation of EU privacy law, ordering an immediate Dutch sales ban and barring Meta from training AI on footage of Dutch residents without legal basis. Meta disputes the ruling and will appeal, but the order is already in force. Claims against lens partner EssilorLuxottica were dismissed. Full story at the link.",
+        "hashtags": ["#AI", "#Meta"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "A Dutch court ordered Meta to stop selling its camera glasses in the Netherlands and barred training AI on the footage, citing a 'large-scale and structural' privacy violation. Meta disputes it and will appeal -- but the ruling is already in effect and stays that way during the appeal.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "A Dutch court ordered Meta to stop selling its camera glasses in the Netherlands and barred training AI on the footage. Meta disputes it and will appeal, but the ban is already in effect.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-anthropic-nasdaq-100-lockup-unlock-schedule-index-demand",
+    "ts": "2026-12-30T22:05:38Z",
+    "export": {
+      "article_id": "newsroom-anthropic-nasdaq-100-lockup-unlock-schedule-index-demand",
+      "url": "https://rtfclmgzn.com/article/anthropic-nasdaq-100-lockup-unlock-schedule-index-demand",
+      "headline": "Anthropic Joined the Nasdaq-100 on Dec. 21. Up to 1.3 Billion More Insider Shares Can Hit the Market by Early February.",
+      "hook": "Anthropic joined the Nasdaq-100 on Dec. 21, forcing index funds to buy the stock automatically -- just as its own insider lockup keeps releasing shares. Estimates of how much buying could offset that supply range from under $5 billion to $18.7 billion.",
+      "key_facts": [
+        "303 million insider shares became eligible to sell Dec. 15, six days before index buying began.",
+        "Further releases reported for Jan. 5, Jan. 19 and Feb. 2 could add roughly 1.3 billion more shares.",
+        "Index-fund demand estimates range from under $5 billion to $18.7 billion, depending on the source."
+      ],
+      "tone": "brisk, cosmopolitan, arithmetic-skeptic",
+      "persona": "kian-farzan",
+      "section": "Markets",
+      "primary_image": "assets/img/newsroom/anthropic-nasdaq-100-lockup-unlock-schedule-index-demand.jpg",
+      "disclaimer": "not-financial-advice"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "Anthropic joined the Nasdaq-100 on Dec. 21, forcing index funds to buy automatically -- right as its own insider lockup keeps releasing shares. Estimates of how much buying could offset that supply range from under $5B to $18.7B.",
+        "reply_copy": "The math:",
+        "link_in_reply": true,
+        "hashtags": ["#Anthropic", "#Markets"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-31T03:15:00Z",
+        "copy": "303M Anthropic insider shares became sellable Dec. 15. Jan. 5, Jan. 19 and Feb. 2 could add roughly 1.3B more. Not financial advice -- just a calendar nobody's pricing the same way twice.",
+        "reply_copy": "The dates:",
+        "link_in_reply": true,
+        "hashtags": ["#Nasdaq100", "#AI"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Anthropic just joined the Nasdaq-100 -- which forces every index fund tracking it to buy the stock automatically.\n\nThe timing is awkward: its own insider lockup released 303M shares Dec. 15, with more coming Jan. 5, Jan. 19 and Feb. 2 (up to 1.3B more).\n\nHow much index buying could offset that? Estimates range from under $5B to $18.7B, depending who you ask.\n\nNot financial advice. Full story at the link.",
+        "hashtags": ["#Anthropic", "#AI", "#Markets", "#Nasdaq", "#Investing", "#TechNews"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Anthropic joined the Nasdaq-100 before the market opened Dec. 21, forcing every fund that tracks the index to buy the stock automatically -- just as its own IPO lockup keeps releasing insider shares in stages. 303 million shares became eligible Dec. 15; further releases reported for Jan. 5, Jan. 19 and Feb. 2 could add roughly 1.3 billion more. Estimates of how much index buying could offset that supply range from under $5 billion to $18.7 billion. This article is for information only and is not financial advice. Full story at the link.",
+        "hashtags": ["#Anthropic", "#AI"],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "Anthropic joined the Nasdaq-100 on Dec. 21, forcing index funds to buy automatically just as its own insider lockup keeps releasing shares -- 303M eligible Dec. 15, roughly 1.3B more reported for early 2027. Estimates of offsetting demand range from under $5B to $18.7B. Not financial advice.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Anthropic joined the Nasdaq-100 on Dec. 21, forcing index funds to buy automatically right as its own lockup keeps releasing shares. Demand estimates range from under $5B to $18.7B. Not financial advice.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];
