@@ -42,6 +42,7 @@ jobs:
         run: |
           git config user.name "rtfclmgzn-pipeline"
           git config user.email "rtfclmgzn-pipeline@users.noreply.github.com"
+          git add -u
           git add web/data/newsroom-index.js web/data/a web/index.html
           git diff --cached --quiet && exit 0
           git commit -m "article index: rebuilt from the store"
@@ -51,6 +52,7 @@ jobs:
             git rebase --abort 2>/dev/null || true
             git reset -q --hard origin/main
             python3 newsroom/runner/gen_article_index.py && python3 ship_preflight.py bump && rm -f .newb
+            git add -u
             git add web/data/newsroom-index.js web/data/a web/index.html
             git diff --cached --quiet && exit 0
             git commit -q -m "article index: rebuilt from the store"
