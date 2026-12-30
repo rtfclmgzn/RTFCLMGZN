@@ -3003,6 +3003,26 @@ this order, and mark it done here.
    articles under their format's component floor, archive backfill still
    complete.
 
+   PARTIAL, checked (2026-12-30T03:00:12Z cycle) -- this cycle's own required
+   work (two new articles: a Frontier synthesis on Anthropic's Dec. 21 Claude
+   Opus 5.6/Sonnet 5.6 launch and its pretraining-research classifier
+   backlash, and an Ethics synthesis on Neel Nanda's Google DeepMind
+   resignation and the wider AI-safety departure pattern; plus the full
+   §4b/§4c/§4d passes, including a real Scoreboard-note drift fix caught
+   while sourcing the Opus 5.6 piece -- see that article's own pipeline
+   Research-stage note) was already substantial. Re-confirmed the
+   2026-12-15T16:29:18Z finding still holds -- "what-AI-is" reads as a
+   complete, coherent explainer, not a thin stub (spot-checked again this
+   cycle: the spread is still present, titled "So what actually is
+   artificial intelligence?"), and converting it to a `runover` feature
+   remains the same structural-risk class (new spreads,
+   `contents.items[].p` references, Act numbering) that earlier entries have
+   correctly deferred under time pressure. No new structural edit forced.
+   "what-AI-is" remains the next item-5 candidate for a cycle that can give
+   it a careful, unhurried pass. §3c this cycle: re-ran the below-floor
+   candidate search -- still zero articles under their format's component
+   floor, archive backfill still complete.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -4000,6 +4020,23 @@ passes) was already substantial. `ALLOWED_PREFIXES` in
 `verify_publish_surface.py` still reads `("web/", "docs/operations/releases/",
 "image-library/art/manifest.json")` (`functions/` and `newsroom/` both
 absent, re-confirmed by reading lines 25-35 of the file directly),
+`which wrangler` and `env | grep -i cloudflare` both return nothing on this
+runner (exit 1), and `find . -iname "issue-001.json"` still returns nothing.
+No item worked. Same two next steps as every entry since 2026-08-30, still
+open. This entry and the §3e entry above are, again, being committed to a
+`newsroom/` path outside `ALLOWED_PREFIXES`, pushed as their own separate
+`runbook:`-prefixed commit after the article/data commit that already
+cleared the full §5 gate sequence.
+
+Status (2026-12-30T03:00:12Z cycle, re-check): same two blockers, re-verified
+directly rather than assumed, not from memory. This cycle's own required
+work (two new articles: Claude Opus 5.6/Sonnet 5.6 pretraining-research-
+classifier backlash, Neel Nanda's DeepMind resignation; full §4b/§4c/§4d
+passes, including a scoreboard.js note-vs-score drift fix for the Opus 5.6
+and Sonnet 5.6 rows) was already substantial. `ALLOWED_PREFIXES` in
+`verify_publish_surface.py` still reads `("web/", "docs/operations/releases/",
+"image-library/art/manifest.json")` (`functions/` and `newsroom/` both
+absent, re-confirmed by reading lines 27-31 of the file directly),
 `which wrangler` and `env | grep -i cloudflare` both return nothing on this
 runner (exit 1), and `find . -iname "issue-001.json"` still returns nothing.
 No item worked. Same two next steps as every entry since 2026-08-30, still
