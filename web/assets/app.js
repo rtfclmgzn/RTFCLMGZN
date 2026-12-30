@@ -4336,7 +4336,8 @@
   function resIndex(){
     if(RES_IDX) return RES_IDX;
     var out=[];
-    function add(type,t,sub,href,extra){ if(t) out.push({type:type,t:String(t),sub:String(sub||""),href:href,s:(t+" "+(sub||"")+" "+(extra||"")).toLowerCase()}); }
+    var seen={};
+    function add(type,t,sub,href,extra){ var k=type+"|"+String(t).toLowerCase(); if(!t||seen[k]) return; seen[k]=1; out.push({type:type,t:String(t),sub:String(sub||""),href:href,s:(t+" "+(sub||"")+" "+(extra||"")).toLowerCase()}); }
     (window.RTFC_DICT||[]).forEach(function(d){ add("Term",d.term,String(d.def||"").replace(/\*\*|==/g,"").slice(0,140),"/dictionary?q="+encodeURIComponent(String(d.term).split(" (")[0])); });
     (window.RTFC_EXTENSIONS||[]).forEach(function(c){ (c.items||[]).forEach(function(x){
       add("Tool",x.name,(x.by?x.by+" · ":"")+(c.cat||""),"/extensions?q="+encodeURIComponent(x.name),(x.desc||x.what||"")+" "+(x.kind||"")); }); });
