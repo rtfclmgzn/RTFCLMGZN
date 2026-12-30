@@ -4327,9 +4327,63 @@
 
      A hub tile carries a live count wherever one exists, so the directory
      cannot quietly go stale the way a hand-written list would. */
+  /* RESOURCES, rebuilt for a visitor rather than for the newsroom (2026-12-30).
+     The old hub sorted nine pages by our own taxonomy ("Know the field",
+     "Follow the field"), put "Start from zero" last, had no search, and linked a
+     retired issue. Now: one search over every term, tool, prompt, guide, lab and
+     model; six "I want to..." doors in plain words; then everything, browsable. */
+  var RES_IDX=null;
+  function resIndex(){
+    if(RES_IDX) return RES_IDX;
+    var out=[];
+    function add(type,t,sub,href,extra){ if(t) out.push({type:type,t:String(t),sub:String(sub||""),href:href,s:(t+" "+(sub||"")+" "+(extra||"")).toLowerCase()}); }
+    (window.RTFC_DICT||[]).forEach(function(d){ add("Term",d.term,String(d.def||"").replace(/\*\*|==/g,"").slice(0,140),"/dictionary?q="+encodeURIComponent(String(d.term).split(" (")[0])); });
+    (window.RTFC_EXTENSIONS||[]).forEach(function(c){ (c.items||[]).forEach(function(x){
+      add("Tool",x.name,(x.by?x.by+" · ":"")+(c.cat||""),"/extensions?q="+encodeURIComponent(x.name),(x.desc||x.what||"")+" "+(x.kind||"")); }); });
+    (window.RTFC_PROMPTS||[]).forEach(function(c){ (c.items||[]).forEach(function(x){
+      add("Prompt",x.title,x.use||c.cat,"/prompts?q="+encodeURIComponent(x.title),c.cat); }); });
+    GUIDES.forEach(function(g){ add("Guide",g.title,g.dek,"/article/"+g.slug); });
+    try{ labDirectory().forEach(function(x){
+      add("Lab",x.c.name,x.models.length+" models on record","/company/"+x.c.key,x.models.map(function(m){return m.name;}).join(" "));
+      x.models.forEach(function(m){ add("Model",m.name,"by "+x.c.name+(m.access==="open-weights"?" · open weights":""),"/company/"+x.c.key); });
+    }); }catch(e){}
+    return (RES_IDX=out);
+  }
+  var RES_TYPE_C={Term:"var(--s4,#7cc4ff)",Tool:"var(--s1,#8b7cf7)",Prompt:"var(--s6,#f7a07c)",Guide:"var(--s3,#5fd3a5)",Lab:"var(--accent2)",Model:"var(--s5,#f5c86b)"};
+  window.rtfcResSearch=function(v,ev){
+    var box=document.getElementById("rsx-out"); if(!box) return;
+    var q=String(v||"").trim().toLowerCase();
+    if(ev&&ev.key==="Enter"){ var f=box.querySelector("a"); if(f){ f.click(); } return; }
+    if(q.length<2){ box.innerHTML=""; box.classList.remove("on"); return; }
+    var words=q.split(/\s+/);
+    var hits=resIndex().map(function(r){
+      if(!words.every(function(w){ return r.s.indexOf(w)>=0; })) return null;
+      var tl=r.t.toLowerCase(), sc=(tl===q?100:tl.indexOf(q)===0?60:tl.indexOf(q)>=0?30:0)+(r.type==="Term"||r.type==="Guide"?4:0);
+      return {r:r,sc:sc};
+    }).filter(Boolean).sort(function(a,b){ return b.sc-a.sc || a.r.t.length-b.r.t.length; }).slice(0,9);
+    box.classList.add("on");
+    box.innerHTML=hits.length?hits.map(function(h){ var r=h.r;
+      return '<a class="rsx-hit" href="'+escAttr(r.href)+'"><span class="rsx-type" style="--c:'+RES_TYPE_C[r.type]+'">'+r.type+'</span>'+
+        '<span class="rsx-t"><b>'+esc(r.t)+'</b><span>'+esc(r.sub)+'</span></span><span class="rsx-go">→</span></a>'; }).join("")+
+      '<div class="rsx-foot">Press Enter to open the top result</div>'
+      :'<div class="rsx-none">Nothing matches “'+esc(v)+'”. Try a simpler word, or <a href="/archive?q='+encodeURIComponent(v)+'">search the stories</a>.</div>';
+  };
+  // ?q= on a reference page fills its own search box (deep links from the hub search)
+  function prefillSearch(){
+    var m=/[?&]q=([^&]+)/.exec(location.search||""); if(!m) return;
+    var v; try{ v=decodeURIComponent(m[1].replace(/\+/g," ")); }catch(e){ return; }
+    var el=document.querySelector("#ext-q,#pr-q,.dict-search,#aq"); if(!el) return;
+    el.value=v; try{ el.dispatchEvent(new Event("input",{bubbles:true})); }catch(e){}
+  }
+  function clipWords(t,n){ t=String(t||"").replace(/\s+/g," ").trim(); if(t.length<=n) return t; t=t.slice(0,n); return t.slice(0,Math.max(t.lastIndexOf(" "),n-20)).replace(/[\s,;:\-\u2014]+$/,"")+"\u2026"; }
+  function resDoor(href,ic,c,title,desc,meta){
+    return '<a class="rdoor" href="'+href+'" style="--c:'+c+'"><span class="rdoor-ic">'+ic+'</span>'+
+      '<span class="rdoor-t">'+title+'</span><span class="rdoor-d">'+desc+'</span>'+
+      (meta?'<span class="rdoor-m">'+meta+'</span>':'')+'<span class="rdoor-go">→</span></a>';
+  }
   function resTile(href,ic,kind,title,desc,go,count){
     return '<a class="res-tile" href="'+href+'"><span class="rt-ic">'+ic+'</span>'+
-      '<span class="rt-k">'+esc(kind)+(count!=null?(' · '+count):'')+'</span>'+
+      '<span class="rt-k">'+kind+(count!=null?(' · '+count):'')+'</span>'+
       '<b>'+esc(title)+'</b><span class="rt-d">'+esc(desc)+'</span>'+
       '<span class="rt-go">'+esc(go)+' →</span></a>';
   }
@@ -4339,86 +4393,56 @@
     var EXT=window.RTFC_EXTENSIONS||[];
     var extN=EXT.reduce(function(n,c){ return n+(c.items||[]).length; },0);
     var nModels=dir.reduce(function(n,x){ return n+x.models.length; },0);
-    // `||` fires only on a FALSY store. An empty object is truthy, so an
-    // empty or partially-written scoreboard used to give SBW.rows ===
-    // undefined and the next .filter() killed the whole view. Default the
-    // PROPERTY, not the object. (2026-08-16)
     var SBW=window.RTFC_SCOREBOARD||{}; SBW={rows:SBW.rows||[],updated:SBW.updated||""};
     var sbScored=(SBW.rows||[]).filter(function(r){return r.score!=null;}).length;
-    var gridN=(GRID.facilities||[]).length, gridNewN=gdNewIds().length;
+    var gridN=(GRID.facilities||[]).length;
     var podN=0;
     RES.forEach(function(cat,i){ if(i>0 && /podcast/i.test(cat.title||"")) podN+=(cat.items||[]).length; });
+    var prN=(window.RTFC_PROMPTS||[]).reduce(function(m,c){return m+(c.items||[]).length;},0);
 
-    var h='<div class="container"><div class="mast-hero" style="padding-bottom:4px"><div class="over">Resources</div>'+
-      '<h1>Everything this newsroom keeps, in one place</h1>'+
-      '<p>Nine reference surfaces, each its own page: who builds the models and how they score, the APIs and connectors you would actually wire up, the vocabulary, the physical sites underneath it all, and the guides that turn any of it into something you can do tonight. Every count below is live — read off the same data the newsroom publishes from.</p></div>';
+    var h='<div class="container"><div class="res-hero">'+
+      '<div class="over">Resources</div>'+
+      '<h1>Find what you need about AI, fast</h1>'+
+      '<p>Look up a word, pick a model, find a tool, copy a prompt that works. Free, plain English, kept current by the newsroom.</p>'+
+      '<div class="rsx"><span class="rsx-ic" aria-hidden="true">⌕</span>'+
+        '<input id="rsx-q" type="search" autocomplete="off" spellcheck="false" aria-label="Search all resources" '+
+        'placeholder="Search '+(DICT.length+extN+prN+GUIDES.length+nModels)+' terms, tools, prompts, guides and models…" '+
+        'oninput="rtfcResSearch(this.value)" onkeydown="if(event.key===\'Enter\'){event.preventDefault();rtfcResSearch(this.value,event);}">'+
+        '<div id="rsx-out" class="rsx-out" role="listbox"></div></div>'+
+      '<div class="rsx-try">Try: '+["token","agent","MCP","Claude","open weights","write an email"].map(function(t){
+        return '<button type="button" onclick="var i=document.getElementById(\'rsx-q\');i.value=\''+t+'\';rtfcResSearch(\''+t+'\');i.focus()">'+t+'</button>'; }).join("")+'</div>'+
+      '</div>';
 
-    h+='<div class="res-stats">'+
-      '<div class="rs-cell"><b>'+dir.length+'</b><span>labs with models on record</span></div>'+
-      '<div class="rs-cell"><b>'+nModels+'</b><span>models tracked</span></div>'+
-      '<div class="rs-cell"><b>'+extN+'</b><span>APIs, skills &amp; connectors</span></div>'+
-      '<div class="rs-cell"><b>'+DICT.length+'</b><span>terms defined</span></div>'+
-    '</div>';
+    h+='<div class="res-sec"><h2 class="res-h">I want to…</h2><div class="rdoors">'+
+      resDoor("/read/primer","◈","#8b7cf7","Start from zero","The free beginner's guide. What AI is, who builds it, how to use it tonight.","Free · six short acts")+
+      (surfOn("scoreboard")?resDoor("/scoreboard","▤","#5fd3a5","Pick the right model","Every major model's strength against its price, side by side.",sbScored+" models scored"):"")+
+      (surfOn("dictionary")?resDoor("/dictionary","✎","#7cc4ff","Understand a word","Token, agent, hallucination. Each one explained like a person would.",DICT.length+" terms"):"")+
+      (surfOn("extensions")?resDoor("/extensions","⌘","#f5c86b","Find a tool or API","APIs, connectors, agent kits and local runtimes, sorted and searchable.",extN+" tools"):"")+
+      resDoor("/prompts","✦","#f7a07c","Copy a prompt that works","Ready-made prompts for real jobs. Paste and go.",prN+" prompts")+
+      resDoor("/guides","▶","#ff7ab8","Learn it step by step","Plain-English walk-throughs, from choosing a plan to doing the work.",GUIDES.length+" guides")+
+      '</div></div>';
 
-    var knowTiles=""+
-      (surfOn("labs")?resTile("/labs","⬡","Directory",surfLabel("labs",'The labs and their models'),
-        "Who builds what, grouped the way the field actually splits, with the independent index score where one exists and a route into every dossier.",
-        "Open the directory",dir.length+" labs"):"")+
-      (surfOn("scoreboard")?resTile("/scoreboard","▤","Rankings",surfLabel("scoreboard",'The Scoreboard'),
-        "Model strength against model price, side by side, with the efficient frontier drawn. Scores move only when independent benchmarks move.",
-        "Open the Scoreboard",sbScored+" scored"):"")+
-      (surfOn("dictionary")?resTile("/dictionary","✎","Vocabulary",surfLabel("dictionary",'The AI Dictionary'),
-        "Token, agent, hallucination, mixture-of-experts and the rest, each explained the way a person would explain it.",
-        "Open the dictionary",DICT.length+" terms"):"");
-    if(knowTiles) h+='<div class="kicker" style="margin-top:26px"><span class="dotc" style="background:var(--accent2)"></span>Know the field</div>'+
-      '<div class="res-tiles">'+knowTiles+'</div>';
+    var newest=GUIDES.slice().sort(function(a,b){ return new Date(b.publishedAt||0)-new Date(a.publishedAt||0); }).slice(0,4);
+    if(newest.length) h+='<div class="res-sec"><h2 class="res-h">Newest guides <a href="/guides">See all '+GUIDES.length+' →</a></h2><div class="rguides">'+
+      newest.map(function(g){ return '<a class="rguide" href="/article/'+escAttr(g.slug)+'">'+
+        (g.image?'<span class="rguide-img" style="background-image:url(\''+safeCssUrl(g.image)+'\')"></span>':'')+
+        '<b>'+esc(g.title)+'</b><span>'+esc(clipWords(g.dek,105))+'</span></a>'; }).join("")+'</div></div>';
+
+    h+='<div class="res-sec"><h2 class="res-h">Everything we keep</h2><div class="res-tiles res-tiles5">'+
+      (surfOn("labs")?resTile("/labs","⬡","Who builds AI",surfLabel("labs",'Labs and their models'),"Every lab, what it has shipped, and a full dossier on each.","Open the directory",dir.length+" labs · "+nModels+" models"):"")+
+      (surfOn("scoreboard")?resTile("/scoreboard","▤","Compare",surfLabel("scoreboard",'The Scoreboard'),"Model strength against price, with the best-value line drawn.","Open the Scoreboard",sbScored+" scored"):"")+
+      (surfOn("dictionary")?resTile("/dictionary","✎","Look up",surfLabel("dictionary",'The AI Dictionary'),"The words in every AI headline, explained without jargon.","Open the dictionary",DICT.length+" terms"):"")+
+      (surfOn("extensions")?resTile("/extensions","⌘","Build",surfLabel("extensions",'AI Extensions'),"APIs, skills, connectors, MCP servers and agent frameworks, with primary sources.","Open the list",extN+" entries"):"")+
+      resTile("/prompts","✦","Copy &amp; use",'The Prompt Library',"Prompts written to be pasted as-is. Take one, or download them all.","Open the library",prN+" prompts")+
+      resTile("/guides","▶","Learn",'Guides',"How to pick a model, what the pricing means, and where the sharp edges are.","Browse the guides",GUIDES.length+" guides")+
+      resTile("/podcasts","◉","Listen",'Podcasts',"The shows worth your commute, from daily rundowns to deep technical talk.","See the shows",podN?(podN+" shows"):null)+
+      (surfOn("grid")?resTile("/grid","⌗","Infrastructure",surfLabel("grid",'The Grid'),"The giant AI data centers: who runs each one and who it is built for.","Open the map",gridN+" sites"):"")+
+      resTile("/claims","◍","Fact-check",'The Claims Ledger',"Open questions from our stories, and what happened when the answer arrived.","Open the ledger",null)+
+      resTile("/wallpapers","◫","Free download",'Wallpapers',"Turn any cover we have run into a phone wallpaper, in your browser.","Make a wallpaper",null)+
+      '</div></div>';
 
     h+=sponsorSlotHTML("resources");
-    h+='<div class="kicker" style="margin-top:26px"><span class="dotc" style="background:var(--accent)"></span>Build with it</div>'+
-      '<div class="res-tiles">'+
-      (surfOn("extensions")?resTile("/extensions","⌘","Encyclopedia",surfLabel("extensions",'AI Extensions'),
-        "Every API, skill, connector, MCP server hub, agent framework and local runtime worth knowing — categorized, searchable, primary sources only.",
-        "Open "+surfLabel("extensions","AI Extensions"),extN+" entries"):"")+
-      resTile("/prompts","✦","Copy &amp; use",'The Prompt Library',
-        "Prompts that do a specific job, written to be pasted cold and used as-is. Copy one, or take the whole library as a markdown file.",
-        "Open the library",(window.RTFC_PROMPTS||[]).reduce(function(m,c){return m+(c.items||[]).length;},0)+" prompts")+
-      resTile("/guides","▶","Hands-on",'Guides',
-        "Plain-English walk-throughs: how to pick a model for a job, what the pricing actually means, and where the sharp edges are.",
-        "Browse the guides",GUIDES.length+" guides")+
-      resTile("/wallpapers","◫","Make",'Wallpapers',
-        "Turn any cover we have run into a phone wallpaper, sized and marked, in your browser. Free, no account.",
-        "Make a wallpaper",null)+
-      '</div>';
-
-    h+='<div class="kicker" style="margin-top:26px"><span class="dotc" style="background:var(--gold,var(--accent2))"></span>Follow the field</div>'+
-      '<div class="res-tiles">'+
-      (surfOn("grid")?resTile("/grid","⌗","Infrastructure",surfLabel("grid",'The Grid'),
-        "The named frontier-AI megasites: who operates each, who the tenant is, and how sure we are — reconfirmed daily.",
-        "Open "+surfLabel("grid","The Grid"),gridN+(gridNewN?(" · "+gridNewN+" new"):"")):"")+
-      resTile("/podcasts","◉","Listening",'Podcasts',
-        "The shows that consistently deliver signal, from daily news rundowns to deep technical conversations.",
-        "See the shows",podN?(podN+" shows"):null)+
-      resTile("/claims","◍","Trust",'The Claims Ledger',
-        "Every open question our stories named, the exact document that would settle each one, and what happened when it arrived.",
-        "Open the ledger",null)+
-      '</div>';
-
-    /* Start-from-zero reading and the newsroom's own feeds stay ON the hub:
-       they are two links each, not pages. Everything with real depth got one. */
-    h+='<div class="kicker" style="margin-top:26px"><span class="dotc" style="background:var(--accent)"></span>Start from zero</div>'+
-      '<div class="res-tiles">'+
-      resTile("/read/primer","◈","Primer",'Start from zero',
-        "The long read that assumes nothing: what these systems are, who builds them, and why the money moves the way it does.",
-        "Read The Primer",null)+
-      resTile("/read/how-models-are-made","⌬","Deep dive",'How The Models Are Made',
-        "Pretraining to reasoning models, the economics behind it, every lab's strategy compared, and an honest ledger of proven vs. contested.",
-        "Read the issue",null)+
-      resTile("/usage","▥","Transparency",'What this newsroom costs',
-        "Every token and dollar this publication spends, itemised by story, model and task — including what we could not meter.",
-        "Open the ledger",null)+
-      '</div>';
-
-    h+='<p class="rm-cap" style="margin-top:24px">Something missing or wrong on any of these? <a href="/contact" style="color:var(--accent2)">Tell the newsroom</a> — a stale reference entry is treated like a correction.</p>';
+    h+='<p class="rm-cap" style="margin-top:22px">Something missing or wrong? <a href="/contact" style="color:var(--accent2)">Tell the newsroom</a>. A stale entry is treated like a correction.</p>';
     return h+'</div>';
   }
 
@@ -8403,6 +8427,7 @@
     var jump=(parts[0]==="article"&&parts[2])?parts[2]:null;
     if(jump){ var tgt=document.getElementById(jump); if(tgt){ tgt.scrollIntoView({behavior:"smooth",block:"start"}); return; } }
     window.scrollTo(0,0);
+    try{ prefillSearch(); }catch(e){}
     wireReader();
     if(typeof apRender==="function") apRender();
     if(window.__tickEdition) window.__tickEdition();
