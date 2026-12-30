@@ -7221,12 +7221,15 @@
       // are pre-cut to exactly 3:4 (see the fold-chop step), so each fills its page as a plain
       // cover image — no CSS scaling, no distortion. Continuous when read in the fold's axis.
       var base=safeCssUrl((pg.image||"").replace(/\.jpg$/i,""));
+      // Gatefold art is re-cut in place when it is regenerated; browsers keep
+      // /assets/img for 4 hours, so tag it with this build (2026-12-30).
+      var fv=(/[?&]b=([0-9a-f]+)/.exec((document.querySelector('script[src*="app.js"]')||{}).src||"")||[])[1]||"";
       var cap='<div class="mfold-cap">'+(pg.kicker?'<span class="mfold-kick">'+esc(pg.kicker)+'</span>':'')+
         (pg.title?'<h2 class="mfold-title">'+esc(pg.title)+'</h2>':'')+
         (pg.cap?'<p class="mfold-sub">'+esc(pg.cap)+'</p>':'')+'</div>';
       var scrim='linear-gradient(0deg,rgba(6,4,13,.82),rgba(6,4,13,0) 46%)';
-      var A='<div class="mpage mfoldhalf" style="background-image:'+scrim+',url(\''+base+'-1.jpg\');background-size:100% 100%,cover;background-position:center">'+cap+'</div>';
-      var B='<div class="mpage mfoldhalf" style="background:url(\''+base+'-2.jpg\') center/cover"></div>';
+      var A='<div class="mpage mfoldhalf" style="background-image:'+scrim+',url(\''+base+'-1.jpg'+(fv?'?v='+fv:'')+'\');background-size:100% 100%,cover;background-position:center">'+cap+'</div>';
+      var B='<div class="mpage mfoldhalf" style="background:url(\''+base+'-2.jpg'+(fv?'?v='+fv:'')+'\') center/cover"></div>';
       return A+B;
     }
     if(pg.kind==="text"&&(pg.layout||"").indexOf("runover")===0){ return featureText(pg,folio); } // runovers may carry no image — never let them fall to the plain-title branch
