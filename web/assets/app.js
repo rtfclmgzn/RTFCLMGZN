@@ -1020,7 +1020,7 @@
     }
     var ub=costBasis();
     slides.push({k:"The running bill",body:'<b class="wr-big">'+money(ub.cost)+'</b><span class="wr-sub">'+
-      (ub.unmetered?('metered compute · '+ub.unmetered+' runs still unmetered'):'total compute, run to date — every penny public')+'</span>',href:"/usage"});
+      (ub.unmetered?('metered compute · '+(ub.after?(ub.after+' recent runs unmetered'):(ub.unmetered+' early runs unmetered')):'total compute, run to date — every penny public')+'</span>',href:"/usage"});
     var gf=(GRID.facilities||[]).slice().sort(function(a,b){return String(b.addedAt||"").localeCompare(String(a.addedAt||""));})[0];
     if(gf&&surfOn("grid")) slides.push({k:"Newest on The Grid",body:'<b class="wr-big">'+esc(gf.name)+'</b><span class="wr-sub">'+esc(gf.place)+' · '+esc(gf.status)+'</span>',href:"/grid"});
     return slides;
@@ -3120,7 +3120,11 @@
      count of unmetered runs appears with it. Structural test, not a trusted
      field: a row counts as metered only if it actually carries usage. */
   function isUnmetered(r){ return !((r.input_tokens||0)>0 || (r.output_tokens||0)>0 || (r.images||0)>0); }
-  function unmeteredRuns(){ return USAGE.filter(isUnmetered); }
+  /* A run that failed or was skipped before the agent started (the Oct-Dec
+     login outage logged ~500 of these) used no compute: it is not "unmetered",
+     it is nothing, and the guard skips it the same way (2026-12-30). */
+  function isDeadRun(r){ return r.outcome==="failed"||r.outcome==="cancelled"||r.outcome==="skipped"; }
+  function unmeteredRuns(){ return USAGE.filter(function(r){ return isUnmetered(r) && !isDeadRun(r); }); }
   function costBasis(){
     var live=liveUsage(), s=sumRecs(live), un=unmeteredRuns();
     // The cutover is a fact in engine.config.json, not a date typed into prose.
@@ -3129,9 +3133,16 @@
     // it is not history, it is a live fault, and the page must say which it is.
     var cutISO=((ENGINE.cadence||{}).ledger_measured_since)||"";
     var cut=cutISO?new Date(cutISO).getTime():NaN;
-    var before=0, after=0;
-    un.forEach(function(r){ var t=new Date(r.ts).getTime(); if(!isNaN(cut) && t>=cut) after++; else before++; });
-    return { cost:s.cost, sum:s, unmetered:un.length, before:before, after:after, cut:cutISO, total:USAGE.length };
+    // Same rule as site_guard.py's ledger check: rows before its hand-review
+    // date (LEDGER_ACK_BEFORE) are reviewed history, and agent-written
+    // "estimated" notes are not harness rows. Only what the guard would flag
+    // is called a live fault here, so the page and the guard never disagree.
+    var ACK=Date.parse("2026-10-17T04:00:00Z"), before=0, after=0;
+    un.forEach(function(r){ var t=new Date(r.ts).getTime();
+      var fault=!isNaN(cut) && t>=cut && t>=ACK && !(r.measured && r.measured!=="metered" && r.measured!=="unmetered") && !(!r.run && r.measured==="estimated");
+      if(fault) after++; else before++; });
+    var dead=USAGE.filter(function(r){ return isUnmetered(r) && isDeadRun(r); }).length;
+    return { cost:s.cost, sum:s, unmetered:un.length, before:before, after:after, dead:dead, cut:cutISO, total:USAGE.length-dead };
   }
   function viewUsage(){
     var now=new Date();
@@ -3163,7 +3174,8 @@
       (basis.unmetered?('<br><b style="color:var(--gate,#e0564d)">'+basis.unmetered+' of '+basis.total+' logged runs carry no token figures</b> and are therefore <b>not</b> in that total. They are not free \u2014 their usage was never read, so counting them as $0 would be a lie the other way. '+
         (basis.cut?('Since <b>'+esc(basis.cut.slice(0,10))+'</b> the ledger has one writer: the workflow measures each finished run\u2019s transcript and writes the row itself; agents no longer write rows at all. '+
           (basis.after?('<b style="color:var(--gate,#e0564d)">'+basis.after+' unmetered '+(basis.after===1?'row is':'rows are')+' dated after that cutover \u2014 that is a live fault in the measurement, not history, and the site guard reports it.</b>'):
-                       ('All '+basis.before+' unmetered rows are from before that cutover; none since. That history stays labelled unmetered, permanently and on purpose.'))):'')):'')+'</div></div>';
+                       ('All '+basis.before+' unmetered rows are reviewed history from before the measurement was fixed; none since. That history stays labelled unmetered, permanently and on purpose.'))):'')):'')+
+      (basis.dead?('<br><span class="adm-mut">'+fmtNum(basis.dead)+' further runs stopped before the agent started (most during the October–December sign-in outage), so they used no compute and are not counted.</span>'):'')+'</div></div>';
 
     // stat row
     h+='<div class="ustats">'+
