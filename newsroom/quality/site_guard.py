@@ -529,6 +529,12 @@ def repair_ledger_ids(fix: bool) -> None:
     io.open(p, "w", encoding="utf-8", newline="").write("".join(out))
 
 
+# Data globals app.js fetches on demand rather than through an index.html tag.
+# Both the check and the auto-repair below must honour this one list (the repair
+# once re-added the 2.7 MB social-posts.js tag minutes after it was made lazy).
+LAZY_GLOBALS = {"RTFC_WORLDMAP", "RTFC_SOCIAL_POSTS"}
+
+
 def repair_missing_script_tags(fix: bool) -> None:
     """Load any data file whose global the app reads and index.html forgot.
 
@@ -569,7 +575,7 @@ def repair_missing_script_tags(fix: bool) -> None:
             pass
     missing = sorted({on_disk[g] for g in
                       set(re.findall(r"window\.(RTFC_[A-Z_0-9]+)", app))
-                      - loaded - {"RTFC_WORLDMAP"} if g in on_disk})
+                      - loaded - LAZY_GLOBALS if g in on_disk})
     if not missing or not fix:
         return
     anchor = None
@@ -1075,7 +1081,7 @@ def check_scripts_and_globals():
     # deliberately lazy-loaded by the map code; everything else must be shipped.
     # RTFC_SOCIAL_POSTS (2.7 MB) is fetched on demand by loadSocial() since
     # 2026-12-30; the article foot and /admin fill in once it arrives.
-    lazy = {"RTFC_WORLDMAP", "RTFC_SOCIAL_POSTS"}
+    lazy = LAZY_GLOBALS
     on_disk = {}
     for p in sorted(DATA.glob("*.js")):
         try:
