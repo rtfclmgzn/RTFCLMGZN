@@ -463,7 +463,9 @@ def check_js_syntax():
              "unchecked by this pass.")
         return
     checked = 0
-    for p in sorted(DATA.glob("*.js")):
+    # app.js too (2026-12-30): a one-character typo in it was pushed live
+    # because only web/data/ was parsed here. A broken app.js blanks every page.
+    for p in [WEB / "assets" / "app.js"] + sorted(DATA.glob("*.js")):
         checked += 1
         try:
             result = subprocess.run(["node", "--check", str(p)],
