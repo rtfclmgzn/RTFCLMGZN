@@ -5557,3 +5557,29 @@ html{scrollbar-gutter:stable}
 .adm-chart-x{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:5px}
 .adm-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 @media (max-width:700px){ .adm-cols{grid-template-columns:1fr} }
+
+
+/* ============ V30 · founder 2026-12-30: no rivers of white space ============ */
+/* The V20/V29 "distribute to fill" rules spread a handful of rows top-to-bottom with
+   huge gaps. Rows now sit together and GROW; fitSheets() (app.js) then scales the
+   words up until the block fills the sheet. */
+.mpage.hasband .ip-tl,.mpage.hasband .mlist,.mpage.hasband .mtoc,.mpage.light .mlist{ justify-content:flex-start !important; gap:1.6% !important; }
+.mpage.hasband .ip-tl>.tl-row,.mpage.hasband .mlist>.ml-item,.mpage.light .mlist>.ml-item,.mpage.hasband .mtoc>.mtoc-row{ flex:1 1 auto; display:flex; align-items:center; min-height:0; }
+.mpage.hasband .mgloss,.mpage.light .mgloss{ align-content:stretch !important; row-gap:1.6% !important; }
+.mgloss>.mg-item{ display:flex; flex-direction:column; justify-content:center; }
+/* bold INSIDE a definition is emphasis, not a second heading on its own line */
+.mg-item span b,.ml-item div>span b,.tl-t b,.mplayer p b{ display:inline !important; font-size:inherit !important; font-family:inherit !important; line-height:inherit !important; letter-spacing:inherit !important; margin:0 !important; }
+/* band pages: the heading starts right under the band art, not a fifth of the way down
+   (padding:% is measured against the WIDTH of the reader track, which put it at ~27%) */
+.mpage.light.hasband{ padding-top:0 !important; }
+.mpage.light.hasband>.ip-kicker,
+.mpage.light.hasband>.mp-title:not(.ip-kicker + .mp-title){ margin-top:20.5cqh !important; }
+/* runover sheets with no spot image: text flows across BOTH columns */
+.tp-runover .tp-ro-cols:last-child{ column-fill:balance !important; }
+
+/* bignum (%%40%%|of runs%%) inside a list/glossary definition reads inline */
+.ml-item .bignum,.mg-item .bignum,.tl-t .bignum{ display:inline !important; }
+.ml-item .bignum b,.mg-item .bignum b,.tl-t .bignum b{ display:inline !important; font-size:1.15em !important; }
+.ml-item .bignum i,.mg-item .bignum i,.tl-t .bignum i{ display:inline !important; font-size:1em !important; margin-left:.25em; }
+/* auto pull quote on short runover sheets */
+.tp-runover .tp-ro-pull-auto{ font-size:2.1cqh; padding:7% 4%; margin:4% 0 2%; }

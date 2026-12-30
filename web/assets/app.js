@@ -592,7 +592,7 @@
     for(var j=0;j<GUIDES.length;j++) if(GUIDES[j].slug===slug) return GUIDES[j];
     return null;
   }
-  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
   /* esc() leaves ' alone, which is fine inside a double-quoted attribute but NOT
      inside the single-quoted CSS url('...') and background-image values this file
      builds by hand. escAttr() is the strict variant: use it for anything that ends
@@ -6934,7 +6934,7 @@
       var fhead='<tr>'+pg.cols.map(function(c){return '<th>'+esc(c)+'</th>';}).join("")+'</tr>';
       var frows=pg.rows.map(function(r){
         var scoreCell = r.score!=null ? '<td class="fo-s">'+esc(String(r.score))+'</td>' : '';
-        return '<tr><td class="fo-m">'+esc(r.m)+'</td><td>'+esc(r.a)+'</td><td>'+esc(r.b)+'</td>'+scoreCell+'<td class="fo-p">'+esc(r.c)+'</td></tr>';
+        return '<tr><td class="fo-m">'+esc(r.m)+'</td><td>'+esc(r.a)+'</td><td>'+esc(r.b)+'</td>'+scoreCell+(r.c!=null&&r.c!==""?'<td class="fo-p">'+esc(r.c)+'</td>':'')+'</tr>';
       }).join("");
       return '<div class="mpage light hasband">'+folio+band("faceoff")+
         (pg.kicker?'<div class="ip-kicker" style="color:var(--accent)">'+esc(pg.kicker)+'</div>':'')+
@@ -7167,8 +7167,55 @@
       '</div></div>';
     return h;
   }
+  /* SHEET FIT (founder, 2026-12-30: "so much white space"). A structured or runover
+     sheet whose copy is short used to spread a few rows top-to-bottom, or leave a
+     column empty. After render, each content block's items are scaled up (CSS zoom)
+     to the largest size that still fits the sheet, so the words fill the page instead
+     of the gaps. Never scales down; capped so two items don't become posters. */
+  function fitSheets(root){
+    var SEL=".tp-ro-cols,.mlist,.mgloss,.ip-tl,.mplayers,.mtoc,.l-band .mp-body";
+    function fitBlock(el,cap){
+      var kids=[].slice.call(el.children); if(!kids.length||!el.clientHeight) return 1;
+      function set(z){ kids.forEach(function(k){ k.style.zoom=z===1?"":String(z); }); }
+      function over(){ return el.scrollHeight>el.clientHeight+1||el.scrollWidth>el.clientWidth+1; }
+      set(1); if(over()) return 1;
+      var lo=1,hi=cap;
+      for(var i=0;i<7;i++){ var m=(lo+hi)/2; set(m); if(over()) hi=m; else lo=m; }
+      lo=lo>1.02?Math.floor(lo*100)/100:1; set(lo); return lo;
+    }
+    function slack(el){   // empty height left under the content, as a share of the sheet
+      var b=el.getBoundingClientRect(), bot=b.top;
+      [].forEach.call(el.querySelectorAll("p,li,.tp-ro-pull,.ml-item,.mg-item,.tl-row,.mplayer,.mtoc-row"),function(x){
+        [].forEach.call(x.getClientRects(),function(r){ if(r.bottom>bot) bot=r.bottom; }); });
+      var pg=el.closest(".mpage"); return (b.bottom-bot)/((pg&&pg.clientHeight)||1);
+    }
+    [].forEach.call(root.querySelectorAll(".mpage"),function(pg){
+      [].forEach.call(pg.querySelectorAll(SEL),function(el){
+        var ro=el.classList.contains("tp-ro-cols");
+        // body copy stays close to the issue's type size; lists can lift more
+        fitBlock(el, ro||el.classList.contains("mp-body") ? 1.28 : 1.45);
+        // A short continuation still leaves a hole: lift its own highlighted line
+        // into a pull quote, the way a magazine fills a short column.
+        if(ro && !el.querySelector(".tp-ro-pull") && slack(el)>0.12){
+          var mk=el.querySelector("mark.mk")||el.querySelector("b");
+          var txt=mk&&mk.textContent.trim();
+          if(txt&&txt.length>40){
+            var q=document.createElement("div"); q.className="tp-ro-pull tp-ro-pull-auto"; q.textContent=txt;
+            el.appendChild(q);
+            if(el.scrollWidth>el.clientWidth+1||el.scrollHeight>el.clientHeight+1) el.removeChild(q);
+          }
+        }
+        if((ro||el.classList.contains("mp-body")) && slack(el)>0.08) fitBlock(el,1.6);   // still short: set the copy at book size
+      });
+    });
+  }
+  var FIT_T=0;
+  function fitSoon(tr){ clearTimeout(FIT_T); FIT_T=setTimeout(function(){ try{ fitSheets(tr); }catch(e){} },60); }
+  window.addEventListener("resize",function(){ var t=document.getElementById("mtrack"); if(t) fitSoon(t); });
   function wireReader(){
     var tr=document.getElementById("mtrack"); if(!tr) return;
+    fitSoon(tr);
+    if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){ fitSoon(tr); });
     function isHoriz(){ return true; } // fixed-sheet reader is always a horizontal filmstrip
     function pageStep(){ var pg=tr.querySelector(".mpage"); return pg?pg.offsetWidth+18:600; }
     // Page-turn engine: one clean glide per intent; snap can never fight it.
