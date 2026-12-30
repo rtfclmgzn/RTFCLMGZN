@@ -56,6 +56,7 @@ const CATALOG = {
   "issue-002": { access: "plus", kv: true },   // "The Reckoning" — August 2026
   "issue-003": { access: "plus", kv: true },   // 2026-09
   "issue-004": { access: "plus", kv: true },   // 2026-10
+  "issue-005": { access: "plus", kv: true },   // 2026-11
   primer: { access: "free", bundled: primer },
 };
 
