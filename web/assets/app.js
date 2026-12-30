@@ -1020,7 +1020,7 @@
     }
     var ub=costBasis();
     slides.push({k:"The running bill",body:'<b class="wr-big">'+money(ub.cost)+'</b><span class="wr-sub">'+
-      (ub.unmetered?('metered compute · '+(ub.after?(ub.after+' recent runs unmetered'):(ub.unmetered+' early runs unmetered')):'total compute, run to date — every penny public')+'</span>',href:"/usage"});
+      (ub.unmetered?('metered compute · '+(ub.after?(ub.after+' recent runs unmetered'):(ub.unmetered+' early runs unmetered'))):'total compute, run to date — every penny public')+'</span>',href:"/usage"});
     var gf=(GRID.facilities||[]).slice().sort(function(a,b){return String(b.addedAt||"").localeCompare(String(a.addedAt||""));})[0];
     if(gf&&surfOn("grid")) slides.push({k:"Newest on The Grid",body:'<b class="wr-big">'+esc(gf.name)+'</b><span class="wr-sub">'+esc(gf.place)+' · '+esc(gf.status)+'</span>',href:"/grid"});
     return slides;
