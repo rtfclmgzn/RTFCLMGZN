@@ -614,7 +614,7 @@
      missing index file degrades to the old behaviour, never to a broken page. */
   var FULL={state:window.RTFC_NEWSROOM_LITE?"lite":"full", cbs:[]};
   function mergeFull(list){
-    var byId={}; ARTICLES.forEach(function(a){ if(a&&a.id) byId[a.id]=a; });
+    var byId={}; ARTICLES.concat(GUIDES).forEach(function(a){ if(a&&a.id) byId[a.id]=a; });
     var added=false;
     (list||[]).forEach(function(r){
       if(!r||!r.id) return;
@@ -634,7 +634,25 @@
     var ix=document.querySelector('script[src*="newsroom-index.js"]'), bm=ix&&/[?&]b=([0-9a-f]+)/.exec(ix.getAttribute("src")||"");
     sc.src="/data/newsroom-articles.js"+(bm?("?b="+bm[1]):("?t="+Date.now()));
     function done(){ FULL.state="full"; var q=FULL.cbs; FULL.cbs=[]; q.forEach(function(f){ try{ f(); }catch(e){} }); }
-    sc.onload=function(){ mergeFull(window.RTFC_NEWSROOM_ARTICLES); BZ_COVER=null; done(); };
+    var pend=1+(window.RTFC_GUIDES_LITE?1:0);
+    function one(){ if(--pend===0) done(); }
+    sc.onload=function(){ mergeFull(window.RTFC_NEWSROOM_ARTICLES); BZ_COVER=null; one(); };
+    sc.onerror=one;
+    document.head.appendChild(sc);
+    if(window.RTFC_GUIDES_LITE) loadFullGuides(one);
+  }
+  /* Guides get the same split (gen_lite_data.py): guides-index.js on every page,
+     /data/g/<slug>.json when one opens, the full guides.js as the fallback. */
+  var GFULL={state:window.RTFC_GUIDES_LITE?"lite":"full", cbs:[]};
+  function loadFullGuides(cb){
+    if(GFULL.state==="full"){ if(cb) cb(); return; }
+    if(cb) GFULL.cbs.push(cb);
+    if(GFULL.state==="loading") return;
+    GFULL.state="loading";
+    var ix=document.querySelector('script[src*="newsroom-index.js"]'), bm=ix&&/[?&]b=([0-9a-f]+)/.exec(ix.getAttribute("src")||"");
+    var sc=document.createElement("script"); sc.src="/data/guides.js"+(bm?("?b="+bm[1]):("?t="+Date.now()));
+    function done(){ GFULL.state="full"; var q=GFULL.cbs; GFULL.cbs=[]; q.forEach(function(f){ try{ f(); }catch(e){} }); }
+    sc.onload=function(){ mergeFull(window.RTFC_GUIDES); done(); };
     sc.onerror=done;
     document.head.appendChild(sc);
   }
@@ -644,13 +662,14 @@
     if(ONE_REQ[a.slug]){ ONE_REQ[a.slug].push(cb); return; }
     ONE_REQ[a.slug]=[cb];
     function finish(){ var q=ONE_REQ[a.slug]||[]; delete ONE_REQ[a.slug]; q.forEach(function(f){ try{ f&&f(); }catch(e){} }); }
-    if(typeof fetch!=="function"){ loadFullStore(finish); return; }
-    fetch("/data/a/"+encodeURIComponent(a.slug)+".json",{credentials:"same-origin"})
+    var guide=GUIDES.indexOf(a)>=0, fallback=guide?loadFullGuides:loadFullStore;
+    if(typeof fetch!=="function"){ fallback(finish); return; }
+    fetch("/data/"+(guide?"g":"a")+"/"+encodeURIComponent(a.slug)+".json",{credentials:"same-origin"})
       .then(function(r){ if(!r.ok) throw new Error("article "+r.status); return r.json(); })
       .then(function(rec){ mergeFull([rec]); finish(); })
-      .catch(function(){ loadFullStore(finish); });
+      .catch(function(){ fallback(finish); });
   }
-  function needsFullStore(){ return FULL.state!=="full"; }
+  function needsFullStore(){ return FULL.state!=="full" || GFULL.state!=="full"; }
   function prefetchNewest(){
     if(FULL.state==="full") return;
     ARTICLES.slice(0,7).forEach(function(a){ if(a.__lite) loadOne(a,null); });
@@ -7572,6 +7591,17 @@
     document.body.removeChild(a); setTimeout(function(){URL.revokeObjectURL(url);},1000);
   }
   window.rtfcExport=function(fmt){
+    /* usage-lite.js drops old run descriptions (gen_lite_data.py); an export is
+       the full record, so it loads the two real ledger files first. */
+    if(window.RTFC_USAGE_LITE){
+      var bm=/[?&]b=([0-9a-f]+)/.exec((document.querySelector('script[src*="usage-lite.js"]')||{getAttribute:function(){return "";}}).getAttribute("src")||""), q=bm?("?b="+bm[1]):"";
+      var s1=document.createElement("script"); s1.src="/data/usage-log.js"+q;
+      s1.onload=function(){ var s2=document.createElement("script"); s2.src="/data/usage-log-current.js"+q;
+        s2.onload=function(){ if(window.RTFC_USAGE_LOG&&window.RTFC_USAGE_LOG.length>=USAGE.length){ USAGE=window.RTFC_USAGE_LOG; window.RTFC_USAGE_LITE=false; } window.rtfcExport(fmt); };
+        s2.onerror=function(){ window.RTFC_USAGE_LITE=false; window.rtfcExport(fmt); };
+        document.head.appendChild(s2); };
+      s1.onerror=s1.onload; delete window.RTFC_USAGE_LOG; document.head.appendChild(s1); return;
+    }
     if(fmt==="json"){
       var out={generated:new Date().toISOString(),cost_config:COST,records:USAGE.map(function(r){var c={};for(var k in r)c[k]=r[k];c.compute_cost_usd=+recCost(r).toFixed(6);c.total_tokens=recTokens(r);return c;})};
       download("rtfclmgzn-usage.json",JSON.stringify(out,null,2),"application/json"); return;

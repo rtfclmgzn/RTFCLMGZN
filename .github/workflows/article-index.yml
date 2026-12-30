@@ -6,11 +6,11 @@ name: Article Index
 # as a safety net. Does nothing when the index is already fresh.
 on:
   workflow_run:
-    workflows: ["Newsroom Cycle", "Breaking Scan", "Pulse Scan", "Weekly Evolution", "Repair Covers", "Resources Refresh"]
+    workflows: ["Newsroom Cycle", "Breaking Scan", "Pulse Scan", "Weekly Evolution", "Repair Covers", "Resources Refresh", "Magazine Pipeline", "Site Guard"]
     types: [completed]
   push:
     branches: [main]
-    paths: ["web/data/newsroom-articles.js", "web/data/companies.js", "newsroom/runner/gen_article_index.py"]
+    paths: ["web/data/newsroom-articles.js", "web/data/companies.js", "web/data/guides.js", "newsroom/runner/gen_article_index.py", "newsroom/runner/gen_lite_data.py"]
   schedule:
     - cron: "11,41 * * * *"
   workflow_dispatch:
@@ -33,10 +33,11 @@ jobs:
       - name: Rebuild if stale
         id: gen
         run: |
-          if python3 newsroom/runner/gen_article_index.py --check && git diff --quiet -- web/assets/img; then
+          if python3 newsroom/runner/gen_article_index.py --check && python3 newsroom/runner/gen_lite_data.py --check && git diff --quiet -- web/assets/img; then
             echo "fresh=true" >> "$GITHUB_OUTPUT"
           else
             python3 newsroom/runner/gen_article_index.py
+            python3 newsroom/runner/gen_lite_data.py
             python3 ship_preflight.py bump
             rm -f .newb
             echo "fresh=false" >> "$GITHUB_OUTPUT"
@@ -47,7 +48,7 @@ jobs:
           git config user.name "rtfclmgzn-pipeline"
           git config user.email "rtfclmgzn-pipeline@users.noreply.github.com"
           git add -u
-          git add web/data/newsroom-index.js web/data/a web/index.html web/assets/img
+          git add web/data/newsroom-index.js web/data/a web/data/guides-index.js web/data/usage-lite.js web/data/g web/index.html web/assets/img
           git diff --cached --quiet && exit 0
           git commit -m "article index: rebuilt from the store; new images compressed"
           for i in 1 2 3 4; do
@@ -55,9 +56,9 @@ jobs:
             # the store moved again under us: rebuild on top of it and retry
             git rebase --abort 2>/dev/null || true
             git reset -q --hard origin/main
-            python3 newsroom/runner/compress_images.py && python3 newsroom/runner/gen_article_index.py && python3 ship_preflight.py bump && rm -f .newb
+            python3 newsroom/runner/compress_images.py && python3 newsroom/runner/gen_article_index.py && python3 newsroom/runner/gen_lite_data.py && python3 ship_preflight.py bump && rm -f .newb
             git add -u
-            git add web/data/newsroom-index.js web/data/a web/index.html web/assets/img
+            git add web/data/newsroom-index.js web/data/a web/data/guides-index.js web/data/usage-lite.js web/data/g web/index.html web/assets/img
             git diff --cached --quiet && exit 0
             git commit -q -m "article index: rebuilt from the store"
             sleep 8
