@@ -3069,6 +3069,20 @@ this order, and mark it done here.
    -- still zero articles under their format's component floor, archive
    backfill still complete.
 
+   PARTIAL, checked (2026-12-31T22:08:16Z cycle) -- re-checked before writing,
+   since this cycle's own required work (two new articles: a Frontier
+   synthesis on a Cornell Tech NeurIPS 2026 study measuring unsafe AI-agent
+   behavior after routine errors, and a Policy synthesis on Sen. Sanders and
+   Rep. Pallone separately asking six AI CEOs to testify once their
+   committees flip to Democratic control Jan. 3, 2027; plus the full
+   §4b/§4c/§4d passes) was already substantial. "what-AI-is" reads as a
+   complete, coherent explainer, not a thin stub (unchanged from the
+   2026-12-15T16:29:18Z finding), and converting it to a `runover` feature
+   remains the same structural-risk class earlier entries have correctly
+   deferred. No new structural edit forced. §3c this cycle: re-ran the
+   below-floor candidate search (step-1 one-liner) -- still zero articles
+   under their format's component floor, archive backfill still complete.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -4175,6 +4189,22 @@ hex-looking value silently produced an invalid buster (`44cc188489` from
 `43cc188489`) that happened to not collide this time but is not a real
 cache key. Worth a future pass to correct §5 step 1's own wording to point
 at `ship_preflight.py` instead of describing a manual bump.
+
+Status (2026-12-31T22:08:16Z cycle, re-check): same two blockers, re-verified
+directly rather than assumed. This cycle's own required work (two new
+articles: Cornell Tech NeurIPS agent-meltdown study, Sanders/Pallone
+congressional AI-CEO testimony requests; full §4b/§4c/§4d passes) was already
+the required work. `ALLOWED_PREFIXES` in `verify_publish_surface.py` still
+reads `("web/", "docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` absent, re-confirmed by reading the file directly), and
+`which wrangler` returns nothing on this runner (exit 1). No item worked.
+Ran `ship_preflight.py` for the §5 cache-buster step this cycle (per the
+entry directly above's own recommendation) rather than hand-editing the `?b=`
+value -- it recomputed a real content-hash buster cleanly. Same two next
+steps as every entry since 2026-08-30, still open. This entry and the §3e
+entry above are, again, being committed to a `newsroom/` path outside
+`ALLOWED_PREFIXES`, pushed as their own separate `runbook:`-prefixed commit
+after the article/data commit that already cleared the full §5 gate sequence.
 
 ### Standing rule for every FUTURE issue (effective immediately)
 
