@@ -8,13 +8,13 @@
    anything past. `sort` is an approximate ISO start for ordering only.
    ============================================================ */
 window.RTFC_EVENTS = {
-  updated: "2026-12-30",
-  checkedAt: "2026-12-30T23:59:00Z",
+  updated: "2026-12-31",
+  checkedAt: "2026-12-31T00:00:00Z",
   note: "Curated by the newsroom. Dates are approximate windows — confirm exact times on each official page.",
   items: [
-    { name:"CES 2027", org:"CTA", when:"Expected early Jan 2027", sort:"2027-01-06",
+    { name:"CES 2027", org:"CTA", when:"January 6-9, 2027", sort:"2027-01-06",
       type:"Expo", place:"Las Vegas", tag:"industry",
-      url:"https://www.ces.tech/", blurb:"Consumer tech's big stage — increasingly an AI-hardware showcase." },
+      status:"soon", url:"https://www.ces.tech/", blurb:"Consumer tech's big stage — increasingly an AI-hardware showcase." },
     { name:"NVIDIA GTC 2027", org:"NVIDIA", when:"Expected March 2027", sort:"2027-03-16",
       type:"Keynote", place:"San Jose + streamed", tag:"compute",
       url:"https://www.nvidia.com/gtc/", blurb:"Jensen Huang's keynote sets the compute agenda for the year." }
