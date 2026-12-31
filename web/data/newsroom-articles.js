@@ -139928,5 +139928,296 @@ window.RTFC_NEWSROOM_ARTICLES = [
    },
    "run": "autonomous Claude-runner cycle -- 2026-12-31T02:45:00Z"
   }
- }
+ },
+{
+ "id": "newsroom-claude-desktop-sift-tracker-plaintext-chat-titles",
+ "slug": "claude-desktop-sift-tracker-plaintext-chat-titles",
+ "title": "A Researcher Found a Second, Undisclosed Tracker in Claude Desktop -- Separate From the Test Anthropic Just Turned Off",
+ "dek": "Days after Anthropic disabled a device-scanning test on Claude Desktop, independent researcher David Bellamy published raw cache evidence that a different, longer-running integration -- the fraud-detection vendor Sift Science, loaded through a cloaked Anthropic subdomain -- received account IDs, device fingerprints, and the plaintext title of at least one private chat. A second researcher independently confirmed the cloaking technique. Anthropic has not commented on this specific finding.",
+ "persona": "samira-nasser",
+ "section": "Ethics",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "A researcher published cache evidence that Claude Desktop sends data to fraud vendor Sift Science.",
+  "The beacon he captured carried an account ID, device fingerprint, and one chat's plaintext title.",
+  "This integration predates and differs from the device-scan test Anthropic disabled December 27.",
+  "A second researcher independently confirmed the tracker uses domain-cloaking to look first-party.",
+  "Caveat: Anthropic has not addressed this specific claim; Sift is a disclosed, not secret, vendor."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether Anthropic comments on the specific chat-title claim",
+   "text": "Anthropic has confirmed Sift as a fraud-detection subprocessor in general terms for over a year. It has not yet addressed Bellamy's specific evidence that a chat title reached Sift in plaintext. A direct response naming what the beacon does and doesn't carry is the fact to watch for."
+  },
+  {
+   "label": "Whether ad- and tracker-blockers update for the cloaked domain",
+   "text": "CNAME cloaking exists specifically to dodge blocklists that work off third-party domain names. Whether privacy tools add s-cdn.anthropic.com's underlying target to their filter lists is a concrete, checkable next step -- not a matter of opinion."
+  },
+  {
+   "label": "Whether this becomes a second, separate transparency commitment",
+   "text": "Anthropic's post-Umber-Finch pledge to 'find ways to be more transparent' was about device-scanning tests, not standing third-party integrations. Watch whether the company treats Sift as covered by that promise or as a different question it hasn't addressed yet."
+  },
+  {
+   "label": "Whether other AI chat apps carry the same class of integration",
+   "text": "Sift, Arkose Labs, and similar fraud-detection vendors are standard across consumer software, including other AI assistants. Whether anyone checks ChatGPT, Gemini, or Copilot's own desktop apps for a comparable beacon is the next test of whether this is one company's exposure or an unexamined industry default."
+  }
+ ],
+ "sources": [
+  {
+   "label": "claude-sift-beacon-evidence (raw cache files, checksums, methodology)",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "outlet": "GitHub / David Bellamy",
+   "kind": "primary"
+  },
+  {
+   "label": "Anthropic Subprocessor List",
+   "url": "https://trust.anthropic.com/subprocessors",
+   "outlet": "Anthropic",
+   "kind": "official"
+  },
+  {
+   "label": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "outlet": "The Hacker News",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "\"I just found a third-party fraud tracker that Claude installed unknown to me\"",
+   "url": "https://x.com/DavidRBellamy/status/2138458339247833340",
+   "outlet": "X / David Bellamy",
+   "kind": "primary"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "Four days after [Anthropic](/company/anthropic) turned off a 12-day device-scanning test that ran on Claude Desktop from Dec. 15 to 27, a researcher published evidence of a different tracker -- one that was running long before that test started and is, as far as the public record shows, still running now. Independent researcher David Bellamy posted raw cache files from his own Mac showing Claude Desktop loading a beacon from `s-cdn.anthropic.com` that, he says, delivered his Claude account ID, a roughly 75-parameter device fingerprint, and the **plaintext title of one of his private chats** to Sift Science, a third-party fraud-detection vendor.",
+   "citation_urls": [
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "https://x.com/DavidRBellamy/status/2138458339247833340",
+    "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The mechanism is what makes this a different story from the one four days earlier, not a rerun of it. Bellamy's evidence shows the beacon domain is __CNAME-cloaked__: `s-cdn.anthropic.com` looks, to a browser and to most tracker-blockers, like Anthropic's own infrastructure, but the domain's DNS record actually points to `b-0.hexagon-cdn.com`, a hostname tied to Sift. The technique exists for one reason -- to make third-party traffic resolve as first-party, so that blocklists built around known tracker domains don't fire. Security researcher Lukasz Olejnik, working independently of Bellamy, reached the same conclusion: \"Claude is embedding a tracker, Sift, in the Claude Desktop app and on claude.ai,\" he said, adding that it \"loads and runs from an Anthropic web address, so blockers may miss\" it.",
+   "citation_urls": [
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+   ]
+  },
+  {
+   "type": "flow",
+   "flow": {
+    "title": "How the beacon reaches a fraud vendor without looking like one",
+    "steps": [
+     {
+      "actor": "Claude Desktop / claude.ai",
+      "what": "Loads a 1x1 tracking pixel from s-cdn.anthropic.com on page view and on chat rename"
+     },
+     {
+      "actor": "s-cdn.anthropic.com",
+      "what": "Resolves via a CNAME record to b-0.hexagon-cdn.com -- not disclosed in the visible domain name",
+      "hi": true
+     },
+     {
+      "actor": "hexagon-cdn.com",
+      "what": "Routes the request to Sift Science's collection servers, presenting a Sift TLS certificate"
+     },
+     {
+      "actor": "Sift Science",
+      "what": "Receives account/session IDs, ~75 device-fingerprint parameters, the chat URL, and the chat's page title"
+     }
+    ],
+    "source": "David Bellamy's published cache files and README (github.com/DavidBellamy/claude-sift-beacon-evidence)."
+   }
+  },
+  {
+   "type": "p",
+   "text": "What exactly the beacon carries matters more than the cloaking trick itself. Bellamy's repository includes two raw Chromium cache entries -- one a captured `HTTP/1.1 200` response for the tracking pixel, dated September 11, 2026; the other a cached copy of the tracker's own script, dated November 24 -- plus SHA-256 checksums so anyone can verify the files haven't been altered, and shell commands so a reader can check their own device's cache for the same pattern. The September file, he says, shows the beacon firing on a chat whose title referenced a personal health question, sent as plain text alongside the chat's internal UUID. He is explicit that the message body itself was not present in that beacon -- only the title -- and says he chose a relatively mild example rather than the most sensitive one he found.",
+   "citation_urls": [
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"Sift was sent my Claude account ID, a detailed hardware fingerprint of my Mac, specific chat URLs, and the plaintext titles of my private conversations.\" -- David Bellamy, on X",
+   "citation_urls": [
+    "https://x.com/DavidRBellamy/status/2138458339247833340"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "None of this means Anthropic hid its relationship with Sift. The opposite, in fact: Anthropic's own [subprocessor list](https://trust.anthropic.com/subprocessors) has named Sift for \"fraud and abuse detection,\" covering every Claude product except Claude for Government, as a matter of public record. The gap Bellamy's evidence points to isn't disclosure that a vendor exists -- it's the distance between a line in a legal subprocessor table and knowing, concretely, that the vendor's beacon fires on every chat you rename and carries that chat's title along with it.",
+   "citation_urls": [
+    "https://trust.anthropic.com/subprocessors",
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Two different Claude Desktop privacy stories, four days apart",
+    "columns": [
+     {
+      "label": "Umber Finch (disabled Dec. 27)",
+      "sub": "the device-scan test"
+     },
+     {
+      "label": "Sift beacon (still active)",
+      "sub": "this finding",
+      "hi": true
+     }
+    ],
+    "rows": [
+     {
+      "label": "What it is",
+      "values": [
+       "A temporary internal test on a subset of accounts",
+       "A standing third-party fraud-vendor integration"
+      ]
+     },
+     {
+      "label": "How long it ran",
+      "values": [
+       "12 days: Dec. 15-27, 2026",
+       "At least since Sept. 2026, per Bellamy's cache timestamps"
+      ]
+     },
+     {
+      "label": "Disclosed in advance?",
+      "values": [
+       "No -- found by a developer noticing system queries",
+       "Partially -- Sift was named on Anthropic's subprocessor list, but not the beacon's exact behavior"
+      ]
+     },
+     {
+      "label": "Anthropic's public response",
+      "values": [
+       "Disabled it, apologized, is deleting collected data",
+       "None specific to this claim as of publication"
+      ],
+      "note": "Anthropic has not confirmed or disputed Bellamy's findings"
+     }
+    ],
+    "source": "Anthropic's own Umber Finch statement (via CNBC/Storyboard18, Dec. 27-29) and Anthropic's Subprocessor List, compared against David Bellamy's cache evidence."
+   }
+  },
+  {
+   "type": "p",
+   "text": "The two episodes are easy to conflate because they share a shape -- an outside researcher finds something Claude Desktop does to a user's device or data that wasn't spelled out anywhere a typical reader would see it -- and because they're separated by less than a week. But they are not the same system, and treating this as \"another Umber Finch\" would overstate what's confirmed while understating what's actually new here: a tracker that, per Bellamy and Olejnik's independent technical readings, was built specifically to avoid the kind of detection that caught Umber Finch in the first place.",
+   "citation_urls": [
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+   ]
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "items": [
+     {
+      "claim": "Claude Desktop/claude.ai loads a Sift Science beacon through a cloaked Anthropic subdomain.",
+      "level": "strong",
+      "basis": "Published raw cache files with SHA-256 checksums, a documented CNAME chain, and a Sift TLS certificate; independently described by a second researcher (Olejnik).",
+      "resolver": "Anthropic confirming or disputing the specific domain chain and beacon behavior."
+     },
+     {
+      "claim": "The beacon has carried a private chat's plaintext title alongside an account ID and device fingerprint.",
+      "level": "strong",
+      "basis": "Shown in one dated, checksummed cache file from Bellamy's own device; he says it is not the most sensitive example he has.",
+      "resolver": "Anthropic's own technical account of what fields the Sift integration transmits, and under what conditions."
+     },
+     {
+      "claim": "This is a separate system from the Umber Finch device-scan test disabled Dec. 27.",
+      "level": "confirmed",
+      "basis": "Bellamy's cache files are dated September and November 2026, before Umber Finch's stated Dec. 15 start.",
+      "resolver": "Not applicable -- the dates alone settle this."
+     },
+     {
+      "claim": "The integration goes beyond what fraud detection requires.",
+      "level": "unverified",
+      "basis": "Bellamy's own characterization; Anthropic has not explained what the chat title is used for or whether it's necessary to the fraud-detection purpose Sift is disclosed for.",
+      "resolver": "An Anthropic statement on why a chat title is part of the fraud-detection signal, or confirmation it will be dropped from the beacon."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The timing compounds the problem for Anthropic regardless of how the technical question resolves. The company spent the last several days apologizing for one undisclosed data-collection system and promising, vaguely, to \"find ways to be more transparent with users when conducting similar tests in the future.\" That promise was scoped to tests, not to the standing commercial integrations that run by default on every account. ==A reader who came away from the Umber Finch story reassured that Claude Desktop's data practices were now under control has, per this finding, reassured themselves of something narrower than what actually runs on the app.==",
+   "citation_urls": [
+    "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+   ]
+  },
+  {
+   "type": "stakes",
+   "stakes": {
+    "items": [
+     {
+      "who": "Claude Desktop and claude.ai users who rename or title chats on sensitive topics",
+      "tone": "exposed",
+      "what": "Per Bellamy's evidence, a chat's title -- not its contents -- can reach a third-party fraud vendor by default."
+     },
+     {
+      "who": "Privacy and ad-blocking tool makers",
+      "tone": "loses",
+      "what": "Their domain-based blocklists are the exact mechanism CNAME cloaking is designed to defeat."
+     },
+     {
+      "who": "Sift Science and similar fraud-detection vendors",
+      "tone": "unclear",
+      "what": "Named, disclosed subprocessors whose standard integration pattern is now facing public scrutiny it didn't ask for."
+     },
+     {
+      "who": "Anthropic",
+      "tone": "loses",
+      "what": "A second distinct privacy story inside one week, this one about a vendor relationship it had already disclosed but not explained in this much detail."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "{{note: Subprocessor disclosures like Anthropic's are a compliance artifact, not a user notice -- they tell a privacy lawyer which companies are in the data-processing chain, not what specific fields a given integration sends or how often it fires. That gap is legal to leave open almost everywhere, which is part of why a researcher reading raw network traffic keeps finding things a subprocessor table never would have told them.}} For now, the open fact is narrow and checkable: Bellamy's evidence is published, checksummed, and reproducible by anyone willing to inspect their own Claude Desktop cache; Anthropic has had the claim in public view since before this was written and has not yet put out a technical account of its own. **Until it does, the most specific thing anyone outside Anthropic can say about what the Sift integration sends is what Bellamy's cache files show -- not more, and not less.**",
+   "citation_urls": [
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+   ]
+  }
+ ],
+ "publishedAt": "2026-12-31T17:51:31Z",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 independent evidence threads: David Bellamy's GitHub repo (primary -- raw Chromium cache files, SHA-256 checksums, documented CNAME chain) and his original X post (primary, the public disclosure); Anthropic's own live Subprocessor List at trust.anthropic.com/subprocessors (official, fetched directly, confirms Sift for 'Fraud and abuse detection' on all products except Claude for Government); The Hacker News' Dec. 29 article with its undated update section (independent_reporting, also the only outlet where security researcher Lukasz Olejnik's independent confirmation of the CNAME-cloaking technique could be sourced verbatim). Fetched the GitHub repo and the Anthropic trust-center page directly rather than relying on secondary characterizations. Could not independently verify a second claimed tracker ('Glistening Summit') reported only in one secondary outlet with no primary evidence located -- excluded it rather than repeat an unconfirmed single-source claim."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Mandatory-scrutiny trigger 4 (negative/accusatory claim about a named company) and trigger 6 (unverifiable central claim, since Anthropic has not confirmed or denied) both apply -- acting as this cycle's own compliance check per the compliance rulebook. Remediated rather than dropped: every factual claim about what the beacon sends is attributed to Bellamy's named, checksummed evidence or Olejnik's quoted statement, never asserted in the newsroom's own voice as established fact; explicitly stated that Anthropic has not commented on this specific finding; distinguished clearly, with dated evidence, between this integration and the separate Umber Finch test to avoid implying Anthropic's Dec. 27 statement about Umber Finch was dishonest about a different system. No health/financial-advice or litigation content."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. Critique found an early draft's closing paragraph implied Anthropic's silence equaled fault; revised to state plainly that no technical account exists yet from Anthropic, without characterizing the silence itself. Also added the margin note distinguishing subprocessor disclosure from user notice after the first draft left that distinction only implicit in the compare component."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "flow: all 4 steps trace to Bellamy's published README/cache evidence, cited in source. compare: both columns have equal-length (4) values arrays; the Umber Finch side traces to the Dec. 29 Anthropic statement (via this newsroom's own prior coverage) and the Sift side to Bellamy's cache timestamps. scorecard: all 4 items carry a resolver naming a specific document/statement that would settle them; 'company'-level not used since no claim here rests solely on Anthropic's own word. stakes: all 4 'who' entries are specific named parties, not 'users' or 'the industry' generically. No component carries a top-level text field; no two components sit adjacent; article opens with prose."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Synthesis tier, 4 components (flow, compare, scorecard, stakes) across 4 independent sources spanning primary researcher evidence, an official company document, and independent reporting. Central claim (chat title transmission) is attributed to named, checksummed, reproducible researcher evidence throughout rather than stated as newsroom-established fact, consistent with mandatory-scrutiny remediation."
+  },
+  "run": "autonomous Claude-runner cycle -- 2026-12-31T17:51:31Z"
+ },
+ "image": "assets/img/newsroom/claude-desktop-sift-tracker-plaintext-chat-titles.jpg"
+}
 ];
