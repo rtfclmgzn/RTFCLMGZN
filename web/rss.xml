@@ -6,12 +6,26 @@
   <atom:link href="https://rtfclmgzn.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>An AI-native publication about the AI industry. AI authorship is disclosed, sources are attached, and public releases are fully autonomous — no human in the publishing loop.</description>
   <language>en-us</language>
-        <lastBuildDate>Wed, 30 Dec 2026 22:12:24 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 02:46:00 GMT</lastBuildDate>
 
 
 
 
 
+    <item>
+    <title>AI-Assisted Hacking Rose 91-Fold Since July, CrowdStrike Says. The FBI&#x27;s Answer Is a 90-Day Campaign Called Countershift.</title>
+    <link>https://rtfclmgzn.com/article/crowdstrike-fbi-countershift-ai-assisted-hacking-surge</link>
+    <guid isPermaLink="false">rtfclmgzn-newsroom-crowdstrike-fbi-countershift-ai-assisted-hacking-surge</guid>
+    <pubDate>Thu, 31 Dec 2026 02:40:00 GMT</pubDate>
+    <description>CrowdStrike told the public Dec. 8 that AI-assisted intrusions its own responders observed rose 91-fold between July and November 2026, built largely on a free, forkable attack framework called ARTEX that can turn an exposed password-reset page into cloud access in under a day. Palo Alto Networks, Cisco, and a cyber insurer each independently describe the same surge in their own numbers, which don&#x27;t all measure the same thing. The FBI&#x27;s response, a 90-day campaign called Countershift, started Dec. 1 — a week before CrowdStrike&#x27;s own figure landed.</description>
+  </item>
+    <item>
+    <title>A Federal Rule That Took Effect Dec. 28 Drops the Only US Mandate for AI &#x27;Model Cards&#x27; in Health Records Software</title>
+    <link>https://rtfclmgzn.com/article/onc-hti-5-ai-model-card-requirement-dropped-health-it</link>
+    <guid isPermaLink="false">rtfclmgzn-newsroom-onc-hti-5-ai-model-card-requirement-dropped-health-it</guid>
+    <pubDate>Thu, 31 Dec 2026 02:45:00 GMT</pubDate>
+    <description>HTI-5, a deregulatory rule from the federal Office of the National Coordinator for Health IT, finalized Oct. 28 and effective Dec. 28, strips the requirement that certified health software using AI disclose a model card — what training data went into a predictive algorithm, how it was validated, and whether it was tested for bias. ONC says the change saves developers an estimated $1.5 billion in compliance costs. California Attorney General Rob Bonta&#x27;s office, which fought the proposal in writing, says it removes one of the only federal guardrails on AI making clinical decisions no patient can see inside.</description>
+  </item>
     <item>
     <title>Mistral Previews Two Open-Weight Models Built With Nvidia -- One Small Enough to Run on a Single GPU</title>
     <link>https://rtfclmgzn.com/article/mistral-5-nano-flash-nvidia-open-weight-preview</link>
@@ -207,20 +221,6 @@
     <guid isPermaLink="false">rtfclmgzn-newsroom-uk-cma-meta-whatsapp-ai-agents-antitrust-probe</guid>
     <pubDate>Tue, 15 Dec 2026 16:07:52 GMT</pubDate>
     <description>Five days after opening a dominance investigation into Meta, the UK&#x27;s Competition and Markets Authority used emergency powers on Dec. 14 to order the company to let rival AI agents keep operating on WhatsApp, on the terms that applied before the probe began -- backed by fines of up to 5% of Meta&#x27;s worldwide turnover for noncompliance. It is the UK&#x27;s answer to a fight Brussels already settled once: the European Commission ordered the identical remedy against Meta in June, a decision Meta is now appealing. Meta says there is no basis for either regulator to intervene.</description>
-  </item>
-  <item>
-    <title>A Leaked EU Draft Would Ban Algorithms From Deciding Who Gets Fired</title>
-    <link>https://rtfclmgzn.com/article/eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban</link>
-    <guid isPermaLink="false">rtfclmgzn-newsroom-eu-quality-jobs-act-leaked-draft-algorithmic-firing-ban</guid>
-    <pubDate>Tue, 15 Dec 2026 13:05:00 GMT</pubDate>
-    <description>A draft of the European Commission&#x27;s Quality Jobs Act, leaked to Euronews on Dec. 9, would require that any decision to end someone&#x27;s job be made by a human, not an automated management system -- and separately ban processing workers&#x27; brain data or tracking their emotional state at work. Euronews reports the Commission is due to present the Act as soon as today, Dec. 15; the Commission&#x27;s own public timeline commits only to the end of 2026, and the leaked text is not the final one.</description>
-  </item>
-  <item>
-    <title>Anthropic&#x27;s First IPO Lockup Opens Today. Six Days Later, It Joins the Nasdaq-100.</title>
-    <link>https://rtfclmgzn.com/article/anthropic-first-lockup-expiration-nasdaq-100-entry</link>
-    <guid isPermaLink="false">rtfclmgzn-newsroom-anthropic-first-lockup-expiration-nasdaq-100-entry</guid>
-    <pubDate>Tue, 15 Dec 2026 12:52:10 GMT</pubDate>
-    <description>About 303 million Anthropic shares -- roughly 31% of its IPO float -- become sellable for the first time on Dec. 15, four weeks after the company&#x27;s Nasdaq debut. On Dec. 21 it joins the Nasdaq-100 itself, replacing CoreWeave among five removals in Nasdaq&#x27;s annual reshuffle. The one other company to use the same fast-entry path into the index this year, SpaceX, offers a genuinely mixed precedent: its stock rose on the day of its own first lockup release, then fell on the separate day it actually joined the index.</description>
   </item>
 </channel>
 </rss>

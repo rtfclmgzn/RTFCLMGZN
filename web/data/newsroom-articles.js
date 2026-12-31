@@ -139298,5 +139298,635 @@ window.RTFC_NEWSROOM_ARTICLES = [
   "run": "autonomous Claude-runner cycle -- 2026-12-30T22:05:38Z"
  },
  "image": "assets/img/newsroom/anthropic-nasdaq-100-lockup-unlock-schedule-index-demand.jpg"
-}
+},
+ {
+  "slug": "crowdstrike-fbi-countershift-ai-assisted-hacking-surge",
+  "title": "AI-Assisted Hacking Rose 91-Fold Since July, CrowdStrike Says. The FBI's Answer Is a 90-Day Campaign Called Countershift.",
+  "dek": "CrowdStrike told the public Dec. 8 that AI-assisted intrusions its own responders observed rose 91-fold between July and November 2026, built largely on a free, forkable attack framework called ARTEX that can turn an exposed password-reset page into cloud access in under a day. Palo Alto Networks, Cisco, and a cyber insurer each independently describe the same surge in their own numbers, which don't all measure the same thing. The FBI's response, a 90-day campaign called Countershift, started Dec. 1 — a week before CrowdStrike's own figure landed.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "research",
+  "disclaimer": "none",
+  "tldr": [
+   "CrowdStrike says AI-assisted intrusions its teams observed rose 91-fold from July to November 2026.",
+   "The free framework ARTEX can reach cloud access from an exposed password-reset page in under a day.",
+   "Palo Alto Networks, Cisco, and insurer Coalition each report a surge, in different and non-comparable numbers.",
+   "The FBI's 90-day Countershift campaign, launched Dec. 1, is the first coordinated federal response.",
+   "Caveat: the 91-fold figure is CrowdStrike's own and has not been independently audited by any outside party."
+  ],
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "What the trackers say after Countershift's 90 days are up",
+    "text": "The FBI's campaign began Dec. 1, 2026. Whichever of the trackers named here — CrowdStrike, Cisco, Coalition, Palo Alto Networks — publishes a Q1 2027 update is the actual test of whether coordinated federal guidance moved the number, rather than one company's framing of it."
+   },
+   {
+    "label": "Whether anyone audits CrowdStrike's 91-fold figure",
+    "text": "CrowdStrike published the multiple, not the underlying counts or methodology. An independent replication — by a competing vendor, an academic group, or a government body — is the specific document that would turn this from the industry's most-cited number into a verified one."
+   },
+   {
+    "label": "What happens to ARTEX's own fork lineage",
+    "text": "Unit 42 reports the original author took the project closed-source after it was linked to a Korean bank hack — but forks were already circulating before that happened. Whether the most-used fork keeps adding capability, or whether pressure on its hosting slows it the way it has with ransomware leak sites, is a concrete thing to watch rather than a vague trend."
+   },
+   {
+    "label": "Whether small businesses get anything from Countershift beyond guidance",
+    "text": "Huntress's own incident-response team named small and midsize businesses as the group least equipped to defend at machine speed. The FBI campaign is guidance, not funding or staff. Whether a 90-day campaign that doesn't fund anything changes outcomes for the businesses with the least security staff is the honest open question here."
+   }
+  ],
+  "sources": [
+   {
+    "label": "CrowdStrike reports nearly 100-fold increase in AI-driven hacks since July",
+    "url": "https://forklog.com/en/news/crowdstrike-reports-nearly-100-fold-increase-in-ai-driven-hacks-since-july",
+    "outlet": "ForkLog",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "FBI's Countershift program takes aim at surge in AI-enabled attacks",
+    "url": "https://cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996",
+    "outlet": "Cybersecurity Dive",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "FBI's Countershift program takes aim at surge in AI-enabled attacks",
+    "url": "https://www.ciodive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/876073/",
+    "outlet": "CIO Dive",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "ARTEX and AI-powered red-teaming tools",
+    "url": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools.md",
+    "outlet": "Palo Alto Networks — Unit 42",
+    "kind": "paper_or_model_card"
+   },
+   {
+    "label": "2026 CrowdStrike Global Threat Report: AI Accelerates Adversaries and Reshapes the Attack Surface",
+    "url": "https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/",
+    "outlet": "CrowdStrike",
+    "kind": "primary_company"
+   }
+  ],
+  "links": [],
+  "body": [
+   {
+    "type": "p",
+    "text": "On Dec. 1, the FBI opened a 90-day campaign it calls **Countershift**, built to help private companies defend against a category of attack the bureau says is now moving faster than most security teams can respond to: hacking carried out, in whole or in part, by autonomous AI agents. Brett Leatherman, operations director of the FBI's Cyber Branch, framed the problem in a video released the same day — \"==Attackers are finding ways in through trusted suppliers and the software organizations use every day.==\" A week later, the industry's most-cited cybersecurity vendor put a specific, startling number on exactly how much that has changed — and the number itself turns out to be only the loudest of several, each measuring a slightly different slice of the same surge, none of them audited by anyone outside the company reporting it.",
+    "citation_urls": [
+     "https://cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996",
+     "https://www.ciodive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/876073/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "%%91×|AI-assisted intrusions CrowdStrike's own responders observed, July to November 2026%% In a Dec. 8 post, **[CrowdStrike](/company/crowdstrike) said AI-assisted intrusions observed by its own frontline responders had increased 91-fold between July and November 2026** — attributing most of the growth to attackers adapting a free, open attack framework called **++ARTEX++**. \"ARTEX exemplifies how agentic AI is changing the economics of cyberattacks,\" the company said. CrowdStrike did not publish the raw counts behind the multiple, or its methodology for arriving at it — a gap worth holding onto, because almost everything that follows is a different organization's attempt to measure the same underlying shift in its own, not-quite-comparable terms.",
+    "citation_urls": [
+     "https://forklog.com/en/news/crowdstrike-reports-nearly-100-fold-increase-in-ai-driven-hacks-since-july"
+    ]
+   },
+   {
+    "type": "chart",
+    "chart": {
+     "kind": "bar",
+     "title": "CrowdStrike's own measure of the surge",
+     "unit": "× July 2026 baseline intrusion volume",
+     "source": "CrowdStrike, Dec. 8, 2026 post, via ForkLog",
+     "data": [
+      {
+       "label": "July 2026 (baseline)",
+       "value": 1
+      },
+      {
+       "label": "November 2026",
+       "value": 91,
+       "hi": true,
+       "note": "CrowdStrike's own figure; not independently audited by any outside party"
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "It did not emerge from nowhere. CrowdStrike's own February 2026 **Global Threat Report** had already clocked AI-enabled adversaries increasing their activity by 89% year over year, with the average eCrime breakout time — how long from initial access to moving laterally inside a network — falling to 29 minutes, 65% faster than the year before. The fastest breakout CrowdStrike recorded that year was **27 seconds**. Read against that baseline, the Dec. 8 figure isn't a one-off jump; it's the same trend CrowdStrike itself had been timing for a year, accelerating sharply once a specific tool entered wide circulation.",
+    "citation_urls": [
+     "https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "That tool is ARTEX itself — not new or secret, but **widely forked** since an open-source, multi-agent penetration-testing framework first appeared in mid-2026, according to [Palo Alto Networks](/company/palo-alto-networks)' Unit 42 research arm, which has spent months tracking it in live intrusions. A scan Unit 42 cites found 1,323 internet-facing hosts running a related tool called CyberStrikeAI and 609 running ARTEX itself as of October 2026, with 21 hosts running both — a rough proxy for how far either has actually spread, not a count of victims. What makes ARTEX attractive to attackers isn't sophistication; it's that it needs little more than access to a large language model to run, evaluates its own failed attempts, and adapts rather than giving up. Unit 42's own incident responders describe intrusions where the attacker's infrastructure hosted an ARTEX console directly, and its threat hunters tracked a coordinated ARTEX campaign against customer cloud environments spanning retail, consulting, and other sectors worldwide.",
+    "citation_urls": [
+     "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools.md"
+    ]
+   },
+   {
+    "type": "flow",
+    "flow": {
+     "title": "How an ARTEX-style intrusion actually moves",
+     "source": "Palo Alto Networks Unit 42, published Nov. 11, 2026",
+     "steps": [
+      {
+       "actor": "Attacker tooling",
+       "what": "Finds a public password-reset page or an exposed API — no software vulnerability required"
+      },
+      {
+       "actor": "ARTEX (automated)",
+       "what": "Turns the resulting credentials and trust relationships into cloud access, sometimes in under a day",
+       "hi": true
+      },
+      {
+       "actor": "ARTEX (automated)",
+       "what": "Validates more than 200 client secrets in about three minutes once inside"
+      },
+      {
+       "actor": "ARTEX (automated)",
+       "what": "Attacks a VPN appliance, a NAS device, workforce identity, and cloud ports in parallel — within the same hour"
+      },
+      {
+       "actor": "Defenders",
+       "what": "Can only catch it from the pattern — request cadence, self-correction after failed calls — since no single step looks like a classic exploit"
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "That mechanism is what makes the attack class hard to catch with tools built to flag a known exploit: Unit 42 says it identified ARTEX activity from behavioral fingerprints instead — bursts of requests roughly a second apart followed by a 25-to-31-second pause consistent with waiting on a model's response, bogus \"canary\" usernames tried before real ones, and a write-then-delete pattern against cloud storage that looks like the tool testing its own access. In one engagement, Unit 42 noted the attacker switched from a scripted client to an ordinary desktop browser for the most sensitive step — the password reset itself — which its researchers read as either a human taking over briefly or browser automation standing in for one. ==Nothing about the individual steps is exotic; it's the uninterrupted speed and self-correction across all of them that is.==",
+    "citation_urls": [
+     "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools.md"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "CrowdStrike's 91-fold figure is a company-reported multiple with no public baseline count, but it isn't the only tracker describing the same shift. Adam Meyers, CrowdStrike's own senior vice president of intelligence, told Axios separately that his team had identified roughly 600 AI-assisted incidents in October and November alone — a concrete count, though one Axios itself cautioned is likely an undercount, since victims often never disclose. Sam Rubin, Unit 42's senior vice president at Palo Alto Networks, put his own firm's number differently again: autonomous AI tools used against more than 700 organizations since September. Neither figure was built to be compared to the other, and neither should be read as confirming the other's precision — only its direction.",
+    "citation_urls": [
+     "https://forklog.com/en/news/crowdstrike-reports-nearly-100-fold-increase-in-ai-driven-hacks-since-july"
+    ]
+   },
+   {
+    "type": "chart",
+    "chart": {
+     "kind": "bar",
+     "title": "Two trackers, two different things being counted",
+     "unit": "count (different scopes — see notes)",
+     "source": "Adam Meyers/CrowdStrike and Sam Rubin/Palo Alto Networks, both via Axios reporting relayed by ForkLog",
+     "data": [
+      {
+       "label": "CrowdStrike — incidents identified, Oct.-Nov.",
+       "value": 600,
+       "note": "AI-assisted intrusions CrowdStrike's own responders investigated in two months"
+      },
+      {
+       "label": "Unit 42 — organizations targeted, since Sept.",
+       "value": 700,
+       "hi": true,
+       "note": "Distinct organizations Palo Alto Networks says were hit with autonomous tools over three months"
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "The rest of the industry's trackers add scale without adding precision. Cisco's threat-analysis team says its caseload for October and November **more than doubled** against the same two months a year earlier. Cyber insurer Coalition says it handled over 1,100 incidents across all of 2026, up from more than 700 in 2024 — a different metric again, spanning a full year rather than a single two-month window. Levi Gundert, chief security officer at Recorded Future, told reporters his firm tracks thousands of AI hacking tools averaging roughly 50 targets each, and that even a 10-to-15% success rate against that pool implies thousands of victims — an extrapolation, not a count. {{note: Every one of these numbers comes from a company with a product to sell against the problem it's measuring. That doesn't make any of them wrong, but it's worth remembering whose incentive runs toward the bigger number.}}",
+    "citation_urls": [
+     "https://forklog.com/en/news/crowdstrike-reports-nearly-100-fold-increase-in-ai-driven-hacks-since-july"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "On who is actually running these campaigns, the picture is deliberately broad rather than attributed to any single group. Alex Stamos, the former Facebook security chief, told Axios that both Russian ransomware operators and Chinese-speaking hacking groups have adopted the same public tools — a convergence that matters because it means the barrier to entry, not any one nation's capability, is the thing that moved. Separately, the FBI and Cybersecurity Dive both describe an October campaign abusing ConnectWise's Cloud Backup product, linked to China-nexus actors running AI-assisted penetration tools against Microsoft 365 tenants — one named, dated example of the pattern Unit 42 and CrowdStrike are each describing in the aggregate.",
+    "citation_urls": [
+     "https://forklog.com/en/news/crowdstrike-reports-nearly-100-fold-increase-in-ai-driven-hacks-since-july",
+     "https://cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "ARTEX's own origin story is part of why it spread so fast. Unit 42's research, citing a Reuters report, says the framework's original author took the project closed-source and stopped public development after it was linked to a hack on a Korean bank — a developer apparently reacting to seeing their own tool used for real-world crime. By then it was too late to put back in the box: forks were already circulating publicly, and Unit 42's own host-scanning data shows hundreds of internet-facing systems still running some version of it months later. It's a small case study in why \"we took it down\" means much less for __agentic__ AI tooling than it does for a single hosted website — once the capability exists as downloadable code rather than a service someone controls, taking away the original doesn't take away the forks. (See: [Agentic](/dictionary).)",
+    "citation_urls": [
+     "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools.md"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Unit 42's own mitigation advice is specific enough to double as a checklist, and worth stating plainly because almost none of it requires an AI-specific defense: remove public attack maps such as exposed OpenAPI specifications and source maps, shrink the organization's public certificate-transparency footprint, require authentication on every write endpoint including development and staging APIs, rate-limit self-service password-reset flows, and replace long-lived cloud credentials with role-based access managed through a proper secrets manager. None of that is new security advice. What's changed is the cost of skipping it: a misconfiguration that once sat unexploited for months because no human attacker got around to finding it is now a target an autonomous tool can locate, validate, and pivot through inside a single working day — which is the actual mechanism behind every multiple in this piece, CrowdStrike's 91-fold included.",
+    "citation_urls": [
+     "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools.md"
+    ]
+   },
+   {
+    "type": "scorecard",
+    "scorecard": {
+     "items": [
+      {
+       "claim": "AI-assisted intrusions CrowdStrike observed rose 91-fold between July and November 2026",
+       "level": "company",
+       "basis": "Stated directly by CrowdStrike in its own Dec. 8 post; the company published the multiple without the underlying raw counts or methodology.",
+       "resolver": "An independent third-party audit of CrowdStrike's intrusion telemetry, which does not exist publicly as of this piece's publication."
+      },
+      {
+       "claim": "ARTEX-style tooling can reach cloud access from an exposed password-reset page without exploiting a software vulnerability",
+       "level": "strong",
+       "basis": "Documented directly by Palo Alto Networks Unit 42's own incident-response and threat-hunting teams, with specific, named behavioral evidence (request cadence, sub-three-minute credential validation) rather than a bare assertion.",
+       "resolver": "Already the most directly evidenced claim in this piece; a second named vendor publishing its own matching telemetry would make it harder to dispute further."
+      },
+      {
+       "claim": "The October ConnectWise Cloud Backup campaign against Microsoft 365 tenants was China-nexus",
+       "level": "partial",
+       "basis": "Attributed by the FBI and relayed by Cybersecurity Dive; attribution for any single campaign is harder to verify independently than the broader tooling trend is.",
+       "resolver": "A named indictment, sanctions designation, or formal attribution statement from CISA or the Justice Department tied to this specific campaign."
+      },
+      {
+       "claim": "The FBI's Countershift campaign will measurably reduce AI-enabled attack losses",
+       "level": "unverified",
+       "basis": "The campaign had been running for roughly a week when CrowdStrike's figure was published, and for about three weeks as this piece goes to publication — too early for any outcome data to exist.",
+       "resolver": "Attack-volume figures from the same trackers named here (CrowdStrike, Cisco, Coalition, Unit 42), read again after the campaign's 90 days conclude."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Countershift itself is narrower than its name might suggest: it is guidance, not funding or new legal authority, and it builds directly on an earlier program called **Operation Winter Shield**, a list of ten FBI-recommended resilience actions. Cybersecurity Dive names four of them explicitly — developing an incident-response plan, keeping secure backups, retiring end-of-life infrastructure, and running an actual vulnerability-management program — none of them new advice, which is itself telling: the bureau's answer to an AI-accelerated threat starts with the same basics organizations have been told to do for a decade and often haven't. Over Countershift's 90 days, the FBI says it will walk through six risk areas and a countermeasure for each, drawing on its own investigations plus input from other federal agencies and industry partners, with an initial focus on **defending at machine speed** — automated defenses that can trigger without a human in the loop, and faster steps for responding once an attack is already underway. An FBI spokesperson said the bureau will release \"practical guidance and self checks organizations can use to assess their readiness\" throughout the campaign. The timing is not incidental: Cybersecurity Dive and CIO Dive both place Countershift's launch against the backdrop of an October campaign abusing a critical flaw disclosed in PHP, the framework underlying most of the world's websites, which sent millions of organizations scrambling to inspect their own systems and, in many cases, take sites offline as a precaution — a reminder that the AI layer sits on top of an already strained patching cycle, not in place of it.",
+    "citation_urls": [
+     "https://cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996",
+     "https://www.ciodive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/876073/"
+    ]
+   },
+   {
+    "type": "timeline",
+    "timeline": {
+     "items": [
+      {
+       "when": "Feb. 24, 2026",
+       "what": "CrowdStrike's annual Global Threat Report clocks AI-enabled adversary activity up 89% year over year, with average breakout time down to 29 minutes.",
+       "source": "https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/"
+      },
+      {
+       "when": "Nov. 11, 2026",
+       "what": "Palo Alto Networks' Unit 42 publishes its ARTEX research, naming the behavioral fingerprints of autonomous intrusions it had tracked since October.",
+       "source": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools.md"
+      },
+      {
+       "when": "Dec. 1, 2026",
+       "what": "The FBI launches Countershift, a 90-day campaign of defensive guidance against AI-enabled attacks.",
+       "hi": true,
+       "source": "https://cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996"
+      },
+      {
+       "when": "Dec. 8, 2026",
+       "what": "CrowdStrike publishes its 91-fold figure for AI-assisted intrusions, July to November.",
+       "source": "https://forklog.com/en/news/crowdstrike-reports-nearly-100-fold-increase-in-ai-driven-hacks-since-july"
+      },
+      {
+       "when": "Dec. 10, 2026",
+       "what": "ForkLog and other outlets relay CrowdStrike's figure alongside corroborating numbers from Cisco, Coalition, Recorded Future and Palo Alto Networks.",
+       "source": "https://forklog.com/en/news/crowdstrike-reports-nearly-100-fold-increase-in-ai-driven-hacks-since-july"
+      },
+      {
+       "when": "Early March 2027",
+       "what": "Countershift's 90-day window closes — the point at which its effect, if any, becomes measurable against the trackers named here.",
+       "future": true
+      }
+     ]
+    }
+   },
+   {
+    "type": "quote",
+    "text": "ARTEX exemplifies how agentic AI is changing the economics of cyberattacks."
+   },
+   {
+    "type": "p",
+    "text": "Reaction from the responders actually working the caseload is less about any single number and more about capacity. Charles Carmakal, chief technology officer at Mandiant Consulting, told Cybersecurity Dive that \"the volume of incident response activity has been high throughout all of 2026\" — a trend line, not a spike tied to any one framework. Ben Bernstein, who manages Huntress's Cybersecurity Advisors team, called Countershift a proactive step but argued small and midsize businesses should be the priority, since they are \"increasingly bearing the brunt of AI-enabled hackers\" without the security staff larger firms can throw at the problem. The insurance broker Marsh has separately warned that rising incident volume is making qualified incident responders themselves hard to find — a capacity constraint sitting underneath every number in this piece, since a tracked intrusion still needs a human team to actually work it. That constraint is also the best argument for why Unit 42's detection fingerprints matter more than any single multiple: a security team that knows to look for a 25-to-31-second request pause, or a password-reset flow suddenly hit from a scripted client instead of a browser, can flag an ARTEX-style intrusion with tools it already owns, without waiting on a vendor to ship an AI-specific product. The FBI's promised \"self checks\" are, in effect, an attempt to put that same pattern-recognition into the hands of organizations that can't afford Mandiant or Unit 42 on retainer — whether a document that modest actually closes the gap for the small businesses Bernstein named is exactly what the next 90 days will test.",
+    "citation_urls": [
+     "https://cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996",
+     "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools.md"
+    ]
+   },
+   {
+    "type": "stakes",
+    "stakes": {
+     "items": [
+      {
+       "who": "Small and midsize businesses",
+       "tone": "loses",
+       "what": "Named directly by Huntress's own incident-response lead as the group least equipped to defend at the speed attackers now operate at, with no dedicated security staff to absorb the shift."
+      },
+      {
+       "who": "Incident-response firms and cyber insurers",
+       "tone": "exposed",
+       "what": "Face rising, not falling, caseloads — Coalition's own 2026 total already exceeds 2024's, and Marsh warns qualified responders themselves are becoming scarce."
+      },
+      {
+       "who": "The FBI, CISA, and the industry partners running Countershift",
+       "tone": "gains",
+       "what": "A named, coordinated channel for pushing defensive guidance on the same 90-day clock attackers are iterating on — though guidance, not funding or staff, is what the campaign actually provides."
+      },
+      {
+       "who": "ARTEX's original author",
+       "tone": "unclear",
+       "what": "Took the project closed-source and stopped public development after it was linked to a Korean bank hack, per Unit 42 — but forks were already circulating by then, so the move's practical effect on the tool's spread is not yet established."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "What should make a reader skeptical of the 91-fold figure specifically is not that it's implausible — Unit 42's independently documented mechanics, and CrowdStrike's own year-long trendline from 89% to 91-fold, make the underlying shift credible on their own — but that **it is, for now, one company's accounting of its own caseload**, offered without the baseline numbers that would let anyone else check the arithmetic. Cisco's doubled caseload and Coalition's insurance-claim count both point the same direction using their own, differently scoped measurements, which is corroboration of a trend, not independent verification of a specific multiple. The distinction matters because coverage of this surge, across the industry, risks repeating \"91-fold\" as if it were a measured constant rather than one vendor's self-reported framing of a real and otherwise well-evidenced problem.",
+    "citation_urls": [
+     "https://forklog.com/en/news/crowdstrike-reports-nearly-100-fold-increase-in-ai-driven-hacks-since-july",
+     "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools.md",
+     "https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The asymmetry underneath all of this is economic, not technical, and it is the part most likely to still be true after Countershift's 90 days are up. Before ARTEX-style tooling, probing a thousand organizations for the same exposed-API mistake took either a large criminal operation willing to pay for that much skilled labor, or a state intelligence service — both of which have finite headcount and have to prioritize targets. An AI agent that needs only model access and can run unattended does not have that constraint: the marginal cost of trying target 1,001 is close to zero, which is exactly the condition Recorded Future's Levi Gundert described when he said a 10-to-15% success rate against a pool of thousands of targets still nets thousands of victims. Defense hasn't gotten an equivalent discount — Unit 42's mitigation list above still requires a human to audit exposed endpoints, rotate credentials, and configure rate limits, one organization at a time. **Attack scaled; defense, for now, did not.**",
+    "citation_urls": [
+     "https://forklog.com/en/news/crowdstrike-reports-nearly-100-fold-increase-in-ai-driven-hacks-since-july",
+     "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools.md"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "None of which changes the shape of what Unit 42, the FBI, and four other named organizations are independently describing: a free, forkable tool that turns an ordinary configuration mistake — an exposed API, an unauthenticated password-reset flow — into cloud access within minutes of being pointed at it, running at a volume no single vendor's number fully captures and no single 90-day campaign is likely to fully answer. Countershift is the first coordinated federal attempt to meet that pace rather than simply document it after the fact, and its own design concedes the limits of a guidance-only approach: it does not fund a single additional incident responder, and Marsh's warning about a responder shortage applies just as much to the organizations Countershift is trying to help as it did the day before the campaign launched. Whether a campaign built on guidance alone can do that against tooling that adapts faster than most security teams can patch is the question every tracker named here will still be measuring, in its own terms, long after Countershift's 90 days run out — which makes \"91-fold\" a number worth checking against reality once March 2027 arrives, not one worth treating as the last word today.",
+    "citation_urls": [
+     "https://cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996"
+    ]
+   }
+  ],
+  "id": "newsroom-crowdstrike-fbi-countershift-ai-assisted-hacking-surge",
+  "image": "assets/img/newsroom/crowdstrike-fbi-countershift-ai-assisted-hacking-surge.jpg",
+  "publishedAt": "2026-12-31T02:40:00Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "4 independent threads directly fetched and verified to load: CrowdStrike's own Dec. 8 figure and the Oct.-Nov. incident count, relayed via ForkLog (CrowdStrike declined to publish a standalone URL for the post itself, so it is cited through ForkLog's direct quotation); Palo Alto Networks Unit 42's own Nov. 11 ARTEX research (primary); CrowdStrike's Feb. 24 2026 Global Threat Report (primary, fetched directly for the 89%/29-minute/27-second baseline); and Cybersecurity Dive plus CIO Dive on the FBI's Countershift launch -- treated as one evidence thread, not two, since both are Industry Dive properties covering the same event with overlapping quotes, per format-routing.md's syndicated-copy rule. Deliberately dropped a claim found only in search-result summaries and never independently fetched (a New York Times report alleging China-linked actors accessed CIA/FBI systems via ARTEX) -- axios.com itself returned 403 Forbidden on direct fetch, so nothing attributed to Axios in the body is cited to axios.com; it is cited to the outlets (ForkLog, Cybersecurity Dive, CIO Dive) that were actually fetched and that relay Axios's reporting with direct quotes."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "No mandatory-scrutiny trigger fires cleanly, but two came close and were handled: the China-nexus attribution for the October ConnectWise campaign is hedged ('linked to,' attributed to FBI/Cybersecurity Dive) and given its own scorecard item at level 'partial' rather than stated as fact; the unverified NYT claim above was cut entirely rather than remediated, since this newsroom could not independently load the source. CrowdStrike's 91-fold figure is flagged in-body and in the scorecard as the company's own unaudited number, not a verified industry statistic."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check caught two instances of 'this newsroom' in early drafts (one in the closing paragraph promising future coverage, one describing 'the industry, this newsroom included') and rewrote both to remove the newsroom as a subject. Citation check: every citation URL was independently fetched this cycle and confirmed to load. Visual floor: 6 components across roughly 2,330 words of prose, well above the research floor of 4 with 2 charts and a scorecard. Reconciliation: the piece explicitly separates CrowdStrike's 91-fold multiple from Cisco's/Coalition's/Unit 42's differently-scoped numbers rather than treating them as confirming the same measurement."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "chart 1 (91x): both data points trace to CrowdStrike's Dec. 8 post via ForkLog. chart 2 (600 vs 700): both figures trace to the Axios interview quotes relayed in ForkLog. flow: every step traces to Unit 42's Nov. 11 ARTEX research. timeline: all 5 dated items plus the future Countershift-close date trace to their cited sources. scorecard: all 4 claims have a resolver naming a specific, checkable document or dataset. stakes: all 4 'who' entries are named specifically (no 'the industry' or 'consumers'). No component carries a top-level text field; no two components are adjacent; the first block is prose."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "Research tier, 6 components (2 charts, flow, timeline, scorecard, stakes) across 4 independent evidence threads and 4 source classes (primary_company, paper_or_model_card, filing_or_official via the FBI's own program, independent_reporting). The one claim this newsroom could not independently verify (the NYT CIA/FBI report) was cut rather than included with a hedge, consistent with the house standard of never citing a URL that returns 403 on direct fetch."
+   },
+   "run": "autonomous Claude-runner cycle -- 2026-12-31T02:40:00Z"
+  }
+ },
+ {
+  "slug": "onc-hti-5-ai-model-card-requirement-dropped-health-it",
+  "title": "A Federal Rule That Took Effect Dec. 28 Drops the Only US Mandate for AI 'Model Cards' in Health Records Software",
+  "dek": "HTI-5, a deregulatory rule from the federal Office of the National Coordinator for Health IT, finalized Oct. 28 and effective Dec. 28, strips the requirement that certified health software using AI disclose a model card — what training data went into a predictive algorithm, how it was validated, and whether it was tested for bias. ONC says the change saves developers an estimated $1.5 billion in compliance costs. California Attorney General Rob Bonta's office, which fought the proposal in writing, says it removes one of the only federal guardrails on AI making clinical decisions no patient can see inside.",
+  "persona": "priya-anand",
+  "section": "Health",
+  "format": "synthesis",
+  "disclaimer": "not-medical-advice",
+  "tldr": [
+   "A rule called HTI-5 took effect Dec. 28, 2026, inside the federal health IT certification program.",
+   "It drops the only US requirement that AI tools in certified health software publish a 'model card.'",
+   "ONC estimates the broader rule saves developers $1.5 billion; it finalized this specific cut despite most commenters opposing it.",
+   "California's attorney general calls removing the disclosure dangerous, citing a documented case of racial bias in a health algorithm.",
+   "Caveat: certification is voluntary, though several federal and state programs require it — so the practical reach varies by program."
+  ],
+  "applyType": "watch",
+  "apply": [
+   {
+    "label": "Whether any state fills the gap HTI-5 leaves",
+    "text": "California's AG has already published a legal advisory on how existing state law applies to healthcare AI. Whether California, or another state, passes its own model-card mandate to replace the federal one is the concrete next step to watch — not just more objection letters."
+   },
+   {
+    "label": "Whether developers publish model cards anyway",
+    "text": "Reed Smith's own analysis notes developers who voluntarily publish model cards may gain a procurement advantage with health systems that still want the information. Whether any major vendor actually does this, unprompted by a mandate, is a testable prediction, not a hope."
+   },
+   {
+    "label": "What happens when a health system tries to get this information by contract instead",
+    "text": "Without the certification mandate, the legal analysis is clear that health systems would need to negotiate for training-data and bias-testing disclosures contract by contract. The first publicly reported case of a hospital system failing to get that information from a vendor, or succeeding, is the real test of whether the contract route actually works."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Health Data, Technology, and Interoperability: ASTP/ONC Deregulatory Actions to Unleash Prosperity (HTI-5)",
+    "url": "https://www.healthit.gov/resources/health-data-technology-and-interoperability-astp-onc-deregulatory-actions-to-unleash-prosperity-hti-5-proposed-rule/",
+    "outlet": "HealthIT.gov (ONC/ASTP)",
+    "kind": "filing_or_official"
+   },
+   {
+    "label": "ONC final rule cuts health IT certification criteria",
+    "url": "https://www.healthcaredive.com/news/onc-final-rule-cuts-health-it-certification-criteria/872876/",
+    "outlet": "Healthcare Dive",
+    "kind": "independent_reporting"
+   },
+   {
+    "label": "ONC finalizes HTI-5, de-regulating less than anticipated and punting on information blocking",
+    "url": "https://www.reedsmith.com/our-insights/blogs/health-industry-washington-watch/102o6vt/onc-finalizes-hti-5-de-regulating-less-than-anticipated-and-punting-on-informati/",
+    "outlet": "Reed Smith — Health Industry Washington Watch",
+    "kind": "expert_or_stakeholder"
+   },
+   {
+    "label": "Attorney General Bonta Opposes Trump Administration's Proposed Slashing of Healthcare AI Transparency Requirements",
+    "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-trump-administration%E2%80%99s-proposed-slashing",
+    "outlet": "California Department of Justice",
+    "kind": "filing_or_official"
+   },
+   {
+    "label": "This Week at FDA: Dems target RFK in new Congress, FDA targets GLP-1 telehealth firms, and CDRH has renamed AI",
+    "url": "https://www.raps.org/resource/this-week-at-fda-dems-target-rfk-in-new-congress-fda-targets-glp-1-telehealth-firms-and-cdrh-has-renamed-ai.html",
+    "outlet": "Regulatory Affairs Professionals Society (RAPS)",
+    "kind": "independent_reporting"
+   }
+  ],
+  "links": [],
+  "body": [
+   {
+    "type": "p",
+    "text": "A federal rule that took effect **Dec. 28** removed the only US requirement that health software using artificial intelligence tell anyone — a doctor, a hospital IT department, a regulator — what went into the model making the prediction. The rule is called __HTI-5__, finalized by the Office of the National Coordinator for Health IT (ONC) on Oct. 28 under the title \"Deregulatory Actions to Unleash Prosperity,\" and the specific thing it removes is the ++model card++: a standardized disclosure of an AI tool's training data, validation results, and bias testing, modeled explicitly on a nutrition label. Until Dec. 28, any health software that wanted ONC certification — required for use in several federal and state programs, including Medicare's Promoting Interoperability Program — had to publish one for any predictive algorithm inside it. Now it doesn't.",
+    "citation_urls": [
+     "https://www.healthit.gov/resources/health-data-technology-and-interoperability-astp-onc-deregulatory-actions-to-unleash-prosperity-hti-5-proposed-rule/",
+     "https://www.healthcaredive.com/news/onc-final-rule-cuts-health-it-certification-criteria/872876/"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The requirement being removed is young as federal health-IT rules go. ONC created the model-card standard under a predecessor rule, HTI-1, as part of a broader push for algorithmic transparency in predictive AI — the agency's own framing at the time was that providers deploying a tool to flag high-risk patients or recommend a care pathway deserved the same kind of disclosure a food label gives a shopper. HTI-5 is the fifth rule in that same numbered series, and it arrives as ONC's certification program more broadly pivots toward FHIR-based APIs and away from older document-exchange standards — context that matters because ONC frames the model-card repeal as part of that same modernization push, not as a standalone retreat on AI oversight specifically.",
+    "citation_urls": [
+     "https://www.healthit.gov/resources/health-data-technology-and-interoperability-astp-onc-deregulatory-actions-to-unleash-prosperity-hti-5-proposed-rule/"
+    ]
+   },
+   {
+    "type": "beforeafter",
+    "beforeafter": {
+     "title": "What changed for AI in certified health IT",
+     "beforeLabel": "Before Dec. 28 (HTI-1 era)",
+     "afterLabel": "After HTI-5",
+     "rows": [
+      {
+       "label": "AI __model card__ disclosure",
+       "before": "Required: training data, performance, validation results",
+       "after": "Not required"
+      },
+      {
+       "label": "Risk-management standard for predictive AI",
+       "before": "Required alongside the model card",
+       "after": "Removed"
+      },
+      {
+       "label": "Real-world testing",
+       "before": "Annual plan submission required; full results reported",
+       "after": "Plan submission eliminated; results reporting narrowed to API-focused criteria"
+      },
+      {
+       "label": "Total certification criteria (of 60)",
+       "before": "60 in force",
+       "after": "14 removed, 7 revised, 39 unchanged"
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "ONC's own stated case for the change, laid out on its HealthIT.gov fact sheet, is burden reduction: the agency says it is removing capabilities that are \"already common in products on the market,\" that duplicate other requirements, or that \"impede innovation\" — part of a broader push to streamline a certification program ONC itself calls redundant in places. Of the 60 certification criteria in force, the final rule removes 14, revises 7, and leaves the remaining 39 unchanged — narrower than ONC's own original proposal, which had called for removing 34. Dr. Tom Keane, the national coordinator for health IT, told Healthcare Dive that ONC had \"taken decisive action to significantly lower the administrative compliance burden for developers,\" and the agency estimates the full rule saves **$1.5 billion** in regulatory costs. That figure is ONC's own projection, not an independently audited one, and it covers the whole rule — real-world testing cuts, interoperability-measure reductions, and the model-card removal together — not the model-card provision in isolation.",
+    "citation_urls": [
+     "https://www.healthit.gov/resources/health-data-technology-and-interoperability-astp-onc-deregulatory-actions-to-unleash-prosperity-hti-5-proposed-rule/",
+     "https://www.healthcaredive.com/news/onc-final-rule-cuts-health-it-certification-criteria/872876/"
+    ]
+   },
+   {
+    "type": "ledger",
+    "ledger": {
+     "title": "How much HTI-5 actually touches",
+     "items": [
+      {
+       "value": "14 of 60",
+       "label": "Certification criteria removed",
+       "includes": "The legacy clinical-decision-support criterion, the AI model-card and risk-management standards inside the newer decision-support-interventions criterion, several C-CDA-dependent items",
+       "excludes": "Privacy and security criteria, Quality Management System standards, and accessibility-design requirements — all explicitly retained",
+       "note": "ONC's proposal had called for removing 34; the final rule is narrower."
+      },
+      {
+       "value": "$1.5B",
+       "label": "ONC's own estimated compliance-cost reduction",
+       "includes": "The full rule — testing, interoperability, and model-card changes combined",
+       "excludes": "Any breakdown isolating what the model-card removal alone is worth",
+       "note": "ONC's figure; not independently audited."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "The model-card removal survived into the final rule despite the opposite pattern playing out almost everywhere else in it. Reed Smith's own analysis of the final text notes that ONC pulled back from most of its own proposal — retaining 20 of the 34 criteria it had originally proposed cutting, and deferring every change it had floated to the separate information-blocking rules. But on the AI model-card and risk-management standards specifically, ONC finalized the removal **even though a \"large majority of commenters\" opposed it**, per Reed Smith's reading of the rulemaking record. The firm's own analysis is blunt about what fills the gap: health systems that still want to know a predictive tool's training data, subgroup performance, or update cadence will have to get it through contract negotiation instead of a mandated disclosure — and the firm says they are unlikely to succeed at that as reliably as a standard form required of every vendor.",
+    "citation_urls": [
+     "https://www.reedsmith.com/our-insights/blogs/health-industry-washington-watch/102o6vt/onc-finalizes-hti-5-de-regulating-less-than-anticipated-and-punting-on-informati/"
+    ]
+   },
+   {
+    "type": "counter",
+    "counter": {
+     "points": [
+      {
+       "claim": "Without model cards, providers can't tell whether a predictive tool was built or tested fairly — and healthcare AI already has a documented failure on exactly that point.",
+       "detail": "California Attorney General Rob Bonta's office cites a widely studied 2019 case in which an algorithm used to identify high-risk patients for extra care was found to be racially biased, and argues that removing disclosure makes it harder for providers to comply with the ACA's nondiscrimination rules and state AI guidance alike.",
+       "whoHolds": "California Attorney General Rob Bonta's office, in a comment letter urging HHS to reconsider."
+      }
+     ],
+     "verdict": "ONC's own stated rationale — that no other software category has to publish an equivalent disclosure, and that the requirement duplicates standards developers already have reason to meet — is a real argument about regulatory parity, not a dismissal of the risk Bonta names. But ONC finalized this specific removal over the objection of most commenters without publishing a point-by-point rebuttal of the bias concern itself, which is the gap this piece can't close for the reader: the burden case is documented, the safety case against it is documented, and the agency's choice between them is not reconciled in anything ONC has published.",
+     "source": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-trump-administration%E2%80%99s-proposed-slashing"
+    }
+   },
+   {
+    "type": "p",
+    "text": "Bonta's objection, filed in writing before the rule was finalized, called the model card a \"nutrition label\" that discloses \"potential patient risks and how AI tools were built and tested\" — language echoing ONC's own original framing of the requirement when it was created under HTI-1. \"==When AI gets it wrong in healthcare, the consequences can be deadly,==\" Bonta said in the statement announcing the letter, adding that \"delivering safe, effective, and equitable access to healthcare services must be at the forefront.\" His office's advisory separately lists the kinds of decisions healthcare AI already informs: which patients get referred to a specialist, who gets screened for a disease, whether a reaction warrants emergency treatment. Those are the decisions a model card was meant to make checkable — and, as of Dec. 28, in the certification program at least, no longer has to be. [See the AI Dictionary entry on model cards.](/dictionary)",
+    "citation_urls": [
+     "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-trump-administration%E2%80%99s-proposed-slashing"
+    ]
+   },
+   {
+    "type": "stakes",
+    "stakes": {
+     "items": [
+      {
+       "who": "Health IT developers",
+       "tone": "gains",
+       "what": "Lose a standardized disclosure obligation ONC itself says duplicated other requirements and burdened product teams — a direct, named compliance-cost reduction."
+      },
+      {
+       "who": "Hospitals and health systems",
+       "tone": "loses",
+       "what": "Per Reed Smith's own analysis, must now negotiate contract by contract for the training-data and bias information a mandated form used to guarantee, with no assurance of getting it."
+      },
+      {
+       "who": "Patients subject to an AI-assisted clinical decision",
+       "tone": "exposed",
+       "what": "Named directly by California's AG as the party with the least visibility into how the tool that referred them, screened them, or triaged them was actually built and tested."
+      },
+      {
+       "who": "States, especially California",
+       "tone": "unclear",
+       "what": "Can still require AI disclosures under their own law regardless of the federal certification program — California's AG has already published guidance to that effect — but no state has yet replaced what the federal model card provided nationally."
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "The repeal also lands against a federal AI-in-health landscape that is, by every other measure, expanding rather than contracting. The FDA — a separate agency from ONC, with a separate legal basis for its own oversight — updates its own running list of AI-enabled medical devices regularly; a Regulatory Affairs Professionals Society review found **1,709** products on that list as of Dec. 9, 2026, up 95 entries from the prior update. That list covers hardware and software FDA has cleared as medical devices, a different legal category from the health-records software ONC certifies, and clearing a device is not the same as requiring it to disclose a model card — but the contrast is real: the number of AI tools touching patient care keeps climbing even as the one disclosure rule written specifically for predictive AI in certified records software goes away.",
+    "citation_urls": [
+     "https://www.raps.org/resource/this-week-at-fda-dems-target-rfk-in-new-congress-fda-targets-glp-1-telehealth-firms-and-cdrh-has-renamed-ai.html"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "What HTI-5 does not do is ban AI from health records software, or even make model cards illegal to publish — a developer can still write one voluntarily, and Reed Smith's analysis suggests doing so could become a procurement advantage with health systems that keep asking for it. ==What changes is who has to ask, and what happens if the vendor says no.== Under HTI-1, the answer was: nobody has to ask, because the form was mandatory. As of Dec. 28, it is a negotiation — one Reed Smith's own read of the rule says hospitals are unlikely to consistently win, against exactly the kind of patient-facing decision Bonta's office named as the reason the disclosure existed in the first place.",
+    "citation_urls": [
+     "https://www.reedsmith.com/our-insights/blogs/health-industry-washington-watch/102o6vt/onc-finalizes-hti-5-de-regulating-less-than-anticipated-and-punting-on-informati/",
+     "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-trump-administration%E2%80%99s-proposed-slashing"
+    ]
+   }
+  ],
+  "id": "newsroom-onc-hti-5-ai-model-card-requirement-dropped-health-it",
+  "image": "assets/img/newsroom/onc-hti-5-ai-model-card-requirement-dropped-health-it.jpg",
+  "publishedAt": "2026-12-31T02:45:00Z",
+  "pipeline": {
+   "stages": [
+    {
+     "name": "Research",
+     "agent": "claude-runner",
+     "note": "4 independent threads, directly fetched and verified to load: ONC/ASTP's own HealthIT.gov fact sheet for HTI-5 (primary/official, confirms ONC's stated rationale and the model-card removal); Healthcare Dive's report on the final rule (independent reporting, the Keane quote and $1.5B figure); Reed Smith's legal analysis of the final rule's text (expert/stakeholder, the specific criteria counts and the 'large majority of commenters opposed' detail); California Attorney General Rob Bonta's press release and letter opposing the proposal (primary/official, the counter-case). A fifth source (RAPS, on the FDA's separate AI-enabled device list) is used only for contrast context, not as part of the HTI-5 claim itself. Note: Bonta's letter addressed the proposed rule in Feb./Mar. 2026, months before the Oct. 28 final rule -- the piece states this explicitly rather than implying the letter responded to the final text."
+    },
+    {
+     "name": "Verification",
+     "agent": "claude-runner",
+     "note": "Health section disclaimer (not-medical-advice) applied per house convention for the section, independent of whether any specific claim in the piece is diagnostic/treatment-adjacent -- it is not. Compliance trigger 4 (negative claims about a named party) considered for the framing of ONC/HHS: the piece attributes the deregulatory rationale directly to ONC's own fact sheet and a named official's on-the-record quote, and attributes the opposing case directly to Bonta's own office, rather than asserting either position as this newsroom's own conclusion -- the counter component's verdict states the gap in the record rather than resolving it for ONC."
+    },
+    {
+     "name": "Loop 1 - critique and revise",
+     "agent": "claude-runner",
+     "note": "Self-referential-language check: clean. Factual check: removed an unverified specific duration ('for three years under HTI-1') that was not supported by any fetched source and replaced it with a qualitative, source-neutral description. Visual floor: 4 components (beforeafter, ledger, counter, stakes) against a synthesis floor of 2, with ledger satisfying the synthesis-specific rule that at least one component come from {chart, compare, ledger, range}. Ink layer: added a second ==highlight== and one __underline__ after the first pass came in under the 2-5 highlight / 1-4 underline dosage."
+    },
+    {
+     "name": "Loop 2 - component provenance check",
+     "agent": "claude-runner",
+     "note": "beforeafter: all 4 rows trace to the HealthIT.gov fact sheet and Healthcare Dive/Reed Smith's reporting on the final text. ledger: both values (14-of-60, $1.5B) trace to Reed Smith and Healthcare Dive respectively, with includes/excludes stating scope. counter: Bonta's claim and detail trace to the CA DOJ press release; the verdict does not introduce any new factual claim. stakes: all 4 'who' entries are named specifically. No component carries a top-level text field; no two components are adjacent; first block is prose."
+    }
+   ],
+   "gate": {
+    "decision": "Approved for publication",
+    "note": "Synthesis tier, 4 components across 4 independent sources spanning 3 source classes (filing_or_official x2 from different government bodies, independent_reporting, expert_or_stakeholder). The central tension -- ONC's burden-reduction rationale versus Bonta's patient-safety objection -- is reconciled in the counter component's verdict rather than resolved in the newsroom's own voice, since ONC has not published a rebuttal to the specific bias concern Bonta raised."
+   },
+   "run": "autonomous Claude-runner cycle -- 2026-12-31T02:45:00Z"
+  }
+ }
 ];
