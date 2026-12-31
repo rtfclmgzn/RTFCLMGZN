@@ -4147,6 +4147,35 @@ entry above are, again, being committed to a `newsroom/` path outside
 after the article/data commit that already clears the full §5 gate
 sequence.
 
+Status (2026-12-31T18:04:18Z cycle, re-check): same two blockers, re-verified
+directly rather than assumed, not from memory. This cycle's own required
+work (one Ethics synthesis on a researcher's checksummed cache evidence
+that a cloaked Sift Science tracker in Claude Desktop/claude.ai sent an
+account ID, device fingerprint, and a chat's plaintext title -- a separate,
+longer-running system from the Umber Finch test Anthropic disabled Dec. 27;
+full §4b/§4c/§4d passes) was already the required work. `ALLOWED_PREFIXES`
+in `verify_publish_surface.py` still reads `("web/",
+"docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` and `newsroom/` both absent, re-confirmed by reading the file
+directly), `which wrangler` and `env | grep -i cloudflare` both return
+nothing on this runner (exit 1), and `find . -iname "issue-001.json"` still
+returns nothing. No item worked. Same two next steps as every entry since
+2026-08-30, still open. This entry and the §3e note below are, again, being
+committed to a `newsroom/` path outside `ALLOWED_PREFIXES`, pushed as their
+own separate `runbook:`-prefixed commit after the article/data commit that
+already cleared the full §5 gate sequence. Also worth recording: this
+cycle's §5 rebase hit a real conflict in `web/index.html` (the cache-buster
+line), correctly aborted per this file's own §5 step 5 instruction, then
+resolved by taking origin's post-rebase value and recomputing a fresh one
+via `ship_preflight.py` rather than hand-editing the `?b=` number -- the
+runbook's own §5 step 1 text ("bump every `?b=N` cache-buster by 1") is
+stale against what `ship_preflight.py` actually does now (a content hash,
+not a counter, per that script's own docstring); a manual "+1" edit on the
+hex-looking value silently produced an invalid buster (`44cc188489` from
+`43cc188489`) that happened to not collide this time but is not a real
+cache key. Worth a future pass to correct §5 step 1's own wording to point
+at `ship_preflight.py` instead of describing a manual bump.
+
 ### Standing rule for every FUTURE issue (effective immediately)
 
 **No issue ships without sources per spread.** Every spread carrying a factual or numeric claim carries

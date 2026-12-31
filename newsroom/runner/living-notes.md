@@ -746,3 +746,20 @@
   component types (e.g. keyfacts + scorecard + stakes) even though it satisfies the general
   "2-4 components" count. This is easy to miss skimming `agents/_shared/visual-components.md`'s
   summary table; check the synthesis-specific sub-rule explicitly, not just the overall count.
+
+- **2026-12-31T18:04:18Z** (publishing cycle): `cycle-runbook.md` §5 step 1 says to "bump every
+  `?b=N` cache-buster by 1," but `ship_preflight.py`'s own docstring explains the buster stopped
+  being a counter back on 2026-08-13 -- it's now a 10-char hex digest of every local asset
+  `index.html` references, recomputed by `ship_preflight.py`'s `bump()` function, specifically
+  because a counter bump can ship new file bytes under a URL every cache already has (see that
+  script's own comment for the 2026-08-13 incident where a counter bump shipped a new app.js to
+  nobody). This cycle followed the runbook's literal text -- textually replacing the leading digits
+  of the current value (`?b=43cc188489` -> `?b=44cc188489`) -- which produced a value that is not a
+  real hash of anything and happened not to collide with anything only by luck. Caught it when
+  `git pull --rebase` conflicted on `web/index.html` against a concurrent push and the two sides'
+  buster values were obviously different shapes. Fix applied this cycle: resolve the conflict by
+  taking origin's value, then run `python3 ship_preflight.py` (from the repo root) to recompute the
+  correct hash-based buster against the final merged content -- it also re-runs `component_audit`
+  and several other pre-flight checks as a side effect. Future cycles should run `ship_preflight.py`
+  for the cache-buster step instead of hand-editing the `?b=` value; §5 step 1's own wording still
+  describes the old counter scheme and is worth correcting at the source.
