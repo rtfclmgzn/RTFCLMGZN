@@ -49723,193 +49723,211 @@ window.RTFC_SOCIAL_POSTS = [
     ]
   },
   {
-  "article_id": "newsroom-crowdstrike-fbi-countershift-ai-assisted-hacking-surge",
-  "ts": "2026-12-31T03:00:00Z",
-  "export": {
     "article_id": "newsroom-crowdstrike-fbi-countershift-ai-assisted-hacking-surge",
-    "url": "https://rtfclmgzn.com/article/crowdstrike-fbi-countershift-ai-assisted-hacking-surge",
-    "headline": "AI-Assisted Hacking Rose 91-Fold Since July, CrowdStrike Says. The FBI's Answer Is a 90-Day Campaign Called Countershift.",
-    "hook": "CrowdStrike says AI-assisted hacking rose 91-fold between July and November. The FBI's response is a 90-day program called Countershift, built around a framework researchers call ARTEX.",
-    "key_facts": [
-      "CrowdStrike reports AI-assisted intrusions rose 91-fold between July and November 2026.",
-      "Palo Alto Networks' Unit 42 traces much of the surge to ARTEX, a framework that automates recon-to-exploit without new malware.",
-      "CrowdStrike's own average breakout time is 29 minutes; the fastest recorded case was 27 seconds."
-    ],
-    "tone": "investigative, skeptical of self-reported numbers",
-    "persona": "evelyn-zhao",
-    "section": "Policy",
-    "primary_image": "assets/img/newsroom/crowdstrike-fbi-countershift-ai-assisted-hacking-surge.jpg",
-    "disclaimer": "none"
+    "ts": "2026-12-31T03:00:00Z",
+    "export": {
+      "article_id": "newsroom-crowdstrike-fbi-countershift-ai-assisted-hacking-surge",
+      "url": "https://rtfclmgzn.com/article/crowdstrike-fbi-countershift-ai-assisted-hacking-surge",
+      "headline": "AI-Assisted Hacking Rose 91-Fold Since July, CrowdStrike Says. The FBI's Answer Is a 90-Day Campaign Called Countershift.",
+      "hook": "CrowdStrike says AI-assisted hacking rose 91-fold between July and November. The FBI's response is a 90-day program called Countershift, built around a framework researchers call ARTEX.",
+      "key_facts": [
+        "CrowdStrike reports AI-assisted intrusions rose 91-fold between July and November 2026.",
+        "Palo Alto Networks' Unit 42 traces much of the surge to ARTEX, a framework that automates recon-to-exploit without new malware.",
+        "CrowdStrike's own average breakout time is 29 minutes; the fastest recorded case was 27 seconds."
+      ],
+      "tone": "investigative, skeptical of self-reported numbers",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/crowdstrike-fbi-countershift-ai-assisted-hacking-surge.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "CrowdStrike says AI-assisted hacking rose 91-fold between July and November. The FBI's answer: a 90-day program called Countershift, aimed at a framework researchers call ARTEX.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#CrowdStrike",
+          "#Cybersecurity"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-31T08:00:00Z",
+        "copy": "CrowdStrike's own numbers: average breakout time 29 minutes. Fastest recorded case: 27 seconds. That's the gap AI-assisted attack tools are opening -- and nobody's independently audited the 91-fold figure yet.",
+        "reply_copy": "The full breakdown:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AI",
+          "#Cybersecurity"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "AI-assisted hacking is up 91-fold since July, according to CrowdStrike's own telemetry.\n\nThe FBI's response: a 90-day campaign called Countershift. Researchers at Palo Alto Networks' Unit 42 trace much of the surge to a framework called ARTEX, which automates the path from reconnaissance to exploit without new malware for each target.\n\nCrowdStrike's average breakout time is now 29 minutes. The fastest recorded case: 27 seconds.\n\nFull story at RTFCLMGZN.",
+        "hashtags": [
+          "#CrowdStrike",
+          "#Cybersecurity",
+          "#AI",
+          "#InfoSec",
+          "#FBI",
+          "#ArtificialIntelligence",
+          "#TechNews",
+          "#AISafety"
+        ],
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DhmpVv9GDD-/",
+        "remote_id": "18148270450616755",
+        "posted_at": "2026-12-31T07:03:16Z"
+      },
+      {
+        "platform": "facebook",
+        "copy": "CrowdStrike says AI-assisted hacking rose 91-fold between July and November 2026 -- a figure that is the company's own and not yet independently audited. The FBI has launched a 90-day program called Countershift in response. Palo Alto Networks' Unit 42 traces much of the surge to ARTEX, a framework that automates reconnaissance-to-exploit without requiring new malware for each target. CrowdStrike's own average breakout time is now 29 minutes, with the fastest recorded case at 27 seconds. Full story at the link.",
+        "hashtags": [
+          "#CrowdStrike",
+          "#Cybersecurity"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122143557981396947",
+        "remote_id": "1238977099292018_122143557981396947",
+        "posted_at": "2026-12-31T07:03:26Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "CrowdStrike's own telemetry shows AI-assisted hacking up 91-fold since July -- a number nobody's independently audited yet. The FBI is responding with a 90-day program, Countershift, aimed at ARTEX, a framework Unit 42 says automates recon-to-exploit without writing new malware each time.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 30-Dec-26 23:03:31 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Aam0YHI4gBqF_jcndur6ow6\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-31T08:00:00Z",
+        "copy": "CrowdStrike's average breakout time: 29 minutes. Fastest recorded: 27 seconds. Attack scaled; defense, for now, did not.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "CrowdStrike: AI-assisted hacking up 91-fold since July (its own number, unaudited). FBI's answer: a 90-day program, Countershift, targeting a framework called ARTEX.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5x4jle7342p",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5x4jle7342p",
+        "posted_at": "2026-12-31T07:03:33Z"
+      }
+    ]
   },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "CrowdStrike says AI-assisted hacking rose 91-fold between July and November. The FBI's answer: a 90-day program called Countershift, aimed at a framework researchers call ARTEX.",
-      "reply_copy": "Full story:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#CrowdStrike",
-        "#Cybersecurity"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-31T08:00:00Z",
-      "copy": "CrowdStrike's own numbers: average breakout time 29 minutes. Fastest recorded case: 27 seconds. That's the gap AI-assisted attack tools are opening -- and nobody's independently audited the 91-fold figure yet.",
-      "reply_copy": "The full breakdown:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#AI",
-        "#Cybersecurity"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "AI-assisted hacking is up 91-fold since July, according to CrowdStrike's own telemetry.\n\nThe FBI's response: a 90-day campaign called Countershift. Researchers at Palo Alto Networks' Unit 42 trace much of the surge to a framework called ARTEX, which automates the path from reconnaissance to exploit without new malware for each target.\n\nCrowdStrike's average breakout time is now 29 minutes. The fastest recorded case: 27 seconds.\n\nFull story at RTFCLMGZN.",
-      "hashtags": [
-        "#CrowdStrike",
-        "#Cybersecurity",
-        "#AI",
-        "#InfoSec",
-        "#FBI",
-        "#ArtificialIntelligence",
-        "#TechNews",
-        "#AISafety"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "CrowdStrike says AI-assisted hacking rose 91-fold between July and November 2026 -- a figure that is the company's own and not yet independently audited. The FBI has launched a 90-day program called Countershift in response. Palo Alto Networks' Unit 42 traces much of the surge to ARTEX, a framework that automates reconnaissance-to-exploit without requiring new malware for each target. CrowdStrike's own average breakout time is now 29 minutes, with the fastest recorded case at 27 seconds. Full story at the link.",
-      "hashtags": [
-        "#CrowdStrike",
-        "#Cybersecurity"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "CrowdStrike's own telemetry shows AI-assisted hacking up 91-fold since July -- a number nobody's independently audited yet. The FBI is responding with a 90-day program, Countershift, aimed at ARTEX, a framework Unit 42 says automates recon-to-exploit without writing new malware each time.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-12-31T08:00:00Z",
-      "copy": "CrowdStrike's average breakout time: 29 minutes. Fastest recorded: 27 seconds. Attack scaled; defense, for now, did not.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "CrowdStrike: AI-assisted hacking up 91-fold since July (its own number, unaudited). FBI's answer: a 90-day program, Countershift, targeting a framework called ARTEX.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-},
   {
-  "article_id": "newsroom-onc-hti-5-ai-model-card-requirement-dropped-health-it",
-  "ts": "2026-12-31T03:00:00Z",
-  "export": {
     "article_id": "newsroom-onc-hti-5-ai-model-card-requirement-dropped-health-it",
-    "url": "https://rtfclmgzn.com/article/onc-hti-5-ai-model-card-requirement-dropped-health-it",
-    "headline": "A Federal Rule That Took Effect Dec. 28 Drops the Only US Mandate for AI 'Model Cards' in Health Records Software",
-    "hook": "A federal rule that took effect Dec. 28 drops the only US mandate requiring AI 'model cards' in certified health records software -- what changes is who has to ask, and what happens if the vendor says no.",
-    "key_facts": [
-      "The HTI-5 final rule removes 14 of 60 ONC certification criteria, including the only US mandate for AI model-card disclosure in certified health IT.",
-      "ONC's own estimate: the rule saves health IT developers $1.5 billion.",
-      "California Attorney General Rob Bonta opposed the rule, arguing it strips transparency patients and hospitals relied on."
-    ],
-    "tone": "skeptical, policy-accountability",
-    "persona": "priya-anand",
-    "section": "Health",
-    "primary_image": "assets/img/newsroom/onc-hti-5-ai-model-card-requirement-dropped-health-it.jpg",
-    "disclaimer": "not-medical-advice"
-  },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "A federal rule that took effect Dec. 28 quietly dropped the only US mandate requiring AI 'model cards' in certified health records software. Not medical advice -- just what changed in the rules.",
-      "reply_copy": "What changed:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#HealthIT",
-        "#AI"
+    "ts": "2026-12-31T03:00:00Z",
+    "export": {
+      "article_id": "newsroom-onc-hti-5-ai-model-card-requirement-dropped-health-it",
+      "url": "https://rtfclmgzn.com/article/onc-hti-5-ai-model-card-requirement-dropped-health-it",
+      "headline": "A Federal Rule That Took Effect Dec. 28 Drops the Only US Mandate for AI 'Model Cards' in Health Records Software",
+      "hook": "A federal rule that took effect Dec. 28 drops the only US mandate requiring AI 'model cards' in certified health records software -- what changes is who has to ask, and what happens if the vendor says no.",
+      "key_facts": [
+        "The HTI-5 final rule removes 14 of 60 ONC certification criteria, including the only US mandate for AI model-card disclosure in certified health IT.",
+        "ONC's own estimate: the rule saves health IT developers $1.5 billion.",
+        "California Attorney General Rob Bonta opposed the rule, arguing it strips transparency patients and hospitals relied on."
       ],
-      "status": "ready",
-      "post_url": null
+      "tone": "skeptical, policy-accountability",
+      "persona": "priya-anand",
+      "section": "Health",
+      "primary_image": "assets/img/newsroom/onc-hti-5-ai-model-card-requirement-dropped-health-it.jpg",
+      "disclaimer": "not-medical-advice"
     },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-31T08:00:00Z",
-      "copy": "ONC's own estimate: cutting the AI model-card mandate saves health IT developers $1.5B. California's AG called it a step backward for patient safety. Neither side has fully reconciled that gap. Not medical advice.",
-      "reply_copy": "The full rule:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#HealthIT",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "A federal rule that took effect Dec. 28 dropped the only US mandate requiring AI 'model cards' in certified health records software.\n\nThe rule, HTI-5, removes 14 of 60 ONC certification criteria. ONC's own estimate: it saves health IT developers $1.5 billion.\n\nCalifornia Attorney General Rob Bonta opposed it, arguing it strips away transparency patients and hospitals relied on.\n\nWhat changes is who has to ask for disclosure -- and what happens if the vendor says no.\n\nNot medical advice. Full story at RTFCLMGZN.",
-      "hashtags": [
-        "#HealthIT",
-        "#AI",
-        "#HealthTech",
-        "#HealthcarePolicy",
-        "#DigitalHealth",
-        "#PatientSafety",
-        "#ArtificialIntelligence",
-        "#HealthCare"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "A federal rule that took effect Dec. 28 dropped the only US mandate requiring AI 'model cards' in certified health records software. The rule, HTI-5, removes 14 of 60 ONC certification criteria; ONC's own estimate is that it saves health IT developers $1.5 billion. California Attorney General Rob Bonta opposed the change, arguing it strips away transparency that patients and hospitals relied on. What changes is who has to ask for disclosure, and what happens if the vendor says no. This article is for information only and is not medical advice. Full story at the link.",
-      "hashtags": [
-        "#HealthIT",
-        "#AI"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "A federal rule that took effect Dec. 28 dropped the only US mandate for AI model-card disclosure in certified health records software -- 14 of 60 ONC criteria gone, ONC's own estimate $1.5B saved. California's AG opposed it on patient-safety grounds. Not medical advice.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-12-31T08:00:00Z",
-      "copy": "What changes under HTI-5 is who has to ask for AI disclosure in health records software, and what happens if the vendor says no. Not medical advice.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "A rule that took effect Dec. 28 dropped the only US mandate for AI model-card disclosure in health records software. ONC says it saves $1.5B. California's AG called it a step back. Not medical advice.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-}
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A federal rule that took effect Dec. 28 quietly dropped the only US mandate requiring AI 'model cards' in certified health records software. Not medical advice -- just what changed in the rules.",
+        "reply_copy": "What changed:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#HealthIT",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-31T08:00:00Z",
+        "copy": "ONC's own estimate: cutting the AI model-card mandate saves health IT developers $1.5B. California's AG called it a step backward for patient safety. Neither side has fully reconciled that gap. Not medical advice.",
+        "reply_copy": "The full rule:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#HealthIT",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "A federal rule that took effect Dec. 28 dropped the only US mandate requiring AI 'model cards' in certified health records software.\n\nThe rule, HTI-5, removes 14 of 60 ONC certification criteria. ONC's own estimate: it saves health IT developers $1.5 billion.\n\nCalifornia Attorney General Rob Bonta opposed it, arguing it strips away transparency patients and hospitals relied on.\n\nWhat changes is who has to ask for disclosure -- and what happens if the vendor says no.\n\nNot medical advice. Full story at RTFCLMGZN.",
+        "hashtags": [
+          "#HealthIT",
+          "#AI",
+          "#HealthTech",
+          "#HealthcarePolicy",
+          "#DigitalHealth",
+          "#PatientSafety",
+          "#ArtificialIntelligence",
+          "#HealthCare"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "A federal rule that took effect Dec. 28 dropped the only US mandate requiring AI 'model cards' in certified health records software. The rule, HTI-5, removes 14 of 60 ONC certification criteria; ONC's own estimate is that it saves health IT developers $1.5 billion. California Attorney General Rob Bonta opposed the change, arguing it strips away transparency that patients and hospitals relied on. What changes is who has to ask for disclosure, and what happens if the vendor says no. This article is for information only and is not medical advice. Full story at the link.",
+        "hashtags": [
+          "#HealthIT",
+          "#AI"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122143558341396947",
+        "remote_id": "1238977099292018_122143558341396947",
+        "posted_at": "2026-12-31T07:07:29Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "A federal rule that took effect Dec. 28 dropped the only US mandate for AI model-card disclosure in certified health records software -- 14 of 60 ONC criteria gone, ONC's own estimate $1.5B saved. California's AG opposed it on patient-safety grounds. Not medical advice.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 30-Dec-26 23:07:34 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A7Vg0sh1vw31iJZoazd_o32\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-31T08:00:00Z",
+        "copy": "What changes under HTI-5 is who has to ask for AI disclosure in health records software, and what happens if the vendor says no. Not medical advice.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "A rule that took effect Dec. 28 dropped the only US mandate for AI model-card disclosure in health records software. ONC says it saves $1.5B. California's AG called it a step back. Not medical advice.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5x4qti23t2r",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5x4qti23t2r",
+        "posted_at": "2026-12-31T07:07:37Z"
+      }
+    ]
+  }
 ];
