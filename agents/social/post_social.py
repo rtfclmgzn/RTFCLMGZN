@@ -12,8 +12,10 @@ Safety model
 - DRY-RUN by default. Nothing posts without --live.
 - A platform with missing/null credentials in agents/social/.secrets.json is
   skipped (stays "ready"). Go live one platform at a time.
-- Dedupe ledger lives OUTSIDE the repo (%LOCALAPPDATA%\\RTFCLMGZN\\social-ledger.json)
-  so a git checkout/reset can never cause a double post.
+- In CI only the social-dispatch workflow may post, and it pushes its results
+  to main itself. The store's statuses are the ONLY memory CI has.
+- On the owner's PC a dedupe ledger also lives outside the repo
+  (%LOCALAPPDATA%\\RTFCLMGZN\\social-ledger.json). CI runners never see it.
 - Max article age guard (default 3 days) so a first enable never floods
   accounts with the backlog. Per-run post cap (default 12).
 - Never prints secrets.
@@ -40,7 +42,9 @@ import json
 import os
 import re
 import secrets as pysecrets
+import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -739,6 +743,127 @@ ADAPTER_REQUIREMENTS = {
 
 
 # ---------------------------------------------------------------------------
+# One poster, and it always remembers (2026-12-31 double-post incident)
+#
+# The newsroom cycle posted a story from its own throwaway runner, then never
+# saved status:"posted" because its runbook trusted a ledger file that only
+# exists on the owner's PC. ~4h later social-dispatch saw the story as still
+# "ready" and posted it again, on Instagram, Facebook and Bluesky.
+#   1. In CI, only the social-dispatch workflow may post.
+#   2. That run starts from the newest main and pushes its results itself,
+#      retrying on a race. A lost status update IS a double post.
+# ---------------------------------------------------------------------------
+
+STORE_REL = "web/data/social-posts.js"
+RESULT_FIELDS = ("status", "post_url", "remote_id", "posted_at", "attempts",
+                 "last_error")
+
+
+def in_ci() -> bool:
+    return bool(os.environ.get("GITHUB_ACTIONS")
+                or os.environ.get("RTFC_SOCIAL_SECRETS", "").strip())
+
+
+def live_allowed() -> bool:
+    """The PC may post by hand; in CI only the social-dispatch workflow may."""
+    return not in_ci() or os.environ.get("GITHUB_WORKFLOW") == "social-dispatch"
+
+
+def _git(repo: str, *args: str, env: dict | None = None,
+         data: bytes | None = None) -> str:
+    done = subprocess.run(["git", "-C", repo, *args], input=data,
+                          capture_output=True, timeout=180,
+                          env={**os.environ, **(env or {})})
+    if done.returncode:
+        raise RuntimeError(f"git {args[0]}: "
+                           + done.stderr.decode("utf-8", "replace").strip()[-300:])
+    return done.stdout.decode("utf-8").strip()
+
+
+def sync_to_main(repo: str) -> None:
+    """A queued run checks out the commit it was triggered on, which can be
+    older than the statuses the previous run just pushed."""
+    _git(repo, "fetch", "-q", "--depth=1", "origin", "main")
+    _git(repo, "reset", "-q", "--hard", "FETCH_HEAD")
+
+
+def _post_keys(entries: list):
+    for entry in entries:
+        for idx, post in enumerate(entry.get("posts") or []):
+            yield (entry.get("article_id"), str(post.get("platform") or ""),
+                   post.get("variant") or idx), entry, post
+
+
+def snapshot(entries: list) -> dict:
+    return {key: {f: post.get(f) for f in RESULT_FIELDS}
+            for key, _entry, post in _post_keys(entries)}
+
+
+def merge_results(entries: list, before: dict, ours: list) -> int:
+    """Apply only what THIS run changed onto a (possibly newer) store."""
+    target = {key: post for key, _entry, post in _post_keys(entries)}
+    by_id = {e.get("article_id"): e for e in entries}
+    merged = 0
+    for key, entry, post in _post_keys(ours):
+        if {f: post.get(f) for f in RESULT_FIELDS} == before.get(key):
+            continue
+        dest = target.get(key)
+        if dest is None:
+            parent = by_id.get(entry.get("article_id"))
+            if parent is None:
+                continue
+            parent.setdefault("posts", []).append(dict(post))
+        else:
+            for field in RESULT_FIELDS:
+                if field in post:
+                    dest[field] = post[field]
+                else:
+                    dest.pop(field, None)
+        merged += 1
+    return merged
+
+
+def push_results(repo: str, before: dict, ours: list, tries: int = 8) -> bool:
+    """Commit this run's statuses on top of the newest main. It rebuilds from
+    main on every try, so there is no rebase and nothing to conflict."""
+    ident = {f"GIT_{who}_{k}": v for who in ("AUTHOR", "COMMITTER")
+             for k, v in (("NAME", "rtfclmgzn-pipeline"),
+                          ("EMAIL", "rtfclmgzn@gmail.com"))}
+    for attempt in range(1, tries + 1):
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                _git(repo, "fetch", "-q", "--depth=1", "origin", "main")
+                base = _git(repo, "rev-parse", "FETCH_HEAD")
+                store = os.path.join(tmp, "store.js")
+                with open(store, "wb") as fh:
+                    fh.write(subprocess.run(
+                        ["git", "-C", repo, "show", f"{base}:{STORE_REL}"],
+                        check=True, capture_output=True, timeout=180).stdout)
+                prefix, entries = load_social_file(store)
+                if not merge_results(entries, before, ours):
+                    return True
+                save_social_file(store, prefix, entries)
+                with open(store, "rb") as fh:
+                    blob = _git(repo, "hash-object", "-w", "--stdin", data=fh.read())
+                idx = {"GIT_INDEX_FILE": os.path.join(tmp, "index")}
+                _git(repo, "read-tree", base, env=idx)
+                _git(repo, "update-index", "--cacheinfo",
+                     f"100644,{blob},{STORE_REL}", env=idx)
+                tree = _git(repo, "write-tree", env=idx)
+                commit = _git(repo, "commit-tree", tree, "-p", base, "-m",
+                              "social: dispatch status updates", env=ident)
+                _git(repo, "push", "-q", "origin", f"{commit}:refs/heads/main")
+            _git(repo, "reset", "-q", "--hard", commit)
+            say(f"statuses saved to main ({commit[:7]})")
+            return True
+        except (RuntimeError, OSError, subprocess.SubprocessError) as exc:
+            say(f"saving statuses: try {attempt}/{tries} failed - {str(exc)[:200]}")
+            time.sleep(min(5 * attempt, 30))
+    say("::error::POSTED BUT NOT SAVED - the next run would post these again")
+    return False
+
+
+# ---------------------------------------------------------------------------
 # Dispatch
 # ---------------------------------------------------------------------------
 
@@ -748,6 +873,14 @@ def dispatch(args: argparse.Namespace) -> int:
     social_path = os.path.join(repo, "web", "data", "social-posts.js")
     if not os.path.exists(social_path):
         raise SystemExit(f"Not found: {social_path}")
+    if args.live and not live_allowed():
+        say("NOT POSTING: only the social-dispatch workflow posts from CI. It "
+            "picks up every \"ready\" record on its next run. This is correct, "
+            "not an error.")
+        return 0
+    ci_live = args.live and in_ci()
+    if ci_live:
+        sync_to_main(repo)
     try:
         _LOG_FH = open(os.path.join(repo, "social_dispatch_log.txt"), "a",
                        encoding="utf-8")
@@ -760,6 +893,7 @@ def dispatch(args: argparse.Namespace) -> int:
     ledger_path = args.ledger or default_ledger_path()
     ledger = load_ledger(ledger_path)
     prefix, entries = load_social_file(social_path)
+    before = snapshot(entries)
 
     wanted = set(p.strip() for p in args.platforms.split(",")) if args.platforms else set(PLATFORMS)
     enabled = {}
@@ -954,6 +1088,7 @@ def dispatch(args: argparse.Namespace) -> int:
 
     if changed and args.live:
         save_social_file(social_path, prefix, entries)
+    saved = push_results(repo, before, entries) if changed and ci_live else True
 
     summary = {
         "mode": "live" if args.live else "dry-run",
@@ -977,7 +1112,7 @@ def dispatch(args: argparse.Namespace) -> int:
     say("")
     say(f"DONE - posted {len(posted)}, failed {len(failed)}, "
         f"skipped {len(skipped)}. Safe to close this window.")
-    return 1 if failed and not posted else 0
+    return 1 if (failed and not posted) or not saved else 0
 
 
 def main() -> None:

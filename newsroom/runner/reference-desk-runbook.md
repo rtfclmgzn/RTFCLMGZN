@@ -209,7 +209,7 @@ reimplement them from memory:
 - **§4c** — social staging for anything published this cycle.
 - **§4d** — the cover-health sweep.
 - **§5** — ship it (guard, regenerate, commit, rebase, push, verify live).
-- **§5b** — social dispatch, after the deploy is verified live.
+- **§5b** — do NOT post to social. The `social-dispatch` workflow does it.
 
 ---
 

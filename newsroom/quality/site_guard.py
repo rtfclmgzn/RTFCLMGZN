@@ -2095,6 +2095,24 @@ def check_login_alerts():
                 "unnoticed." % f.name)
 
 
+def check_single_social_poster():
+    """Only social-dispatch may post from CI.
+
+    WHY (2026-12-31). The newsroom cycle also posted, never saved that it had,
+    and social-dispatch posted the same stories again hours later.
+    """
+    import os
+    from unittest import mock
+    sys.path.insert(0, str(ROOT / "agents" / "social"))
+    import post_social
+    for name, want in (("Newsroom Cycle", False), ("social-dispatch", True)):
+        with mock.patch.dict(os.environ, {"GITHUB_ACTIONS": "true",
+                                          "GITHUB_WORKFLOW": name}):
+            if post_social.live_allowed() is not want:
+                err("social", "post_social.live_allowed() is wrong for the %r "
+                    "workflow: stories would double-post or never post." % name)
+
+
 # --------------------------------------------------------------------------
 def run(label, fn, *args, **kwargs):
     """Run one check. If it throws, that becomes a FINDING, not the end of the run.
@@ -2229,6 +2247,7 @@ def main() -> int:
     run("check_workflow_staging", check_workflow_staging)
     run("check_workflow_contexts", check_workflow_contexts)
     run("check_login_alerts", check_login_alerts)
+    run("check_single_social_poster", check_single_social_poster)
     run("check_live_check_parity", check_live_check_parity)
     run("check_ssr_shell_markers", check_ssr_shell_markers)
     run("check_desk_routing", check_desk_routing)
