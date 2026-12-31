@@ -49628,8 +49628,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "A Dutch court ordered Meta to stop selling its camera glasses in the Netherlands and barred training AI on the footage. Meta disputes it and will appeal, but the ban is already in effect.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5y7jy6lll2v",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5y7jy6lll2v",
+        "posted_at": "2026-12-31T17:30:07Z"
       }
     ]
   },
@@ -49717,8 +49719,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Anthropic joined the Nasdaq-100 on Dec. 21, forcing index funds to buy automatically right as its own lockup keeps releasing shares. Demand estimates range from under $5B to $18.7B. Not financial advice.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5y7crd3ci2y",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5y7crd3ci2y",
+        "posted_at": "2026-12-31T17:26:05Z"
       }
     ]
   },
@@ -49754,7 +49758,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -49769,7 +49773,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#Cybersecurity"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -49806,8 +49812,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "CrowdStrike's own telemetry shows AI-assisted hacking up 91-fold since July -- a number nobody's independently audited yet. The FBI is responding with a 90-day program, Countershift, aimed at ARTEX, a framework Unit 42 says automates recon-to-exploit without writing new malware each time.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Wednesday, 30-Dec-26 23:03:31 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Aam0YHI4gBqF_jcndur6ow6\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 31-Dec-26 09:26:03 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A7hAnzbV32CICvbP3N79bqU\"}}"
       },
       {
         "platform": "threads",
@@ -49815,7 +49821,9 @@ window.RTFC_SOCIAL_POSTS = [
         "not_before": "2026-12-31T08:00:00Z",
         "copy": "CrowdStrike's average breakout time: 29 minutes. Fastest recorded: 27 seconds. Attack scaled; defense, for now, did not.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 31-Dec-26 09:26:03 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AtI-l2tsIRZMX2xIqCofkck\"}}"
       },
       {
         "platform": "bluesky",
