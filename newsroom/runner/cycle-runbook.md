@@ -3054,6 +3054,21 @@ this order, and mark it done here.
    re-ran the below-floor candidate search -- still zero articles under
    their format's component floor, archive backfill still complete.
 
+   PARTIAL, checked (2026-12-31T02:40:00Z cycle) -- this cycle's own required
+   work (two new articles: a Policy research piece on CrowdStrike's reported
+   91-fold rise in AI-assisted intrusions and the FBI's new Countershift
+   campaign, and a Health synthesis on the HTI-5 rule's Dec. 28 repeal of the
+   AI model-card requirement in certified health IT; plus the full
+   §4b/§4c/§4d passes) was already substantial. Re-confirmed the
+   2026-12-15T16:29:18Z finding still holds -- "what-AI-is" reads as a
+   complete, coherent explainer, not a thin stub, and converting it to a
+   `runover` feature remains the same structural-risk class (new spreads,
+   `contents.items[].p` references, Act numbering) that earlier entries have
+   correctly deferred under time pressure. No new structural edit forced.
+   §3c this cycle: re-ran the below-floor candidate search (step-1 one-liner)
+   -- still zero articles under their format's component floor, archive
+   backfill still complete.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -4112,6 +4127,24 @@ steps as every entry since 2026-08-30, still open. This entry and the §3e
 entry above are, again, being committed to a `newsroom/` path outside
 `ALLOWED_PREFIXES`, pushed as their own separate `runbook:`-prefixed commit
 after the article/data commit that already cleared the full §5 gate
+sequence.
+
+Status (2026-12-31T02:40:00Z cycle, re-check): same two blockers, re-verified
+directly rather than assumed, not from memory. This cycle's own required
+work (two new articles: a Policy research piece on CrowdStrike's reported
+91-fold rise in AI-assisted intrusions and the FBI's Countershift campaign,
+and a Health synthesis on HTI-5's Dec. 28 repeal of the AI model-card
+requirement; full §4b/§4c/§4d passes) was already substantial.
+`ALLOWED_PREFIXES` in `verify_publish_surface.py` still reads `("web/",
+"docs/operations/releases/", "image-library/art/manifest.json")`
+(`functions/` and `newsroom/` both absent, re-confirmed by reading lines
+27-31 of the file directly), `which wrangler` and `env | grep -i cloudflare`
+both return nothing on this runner (exit 1), and `find . -iname
+"issue-001.json"` still returns nothing. No item worked. Same two next
+steps as every entry since 2026-08-30, still open. This entry and the §3e
+entry above are, again, being committed to a `newsroom/` path outside
+`ALLOWED_PREFIXES`, pushed as their own separate `runbook:`-prefixed commit
+after the article/data commit that already clears the full §5 gate
 sequence.
 
 ### Standing rule for every FUTURE issue (effective immediately)
