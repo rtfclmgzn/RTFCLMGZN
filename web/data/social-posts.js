@@ -49756,9 +49756,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#CrowdStrike",
           "#Cybersecurity"
         ],
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
+        "attempts": 3,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -49810,10 +49810,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "threads",
         "copy": "CrowdStrike's own telemetry shows AI-assisted hacking up 91-fold since July -- a number nobody's independently audited yet. The FBI is responding with a 90-day program, Countershift, aimed at ARTEX, a framework Unit 42 says automates recon-to-exploit without writing new malware each time.",
-        "status": "ready",
+        "status": "failed",
         "post_url": null,
-        "attempts": 2,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 31-Dec-26 09:26:03 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A7hAnzbV32CICvbP3N79bqU\"}}"
+        "attempts": 3,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 31-Dec-26 10:03:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ABTPl1U6W6LADGG3TkKB1Xu\"}}"
       },
       {
         "platform": "threads",
@@ -49938,97 +49938,103 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
-  "article_id": "newsroom-claude-desktop-sift-tracker-plaintext-chat-titles",
-  "ts": "2026-12-31T17:55:00Z",
-  "export": {
+  {
     "article_id": "newsroom-claude-desktop-sift-tracker-plaintext-chat-titles",
-    "url": "https://rtfclmgzn.com/article/claude-desktop-sift-tracker-plaintext-chat-titles",
-    "headline": "A Researcher Found a Second, Undisclosed Tracker in Claude Desktop -- Separate From the Test Anthropic Just Turned Off",
-    "hook": "A researcher published checksummed cache evidence that a Claude Desktop beacon sends a fraud vendor your account ID, device fingerprint, and -- in one case -- a private chat's plaintext title, through a cloaked Anthropic subdomain.",
-    "key_facts": [
-      "David Bellamy's published, checksummed cache files show a Claude Desktop/claude.ai beacon reaching fraud vendor Sift Science via a CNAME-cloaked Anthropic subdomain.",
-      "The beacon carried an account ID, roughly 75 device-fingerprint parameters, and the plaintext title of a private chat, per his evidence.",
-      "It predates, and is separate from, the 12-day device-scan test (\"Umber Finch\") Anthropic disabled Dec. 27. Anthropic hasn't commented on this specific claim."
-    ],
-    "tone": "skeptical, evidence-first",
-    "persona": "samira-nasser",
-    "section": "Ethics",
-    "primary_image": "assets/img/newsroom/claude-desktop-sift-tracker-plaintext-chat-titles.jpg",
-    "disclaimer": "none"
-  },
-  "posts": [
-    {
-      "platform": "x",
-      "variant": "hook",
-      "copy": "A researcher published checksummed evidence that a Claude Desktop beacon sends a fraud vendor your account ID, device fingerprint, and -- in one case -- a chat's plaintext title. It's a separate, longer-running tracker than the test Anthropic disabled days ago.",
-      "reply_copy": "The evidence:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Anthropic",
-        "#Privacy"
+    "ts": "2026-12-31T17:55:00Z",
+    "export": {
+      "article_id": "newsroom-claude-desktop-sift-tracker-plaintext-chat-titles",
+      "url": "https://rtfclmgzn.com/article/claude-desktop-sift-tracker-plaintext-chat-titles",
+      "headline": "A Researcher Found a Second, Undisclosed Tracker in Claude Desktop -- Separate From the Test Anthropic Just Turned Off",
+      "hook": "A researcher published checksummed cache evidence that a Claude Desktop beacon sends a fraud vendor your account ID, device fingerprint, and -- in one case -- a private chat's plaintext title, through a cloaked Anthropic subdomain.",
+      "key_facts": [
+        "David Bellamy's published, checksummed cache files show a Claude Desktop/claude.ai beacon reaching fraud vendor Sift Science via a CNAME-cloaked Anthropic subdomain.",
+        "The beacon carried an account ID, roughly 75 device-fingerprint parameters, and the plaintext title of a private chat, per his evidence.",
+        "It predates, and is separate from, the 12-day device-scan test (\"Umber Finch\") Anthropic disabled Dec. 27. Anthropic hasn't commented on this specific claim."
       ],
-      "status": "ready",
-      "post_url": null
+      "tone": "skeptical, evidence-first",
+      "persona": "samira-nasser",
+      "section": "Ethics",
+      "primary_image": "assets/img/newsroom/claude-desktop-sift-tracker-plaintext-chat-titles.jpg",
+      "disclaimer": "none"
     },
-    {
-      "platform": "x",
-      "variant": "second-wave",
-      "not_before": "2026-12-31T22:55:00Z",
-      "copy": "CNAME cloaking exists for one reason: make third-party traffic resolve as first-party so blocklists miss it. A second researcher independently confirmed Claude Desktop/claude.ai do exactly that for a fraud-tracking vendor.",
-      "reply_copy": "How it works:",
-      "link_in_reply": true,
-      "hashtags": [
-        "#Anthropic",
-        "#Privacy"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "instagram",
-      "copy": "A researcher published checksummed cache evidence that Claude Desktop and claude.ai load a tracker from fraud vendor Sift Science through a cloaked Anthropic subdomain.\n\nThe beacon he captured carried his account ID, a ~75-field device fingerprint, and the plaintext title of one of his private chats.\n\nThis is a different, longer-running integration than the device-scan test Anthropic disabled Dec. 27 -- not a repeat of that story. Anthropic hasn't commented on this specific finding.\n\nFull story at RTFCLMGZN.",
-      "hashtags": [
-        "#Anthropic",
-        "#Claude",
-        "#Privacy",
-        "#AI",
-        "#DataPrivacy",
-        "#TechNews"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "facebook",
-      "copy": "A researcher published checksummed cache evidence that Claude Desktop and claude.ai load a tracker from fraud-detection vendor Sift Science through a cloaked Anthropic subdomain -- one that, per his evidence, carried his account ID, a device fingerprint, and the plaintext title of one of his private chats. A second researcher independently confirmed the cloaking technique. This is a separate, longer-running system from the device-scan test Anthropic disabled days earlier, not a repeat of that story -- and Anthropic has not yet commented on this specific finding. Full story at the link.",
-      "hashtags": [
-        "#Anthropic",
-        "#Privacy"
-      ],
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "copy": "A researcher's checksummed cache evidence shows a Claude Desktop/claude.ai beacon sending a fraud vendor an account ID, device fingerprint, and -- once -- a private chat's plaintext title, via a cloaked Anthropic subdomain. Separate from the test Anthropic disabled days ago. No Anthropic comment yet.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "threads",
-      "variant": "second-wave",
-      "not_before": "2026-12-31T22:55:00Z",
-      "copy": "Anthropic's subprocessor list already named this fraud vendor. What's new is exactly what the beacon sends -- and that it's built to look first-party so blockers miss it.",
-      "status": "ready",
-      "post_url": null
-    },
-    {
-      "platform": "bluesky",
-      "copy": "Researcher's checksummed cache evidence: a Claude Desktop beacon sent a fraud vendor an account ID, device fingerprint, and once, a private chat's plaintext title -- via a cloaked Anthropic subdomain. Separate from the test Anthropic disabled days ago.",
-      "status": "ready",
-      "post_url": null
-    }
-  ]
-}
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A researcher published checksummed evidence that a Claude Desktop beacon sends a fraud vendor your account ID, device fingerprint, and -- in one case -- a chat's plaintext title. It's a separate, longer-running tracker than the test Anthropic disabled days ago.",
+        "reply_copy": "The evidence:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Anthropic",
+          "#Privacy"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2026-12-31T22:55:00Z",
+        "copy": "CNAME cloaking exists for one reason: make third-party traffic resolve as first-party so blocklists miss it. A second researcher independently confirmed Claude Desktop/claude.ai do exactly that for a fraud-tracking vendor.",
+        "reply_copy": "How it works:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Anthropic",
+          "#Privacy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "A researcher published checksummed cache evidence that Claude Desktop and claude.ai load a tracker from fraud vendor Sift Science through a cloaked Anthropic subdomain.\n\nThe beacon he captured carried his account ID, a ~75-field device fingerprint, and the plaintext title of one of his private chats.\n\nThis is a different, longer-running integration than the device-scan test Anthropic disabled Dec. 27 -- not a repeat of that story. Anthropic hasn't commented on this specific finding.\n\nFull story at RTFCLMGZN.",
+        "hashtags": [
+          "#Anthropic",
+          "#Claude",
+          "#Privacy",
+          "#AI",
+          "#DataPrivacy",
+          "#TechNews"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "A researcher published checksummed cache evidence that Claude Desktop and claude.ai load a tracker from fraud-detection vendor Sift Science through a cloaked Anthropic subdomain -- one that, per his evidence, carried his account ID, a device fingerprint, and the plaintext title of one of his private chats. A second researcher independently confirmed the cloaking technique. This is a separate, longer-running system from the device-scan test Anthropic disabled days earlier, not a repeat of that story -- and Anthropic has not yet commented on this specific finding. Full story at the link.",
+        "hashtags": [
+          "#Anthropic",
+          "#Privacy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "A researcher's checksummed cache evidence shows a Claude Desktop/claude.ai beacon sending a fraud vendor an account ID, device fingerprint, and -- once -- a private chat's plaintext title, via a cloaked Anthropic subdomain. Separate from the test Anthropic disabled days ago. No Anthropic comment yet.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 31-Dec-26 10:03:38 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ai4NeSn-S59wuicIj6ZPQ1_\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2026-12-31T22:55:00Z",
+        "copy": "Anthropic's subprocessor list already named this fraud vendor. What's new is exactly what the beacon sends -- and that it's built to look first-party so blockers miss it.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "Researcher's checksummed cache evidence: a Claude Desktop beacon sent a fraud vendor an account ID, device fingerprint, and once, a private chat's plaintext title -- via a cloaked Anthropic subdomain. Separate from the test Anthropic disabled days ago.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5ybfz4p572h",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5ybfz4p572h",
+        "posted_at": "2026-12-31T18:03:42Z"
+      }
+    ]
+  }
 ];
