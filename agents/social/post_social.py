@@ -769,6 +769,43 @@ def live_allowed() -> bool:
     return not in_ci() or os.environ.get("GITHUB_WORKFLOW") == "social-dispatch"
 
 
+def fingerprint(text: str) -> str:
+    """Opening words of a post, ignoring spacing, emoji and punctuation."""
+    return re.sub(r"[^a-z0-9]+", "", str(text or "").lower())[:80]
+
+
+def live_posts(platform: str, secrets: dict) -> dict:
+    """{fingerprint: (id, link)} for what is ALREADY on the account.
+
+    The last line of defence: whatever our own records say, a story that is
+    visibly up is never posted again. Raises HttpError if it cannot look.
+    """
+    if platform in ("instagram", "facebook"):
+        meta = secrets["meta"]
+        path, text, link = (
+            (f"{meta['instagram_business_id']}/media", "caption", "permalink")
+            if platform == "instagram" else
+            (f"{meta['page_id']}/posts", "message", "permalink_url"))
+        rows = http_request("GET", f"{_graph_base(secrets)}/{path}?" + form({
+            "fields": f"id,{text},{link}", "limit": 50,
+            "access_token": meta["page_access_token"]}).decode()).get("data") or []
+        found = [(r.get(text), r.get("id"), r.get(link)) for r in rows]
+    elif platform == "bluesky":
+        who = secrets["bluesky"]["identifier"].lstrip("@")
+        rows = http_request(
+            "GET", "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?"
+            + form({"actor": who, "limit": 50}).decode()).get("feed") or []
+        found = []
+        for row in rows:
+            item = row.get("post") or {}
+            uri = str(item.get("uri") or "")
+            found.append(((item.get("record") or {}).get("text"), uri,
+                          f"https://bsky.app/profile/{who}/post/{uri.rsplit('/', 1)[-1]}"))
+    else:
+        return {}
+    return {fingerprint(t): (i, u) for t, i, u in found if fingerprint(t)}
+
+
 def _git(repo: str, *args: str, env: dict | None = None,
          data: bytes | None = None) -> str:
     done = subprocess.run(["git", "-C", repo, *args], input=data,
@@ -947,6 +984,7 @@ def dispatch(args: argparse.Namespace) -> int:
     budget = args.limit
     per_platform_count: dict[str, int] = {}
     last_platform_post: dict[str, float] = {}
+    already_live: dict[str, dict | None] = {}
 
     # Pre-pass for first-activation platforms: find the single newest ready
     # record per such platform; everything older gets retired below.
@@ -1030,6 +1068,24 @@ def dispatch(args: argparse.Namespace) -> int:
                 planned.append((key, url))
                 per_platform_count[platform] = per_platform_count.get(platform, 0) + 1
                 budget -= 1
+                continue
+            if platform not in already_live:
+                try:
+                    already_live[platform] = live_posts(platform, secrets)
+                except (HttpError, KeyError) as exc:
+                    already_live[platform] = None
+                    say(f"{platform}: cannot see what is already live, so not "
+                        f"posting this run - {str(exc)[:160]}")
+            if already_live[platform] is None:
+                skipped.append((key, "could not check the live account"))
+                continue
+            twin = already_live[platform].get(fingerprint(post.get("copy")))
+            if twin:
+                say(f"{platform}: already live, not reposting - {twin[1]}")
+                post.update(status="posted", remote_id=twin[0], post_url=twin[1],
+                            posted_at=post.get("posted_at") or iso(utc_now()))
+                skipped.append((key, "already live on the account"))
+                changed = True
                 continue
             per_platform_count[platform] = per_platform_count.get(platform, 0) + 1
             # Cooldown: never hit the same platform twice in quick succession.
