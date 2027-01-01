@@ -10315,5 +10315,220 @@ window.RTFC_GUIDES = [
   }
  ],
  "corrections": []
+},
+{
+ "slug": "check-whether-your-hospitals-ai-tool-is-fda-authorized",
+ "title": "How to check whether the AI tool in your hospital room is actually FDA-authorized",
+ "dek": "More than 1,600 AI-enabled devices already carry FDA marketing authorization -- but authorization is a premarket floor, not proof the device still performs well in your hospital, on patients like you, years after it was cleared. Here's how to find out what's actually been checked, and what hasn't, using the same public list and the same open question a new FDA-funded monitoring program is just starting to answer.",
+ "persona": "priya-anand",
+ "section": "Guide",
+ "format": "guide",
+ "disclaimer": "not-medical-advice",
+ "tldr": [
+  "More than 1,600 AI-enabled medical devices are already FDA-authorized for use in US hospitals.",
+  "FDA authorization confirms premarket requirements were met -- it doesn't confirm real-world performance.",
+  "Ask your provider for the device's actual product name, then search FDA's public device list.",
+  "FDA just funded the nonprofit ECRI to build real-world AI device monitoring; results aren't public yet.",
+  "Caveat: 'I don't know if it's been reviewed since' is currently an honest, common answer."
+ ],
+ "applyType": "work",
+ "apply": [
+  {
+   "label": "Ask for the product name, not just 'AI was used.'",
+   "text": "You can't look anything up from a vague description -- get the actual software or device name from your provider or hospital."
+  },
+  {
+   "label": "Check FDA's public AI-enabled device list before trusting marketing language.",
+   "text": "A search takes minutes and tells you whether, and under which pathway, the device was actually authorized."
+  },
+  {
+   "label": "Ask the real-world-performance question separately from the authorization question.",
+   "text": "FDA authorization and real-world effectiveness at your specific hospital are different facts -- as of December 2026, only the first one is something you can currently check for yourself."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Artificial Intelligence-Enabled Medical Devices",
+   "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+   "outlet": "U.S. Food and Drug Administration",
+   "kind": "filing_or_official"
+  },
+  {
+   "label": "List of Artificial Intelligence-Enabled Medical Devices",
+   "url": "https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices",
+   "outlet": "U.S. Food and Drug Administration",
+   "kind": "filing_or_official"
+  },
+  {
+   "label": "FDA Awards ECRI Contract to Monitor Real-World Performance of AI-Enabled Medical Devices",
+   "url": "https://meddeviceguide.com/press-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-20261203dc11721",
+   "outlet": "ECRI, via MedDeviceGuide/PR Newswire",
+   "kind": "primary_company"
+  },
+  {
+   "label": "ECRI awarded FDA contract to develop AI surveillance system for hospitals",
+   "url": "https://www.medicaldevice-network.com/news/ecri-awarded-fda-contract-to-develop-ai-surveillance-system-for-hospitals/",
+   "outlet": "Medical Device Network",
+   "kind": "independent_reporting"
+  }
+ ],
+ "corrections": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "More than **1,600 AI-enabled medical devices** already carry FDA marketing authorization for use in US hospitals and clinics -- spanning imaging, cardiology, pathology, and risk-scoring tools most patients never hear named. \"FDA-authorized\" sounds like a finish line. It's closer to a starting gate: it means the device met the agency's **premarket requirements** under the conditions it was tested in, not that anyone has since confirmed it performs the same way at your hospital, on patients like you, years into real use.",
+   "citation_urls": [
+    "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+    "https://www.medicaldevice-network.com/news/ecri-awarded-fda-contract-to-develop-ai-surveillance-system-for-hospitals/"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "That gap just became visible at the federal level. On **Dec. 3**, FDA's device center awarded the nonprofit ECRI a contract to build the first __real-world performance monitoring__ system covering devices already on that list -- recruiting hospitals nationwide through **March 2027** to track how AI tools actually perform once deployed. ==It's a real step. It's also not finished, not mandatory for any hospital to join, and not yet producing a single public result you can check today.== What you *can* check today is the other half of the picture: whether a device was authorized at all, and under which of three pathways.",
+   "citation_urls": [
+    "https://meddeviceguide.com/press-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-20261203dc11721"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Three ways an AI medical device reaches the market",
+    "columns": [
+     {
+      "label": "510(k)",
+      "sub": "most common"
+     },
+     {
+      "label": "De Novo"
+     },
+     {
+      "label": "PMA",
+      "sub": "highest scrutiny"
+     }
+    ],
+    "rows": [
+     {
+      "label": "What it requires",
+      "values": [
+       "Shows the device is \"substantially equivalent\" to one already on the market",
+       "A new-to-market device with moderate risk and no prior equivalent",
+       "Full clinical evidence of safety and effectiveness, for the highest-risk devices"
+      ]
+     },
+     {
+      "label": "Submission number prefix",
+      "values": [
+       "K-number",
+       "DEN-number",
+       "P-number"
+      ]
+     },
+     {
+      "label": "Typical AI device example",
+      "values": [
+       "Most AI-assisted imaging and diagnostic-support software",
+       "A genuinely novel AI device type with no prior equivalent",
+       "AI-driven devices classified as highest-risk (Class III)"
+      ]
+     }
+    ],
+    "source": "FDA device-database submission-number conventions, as linked from FDA's AI-enabled medical device list."
+   }
+  },
+  {
+   "type": "p",
+   "text": "Each pathway means something different about how much scrutiny the device cleared -- and none of them test what happens after. {{note: The submission number on a device's FDA database entry tells you which pathway applied: K-numbers are 510(k), DEN-numbers are De Novo, P-numbers are PMA.}} That's the check worth running before you take any AI-related claim about your own care at face value.",
+   "citation_urls": [
+    "https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices"
+   ]
+  },
+  {
+   "type": "procedure",
+   "procedure": {
+    "kicker": "DO IT",
+    "title": "Check whether the AI tool involved in your care is actually FDA-authorized",
+    "sub": "Works for imaging AI, a risk-scoring tool, or anything your care team mentions by name.",
+    "est": "10 min",
+    "level": "Beginner",
+    "track": true,
+    "prereqs": [
+     "The device or software's actual product name -- ask your provider directly if it isn't on anything you were given.",
+     "Five minutes on FDA's public AI-enabled device list."
+    ],
+    "steps": [
+     {
+      "do": "Ask your provider or hospital directly whether an AI tool was used in your diagnosis, screening, or treatment plan, and get its product name.",
+      "detail": "More than 1,600 AI-enabled devices are already FDA-authorized for use in the US, spanning far more than radiology -- most patients are never told by default.",
+      "verify": "You have an actual product or software name, not just 'the computer flagged it.'",
+      "ifnot": "If nobody can name the tool, that's worth asking again in writing -- you can't look up what you can't name."
+     },
+     {
+      "do": "Search FDA's public list of AI-enabled medical devices for that product name.",
+      "detail": "The list is sorted by the device's most recent authorization decision, newest first.",
+      "verify": "You find an entry, with a submission number starting K, DEN, or P.",
+      "ifnot": "No match doesn't always mean it's unauthorized -- some AI features ship inside a larger device's existing clearance. Ask your provider which submission covers it."
+     },
+     {
+      "do": "Note which pathway authorized it -- 510(k), De Novo, or PMA -- and treat that as a floor, not a guarantee.",
+      "detail": "Clearance means the device met FDA's premarket requirements under that pathway. It does not mean an independent group has since confirmed the device performs the same way in your specific hospital, on patients like you.",
+      "verify": "You can say what the authorization actually covers, not just that one exists.",
+      "ifnot": "If you want to know more about what a specific clearance tested, the FDA database summary linked from the list entry is the place to check, not the vendor's marketing page."
+     },
+     {
+      "do": "Ask whether the device's real-world performance has been reviewed since it went into use at your hospital.",
+      "detail": "As of December 2026, FDA has funded ECRI, an independent nonprofit, to start building exactly this kind of real-world monitoring -- but participation by any given hospital is voluntary, and the first results aren't public yet.",
+      "verify": "You get a specific answer -- yes, reviewed by X; no, not yet; or 'I don't know, I'll find out' -- not a reassurance with nothing behind it.",
+      "ifnot": "'I don't know' is a legitimate, common, honest answer right now -- write it down as a gap, not a red flag specific to your provider.",
+      "hi": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "None of the steps above require a medical or legal background -- they require a product name and **ten minutes**. Where this check most often goes sideways is assuming more, or less, than the device list actually tells you.",
+   "citation_urls": []
+  },
+  {
+   "type": "pitfalls",
+   "pitfalls": {
+    "kicker": "WHAT GOES WRONG",
+    "title": "Three ways this check goes wrong",
+    "items": [
+     {
+      "mistake": "Assuming 'AI-powered' marketing language means FDA involvement at all.",
+      "looks": "A wellness app or consumer health gadget calling itself 'AI-powered' or 'clinically validated.'",
+      "why": "FDA's authority generally covers devices used for diagnosis or treatment, not general wellness software -- most consumer health apps are never submitted to FDA at all.",
+      "fix": "Check the device list for the specific product name before assuming any FDA review happened.",
+      "cost": "medium"
+     },
+     {
+      "mistake": "Treating 'FDA-cleared' as a performance guarantee rather than a premarket floor.",
+      "looks": "Citing a device's clearance as proof it works well for you specifically.",
+      "why": "Clearance confirms the device met requirements under controlled premarket conditions -- it says nothing about how it performs across different hospitals, patient populations, or years of real use.",
+      "fix": "Ask the real-world-performance question (step 4) separately from the authorization question (steps 2-3) -- they answer different things.",
+      "cost": "high"
+     },
+     {
+      "mistake": "Assuming AI-enabled devices are mostly radiology tools.",
+      "looks": "Only checking the list for imaging software.",
+      "why": "FDA's own list spans far more specialties than imaging, including cardiology, pathology, and general risk-scoring tools.",
+      "fix": "Search by the device's actual product name, not by assumed category.",
+      "cost": "medium"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The honest state of play, as of this guide: FDA can tell you whether a device was authorized and how. Nobody yet can tell you, publicly and systematically, whether it's still working as advertised at the specific hospital treating you -- that's the exact question [a new FDA-funded monitoring program](/article/fda-ecri-real-world-ai-medical-device-monitoring) is just starting to try to answer, and its first results won't land before its hospital-recruitment window closes in March 2027. ==Until then, knowing which question you're actually able to get an answer to -- authorized, or proven -- is most of the check.==",
+   "citation_urls": []
+  }
+ ],
+ "publishedAt": "2027-01-01T02:51:00Z",
+ "id": "g38",
+ "image": "assets/img/newsroom/g38.jpg",
+ "readMins": 7,
+ "sample": false
 }
 ];

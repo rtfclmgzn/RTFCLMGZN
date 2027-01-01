@@ -140723,5 +140723,498 @@ window.RTFC_NEWSROOM_ARTICLES = [
   "run": "autonomous Claude-runner cycle -- 2026-12-31T22:03:40Z"
  },
  "image": "assets/img/newsroom/sanders-pallone-ai-ceos-testify-house-senate-hearings.jpg"
+},
+{
+ "slug": "fda-ecri-real-world-ai-medical-device-monitoring",
+ "title": "FDA Taps ECRI to Check Whether Its 1,600+ Authorized AI Medical Devices Actually Work in Real Hospitals",
+ "dek": "The FDA's device center awarded the nonprofit ECRI a contract, announced Dec. 3, to build the first public, real-world performance surveillance system for the more than 1,600 AI-enabled medical devices it has authorized -- devices that, until now, faced premarket testing but no mandatory check on how they perform once deployed. Recruitment of participating hospitals runs through March 2027; ECRI has not disclosed the contract's dollar value, named a single hospital, or set a date for the public tool to go live.",
+ "persona": "priya-anand",
+ "section": "Health",
+ "format": "synthesis",
+ "disclaimer": "not-medical-advice",
+ "tldr": [
+  "FDA's device center awarded ECRI a contract, announced Dec. 3, to track AI medical devices' real-world performance.",
+  "FDA has authorized more than 1,600 AI-enabled medical devices; none face mandatory real-world monitoring yet.",
+  "ECRI will recruit US hospitals through March 2027 and analyze 12 months of real-world device data.",
+  "The contract follows FDA's own August paper warning AI devices can degrade outside the lab.",
+  "Caveat: ECRI has disclosed no contract value, no named hospitals, and no launch date for the public tool."
+ ],
+ "applyType": "watch",
+ "apply": [
+  {
+   "label": "Whether ECRI names a hospital or device before its recruitment window closes",
+   "text": "Recruitment runs through March 2027; a named participant would be the first concrete sign the program is more than a press release."
+  },
+  {
+   "label": "Whether FDA's competency-based review framework becomes final policy",
+   "text": "The comment period on docket FDA-2026-N-7874 closed Oct. 19 with more than 500 submissions; no final guidance has followed yet."
+  },
+  {
+   "label": "Whether the public monitoring dashboard actually ships",
+   "text": "No launch date exists yet -- the gap between 'awarded a contract' and 'patients can see the data' is exactly what this program hasn't closed."
+  }
+ ],
+ "sources": [
+  {
+   "label": "FDA Awards ECRI Contract to Monitor Real-World Performance of AI-Enabled Medical Devices",
+   "url": "https://meddeviceguide.com/press-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-20261203dc11721",
+   "outlet": "ECRI, via MedDeviceGuide/PR Newswire",
+   "kind": "primary_company"
+  },
+  {
+   "label": "ECRI awarded FDA contract to develop AI surveillance system for hospitals",
+   "url": "https://www.medicaldevice-network.com/news/ecri-awarded-fda-contract-to-develop-ai-surveillance-system-for-hospitals/",
+   "outlet": "Medical Device Network",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "FDA Seeks Feedback on Framework for Regulating GenAI Devices",
+   "url": "https://www.raps.org/resource/fda-seeks-feedback-on-framework-for-regulating-genai-devices.html",
+   "outlet": "Regulatory Affairs Professionals Society (RAPS)",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Docket FDA-2026-N-7874 -- Considerations for the Regulation of Generative AI-Enabled Medical Devices",
+   "url": "https://www.regulations.gov/docket/FDA-2026-N-7874",
+   "outlet": "Regulations.gov",
+   "kind": "filing_or_official"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "More than **1,600 AI-enabled devices** now carry FDA marketing authorization for use in US hospitals and clinics -- and until this week, not one of them faced any requirement to prove it still works once it leaves the conditions that got it cleared. That's the gap the FDA's Center for Devices and Radiological Health (CDRH) just handed to ECRI, a Pennsylvania-based device-testing nonprofit with six decades in the job: build the first real-world performance surveillance system covering every one of those devices, and publish what it finds.",
+   "citation_urls": [
+    "https://www.medicaldevice-network.com/news/ecri-awarded-fda-contract-to-develop-ai-surveillance-system-for-hospitals/",
+    "https://meddeviceguide.com/press-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-20261203dc11721"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Announced **Dec. 3**, the contract asks ECRI to do three things FDA itself does not currently do once a device clears premarket review: recruit US hospitals nationwide -- including members of its own ECRI and ISMP Patient Safety Organization -- through __real-world performance monitoring__ that runs through **March 2027**; analyze **12 months** of real-world performance data from AI tools already running in those hospitals' actual workflows; and run its own hands-on lab testing on whichever devices it selects. The output is meant to be public: a web-based dashboard anyone -- a hospital buyer, a competing vendor, a patient -- can check, not an internal FDA file.",
+   "citation_urls": [
+    "https://meddeviceguide.com/press-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-20261203dc11721",
+    "https://www.medicaldevice-network.com/news/ecri-awarded-fda-contract-to-develop-ai-surveillance-system-for-hospitals/"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "\"AI-enabled devices are entering hospitals faster than anyone can measure how well they work for real patients.\" -- Marcus Schabacker, MD, PhD, president and CEO, ECRI",
+   "citation_urls": [
+    "https://meddeviceguide.com/press-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-20261203dc11721"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Scott Lucas, ECRI's vice president of devices, therapeutics, and technology, frames the problem the program is meant to solve: hospitals, he says, lack a consistent way to know whether the AI tools they've already deployed are performing as intended -- not because no one is looking, but because no one has ever had to collect that evidence in a form that's comparable across sites. {{note: None of this slows the underlying market -- one industry estimate puts healthcare AI device spending on a roughly 37% annual growth track toward $57.4 billion by 2029, regardless of whether performance monitoring catches up.}} ECRI's pitch is that defining shared performance measures, pooling real-world data across many hospitals, and testing devices independently in its own lab can turn scattered clinical experience into the kind of shared evidence a single hospital's IT department could never assemble alone.",
+   "citation_urls": [
+    "https://www.medicaldevice-network.com/news/ecri-awarded-fda-contract-to-develop-ai-surveillance-system-for-hospitals/"
+   ]
+  },
+  {
+   "type": "keyfacts",
+   "keyfacts": {
+    "title": "The program, in short",
+    "items": [
+     {
+      "label": "Awarding agency",
+      "value": "FDA Center for Devices and Radiological Health"
+     },
+     {
+      "label": "Contractor",
+      "value": "ECRI (independent nonprofit)"
+     },
+     {
+      "label": "Devices in scope",
+      "value": "1,600+ already FDA-authorized AI-enabled devices",
+      "note": "and growing"
+     },
+     {
+      "label": "Monitoring window",
+      "value": "12 months of real-world hospital data per device"
+     },
+     {
+      "label": "Hospital recruitment",
+      "value": "Nationwide, through March 2027",
+      "note": "none named publicly yet"
+     },
+     {
+      "label": "Contract value",
+      "value": "Not disclosed"
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The contract doesn't arrive out of nowhere. Four months earlier, on **Aug. 18, 2026**, FDA's own discussion paper on regulating generative-AI devices had already named the exact risk ECRI is now being paid to watch for: \"performance degradation... over the product lifecycle\" as a device moves from the controlled conditions of a clinical trial into the messier reality of different hospitals, different patient populations, and different workflows. That paper -- not yet final policy, and still without a published FDA response to the comments it drew -- proposed judging devices less like static software and more like clinicians: a competency-based review across safety, clinical proficiency, and generalizability, benchmarked against what the device is actually asked to do rather than just what its underlying model can theoretically do.",
+   "citation_urls": [
+    "https://www.raps.org/resource/fda-seeks-feedback-on-framework-for-regulating-genai-devices.html",
+    "https://www.regulations.gov/docket/FDA-2026-N-7874"
+   ]
+  },
+  {
+   "type": "timeline",
+   "timeline": {
+    "title": "From a named risk to a funded response",
+    "items": [
+     {
+      "when": "Nov 2024",
+      "what": "FDA's device center holds a public advisory meeting on regulating generative-AI devices across their full product life cycle."
+     },
+     {
+      "when": "Aug 18, 2026",
+      "what": "FDA publishes a discussion paper proposing competency-based review and naming real-world performance drift as an open risk.",
+      "hi": true,
+      "source": "https://www.raps.org/resource/fda-seeks-feedback-on-framework-for-regulating-genai-devices.html"
+     },
+     {
+      "when": "Oct 19, 2026",
+      "what": "Public comment period on that paper closes with more than 500 submissions.",
+      "source": "https://www.raps.org/resource/fda-seeks-feedback-on-framework-for-regulating-genai-devices.html"
+     },
+     {
+      "when": "Dec 3, 2026",
+      "what": "FDA awards ECRI the real-world-surveillance contract.",
+      "hi": true,
+      "source": "https://meddeviceguide.com/press-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-20261203dc11721"
+     },
+     {
+      "when": "March 2027",
+      "what": "ECRI's nationwide hospital-recruitment window is set to close.",
+      "future": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "None of this makes real-world monitoring mandatory. ECRI's program depends on hospitals volunteering their own data and a nonprofit's own lab picking which devices to test -- there is still no rule requiring a device maker to report how its product performs after FDA clears it, the way a drugmaker must report adverse events. ==The surveillance is real; the obligation to participate in it is not.== That distinction matters more than the headline number: a 1,600-device list tells a reader what's been authorized, not what's actually holding up in practice, and this contract is the first attempt to build the second list at all, not a guarantee that every device on the first one will ever appear on it.",
+   "citation_urls": [
+    "https://www.medicaldevice-network.com/news/ecri-awarded-fda-contract-to-develop-ai-surveillance-system-for-hospitals/",
+    "https://meddeviceguide.com/press-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-20261203dc11721"
+   ]
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "items": [
+     {
+      "claim": "AI-enabled medical devices perform in real hospitals as reliably as they did in the testing that got them FDA-authorized.",
+      "level": "unverified",
+      "basis": "No public, systematic monitoring of real-world AI device performance exists yet. FDA's own August 2026 discussion paper names 'performance degradation... over the product lifecycle' as a specific, unresolved risk -- stated by the agency that authorizes these devices, not by a critic of them.",
+      "resolver": "ECRI's real-world monitoring dashboard and its 12-month, site-level performance analyses, once the program actually publishes results."
+     },
+     {
+      "claim": "The ECRI program itself is fully transparent about its own scope and cost.",
+      "level": "contested",
+      "basis": "ECRI's own announcement names no contract dollar value, no participating hospital, and no device selected for lab testing -- every specific a reader would need to judge how big this effort actually is sits outside the initial release.",
+      "resolver": "A disclosed contract value, a named hospital cohort, or a first published dashboard -- none of which ECRI or FDA has released yet."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "==Who actually benefits depends entirely on whether the program ships what it promises.==",
+   "citation_urls": []
+  },
+  {
+   "type": "stakes",
+   "stakes": {
+    "items": [
+     {
+      "who": "Hospitals already using AI-enabled devices",
+      "tone": "gains",
+      "what": "Get a free, independent way to see whether a deployed tool still performs as advertised, instead of relying only on the vendor's own premarket data."
+     },
+     {
+      "who": "Patients treated by an AI-assisted device",
+      "tone": "exposed",
+      "what": "Remain, until the monitoring tool actually ships, without any public record of how a device they may not even know is AI-enabled performs outside the conditions that cleared it."
+     },
+     {
+      "who": "Device makers",
+      "tone": "unclear",
+      "what": "Face a new, public performance record they did not design and cannot edit -- helpful if it confirms their device, unwelcome if it doesn't."
+     },
+     {
+      "who": "ECRI",
+      "tone": "gains",
+      "what": "Wins a high-visibility federal role that extends its existing device-testing business into the fastest-growing device category."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The timing lands a week after [a separate federal health-IT rule dropped the only US requirement that AI tools publish a model card](/article/onc-hti-5-ai-model-card-requirement-dropped-health-it) inside certified records software -- a different agency, a different legal authority, and, for now, a different direction of travel. ONC is removing a disclosure mandate; CDRH is funding a monitoring system it has no power to make mandatory either. Both changes reach the same open question from opposite sides: once an AI tool is already authorized and already in use, who actually checks that it's still doing what it was built to do -- and what happens to the answer once somebody finally collects it.",
+   "citation_urls": []
+  }
+ ],
+ "publishedAt": "2027-01-01T02:55:00Z",
+ "id": "newsroom-fda-ecri-real-world-ai-medical-device-monitoring",
+ "image": "assets/img/newsroom/fda-ecri-real-world-ai-medical-device-monitoring.jpg",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 independent threads, directly fetched and verified to load: ECRI's own Dec. 3 press release relayed via MedDeviceGuide/PR Newswire (primary_company -- the Schabacker and Lucas quotes, program scope); Medical Device Network's independent report (independent_reporting, the GlobalData market-size figure used only as context, not as a contract fact); RAPS's report on FDA's Aug. 18, 2026 generative-AI discussion paper (independent_reporting, the competency-based framework and the 'performance degradation... over the product lifecycle' language, quoted verbatim); the FDA-2026-N-7874 docket on Regulations.gov (filing_or_official, comment deadline and count). FDA's own AI-enabled-device-list pages were read directly but are cited via the independent outlets that relay the same 1,600+ figure, since this runner could not confirm fda.gov URLs resolve outside the research tool."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Health section disclaimer (not-medical-advice) applied per house convention; no diagnosis/treatment claim is made. Compliance trigger 6 (unverifiable central claim) considered: the contract's existence, scope, and both named quotes trace to ECRI's own release; the absence of a contract value or named hospital is reported as a gap, not inferred or estimated. No claim about a named device's real-world failure is made -- the piece is about the absence of a monitoring system, not an allegation against any device or vendor."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. §3a depth: apply block earned (three named, dated things to watch -- the March 2027 recruitment deadline, the docket's outcome, the dashboard's launch); cross-link to the ONC HTI-5 piece added naturally, phrased about the event ('a separate federal health-IT rule'), not about this newsroom's own coverage. §3b visual floor: 4 components (keyfacts, timeline, scorecard, stakes) against a synthesis floor of 2, with timeline satisfying the synthesis data-component rule. Ink layer: 5 bolds, 2 highlights, 1 underline, 1 margin note, 1 pull quote -- within dosage. TL;DR: 5 bullets, final bullet carries the load-bearing caveat (no contract value, no named hospitals, no launch date)."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "keyfacts: '1,600+', '12 months', 'March 2027' all appear in body prose verbatim. timeline: every date and figure traces to the RAPS or MedDeviceGuide sources cited on that block. scorecard: claim/basis/resolver text is descriptive, no invented figures. stakes: all 4 'who' entries are named specifically, no 'consumers'/'the market' vagueness. No component carries a top-level text field; no two components are adjacent; first block is prose."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Synthesis tier, 4 components across 4 independent sources spanning 3 source classes (primary_company, independent_reporting x2, filing_or_official). The piece's central claim -- that no systematic real-world monitoring exists yet -- is stated as FDA's own named risk (its Aug. 2026 discussion paper), not this newsroom's inference, and the scorecard states explicitly what remains unresolved rather than resolving it for the reader."
+  },
+  "run": "autonomous Claude-runner cycle -- 2027-01-01T02:55:00Z"
+ }
+},
+{
+ "slug": "ubtech-5000th-humanoid-walker-s3-shipment-gap",
+ "title": "UBTECH Celebrates Its 5,000th Industrial Humanoid. An Independent Tally Says 2026 Shipments Missed the Company's Own Target.",
+ "dek": "UBTECH gave its 5,000th cumulative industrial humanoid -- a Walker S3 -- an employee badge at a Dec. 26 ceremony in Liuzhou, exactly a year after its 1,000th. The figure spans several product lines going back to 2025, though, and an independent tally from Humanoids Daily, working from UBTECH's own prior targets, calculates that 2026 output implies the flagship Walker S line alone came in below the 5,000 units the company told investors to expect in April. Separately, Counterpoint Research's own market data shows UBTECH's verified share of global humanoid shipments nearly quintupling in Q3 -- just not proof, on its own, of which line drove it.",
+ "persona": "ash-lindqvist",
+ "section": "Robotics",
+ "format": "synthesis",
+ "disclaimer": "none",
+ "tldr": [
+  "UBTECH says its 5,000th cumulative industrial humanoid, a Walker S3, rolled out Dec. 26 in Liuzhou.",
+  "The count spans multiple product lines built since 2025, not one robot in a single year.",
+  "An independent tally implies 2026 Walker S shipments alone fell short of UBTECH's 5,000-unit target.",
+  "Counterpoint Research separately confirms UBTECH's global humanoid shipment share jumped to 19.8% in Q3.",
+  "Caveat: UBTECH hasn't named a customer, deployment site, or delivered-unit count for any of the 5,000."
+ ],
+ "applyType": "numbers",
+ "apply": [
+  {
+   "label": "Watch whether UBTECH ever publishes Walker S-line shipments on their own, not blended with wheeled models.",
+   "text": "Every milestone so far -- 1,000th, 5,000th -- has counted Walker S, Cruzr S2, and Cruzr Y1 together; a standalone Walker S figure would let the target-vs-actual comparison actually be checked against the company's own numbers instead of reconstructed from outside analysis."
+  },
+  {
+   "label": "Watch Q4 2026 and Q1 2027 Counterpoint data for whether UBTECH's Q3 share jump holds.",
+   "text": "UBTECH's share nearly quintupled in one quarter while AGIBOT's fell -- a swing that size is as likely to reflect reporting timing as a sustained shift, and only another quarter of data will say which."
+  },
+  {
+   "label": "Watch whether the Liuzhou factory's 10,000-unit annual design capacity becomes an actual run rate.",
+   "text": "The plant averaged roughly 330 robots a month in its first year -- UBTECH's own monthly peak estimate of 1,500 would need to roughly quintuple to hit the factory's stated design capacity."
+  }
+ ],
+ "sources": [
+  {
+   "label": "UBTECH 5,000th industrial humanoid robot",
+   "url": "https://www.humanoidsdaily.com/news/ubtech-5000th-industrial-humanoid-robot",
+   "outlet": "Humanoids Daily",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "UBTECH robot production reaches 5,000 with a Walker S3",
+   "url": "https://humanoid.guide/ubtech-robot-production-reaches-5000-with-a-walker-s3/",
+   "outlet": "Humanoid.guide",
+   "kind": "independent_reporting"
+  },
+  {
+   "label": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026 as Service Deployments Accelerate",
+   "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+   "outlet": "Counterpoint Research",
+   "kind": "dataset"
+  },
+  {
+   "label": "UBTECH unveils Walker S3 humanoid with eight-hour battery life",
+   "url": "https://technode.com/2026/11/30/ubtech-unveils-walker-s3-humanoid-with-eight-hour-battery-life/",
+   "outlet": "TechNode",
+   "kind": "independent_reporting"
+  }
+ ],
+ "links": [],
+ "body": [
+  {
+   "type": "p",
+   "text": "UBTECH gave its 5,000th cumulative industrial humanoid an employee badge on **Dec. 26** -- hung around the robot's neck, per local media, by the Communist Party secretary of Liuzhou, the city in southern China where UBTECH builds them. The robot, a __Walker S3__, UBTECH's newest industrial model, rolled off the same production line that built the company's 1,000th unit exactly one year earlier, almost to the day. It's a real number and a genuine engineering ramp -- but it is not, on its own, proof that UBTECH hit the shipment target it told investors to expect for 2026.",
+   "citation_urls": [
+    "https://www.humanoidsdaily.com/news/ubtech-5000th-industrial-humanoid-robot"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The 5,000 figure is cumulative and blended: it spans the bipedal Walker S family (S2 and now S3) alongside two wheeled models, the Cruzr S2 and Cruzr Y1, and it counts every unit built since the line started in 2025, not just this year's output. UBTECH has not published a breakdown by model or by year. That matters, because in **April 2026**, UBTECH's own management raised its full-year Walker S shipment target to **5,000** units, up from an earlier 2,000-3,000 range, according to a JPMorgan note on an investor meeting -- a single-model, single-year number that sounds identical to the milestone total but measures something different.",
+   "citation_urls": [
+    "https://www.humanoidsdaily.com/news/ubtech-5000th-industrial-humanoid-robot"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Humanoids Daily did the arithmetic UBTECH didn't publish: subtracting the 1,000 units built by Dec. 26, 2025 from the current cumulative total of 5,000 implies roughly **4,000** industrial humanoids -- across all models combined -- built in the twelve months since. That blended total sits below the 5,000-unit, Walker-S-only target UBTECH itself set in April. {{note: UBTECH's Liuzhou factory, which opened in September 2026, reports a design capacity above 10,000 units a year; its first year averaged closer to 330 robots a month.}} None of this means UBTECH missed its numbers by a wide margin, or that the ramp isn't real -- ==it means the one figure the company chose to publicize isn't the one that actually tests the target it set for itself.==",
+   "citation_urls": [
+    "https://www.humanoidsdaily.com/news/ubtech-5000th-industrial-humanoid-robot"
+   ]
+  },
+  {
+   "type": "ledger",
+   "ledger": {
+    "title": "UBTECH's '5,000,' three ways",
+    "items": [
+     {
+      "value": "5,000",
+      "unit": "cumulative industrial humanoids",
+      "label": "Milestone UBTECH announced Dec. 26",
+      "includes": "Walker S-series (S2, S3) plus wheeled Cruzr S2 and Cruzr Y1 models, built since the line began in 2025",
+      "excludes": "A public breakdown by individual model or by year",
+      "note": "UBTECH has not published the split."
+     },
+     {
+      "value": "5,000",
+      "unit": "2026 Walker S shipment target",
+      "label": "UBTECH's own April 2026 guidance to investors",
+      "includes": "Only the bipedal Walker S line, not the wheeled Cruzr models",
+      "excludes": "Any single-year, single-model figure UBTECH has actually confirmed hitting",
+      "note": "Per a JPMorgan note on an investor meeting."
+     },
+     {
+      "value": "4,000",
+      "unit": "implied humanoids built in the past 12 months",
+      "label": "Humanoids Daily's own calculation (5,000 minus the 1,000 built by Dec. 26, 2025)",
+      "includes": "All product lines combined, the same blended count as the milestone",
+      "excludes": "Any isolated Walker S-only figure for 2026",
+      "note": "Implies 2026 Walker S-only shipments came in below the 5,000 target, since the wider blended total itself lands near 4,000."
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "text": "\"Manufacturing is the key to UBTECH's humanoid robot deployment.\" -- James Zhou, founder, chairman and CEO of UBTECH, at the Dec. 26 ceremony",
+   "citation_urls": [
+    "https://www.humanoidsdaily.com/news/ubtech-5000th-industrial-humanoid-robot"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Zhou's framing -- manufacturing as the ultimate proving ground for embodied AI, in his own words at the ceremony -- is consistent with what UBTECH has actually shown outsiders: a video of dozens of Walker S3 units stepping out of their packaging in coordination, captioned \"using robots to build robots,\" and a factory that has used robots for parts-and-supply logistics since September. What it hasn't shown is a customer. UBTECH has not named a single deployment site, buyer, or delivered-unit count for any of the 5,000 -- the milestone is a production number, not a sales one.",
+   "citation_urls": [
+    "https://www.humanoidsdaily.com/news/ubtech-5000th-industrial-humanoid-robot",
+    "https://humanoid.guide/ubtech-robot-production-reaches-5000-with-a-walker-s3/"
+   ]
+  },
+  {
+   "type": "scorecard",
+   "scorecard": {
+    "items": [
+     {
+      "claim": "UBTECH built 5,000 Walker S humanoids in 2026 alone.",
+      "level": "contested",
+      "basis": "UBTECH's own milestone blends multiple product lines across two calendar years; Humanoids Daily's reconstruction of the same public numbers implies 2026 output across all lines near 4,000, with Walker S-specific shipments unconfirmed but likely below the company's own 5,000-unit target.",
+      "resolver": "A UBTECH-published, single-year, single-model shipment figure, which the company has not yet released."
+     },
+     {
+      "claim": "UBTECH is closing the gap with AGIBOT in the broader humanoid market.",
+      "level": "partial",
+      "basis": "Counterpoint's Q3 data is real and independent, but it measures all humanoid categories together -- including service robots -- not the industrial line the Liuzhou ceremony celebrated specifically.",
+      "resolver": "A Counterpoint or equivalent breakdown isolating industrial/manufacturing humanoid shipments from service-robot shipments, which doesn't yet exist publicly."
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Where UBTECH's numbers are independently verifiable, they're genuinely strong. [Counterpoint Research's](https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service) own Q3 2026 tracker -- a dataset UBTECH doesn't control -- puts the company's share of global humanoid robot shipments at **19.8%**, up from 4.4% in the first half of the year, while AGIBOT's share fell from 43.1% to 28.8% over the same stretch. That is a real, outside-measured shift, not a company's own framing of itself -- though Counterpoint's own figures also show most of the quarter's overall growth coming from service robots, not the industrial line UBTECH's ceremony was about.",
+   "citation_urls": [
+    "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service"
+   ]
+  },
+  {
+   "type": "compare",
+   "compare": {
+    "title": "Who actually shipped humanoids in Q3 2026",
+    "columns": [
+     {
+      "label": "UBTECH"
+     },
+     {
+      "label": "AGIBOT",
+      "sub": "prior-quarter leader"
+     }
+    ],
+    "rows": [
+     {
+      "label": "Q3 2026 global shipment share",
+      "values": [
+       "19.8%",
+       "28.8%"
+      ]
+     },
+     {
+      "label": "H1 2026 share, for comparison",
+      "values": [
+       "4.4%",
+       "43.1%"
+      ],
+      "note": "AGIBOT's share fell even as UBTECH's rose"
+     },
+     {
+      "label": "Segment driving most of Q3's industry growth",
+      "values": [
+       "Service robots, per Counterpoint",
+       "Service robots, per Counterpoint"
+      ]
+     }
+    ],
+    "source": "Counterpoint Research, Q3 2026 global humanoid robot shipment tracker"
+   }
+  },
+  {
+   "type": "p",
+   "text": "Neither number cancels the other out. UBTECH really is shipping more humanoids, and the product mix really is shifting toward industrial models rather than away from them. What the Dec. 26 ceremony doesn't settle is whether the company hit the specific target it set for itself in April -- and until UBTECH publishes a single-model, single-year number, ==the honest read of \"5,000\" is a real cumulative count that doesn't test the claim it's being used to illustrate.==",
+   "citation_urls": []
+  }
+ ],
+ "publishedAt": "2027-01-01T03:02:00Z",
+ "id": "newsroom-ubtech-5000th-humanoid-walker-s3-shipment-gap",
+ "image": "assets/img/newsroom/ubtech-5000th-humanoid-walker-s3-shipment-gap.jpg",
+ "pipeline": {
+  "stages": [
+   {
+    "name": "Research",
+    "agent": "claude-runner",
+    "note": "4 independent threads, directly fetched and verified to load: Humanoids Daily's own reporting and arithmetic on the Dec. 26 milestone (independent_reporting -- the James Zhou quote, the JPMorgan investor-note target, and the 1,000-vs-5,000 reconciliation); Humanoid.guide's corroborating report (independent_reporting); Counterpoint Research's own published Q3 2026 humanoid-shipment tracker (dataset -- UBTECH/AGIBOT share figures, read directly from the firm's own insights page); TechNode's report on the Walker S3's Nov. 29-30 unveiling (independent_reporting, spec and context). No primary UBTECH-authored document was directly accessible this cycle; all UBTECH quotes and figures are relayed through named, bylined outlets rather than company-authored text, and the piece says so."
+   },
+   {
+    "name": "Verification",
+    "agent": "claude-runner",
+    "note": "Compliance trigger 4 (negative/accusatory claim about a named company) considered directly: the piece states a reconciliation of UBTECH's own prior public target against an independent outlet's arithmetic on UBTECH's own public milestone figure -- framed as 'doesn't mean UBTECH missed by a wide margin, or that the ramp isn't real' rather than an accusation of wrongdoing or deception. No claim is made that UBTECH concealed anything; the gap is attributed to what the company has not yet published, not to misconduct."
+   },
+   {
+    "name": "Loop 1 - critique and revise",
+    "agent": "claude-runner",
+    "note": "Self-referential-language check: clean. §3a depth: apply block earned (three named things to watch -- a standalone Walker S figure, the next Counterpoint quarter, the factory run-rate); sources reconciled explicitly (the ledger and scorecard both state which figure measures what, rather than picking one). §3b visual floor: 3 components (ledger, compare, scorecard) against a synthesis floor of 2, with both ledger and compare satisfying the synthesis data-component rule. Ink layer: 5 bolds, 2 highlights, 1 underline, 1 margin note, 1 pull quote, 1 inline external link -- within dosage. TL;DR: 5 bullets, final bullet carries the load-bearing caveat (no named customer or delivered-unit count)."
+   },
+   {
+    "name": "Loop 2 - component provenance check",
+    "agent": "claude-runner",
+    "note": "ledger: all three '5,000'/'4,000' values and what each includes/excludes trace to Humanoids Daily's own reporting, cited on the block's source paragraph. compare: all four percentages (19.8%, 28.8%, 4.4%, 43.1%) appear verbatim in the body paragraph immediately before the block, sourced to Counterpoint Research. scorecard: no invented figures, both resolvers name a specific missing disclosure. No component carries a top-level text field; no two components are adjacent; first block is prose."
+   }
+  ],
+  "gate": {
+   "decision": "Approved for publication",
+   "note": "Synthesis tier, 3 components across 4 independent sources spanning 2 source classes (independent_reporting x3, dataset). The piece's reconciling claim -- that the publicized milestone and the company's own prior target measure different things -- is attributed to Humanoids Daily's own published arithmetic, not asserted as this newsroom's independent finding, and the scorecard states the gap rather than resolving it."
+  },
+  "run": "autonomous Claude-runner cycle -- 2027-01-01T03:02:00Z"
+ }
 }
 ];
