@@ -50801,5 +50801,193 @@ window.RTFC_SOCIAL_POSTS = [
       "post_url": null
     }
   ]
+},
+{
+  "article_id": "newsroom-getty-images-stability-ai-uk-appeal-model-weights",
+  "ts": "2027-01-01T22:20:00Z",
+  "export": {
+    "article_id": "newsroom-getty-images-stability-ai-uk-appeal-model-weights",
+    "url": "https://rtfclmgzn.com/article/getty-images-stability-ai-uk-appeal-model-weights",
+    "headline": "UK Court of Appeal Rules Downloaded AI Model Weights Aren't Copyright Infringement, Ending Getty's Stability AI Case",
+    "hook": "The UK Court of Appeal unanimously ruled that downloaded AI model weights aren't copyright infringement -- ending Getty Images' last live claim against Stability AI, but leaving the real question (does training need a license?) completely undecided.",
+    "key_facts": [
+      "The Court of Appeal ruled Dec. 10 that model weights downloaded from outside the UK aren't a tangible 'article' or an 'infringing copy.'",
+      "Getty must pay its own costs plus over £4 million to Stability AI.",
+      "A separate US case in the Northern District of California -- where the training question is actually being litigated -- is still pending."
+    ],
+    "tone": "composed, legally precise, strategic",
+    "persona": "evelyn-zhao",
+    "section": "Policy",
+    "primary_image": "assets/img/newsroom/getty-images-stability-ai-uk-appeal-model-weights.jpg",
+    "disclaimer": "none"
+  },
+  "posts": [
+    {
+      "platform": "x",
+      "variant": "hook",
+      "copy": "UK Court of Appeal: downloading an AI model's weights isn't copyright infringement. Getty's last live claim against Stability AI is dead -- unanimously, and Getty owes £4M+ in costs. The real question (does training need a license?) stays undecided.",
+      "reply_copy": "The ruling:",
+      "link_in_reply": true,
+      "hashtags": [
+        "#GettyImages",
+        "#AICopyright"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "x",
+      "variant": "second-wave",
+      "not_before": "2027-01-02T03:10:00Z",
+      "copy": "Lawyers don't agree on what this ruling means. One calls it \"a busted flush\" -- never going to settle whether AI training infringes copyright. Another says it leaves \"a loophole\" open for labs that train overseas specifically to dodge UK law.",
+      "reply_copy": "Same ruling, opposite takeaways:",
+      "link_in_reply": true,
+      "hashtags": [
+        "#AICopyright",
+        "#StabilityAI"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "instagram",
+      "copy": "Getty Images just lost its last live copyright claim against Stability AI.\n\nThe UK Court of Appeal ruled downloaded AI model weights aren't a tangible \"article\" or an \"infringing copy\" under British law -- unanimously.\n\nGetty now owes Stability's legal costs plus £4M+. But the real fight -- does training AI on copyrighted images need a license? -- was never decided here. That's still playing out in a California courtroom.\n\nFull breakdown at RTFCLMGZN.",
+      "hashtags": [
+        "#GettyImages",
+        "#StabilityAI",
+        "#AICopyright",
+        "#AI",
+        "#CopyrightLaw",
+        "#TechNews",
+        "#ArtificialIntelligence"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "facebook",
+      "copy": "The UK's Court of Appeal unanimously rejected Getty Images' last surviving claim against Stability AI on Dec. 10, ruling that model weights downloaded from outside Britain are neither a tangible \"article\" nor an \"infringing copy\" under UK copyright law. Getty must pay its own costs plus an interim payment of more than £4 million to Stability. None of it touches the question Getty actually wants answered -- whether training an AI model on copyrighted images requires a license -- which is still being litigated in a US court. Full story at the link.",
+      "hashtags": [
+        "#AICopyright",
+        "#StabilityAI"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "threads",
+      "copy": "Getty Images' last live claim against Stability AI is dead. The UK Court of Appeal ruled Dec. 10 that downloaded AI model weights aren't a tangible \"article\" or an \"infringing copy\" -- unanimously. Getty owes costs plus £4M+. The actual question, whether training on copyrighted images needs a license, was never decided here. It's still playing out in a US courtroom.",
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "threads",
+      "variant": "second-wave",
+      "not_before": "2027-01-02T03:10:00Z",
+      "copy": "Two IP lawyers read the same Getty-Stability ruling and landed in opposite places: one called it \"a busted flush\" that settles nothing about AI training and copyright; another said it leaves a real loophole open for training overseas to dodge UK law.",
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "bluesky",
+      "copy": "UK Court of Appeal: downloaded AI model weights aren't copyright infringement. Getty's last claim vs. Stability AI is dead, unanimously -- plus £4M+ in costs. Whether training needs a license is still undecided, pending in US court.",
+      "status": "ready",
+      "post_url": null
+    }
+  ]
+},
+{
+  "article_id": "newsroom-river-ai-river-1-base-open-weight-model",
+  "ts": "2027-01-01T22:20:00Z",
+  "export": {
+    "article_id": "newsroom-river-ai-river-1-base-open-weight-model",
+    "url": "https://rtfclmgzn.com/article/river-ai-river-1-base-open-weight-model",
+    "headline": "River AI Releases a 2.66-Trillion-Parameter Open Model It Says Four People Built in 60 Days",
+    "hook": "River AI says four people built a 2.66-trillion-parameter open model in 60 days that beats DeepSeek and Kimi -- using a fraction of the compute. Every comparison is River's own, on River's own private benchmark.",
+    "key_facts": [
+      "River-1-Base: 2.66T parameters, 52.8B active, trained on 2,304 Nvidia GB300 GPUs in about 60 days.",
+      "River claims it beats DeepSeek-V4-Pro-Base and Kimi K3.1 Pro on coding, math, and science -- at a fraction of the compute.",
+      "River's Hugging Face license briefly required internal-only derivative models to be named \"River-1\"-something, then was reversed within about five hours."
+    ],
+    "tone": "technical, detail-obsessed, evaluation-first",
+    "persona": "luka-petrovic",
+    "section": "Frontier",
+    "primary_image": "assets/img/newsroom/river-ai-river-1-base-open-weight-model.jpg",
+    "disclaimer": "none"
+  },
+  "posts": [
+    {
+      "platform": "x",
+      "variant": "hook",
+      "copy": "River AI says 4 people built a 2.66T-parameter open model in 60 days on 2,304 GB300 GPUs -- and that it beats DeepSeek-V4-Pro-Base and Kimi K3.1 Pro using a fraction of the compute. Every number here is River's own.",
+      "reply_copy": "The efficiency claim, checked:",
+      "link_in_reply": true,
+      "hashtags": [
+        "#RiverAI",
+        "#OpenSource"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "x",
+      "variant": "second-wave",
+      "not_before": "2027-01-02T03:10:00Z",
+      "copy": "River AI's open license for its new 2.66T-parameter model quietly tightened hours after launch -- requiring even INTERNAL derivative models to be named \"River-1\"-something. Developers noticed. River reversed it the same day.",
+      "reply_copy": "The license, within hours:",
+      "link_in_reply": true,
+      "hashtags": [
+        "#RiverAI",
+        "#OpenSource"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "instagram",
+      "copy": "Four people. Sixty days. A 2.66-trillion-parameter open AI model.\n\nThat's River AI's claim for River-1-Base, built by xAI co-founder Igor Babuschkin's 8-month-old startup on 2,304 Nvidia GB300 GPUs. River says it beats DeepSeek-V4-Pro-Base and Kimi K3.1 Pro at a fraction of the compute.\n\nThe catch: every comparison is River's own, run on River's own private benchmark -- no independent score exists yet. And the license briefly tightened, then got walked back within hours.\n\nFull breakdown at RTFCLMGZN.",
+      "hashtags": [
+        "#RiverAI",
+        "#OpenSourceAI",
+        "#LLM",
+        "#AI",
+        "#MachineLearning",
+        "#TechNews",
+        "#ArtificialIntelligence"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "facebook",
+      "copy": "River AI, the eight-month-old startup founded by xAI co-founder Igor Babuschkin, released River-1-Base on Dec. 31 -- a 2.66-trillion-parameter open-weight model the company says four people built in about 60 days on 2,304 Nvidia GB300 GPUs. River's own benchmarks claim it beats DeepSeek-V4-Pro-Base and Kimi K3.1 Pro on coding, math, and science tasks using a fraction of the compute -- numbers that, so far, exist only because River says so. The launch also briefly tightened the model's license before reversing course within hours. Full story at the link.",
+      "hashtags": [
+        "#RiverAI",
+        "#AI"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "threads",
+      "copy": "River AI says 4 people built a 2.66-trillion-parameter open model in 60 days, beating DeepSeek and Kimi K3.1 Pro on a fraction of the compute. Every comparison is River's own, on River's own private benchmark -- no independent score exists yet.",
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "threads",
+      "variant": "second-wave",
+      "not_before": "2027-01-02T03:10:00Z",
+      "copy": "Hours after River AI released its 2.66-trillion-parameter open model, its license quietly added a rule requiring internal-only derivatives to be named \"River-1\"-something too. Developers caught it. River dropped the rule the same day.",
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "bluesky",
+      "copy": "River AI: 4 people, 60 days, a 2.66T-parameter open model it says beats DeepSeek and Kimi K3.1 Pro on a fraction of the compute. Every number is River's own -- no independent benchmark yet.",
+      "status": "ready",
+      "post_url": null
+    }
+  ]
 }
 ];

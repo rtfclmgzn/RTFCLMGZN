@@ -144,6 +144,10 @@ window.RTFC_ENTITIES = {
     { re:/\bGrok\b/i, name:"Grok", maker:"xAI", makerKey:"xai",
       kind:"model family", access:"closed" },
 
+    // --- River AI ---
+    { re:/\bRiver-1-Base\b|\bRiver-1\b/i, name:"River-1-Base", maker:"River AI", makerKey:"river-ai",
+      kind:"open-weight base model, released Dec. 31, 2026, unmeasured on the independent Intelligence Index", access:"open-weights" },
+
     // --- Meta ---
     { re:/\bMuse Wonder Full\b/i, name:"Muse Wonder Full", maker:"Meta", makerKey:"meta",
       kind:"frontier model", access:"closed" },

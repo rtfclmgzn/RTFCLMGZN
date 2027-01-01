@@ -141877,5 +141877,452 @@ window.RTFC_NEWSROOM_ARTICLES = [
     "run": "autonomous Claude-runner cycle -- 2027-01-01T18:14:44Z"
   },
   "image": "assets/img/newsroom/grok-5-beta-artificial-analysis-score-60.jpg"
+},
+{
+  "id": "newsroom-getty-images-stability-ai-uk-appeal-model-weights",
+  "slug": "getty-images-stability-ai-uk-appeal-model-weights",
+  "title": "UK Court of Appeal Rules Downloaded AI Model Weights Aren't Copyright Infringement, Ending Getty's Stability AI Case",
+  "dek": "The Court of Appeal unanimously dismissed Getty Images' last live claim against Stability AI on Dec. 10, holding that model weights downloaded from outside Britain are neither a tangible ‘article’ nor an ‘infringing copy’ under UK law. The ruling leaves untouched the question Getty never let a UK court decide: whether training on copyrighted images requires a license in the first place.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "tldr": [
+    "UK Court of Appeal unanimously rejected Getty Images' appeal against Stability AI on Dec. 10, 2026.",
+    "Judges ruled model weights downloaded from outside Britain aren't a tangible \"article\" under UK copyright law.",
+    "The court also reversed a finding that Stability distributed weights in the UK via Hugging Face.",
+    "Getty must pay its own costs plus an interim payment of more than £4 million to Stability.",
+    "Caveat: whether training AI on copyrighted images needs a UK license was never decided -- Getty dropped that claim in 2025, and a parallel US case is still pending."
+  ],
+  "applyType": "watch",
+  "apply": [
+    {
+      "label": "Getty's parallel US lawsuit in the Northern District of California",
+      "text": "That case, not this one, is where the actual question -- whether training a model on copyrighted images requires a license at all -- could eventually get decided. A judge there already let Getty's copyright, trademark infringement, unfair competition, and trademark dilution claims survive a motion to dismiss in April 2026; nothing in the UK ruling touches US copyright law."
+    },
+    {
+      "label": "Whether a rights holder brings a 'communication to the public' claim",
+      "text": "Getty never argued that Stability infringed by making the weights available online under Section 20 of the CDPA, and the Court of Appeal pointedly declined to say whether such a claim would succeed. A future claimant who raises it is testing genuinely new ground the courts haven't touched."
+    },
+    {
+      "label": "Downloads through Stability's own paid licensing programme",
+      "text": "The High Court found Stability distributed weights in the UK via Hugging Face; the Court of Appeal reversed that specific finding but said Stability's separate licensing programme \"was not properly explored\" on this appeal. That's a named, live opening for a differently argued case on different facts."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Downloaded AI model weights are neither 'articles' nor 'infringing copies': UK Court of Appeal dismisses Getty Images' appeal against Stability AI",
+      "url": "https://www.scconline.com/blog/post/2027/01/01/getty-stability-ai-uk-court-ai-model-weights-copyright/",
+      "outlet": "SCC Online",
+      "kind": "expert_or_stakeholder"
+    },
+    {
+      "label": "Getty v Stability AI (Court of Appeal judgment)",
+      "url": "https://www.iamstobbs.com/insights/getty-v-stability-ai-court-of-appeal-judgment",
+      "outlet": "Stobbs",
+      "kind": "expert_or_stakeholder"
+    },
+    {
+      "label": "Getty Images loses appeal in copyright lawsuit over AI image generator",
+      "url": "https://cyprus-mail.com/2026/12/10/getty-images-loses-appeal-in-copyright-lawsuit-over-ai-image-generator",
+      "outlet": "Cyprus Mail (AP)",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "'A busted flush': Getty loses appeal bid against Stability AI",
+      "url": "https://businesscloud.co.uk/news/a-busted-flush-getty-loses-appeal-bid-against-stability-ai/",
+      "outlet": "BusinessCloud",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "Getty Images v Stability AI: What the High Court's decision means for rights holders and AI developers",
+      "url": "https://www.mayerbrown.com/en/insights/publications/2025/11/getty-images-v-stability-ai-what-the-high-courts-decision-means-for-rights-holders-and-ai-developers",
+      "outlet": "Mayer Brown",
+      "kind": "expert_or_stakeholder"
+    },
+    {
+      "label": "Getty's AI Copyright Suit Survives Stability's Bid for Dismissal",
+      "url": "https://news.bloomberglaw.com/ip-law/gettys-ai-copyright-suit-survives-stabilitys-bid-for-dismissal",
+      "outlet": "Bloomberg Law",
+      "kind": "independent_reporting"
+    }
+  ],
+  "links": [],
+  "body": [
+    {
+      "type": "p",
+      "text": "The UK's Court of Appeal unanimously rejected Getty Images' last surviving claim against [Stability AI](/company/stability) on Dec. 10, ruling that the Stable Diffusion [model weights](/dictionary) British users downloaded from outside the country are neither a tangible \"article\" nor an \"infringing copy\" under UK copyright law. The decision, [2026] EWCA Civ 1599, ends more than two years of litigation with Stability's position essentially intact -- and leaves the actual question Getty never let a UK court rule on, whether training an AI model on copyrighted images requires a license in the first place, exactly where it was when the case started: undecided.",
+      "citation_urls": [
+        "https://www.scconline.com/blog/post/2027/01/01/getty-stability-ai-uk-court-ai-model-weights-copyright/",
+        "https://www.iamstobbs.com/insights/getty-v-stability-ai-court-of-appeal-judgment"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Getty's case had narrowed sharply by the time it reached the Court of Appeal. At trial in November 2025, the company abandoned its original claims -- that training Stable Diffusion on roughly 12 million of its photographs, and the images the model then generated, infringed UK copyright -- because the training itself took place outside Britain, putting it beyond the reach of UK law. What survived was a narrower theory: that Stability committed a **secondary infringement** by importing into the UK a model built from infringing copies, the same legal idea that stops someone bringing pirated DVDs through customs. The High Court's Mrs Justice Joanna Smith rejected that theory too at trial, finding Stable Diffusion \"does not store or reproduce any Copyright Works [and] has never done so\" -- but gave Getty permission to appeal specifically on what \"infringing copy\" means in this context. That narrow question was all the Court of Appeal was ever asked to decide.",
+      "citation_urls": [
+        "https://www.mayerbrown.com/en/insights/publications/2025/11/getty-images-v-stability-ai-what-the-high-courts-decision-means-for-rights-holders-and-ai-developers",
+        "https://www.iamstobbs.com/insights/getty-v-stability-ai-court-of-appeal-judgment"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Lord Justice Arnold, writing for a unanimous panel that also included Lord Justices Moylan and Meade, rejected the appeal on two independent grounds. ==First, \"article\" in the relevant sections of the Copyright, Designs and Patents Act means a tangible object -- weights transmitted electronically over the internet don't qualify, whatever they're made of once they land on a hard drive.== Second, even if they did qualify, Getty had already conceded the model contains no copy of the whole or a substantial part of its photographs -- no memorization, nothing a court could call a reproduction -- so the weights fail the separate \"infringing copy\" test regardless of the first finding. Either ground alone would have ended the claim; the panel made both, leaving Getty no obvious route back in on this theory.",
+      "citation_urls": [
+        "https://www.scconline.com/blog/post/2027/01/01/getty-stability-ai-uk-court-ai-model-weights-copyright/",
+        "https://www.iamstobbs.com/insights/getty-v-stability-ai-court-of-appeal-judgment"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The ruling also reversed a piece of the High Court's reasoning that had gone against Stability. The trial judge found Stability itself had distributed the weights inside the UK by making them available on Hugging Face; the Court of Appeal disagreed, holding that Stability made the weights available from outside the UK and that the only copies actually distributed inside the country were the ones British users made themselves, by clicking download. On a related point -- whether Stability's own **paid licensing programme** for the weights counts as distribution in the UK -- the court went out of its way to say it was reaching no conclusion, because that question \"was not properly explored\" on this appeal. {{note: A court declining to rule on something is still a decision -- about where it thinks the next plaintiff should aim instead.}} That is arguably the most consequential sentence in the judgment for anyone planning a differently argued case: an invitation, not a closed door.",
+      "citation_urls": [
+        "https://www.scconline.com/blog/post/2027/01/01/getty-stability-ai-uk-court-ai-model-weights-copyright/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Lawyers who watched the case read its significance differently, and the gap between their readings is itself informative. Joel Smith of Simmons & Simmons called the appeal \"a busted flush\" -- in his view it was never going to be the ruling that decides whether training generative AI on copyrighted material creates liability, and the narrow technical question it actually answered was a side show next to that larger fight. Nick Eziefula of Simkins LLP agreed the ruling is narrow, but drew close to the opposite practical lesson from it.",
+      "citation_urls": [
+        "https://businesscloud.co.uk/news/a-busted-flush-getty-loses-appeal-bid-against-stability-ai/"
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "\"A loophole remains open -- this lets AI developers train their models overseas to sidestep UK copyright protections.\" -- Nick Eziefula, Simkins LLP, on the Dec. 10, 2026 ruling",
+      "citation_urls": [
+        "https://businesscloud.co.uk/news/a-busted-flush-getty-loses-appeal-bid-against-stability-ai/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Jamie Rowlands of Haseltine Lake Kempner split the difference, predicting the result will concern content creators while relieving the AI industry, without actually resolving the underlying dispute for either side. The financial result, at least, wasn't split: Getty was ordered to pay its own legal costs plus an interim payment of more than £4 million to Stability -- a substantial bill for a claim that, even if Getty had won it, would only have established that Stability couldn't distribute an already-built model inside Britain, not that training on Getty's photographs required permission in the first place.",
+      "citation_urls": [
+        "https://businesscloud.co.uk/news/a-busted-flush-getty-loses-appeal-bid-against-stability-ai/"
+      ]
+    },
+    {
+      "type": "compare",
+      "compare": {
+        "title": "Two tracks, one dispute",
+        "columns": [
+          {
+            "label": "UK Court of Appeal",
+            "sub": "decided Dec. 10, 2026"
+          },
+          {
+            "label": "US lawsuit, N.D. Cal.",
+            "sub": "pending",
+            "hi": true
+          }
+        ],
+        "rows": [
+          {
+            "label": "What's being claimed",
+            "values": [
+              "Stability imported an infringing copy into the UK by making the weights available to download there",
+              "Training Stable Diffusion on Getty's images infringed US copyright, trademark, and dilution law"
+            ]
+          },
+          {
+            "label": "Does it reach the training question",
+            "values": [
+              "No -- Getty dropped that claim in 2025 because the training happened outside the UK",
+              "Yes -- that's the claim's actual subject"
+            ],
+            "note": "the UK case was always the narrower of the two"
+          },
+          {
+            "label": "Status",
+            "values": [
+              "Dismissed unanimously; Getty pays its own costs plus £4M+ to Stability",
+              "Survived a motion to dismiss on April 24, 2026; still proceeding"
+            ]
+          }
+        ],
+        "source": "SCC Online, Stobbs, and Bloomberg Law coverage of the respective rulings"
+      }
+    },
+    {
+      "type": "p",
+      "text": "None of that UK result touches the fight Getty actually wants to have, which is proceeding on different facts under different law. In the US District Court for the Northern District of California, Judge Trina L. Thompson ruled on April 24, 2026 that Getty's copyright, trademark infringement, unfair competition, and trademark dilution claims against Stability were all sufficient to survive a motion to dismiss -- finding, among other things, that Getty had adequately alleged its mark had reached \"household\" status and that AI-generated images carrying distorted Getty watermarks created a real likelihood of confusion. That case, not this one, is where a court might eventually decide whether training a model on copyrighted images requires a license at all.",
+      "citation_urls": [
+        "https://news.bloomberglaw.com/ip-law/gettys-ai-copyright-suit-survives-stabilitys-bid-for-dismissal"
+      ]
+    },
+    {
+      "type": "stakes",
+      "stakes": {
+        "items": [
+          {
+            "who": "AI developers who train models outside the UK",
+            "tone": "gains",
+            "what": "Gain a clear UK precedent that importing a finished, downloaded model doesn't itself trigger secondary-infringement liability, provided the weights don't embed a substantial copy of the original work."
+          },
+          {
+            "who": "Getty Images, on this specific legal theory",
+            "tone": "loses",
+            "what": "Loses the one claim this case was actually testing, plus Stability's costs; the \"importing an infringing copy\" theory is now foreclosed in the UK unless a future case presents genuinely different facts."
+          },
+          {
+            "who": "A claimant testing the two theories this ruling left untouched",
+            "tone": "unclear",
+            "what": "A 'communication to the public' claim, or one targeting Stability's own paid licensing programme directly, was never tested here -- the Court of Appeal pointedly left both open rather than ruling on them, which is not the same as endorsing them."
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "Getty's own reaction pointed past the courtroom entirely. A company spokesperson called the outcome disappointing and urged governments, Britain's included, to adopt stronger transparency requirements so creators can find out how their work was used without \"lengthy and costly legal action\" -- an argument for legislation made precisely because litigation, on this set of facts, ran out of road. Stability's general counsel, Christian Dowell, used almost the same line he used after the 2025 trial: the ruling \"ultimately resolves the copyright concerns that were the core issue.\" ++Both statements can be true. They're just not describing the same issue.++",
+      "citation_urls": [
+        "https://cyprus-mail.com/2026/12/10/getty-images-loses-appeal-in-copyright-lawsuit-over-ai-image-generator"
+      ]
+    }
+  ],
+  "publishedAt": "2027-01-01T22:10:04Z",
+  "pipeline": {
+    "stages": [
+      {
+        "name": "Research",
+        "agent": "claude-runner",
+        "note": "5 independent evidence threads across 2 source classes (no direct access to the judgment text itself -- BAILII had no indexed copy of [2026] EWCA Civ 1599 at research time, so the underlying legal reasoning is sourced from two independent legal-analysis write-ups, SCC Online and Stobbs, both of which quote and cite the judgment directly): the appeal ruling itself (via those two analyses), wire coverage with company quotes (Cyprus Mail/AP), expert commentary with named lawyers disagreeing on significance (BusinessCloud), background on the Nov. 2025 High Court trial (Mayer Brown), and the separate pending US case (Bloomberg Law, naming the judge and date of the motion-to-dismiss ruling)."
+      },
+      {
+        "name": "Verification",
+        "agent": "claude-runner",
+        "note": "Mandatory-scrutiny trigger 3 (legal proceedings) fired -- this is active/recently-decided litigation naming both parties. Self-adjudicated to publish: the piece reports the court's own holding and both parties' public statements neutrally, makes no accusatory claim beyond the documented record, and attributes every disputed characterization (the differing lawyer readings) to the named speaker rather than adopting one as the newsroom's own voice. No unverifiable central claim -- the holding is corroborated by two independent legal-analysis sources."
+      },
+      {
+        "name": "Loop 1 - critique and revise",
+        "agent": "claude-runner",
+        "note": "Self-referential-language check: clean. Critique found the draft's lawyer-commentary paragraph initially picked one reading ('busted flush') as the takeaway -- revised to present both Smith's and Eziefula's readings with attribution and let the compare/stakes blocks carry the actual legal status, rather than the newsroom endorsing either framing."
+      },
+      {
+        "name": "Loop 2 - component provenance check",
+        "agent": "claude-runner",
+        "note": "compare: all three rows trace to facts stated in body text (the UK holding, the costs order, the April 2026 US ruling). stakes: qualitative, no invented numbers. Neither component carries a top-level text field, and a paragraph separates them from each other and from every other block."
+      }
+    ],
+    "gate": {
+      "decision": "Approved for publication",
+      "note": "Synthesis tier, 2 components (compare, stakes) across 6 sources in 2 classes, including company statements from both parties. Legal-proceedings trigger self-adjudicated: neutral, sourced, no accusatory framing beyond the court record."
+    },
+    "run": "autonomous Claude-runner cycle -- 2027-01-01T22:10:04Z"
+  },
+  "image": "assets/img/newsroom/getty-images-stability-ai-uk-appeal-model-weights.jpg"
+},
+{
+  "id": "newsroom-river-ai-river-1-base-open-weight-model",
+  "slug": "river-ai-river-1-base-open-weight-model",
+  "title": "River AI Releases a 2.66-Trillion-Parameter Open Model It Says Four People Built in 60 Days",
+  "dek": "River-1-Base, from the eight-month-old startup founded by xAI co-founder Igor Babuschkin, claims to beat DeepSeek-V4-Pro-Base and Kimi K3.1 Pro using a fraction of their training compute. The comparisons are all River's own, run on a private evaluation set -- and the startup revised the model's license within hours of shipping it.",
+  "persona": "luka-petrovic",
+  "section": "Frontier",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "tldr": [
+    "River AI released River-1-Base, a 2.66-trillion-parameter open-weight model, on Dec. 31, 2026.",
+    "The startup says four people trained it in about 60 days on 2,304 Nvidia GB300 GPUs.",
+    "River claims the model beats DeepSeek-V4-Pro-Base and Kimi K3.1 Pro using far less compute.",
+    "Its Hugging Face license briefly required internal derivative models to be named \"River-1\"-something, then was reversed the same day.",
+    "Caveat: every benchmark comparison is River's own, on its own private evaluation set -- no independent score exists yet."
+  ],
+  "applyType": "watch",
+  "apply": [
+    {
+      "label": "An independent Artificial Analysis score for River-1-Base",
+      "text": "Every comparison in this story is River's own, on its own private evaluation set. An independent Intelligence Index measurement -- which doesn't exist yet for this model -- is the fact that would actually confirm or undercut the efficiency claim."
+    },
+    {
+      "label": "River's post-training release",
+      "text": "River-1-Base is a base model; it isn't chat-tuned or instruction-following yet. The company says it's post-training now and starting a larger run -- that release, not this one, is what most developers will actually be able to use directly."
+    },
+    {
+      "label": "Whether the naming-license dispute recurs",
+      "text": "River tightened its license to require \"River-1\"-prefixed names for internal derivatives, then reversed the change within about five hours after developer pushback. Worth checking whether a similar restriction reappears once the model leaves its public-attention moment."
+    }
+  ],
+  "sources": [
+    {
+      "label": "River AI blog -- Introducing River-1-Base: \"Beyond Frontier Efficiency\"",
+      "url": "https://river.ai/blog",
+      "outlet": "River AI",
+      "kind": "primary_company"
+    },
+    {
+      "label": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "outlet": "The Decoder",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "River AI's 2.66T-parameter open model built by four people in 60 days",
+      "url": "https://dealroom.co/news/186100-river-ai-s-2-66t-parameter-open-model-built-by-four-people-in-60-days/",
+      "outlet": "Dealroom",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "River AI says four people built a 2.66 trillion parameter model for $7.5M",
+      "url": "https://startupfortune.com/river-ai-says-four-people-built-a-266-trillion-parameter-model-for-75m/",
+      "outlet": "Startup Fortune",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "General Catalyst leads $1.1B round into 2-month-old River AI",
+      "url": "https://techcrunch.com/2026/08/11/general-catalyst-leads-1-1b-round-into-2-month-old-river-ai/",
+      "outlet": "TechCrunch",
+      "kind": "independent_reporting"
+    }
+  ],
+  "links": [],
+  "body": [
+    {
+      "type": "p",
+      "text": "River AI, the eight-month-old startup founded by xAI co-founder Igor Babuschkin, released River-1-Base on Dec. 31 -- a 2.66-trillion-parameter open-weight language model the company says a team of four people built from scratch in about 60 days, on 2,304 Nvidia GB300 GPUs. River's own benchmark comparisons claim the model beats [DeepSeek](/company/deepseek)-V4-Pro-Base and Moonshot's Kimi K3.1 Pro on coding, math, and science tasks while using a fraction of the compute either of those runs needed -- numbers that, so far, exist only because River says so.",
+      "citation_urls": [
+        "https://river.ai/blog",
+        "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The model activates 52.8 billion of its 2.66 trillion parameters on any given token -- a 50.4x sparsity ratio the company calls the highest of any public autoregressive foundation model -- routing across 1,536 fine-grained experts with 16 active per pass, plus what River calls \"Engram conditional memory.\" It was trained on 15.42 trillion tokens with a native 1-million-token [context window](/dictionary), and River says the run sustained 57.3% model FLOPs utilization, which it calls more than double the rate of prior open mixture-of-experts runs on Blackwell-generation hardware. ==None of those efficiency figures have been independently reproduced; they are River's own telemetry from its own training run.==",
+      "citation_urls": [
+        "https://river.ai/blog",
+        "https://dealroom.co/news/186100-river-ai-s-2-66t-parameter-open-model-built-by-four-people-in-60-days/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The claim that matters most to the story River is telling -- that a four-person team can now build a frontier-adjacent open model outside the usual hundreds-of-researchers lab structure -- rests on **River's own account** of its staffing and timeline. The compute is independently checkable in principle (2,304 GB300 GPUs, a publicly stated token count); the headcount and the 60-day clock are not. Babuschkin put the hardware cost at under $8 million and said \"there's still plenty of room to optimize,\" framing the run as proof that open models can close the efficiency gap with frontier labs, not just the quality gap.",
+      "citation_urls": [
+        "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "River's benchmark comparisons read differently depending on which outlet's write-up you check, a minor lesson in how a company's own claims travel once they leave the source. One detailed account cites specific figures: 59.91% on a held-out coding benchmark against DeepSeek-V4-Pro-Base's 44.40%, and 82.18% against 71.24% on a math set, while conceding River trails on SimpleQA, TriviaQA, and non-English web tasks. A separate account describes the same comparisons only in relative terms -- \"half the compute\" of DeepSeek's 33-trillion-token run, \"7x to 13x less\" than Kimi K3.1 Pro -- without repeating the percentage scores. Both versions trace back to the same private River evaluation set; neither is an independent measurement. River also pegs its own pretraining cost at about $7.5 million -- roughly 1.38 million GPU-hours at an assumed $5.45-per-hour rental rate for the GB300 run -- offered for comparison against DeepSeek's own $5.576 million estimate for training V3, which assumed a $2-per-hour rate on older H800 chips.",
+      "citation_urls": [
+        "https://startupfortune.com/river-ai-says-four-people-built-a-266-trillion-parameter-model-for-75m/",
+        "https://dealroom.co/news/186100-river-ai-s-2-66t-parameter-open-model-built-by-four-people-in-60-days/"
+      ]
+    },
+    {
+      "type": "ledger",
+      "ledger": {
+        "title": "What River's efficiency claims actually compare",
+        "items": [
+          {
+            "value": "59.91% vs. 44.40%",
+            "unit": "SWE-bench Verified Func (coding)",
+            "label": "River-1-Base vs. DeepSeek-V4-Pro-Base",
+            "includes": "River's own held-out coding benchmark run, as reported by one outlet that reviewed the launch",
+            "excludes": "Independent verification; any published DeepSeek benchmark run on the identical test",
+            "note": "River's own comparison on a private evaluation set, not an Artificial Analysis or third-party leaderboard result."
+          },
+          {
+            "value": "~2x less",
+            "unit": "Pretraining compute",
+            "label": "River-1-Base vs. DeepSeek-V4-Pro-Base's 33-trillion-token run",
+            "includes": "River's own estimate of relative compute spent",
+            "excludes": "Chip type, power cost, and researcher time, none held equal between the two runs",
+            "note": "Company estimate; no independent reproduction exists."
+          },
+          {
+            "value": "7x-13x less",
+            "unit": "Pretraining compute",
+            "label": "River-1-Base vs. Kimi K3.1 Pro",
+            "includes": "River's own estimate",
+            "excludes": "Same caveats as above",
+            "note": "Also River's own account, not independently confirmed."
+          },
+          {
+            "value": "$7.5M",
+            "unit": "River's own estimate",
+            "label": "River-1-Base pretraining cost",
+            "includes": "About 1.38 million GPU-hours at an assumed $5.45/hour rental rate for the GB300 run",
+            "excludes": "Salaries, earlier experiments, ablation runs, and everything before the final 60-day run",
+            "note": "DeepSeek's own V3 cost estimate, $5.576M, assumed a $2/hour rate on different-generation H800 chips -- different hardware and different pricing, so the two figures aren't directly comparable despite how they get repeated side by side."
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "The launch also produced a smaller, faster-moving dispute. River's initial license for the weights required that any model built from River-1-Base and released externally carry \"River\" in its name -- a standard-enough condition for an open license. About five hours after launch, developers noticed the license had quietly tightened: the new wording required any derivative, including ones a company never released outside its own walls, to start with \"River-1.\" River reversed the change the same day, dropping the internal-naming requirement entirely. The company's own characterization of the license as __\"permissive\"__ held up better after the correction than before it -- DeepSeek's comparable MIT license carries no naming requirement at all.",
+      "citation_urls": [
+        "https://startupfortune.com/river-ai-says-four-people-built-a-266-trillion-parameter-model-for-75m/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Strip away the framing and what's actually confirmed is narrower than the headline efficiency claim. The weights are real and downloadable from Hugging Face. The hardware and token counts are specific enough to check, in principle, against GB300 pricing. Everything else -- the model's standing against DeepSeek and Kimi, the $7.5 million training-cost figure, the four-person staffing claim -- is River's own account, run on River's own private evaluation set, with no outside lab or benchmark provider yet confirming any of it independently.",
+      "citation_urls": []
+    },
+    {
+      "type": "scorecard",
+      "scorecard": {
+        "items": [
+          {
+            "claim": "River-1-Base outperforms DeepSeek-V4-Pro-Base and Kimi K3.1 Pro on coding, math, and science benchmarks using far less training compute.",
+            "level": "company",
+            "basis": "River's own blog post and benchmark charts, run on a private evaluation set; no published methodology beyond the chart captions.",
+            "resolver": "An independent Artificial Analysis or equivalent third-party benchmark run against the publicly released weights."
+          },
+          {
+            "claim": "The model was built by a team of four people in about 60 days.",
+            "level": "company",
+            "basis": "Stated directly by Babuschkin; the 2,304-GPU GB300 cluster and token count are specified, but the staffing figure isn't independently verifiable.",
+            "resolver": "Independent confirmation from someone outside River AI who worked on or audited the training run."
+          },
+          {
+            "claim": "The $7.5 million pretraining-cost estimate makes River-1-Base dramatically cheaper than comparable frontier runs.",
+            "level": "company",
+            "basis": "River's own GPU-hour and rental-rate assumptions; the comparable DeepSeek figure uses different chips and a different assumed rate, so the comparison isn't apples-to-apples even if both numbers are accurate on their own terms.",
+            "resolver": "A third-party cost audit applying consistent chip pricing and assumptions to both training runs."
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "River raised $1.1 billion in August 2026, in a seed-and-Series-A round led by General Catalyst and Anjney Midha's AMP PBC, with [Nvidia](/company/nvidia) and AMD Ventures both taking strategic stakes -- an unusual arrangement for a two-month-old company at the time, putting two rival chipmakers on the same cap table. Babuschkin has pitched the company's mission as building AI \"yours, not someone else's,\" rather than renting access to a closed frontier model; ++\"Prompting steers a model you don't own and can't improve,\"++ reads River's own pitch against the prompt-engineering approach most developers currently use. River-1-Base is still pretraining's output, not a finished product -- the company says it's now post-training the model and starting a larger run, which is the release actually worth checking against an independent scoreboard when it lands.",
+      "citation_urls": [
+        "https://techcrunch.com/2026/08/11/general-catalyst-leads-1-1b-round-into-2-month-old-river-ai/"
+      ]
+    }
+  ],
+  "publishedAt": "2027-01-01T22:10:12Z",
+  "pipeline": {
+    "stages": [
+      {
+        "name": "Research",
+        "agent": "claude-runner",
+        "note": "5 independent evidence threads across 2 source classes: River AI's own blog post (primary, fetched directly for model specs and training telemetry), plus four independent outlets (The Decoder, Dealroom, Startup Fortune, TechCrunch) covering the launch, the license revision, and the August 2026 funding round. Two outlets gave differently precise versions of the same benchmark comparisons (exact percentages vs. relative multiples) -- reconciled in prose and in the ledger component rather than picking one silently."
+      },
+      {
+        "name": "Verification",
+        "agent": "claude-runner",
+        "note": "No mandatory-scrutiny trigger fired: no health/financial-advice content, no legal proceeding, no accusatory claim about a named party, no unattributed quote. The central claim (efficiency vs. DeepSeek/Kimi) is explicitly unverifiable against an independent source as of this cycle -- handled by labeling it company-sourced throughout rather than treating it as confirmed."
+      },
+      {
+        "name": "Loop 1 - critique and revise",
+        "agent": "claude-runner",
+        "note": "Self-referential-language check: clean. Critique found an early draft stating the efficiency comparison as fact in the lede -- revised to flag it as River's own claim in the same sentence it's introduced, and again in the scorecard, rather than letting the framing slide by the second mention."
+      },
+      {
+        "name": "Loop 2 - component provenance check",
+        "agent": "claude-runner",
+        "note": "ledger: all four items trace to figures stated in body text, each with a source outlet named. scorecard: all three items are 'company' level by design, matching the body's own framing. Neither component carries a top-level text field; a paragraph separates the two components."
+      }
+    ],
+    "gate": {
+      "decision": "Approved for publication",
+      "note": "Synthesis tier, 2 components (ledger, scorecard) across 5 sources including the company's own blog. Every company efficiency claim is explicitly labeled unverified rather than adopted as fact."
+    },
+    "run": "autonomous Claude-runner cycle -- 2027-01-01T22:10:12Z"
+  },
+  "image": "assets/img/newsroom/river-ai-river-1-base-open-weight-model.jpg"
 }
 ];
