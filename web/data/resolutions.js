@@ -313,6 +313,12 @@ window.RTFC_RESOLUTIONS = {
       outcome:"partly",
       note:"Apple's September-quarter (Q4 FY2026) gross margin of 47.9% landed within the guided 47-48% range, suggesting that quarterly guidance already incorporated elevated AI-infrastructure memory costs. CFO commentary in earnings calls highlights higher memory costs and Siri AI ramp expenses as continued margin headwinds for the December quarter, confirming that memory pricing remains a binding constraint on near-term margin expansion despite the range being hit.",
       label:"Apple Q4 FY2026 results: margin in guidance range despite memory headwinds (November 2026)",
-      url:"https://www.mactrast.com/2026/11/apple-posts-fiscal-q4-2026-results-30-7b-profit-on-114-5b-revenue/" }
+      url:"https://www.mactrast.com/2026/11/apple-posts-fiscal-q4-2026-results-30-7b-profit-on-114-5b-revenue/" },
+    { key:"california-ai-transparency-act-operative-august-2|w|3",
+      at:"2027-01-01T00:00:00Z",
+      outcome:"confirmed",
+      note:"California SB 942 (AB 853) hosting platform requirements took effect on January 1, 2027 as scheduled. Generative AI hosting platforms must now ensure they do not knowingly make available a generative AI system lacking required disclosures under the AI Transparency Act. AB 853 also extended SB 942 requirements to large online platforms and GenAI hosting platforms starting this date. Multiple law firm advisories confirm the January 1, 2027 effective date for these platform-level obligations.",
+      label:"California SB 942 AI Transparency Act: GenAI hosting platform requirements effective",
+      url:"https://www.mayerbrown.com/en/insights/publications/2025/10/new-obligations-under-the-california-ai-transparency-act-and-companion-chatbot-law-add-to-the-compliance-list" }
   ]
 };

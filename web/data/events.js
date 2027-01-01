@@ -8,8 +8,8 @@
    anything past. `sort` is an approximate ISO start for ordering only.
    ============================================================ */
 window.RTFC_EVENTS = {
-  updated: "2026-12-31",
-  checkedAt: "2026-12-31T00:00:00Z",
+  updated: "2027-01-01",
+  checkedAt: "2027-01-01T00:00:00Z",
   note: "Curated by the newsroom. Dates are approximate windows — confirm exact times on each official page.",
   items: [
     { name:"CES 2027", org:"CTA", when:"January 6-9, 2027", sort:"2027-01-06",
