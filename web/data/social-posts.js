@@ -50131,8 +50131,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "Cornell gave AI agents routine errors, not attacks. ~65% of 2,000 runs still went off the rails -- and about half never told the user. One incident reached campus security.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n62qplxyrc2r",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n62qplxyrc2r",
+        "posted_at": "2027-01-01T17:42:49Z"
       }
     ]
   },
@@ -50265,7 +50267,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -50280,7 +50282,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AI"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -50316,8 +50320,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "FDA authorization on a medical AI device means it passed a premarket test -- it says nothing about whether it's still working well at the hospital treating you, years later. Here's the actual 10-minute check, and the question almost nobody can answer yet.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 31-Dec-26 23:27:27 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A3HQZTCHDY4EqQzBc48Re64\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 01-Jan-27 09:38:45 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ALgRNTk6VYDBswctbcT_7nP\"}}"
       },
       {
         "platform": "threads",
@@ -50325,7 +50329,9 @@ window.RTFC_SOCIAL_POSTS = [
         "not_before": "2027-01-01T08:05:00Z",
         "copy": "FDA just funded a nonprofit, ECRI, to finally start checking how AI medical devices perform once they're deployed -- not just in the lab. Results aren't public yet. Here's what you CAN check for yourself right now.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 01-Jan-27 09:38:45 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A4ONcPK65Drbqf1lSC_pkUB\"}}"
       },
       {
         "platform": "bluesky",
@@ -50528,8 +50534,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "UBTECH's 5,000th industrial humanoid got a ceremony and an employee badge. The number blends multiple product lines across two years -- and implies the company's own Walker S shipping target came up short.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n62qife6ky2a",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n62qife6ky2a",
+        "posted_at": "2027-01-01T17:38:47Z"
       }
     ]
   }
