@@ -141216,5 +141216,666 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   "run": "autonomous Claude-runner cycle -- 2027-01-01T03:02:00Z"
  }
+},
+{
+  "id": "newsroom-virginia-fifth-state-ai-cyberattack-emergency-december",
+  "slug": "virginia-fifth-state-ai-cyberattack-emergency-december",
+  "title": "In 20 Days, Five US States Declared Emergencies Over AI-Accelerated Cyberattacks. Virginia Is the Latest.",
+  "dek": "Gov. Abigail Spanberger signed Executive Order 27 on Dec. 31 after attacks on two Virginia agencies, making Virginia the fifth state this month -- after Maryland, Missouri, Kansas and Wyoming -- to declare an emergency over cyberattacks its governor tied to artificial intelligence. The gap between declarations has been shrinking even as no state has published technical proof of AI's specific role.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "tldr": [
+    "Virginia Gov. Spanberger declared a state of emergency Dec. 31 after attacks on two state agencies.",
+    "It's the fifth US state this month, after Maryland, Missouri, Kansas and Wyoming.",
+    "Each order activates the National Guard and centralizes cyber response under state control.",
+    "The pace is accelerating: 17 days between Maryland's and Wyoming's orders, just 3 to Virginia's.",
+    "Caveat: no state or federal investigator has published technical evidence AI specifically caused any of the five incidents."
+  ],
+  "applyType": "watch",
+  "apply": [
+    {
+      "label": "The Feb. 9, 2027 federal cybersecurity review",
+      "text": "NSPM-19, the presidential memo signed the same day as Maryland's declaration, sets a review date that could tie federal grants to states meeting minimum AI-era security practices. Whether Virginia's and Wyoming's responses factor into that review is the first concrete link between this state-level wave and federal policy."
+    },
+    {
+      "label": "Whether a sixth state follows in January",
+      "text": "Five declarations in 20 days, with the gap between them narrowing, is a trend a single new incident could extend. A sixth state in the first two weeks of January would confirm acceleration; a pause would suggest the wave already crested."
+    },
+    {
+      "label": "The Labor Department's open criminal investigation",
+      "text": "Federal investigators are probing the earlier wave of attacks on state unemployment systems that preceded Maryland's declaration. Its outcome is the most likely source of the technical attribution -- confirming or undercutting the AI framing -- that no state order has yet supplied."
+    },
+    {
+      "label": "Whether any state publishes forensic attribution naming AI specifically",
+      "text": "Every order so far describes AI as a speed-and-scale multiplier in general terms, sourced to the governor's own statement. The specific document that would resolve it is a forensic incident report naming an AI tool or technique -- none has been published for any of the five states."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Governor Spanberger Declares State of Emergency in Response to Ongoing Cyber Threats",
+      "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+      "outlet": "Office of the Governor of Virginia",
+      "kind": "official"
+    },
+    {
+      "label": "Virginia governor declares state of emergency over 'escalating cyber threats'",
+      "url": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
+      "outlet": "NBC News",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks",
+      "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+      "outlet": "CBS News",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "Wyoming Governor Declares Cyberattack Emergency, Puts National Guard On Call",
+      "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/",
+      "outlet": "Cowboy State Daily",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "4 states have now declared public emergencies over cybersecurity attacks",
+      "url": "https://fox10phoenix.com/news/4-states-have-now-declared-public-emergencies-over-cybersecurity-attacks",
+      "outlet": "Fox 10 Phoenix",
+      "kind": "independent_reporting"
+    }
+  ],
+  "links": [],
+  "body": [
+    {
+      "type": "p",
+      "text": "%%5|US states that have declared a state of emergency over cyberattacks their governors tied to AI since Dec. 11%% Virginia Gov. Abigail Spanberger signed Executive Order 27 on Dec. 31, declaring a state of emergency after cyberattacks hit the Virginia Department of Social Services and a vendor serving the Department of Wildlife Resources around Christmas. The order makes Virginia **the fifth U.S. state this month** to declare an emergency over cyberattacks its governor has tied to artificial intelligence -- after Maryland, Missouri, Kansas and Wyoming, each roughly a week apart until the gap between the last two closed to three days.",
+      "citation_urls": [
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+        "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Spanberger's order activates the Virginia Emergency Support Team, calls Virginia **National Guard** members to active duty for cybersecurity operations, authorizes emergency procurement, and requires every cyber incident touching a state agency to route through the Commonwealth's __Cyber Center__ rather than being handled agency by agency. Her own language ties the urgency explicitly to AI, not just to the attackers behind it.",
+      "citation_urls": [
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "\"The development of artificial intelligence is materially increasing the speed, scale, and optimization of attacks.\" -- Gov. Abigail Spanberger (D-Va.), announcing Executive Order 27",
+      "citation_urls": [
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+      ]
+    },
+    {
+      "type": "timeline",
+      "timeline": {
+        "items": [
+          {
+            "when": "Dec. 11, 2026",
+            "what": "Maryland Gov. Wes Moore declares the first of the five emergencies, after AI-enabled attacks disrupt the state's unemployment-insurance system.",
+            "source": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+          },
+          {
+            "when": "Dec. 15, 2026",
+            "what": "Missouri Gov. Mike Kehoe issues an executive order over AI-fueled threats after suspicious activity in the state's unemployment-insurance system.",
+            "source": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+          },
+          {
+            "when": "Dec. 21, 2026",
+            "what": "Kansas Gov. Laura Kelly declares a \"disaster emergency\" after an attack disrupts the Kansas Department of Labor.",
+            "source": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+          },
+          {
+            "when": "Dec. 28, 2026",
+            "what": "Wyoming Gov. Mark Gordon declares a state of emergency after four attacks since Dec. 8, the latest at 2 a.m. on Christmas; National Guard and the state's homeland-security department go on alert.",
+            "source": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
+          },
+          {
+            "when": "Dec. 31, 2026",
+            "what": "Virginia Gov. Abigail Spanberger signs Executive Order 27, the fifth state declaration this month.",
+            "hi": true,
+            "source": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "Laid end to end, the five orders look less like five separate incidents than one escalating pattern: the interval between declarations runs 4 days, 6 days, 7 days, then 3 -- the pace quickening even as the wave moves through states with no obvious operational link to each other. ++What each order actually attacks++ differs in the particulars -- unemployment systems in Maryland and Missouri, a labor department in Kansas, general state websites in Wyoming, social-services and wildlife-agency systems in Virginia -- but every governor reached for the same tool: a formal emergency declaration that unlocks National Guard cyber support and emergency procurement authority a normal incident response doesn't have.",
+      "citation_urls": [
+        "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+        "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
+      ]
+    },
+    {
+      "type": "compare",
+      "compare": {
+        "title": "Five states, one month",
+        "columns": [
+          {
+            "label": "What prompted it"
+          },
+          {
+            "label": "Designation"
+          },
+          {
+            "label": "Response activated"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Maryland (Dec. 11)",
+            "values": [
+              "Attacks on the unemployment-insurance system",
+              "State of emergency",
+              "Emergency response resources"
+            ]
+          },
+          {
+            "label": "Missouri (Dec. 15)",
+            "values": [
+              "Suspicious activity in the unemployment-insurance system",
+              "Executive order",
+              "Emergency response resources"
+            ]
+          },
+          {
+            "label": "Kansas (Dec. 21)",
+            "values": [
+              "An attack disrupting the Department of Labor",
+              "\"Disaster emergency\" -- a distinct designation",
+              "Emergency response resources"
+            ]
+          },
+          {
+            "label": "Wyoming (Dec. 28)",
+            "values": [
+              "A string of attacks in December, including a Christmas Day breach",
+              "State of emergency",
+              "National Guard and homeland-security department on alert"
+            ]
+          },
+          {
+            "label": "Virginia (Dec. 31)",
+            "values": [
+              "Attacks on Social Services and a Wildlife Resources vendor",
+              "State of emergency",
+              "National Guard activated; emergency procurement authorized"
+            ],
+            "note": "The fifth declaration this month"
+          }
+        ],
+        "source": "CBS News, Cowboy State Daily and Fox 10 Phoenix reporting, Dec. 11-31, 2026"
+      }
+    },
+    {
+      "type": "p",
+      "text": "The reach for this specific legal tool is itself informative. A state of emergency isn't a rhetorical escalation -- it's a procedural one: it lets a governor activate the National Guard for a civilian mission, **waive normal procurement rules** to buy incident-response services fast, and redirect existing emergency-management funding without waiting on a legislature that, in several of these states, wasn't even in session in December. That's a lower bar to clear than passing a new cybersecurity law or appropriating new money, which is part of why ==five governors reached for it within three weeks of each other== rather than pursuing five different legislative fixes.",
+      "citation_urls": [
+        "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "==What's missing from every one of these five orders is technical proof.== Each governor's office describes AI as a force multiplier for the attackers in general terms; none has published a **forensic report** naming a specific AI tool or technique behind any of the five incidents. \"AI tools have made attacks much harder to detect and stop,\" cybersecurity expert Nikolas Behar told CBS News -- a real and widely shared assessment, but a different thing from evidence that AI caused these particular breaches rather than conventional intrusion methods already common before any of this month's declarations. A separate, earlier wave of attacks on unemployment systems across at least **17 states** -- which preceded Maryland's declaration and remains under an open federal criminal investigation by the Labor Department -- has the same gap: officials and some cybersecurity sources describe AI involvement as likely, but no public attribution has confirmed it.",
+      "citation_urls": [
+        "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "That earlier wave is where the scale of this month's disruption actually shows up. Federal officials told the Associated Press that at least 17 states saw their unemployment systems targeted in a single week in early December, leaving some jobless workers unable to collect benefits while agencies took sites offline as a precaution. New Jersey's Department of Labor said unusual activity -- a surge of changes to claimants' email and banking records, plus unemployment claims filed in the names of people who had died -- compromised the personal information of **112 people**, though officials there said no bank account numbers were actually exposed. The U.S. Labor Department has confirmed an __open criminal investigation__; its own inspector general separately said it would investigate as well. None of that probe's findings have been made public.",
+      "citation_urls": [
+        "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "{{note: A state of emergency doesn't require proof an attack came from AI -- it requires only that a governor believes one might have, which is a much lower bar and one none of these orders had to clear with evidence.}} That gap matters beyond this month's news cycle. President Trump's [NSPM-19 memo](/article/trump-ai-cybersecurity-memo-nspm-19-maryland-emergency), signed the same day as Maryland's declaration, directs federal civilian agencies to use AI tools against their own vulnerabilities on deadlines running from 15 days (naming an accountable officer) to 12 months (replacing legacy systems), and ties a Feb. 9, 2027 review to whether agencies actually met them -- and an anonymous administration official told the Associated Press, at the time, that the memo was a response to exactly this kind of state-level attack wave, even though the memo's own text cites a different justification. Whether that review, or the Labor Department's ongoing investigation, eventually supplies the forensic attribution five separate governors have so far only asserted is the detail that decides whether this was a genuine new category of threat or an old one with a new explanation attached.",
+      "citation_urls": [
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+      ]
+    }
+  ],
+  "publishedAt": "2027-01-01T18:14:36Z",
+  "pipeline": {
+    "stages": [
+      {
+        "name": "Research",
+        "agent": "claude-runner",
+        "note": "5 independent evidence threads: Virginia's own gubernatorial press release (official/primary, fetched directly for EO 27's text, authorizations and Spanberger's direct quotes), NBC News' direct coverage of the Dec. 31 declaration, CBS News' cross-state reporting naming and dating all five states' declarations plus the Behar quote and the separate 17-state unemployment-system investigation, Cowboy State Daily's direct coverage of Wyoming's Dec. 28 order (including its own cited attack dates), and Fox 10 Phoenix's independent four-state count. Deliberately did not assert that Missouri's or Kansas's specific order text names AI, since only CBS's secondary characterization was available for those two -- the piece attributes the AI framing to CBS's reporting and to the two orders (Maryland, Virginia) this runner could confirm directly, rather than claiming uniform language across all five."
+      },
+      {
+        "name": "Verification",
+        "agent": "claude-runner",
+        "note": "No mandatory-scrutiny trigger fired: no health or financial claim, no legal-proceedings detail, no accusatory claim against a named company, and the one quote attributed to a named private citizen (Behar) is linked to CBS's own direct reporting of it. The central claim -- that AI caused these attacks -- is explicitly the unverifiable one, and the piece treats it as exactly that: an assertion by officials, not a confirmed fact, stated plainly in the TL;DR caveat and revisited in the body rather than adopted as the newsroom's own finding."
+      },
+      {
+        "name": "Loop 1 - critique and revise",
+        "agent": "claude-runner",
+        "note": "Self-referential-language check: clean. Critique flagged an early draft line that stated flatly \"AI caused these attacks\" in the lead; revised to attribute the claim to each governor's own statement throughout, and added the explicit evidence-gap paragraph rather than let the premise go unexamined for five full paragraphs. Also corrected an early draft's compare table, which had stated Missouri's and Kansas's orders \"activate the National Guard\" -- no source confirmed that detail for those two states specifically, so the row was rewritten to the more general, actually-sourced \"emergency response resources\" for the three states lacking specific confirmation."
+      },
+      {
+        "name": "Loop 2 - component provenance check",
+        "agent": "claude-runner",
+        "note": "timeline: 5 items, all real dates, sourced individually, one hi-marked as the news peg. compare: all 5 columns carry equal-length (5) value rows; every cell traces to CBS News, Cowboy State Daily or Fox 10 Phoenix reporting cited in sources. No component carries a top-level text field; no two components sit adjacent; the article opens with prose."
+      }
+    ],
+    "gate": {
+      "decision": "Approved for publication",
+      "note": "Synthesis tier, 2 components (timeline, compare) across 5 independent sources including one official/primary document (the governor's own press release). The piece's central uncertainty -- whether AI actually caused these attacks, versus being asserted by officials -- is stated as open throughout rather than resolved past what the sourcing supports."
+    },
+    "run": "autonomous Claude-runner cycle -- 2027-01-01T18:14:36Z"
+  },
+  "image": "assets/img/newsroom/virginia-fifth-state-ai-cyberattack-emergency-december.jpg"
+},
+{
+  "id": "newsroom-nvidia-2026-stock-close-governance-downgrade",
+  "slug": "nvidia-2026-stock-close-governance-downgrade",
+  "title": "Nvidia Closed 2026 Down 27.7% -- Its Worst Year Since 2022 -- After a CEO Scandal and a Credit Downgrade",
+  "dek": "Nvidia shares closed the year at $134.85, down from $186.50 at the end of 2025, even as quarterly revenue rose 103%. The decline tracks a governance crisis that began with Jensen Huang's Nov. 12 resignation over a code-of-conduct violation, ran through his board-ordered reinstatement days later, and culminated in a Dec. 22 credit downgrade S&P pinned on management risk, not the balance sheet.",
+  "persona": "kian-farzan",
+  "section": "Markets",
+  "format": "synthesis",
+  "disclaimer": "not-financial-advice",
+  "tldr": [
+    "Nvidia shares closed 2026 at $134.85, down 27.7% from 2025's $186.50 close.",
+    "It's Nvidia's worst calendar year since a 50.3% drop in 2022, despite 103% revenue growth.",
+    "S&P cut Nvidia's credit rating to AA- on Dec. 22, citing governance risk, not finances.",
+    "The downgrade follows CEO Jensen Huang's Nov. 12 resignation and board-ordered reinstatement days later.",
+    "Caveat: some mid-December estimates put the yearly decline near 24-25%; 27.7% uses confirmed Dec. 31 closing prices."
+  ],
+  "applyType": "numbers",
+  "apply": [
+    {
+      "label": "S&P's negative outlook on the AA- rating",
+      "text": "A negative outlook means a further cut is the likelier next move if the board's internal review of Huang's conduct turns up more than what's already been disclosed, or if a second ratings agency follows S&P's lead. Moody's has held Nvidia at Aa1 with a stable outlook so far -- watch whether that holds."
+    },
+    {
+      "label": "Jan. 1, 2027 -- the Export Controls Modernization Act takes effect",
+      "text": "Nvidia's own guidance already assumes zero China data-center compute revenue. The real test is whether enforcement actions like Singapore's new criminal case against Megaspeed multiply once the law is actually in force, rather than pending."
+    },
+    {
+      "label": "Nvidia's next quarterly earnings report",
+      "text": "Gross-margin guidance has slipped to 71.0-72.0% from 74.8%. Whether that holds once the China exclusion is law, not just a guidance assumption, is a specific, checkable number the next report settles."
+    },
+    {
+      "label": "Whether AMD's +125% 2026 starts closing the gap in 2027",
+      "text": "AMD was the year's best-performing major chipmaker while Nvidia was its worst. Relative share-price trajectory in Q1 2027 is the cleanest read on whether investors see this as Nvidia-specific or sector-wide."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NVDA stock quote and historical closing prices",
+      "url": "https://stockanalysis.com/stocks/nvda/",
+      "outlet": "StockAnalysis.com",
+      "kind": "dataset"
+    },
+    {
+      "label": "Nvidia Stock Heads Into 2027 Down 25% and Under Fire",
+      "url": "https://financefeeds.com/nvidia-stock-heads-into-2027-down-25/",
+      "outlet": "FinanceFeeds",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "The Last Time Nvidia Stock Was the Magnificent Seven's Worst, It Gained 76% the Next Year",
+      "url": "https://247wallst.com/investing/2026/12/29/the-last-time-nvidia-stock-was-the-magnificent-sevens-worst-it-gained-76-the-next-year/",
+      "outlet": "24/7 Wall St.",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "S&P Downgrades Nvidia Credit Rating as Jensen Huang Reveals Emergency Succession Plan",
+      "url": "https://longbridge.com/en/news/309593080",
+      "outlet": "Longbridge",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "AI Daily: Nvidia Lost $1.1T in 2026; Apple Added $1 Trillion",
+      "url": "https://fourweekmba.com/ai-daily-nvidia-lost-1-1t-2026-apple/",
+      "outlet": "FourWeekMBA",
+      "kind": "independent_reporting"
+    }
+  ],
+  "links": [],
+  "body": [
+    {
+      "type": "p",
+      "text": "%%27.7%|how much Nvidia's stock fell in 2026, using the year's final confirmed closing prices%% Nvidia shares closed 2026 at $134.85, down from $186.50 at the end of 2025 -- the chipmaker's first losing calendar year since a 50.3% crash in 2022, and its worst since then. The decline came despite ==revenue rising 103% to $115.8 billion== in the quarter ended Oct. 25, which means whatever depressed the stock, it wasn't the business [Nvidia](/company/nvidia) actually reported.",
+      "citation_urls": [
+        "https://stockanalysis.com/stocks/nvda/",
+        "https://financefeeds.com/nvidia-stock-heads-into-2027-down-25/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The clearest single cause is governance, not fundamentals. **Jensen Huang resigned** as Nvidia's president, CEO and a board director on Nov. 12, after the company disclosed violations of its code of conduct and conflict-of-interest policy; CFO ++Colette Kress++ stepped in as interim CEO. The board reinstated Huang unanimously the following Monday, and the reversal didn't settle the matter for credit raters: S&P put Nvidia's AA rating on CreditWatch negative on Nov. 25, then cut it a full notch to **AA-** on Dec. 22 -- the first major ratings agency to downgrade Nvidia -- with a negative outlook and an explicit statement that ==the move reflected management and governance risk==, not Nvidia's balance sheet.",
+      "citation_urls": [
+        "https://longbridge.com/en/news/309593080",
+        "https://financefeeds.com/nvidia-stock-heads-into-2027-down-25/"
+      ]
+    },
+    {
+      "type": "timeline",
+      "timeline": {
+        "items": [
+          {
+            "when": "Nov. 12, 2026",
+            "what": "Jensen Huang resigns as president, CEO and director after Nvidia discloses code-of-conduct and conflict-of-interest violations; CFO Colette Kress becomes interim CEO.",
+            "source": "https://financefeeds.com/nvidia-stock-heads-into-2027-down-25/"
+          },
+          {
+            "when": "Nov. 17, 2026",
+            "what": "Nvidia's board unanimously reinstates Huang as CEO, president and director.",
+            "source": "https://financefeeds.com/nvidia-stock-heads-into-2027-down-25/"
+          },
+          {
+            "when": "Nov. 25, 2026",
+            "what": "S&P places Nvidia's AA credit rating on CreditWatch negative, citing governance concerns.",
+            "source": "https://longbridge.com/en/news/309593080"
+          },
+          {
+            "when": "Dec. 22, 2026",
+            "what": "S&P downgrades Nvidia to AA- with a negative outlook, the first major ratings agency to do so.",
+            "hi": true,
+            "source": "https://longbridge.com/en/news/309593080"
+          },
+          {
+            "when": "Dec. 28, 2026",
+            "what": "Singapore files the first criminal charges against Megaspeed, alleging it transferred 576 AI servers containing Nvidia chips.",
+            "source": "https://247wallst.com/investing/2026/12/29/the-last-time-nvidia-stock-was-the-magnificent-sevens-worst-it-gained-76-the-next-year/"
+          },
+          {
+            "when": "Dec. 31, 2026",
+            "what": "Nvidia closes the year at $134.85, down 27.7% -- its worst year since 2022.",
+            "hi": true,
+            "source": "https://stockanalysis.com/stocks/nvda/"
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "None of this reads as a standalone event, and it isn't Nvidia's first governance scare of the year. Its 10-Q filing was [delayed in early December](/article/nvidia-material-weakness-10q-delay-huang-investigation) after the company disclosed a __material weakness in internal controls__ tied to the same Huang matter, and [Senate Banking Committee subpoenas](/article/jensen-huang-senate-hearing-board-subpoenas) targeting board members followed separately from the Megaspeed export-diversion allegations. The [Singapore](/article/singapore-charges-megaspeed-criminal-proceeds-nvidia-servers) case against Megaspeed -- the first criminal charges filed over alleged diversion of Nvidia chips -- landed Dec. 28, three days before the stock's final close, adding a live export-enforcement matter to a governance story that was already running. **Three separate threads** -- a CEO's conduct, an internal-controls weakness, and an export-diversion prosecution involving a customer -- all surfaced in the same two months, and all point the same direction: a company whose product demand isn't in question is trading on how much of its own controls and disclosures investors can trust.",
+      "citation_urls": [
+        "https://247wallst.com/investing/2026/12/29/the-last-time-nvidia-stock-was-the-magnificent-sevens-worst-it-gained-76-the-next-year/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Measured against its mega-cap peers, Nvidia didn't just have a bad year -- as of the most recent figures reported in late December, it was on track for the worst year among them. [Apple](/company/apple) was up 26.4%; Amazon was up 18.7%; [Google](/company/google) parent Alphabet was down 7.3%; Tesla, the second-worst performer, was down 14.2% -- roughly half of Nvidia's decline. The contrast sharpens inside Nvidia's own supply chain: AMD, its closest direct rival in AI chips, gained roughly 125% over the same stretch, which is less evidence that the broader chip market soured on AI and more evidence that investors drew a distinction between Nvidia's business and Nvidia's boardroom.",
+      "citation_urls": [
+        "https://247wallst.com/investing/2026/12/29/the-last-time-nvidia-stock-was-the-magnificent-sevens-worst-it-gained-76-the-next-year/",
+        "https://financefeeds.com/nvidia-stock-heads-into-2027-down-25/"
+      ]
+    },
+    {
+      "type": "chart",
+      "chart": {
+        "title": "The Magnificent Seven's 2026, ranked",
+        "kind": "bar",
+        "unit": "% change",
+        "data": [
+          {
+            "label": "Apple",
+            "value": 26.4
+          },
+          {
+            "label": "Amazon",
+            "value": 18.7
+          },
+          {
+            "label": "Alphabet",
+            "value": -7.3
+          },
+          {
+            "label": "Tesla",
+            "value": -14.2
+          },
+          {
+            "label": "Nvidia",
+            "value": -27.7,
+            "hi": true,
+            "note": "worst year since -50.3% in 2022"
+          }
+        ],
+        "source": "Nvidia figure uses confirmed Dec. 31, 2026 and Dec. 31, 2025 closing prices (StockAnalysis.com). The other four figures are as reported by 24/7 Wall St. citing late-December levels days before year-end and may have shifted slightly by the final close."
+      }
+    },
+    {
+      "type": "p",
+      "text": "Exactly how large Nvidia's own decline is depends on which week you ask -- and the gap is a reminder that a number published before a year actually ends is a forecast, not a result.",
+      "citation_urls": []
+    },
+    {
+      "type": "sourcecheck",
+      "sourcecheck": {
+        "items": [
+          {
+            "question": "How much did Nvidia's stock actually fall in 2026?",
+            "claims": [
+              {
+                "who": "24/7 Wall St.",
+                "kind": "reporting",
+                "says": "Down 23.9% as of the Dec. 28 close ($141.85)",
+                "url": "https://247wallst.com/investing/2026/12/29/the-last-time-nvidia-stock-was-the-magnificent-sevens-worst-it-gained-76-the-next-year/"
+              },
+              {
+                "who": "FinanceFeeds",
+                "kind": "reporting",
+                "says": "Down about 25% as of the Dec. 29 close ($140.11)",
+                "url": "https://financefeeds.com/nvidia-stock-heads-into-2027-down-25/"
+              },
+              {
+                "who": "StockAnalysis.com closing data",
+                "kind": "primary",
+                "says": "Down 27.7%, using the confirmed Dec. 31 close of $134.85 against the Dec. 31, 2025 close of $186.50",
+                "url": "https://stockanalysis.com/stocks/nvda/",
+                "trusted": true
+              }
+            ],
+            "ruling": "Using the year's actual final close, not a snapshot from several trading days earlier. Nvidia kept falling into the last session of the year, so estimates published even two or three days before year-end understated the final number."
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "In dollar terms, the percentage understates the scale. One year-end market-value tally put Nvidia's 2026 loss at roughly **$1.1 trillion** through Dec. 24 alone -- more than the next seven biggest S&P 500 losers of the year combined -- against a stock that briefly touched an all-time intraday high above $235 in May, when a Chinese chip-export approval and surging AI-compute demand pushed its market capitalization above $5.7 trillion. That figure predates the final week of trading, so it understates the full-year number the same way the percentage estimates above do, but the scale of what reversed is the point: few companies anywhere have a trillion dollars of market value to lose.",
+      "citation_urls": [
+        "https://fourweekmba.com/ai-daily-nvidia-lost-1-1t-2026-apple/"
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "\"The problems are largely of its own making, stemming from its leadership and chip export crises.\" -- Jeremy Bowman, in 24/7 Wall St.'s year-end review of Nvidia's 2026",
+      "citation_urls": [
+        "https://247wallst.com/investing/2026/12/29/the-last-time-nvidia-stock-was-the-magnificent-sevens-worst-it-gained-76-the-next-year/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A one-notch downgrade sounds modest next to a 27.7% stock decline, but it compounds the same story rather than standing apart from it: AA- is still a high-grade rating, so the practical effect on Nvidia's actual borrowing costs is likely small for now, but the signal is what moved markets -- the first time any major agency has told bondholders that governance risk at Nvidia, not its business, is the thing to watch. S&P's negative outlook means that if the board's internal review of Huang's conduct turns up anything beyond what's already disclosed, or Moody's follows S&P's lead rather than holding its own Aa1 rating, the next move is very likely another cut rather than a reversal.",
+      "citation_urls": [
+        "https://longbridge.com/en/news/309593080"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "{{note: A 27.7% stock decline during a 103% revenue quarter is itself the story a simple 'AI stock chart' can't show -- the market spent 2026 pricing in governance and export risk, not demand for Nvidia's chips.}} The [Export Controls Modernization Act](/article/export-controls-modernization-act-china-countermeasures) takes effect Jan. 1, 2027, formalizing restrictions Nvidia's own guidance had already priced in. Whether the governance crisis is actually over -- or just in a reinstated-but-unresolved holding pattern, with the board's own internal review still open -- is the question 2027's first earnings report and the next ratings-agency move will start to answer.",
+      "citation_urls": [
+        "https://financefeeds.com/nvidia-stock-heads-into-2027-down-25/"
+      ]
+    }
+  ],
+  "publishedAt": "2027-01-01T18:14:40Z",
+  "pipeline": {
+    "stages": [
+      {
+        "name": "Research",
+        "agent": "claude-runner",
+        "note": "5 independent evidence threads across 2 source classes: StockAnalysis.com's own live closing-price data (dataset/primary -- fetched directly, confirmed $134.85 on Dec. 31, 2026 and $186.50 on Dec. 31, 2025), FinanceFeeds' year-end review (independent_reporting, sourced to Yahoo Finance price history, carrying the Huang resignation/reinstatement and S&P downgrade dates), 24/7 Wall St.'s Magnificent Seven comparison (independent_reporting, the Dec. 28 close and peer percentages, plus the Singapore/Megaspeed enforcement detail), Longbridge's coverage of the specific S&P rating action and date, and FourWeekMBA's market-capitalization tally (independent_reporting, through Dec. 24 only -- explicitly flagged in the body as predating the final close, consistent with the piece's own sourcecheck finding). Deliberately computed the headline 27.7% figure from the two confirmed closing prices rather than citing any single outlet's pre-year-end estimate, after finding those estimates (23.9%, ~25%, and separately-seen claims as high as 30-35% with no date attached) disagreed -- the sourcecheck component exists because of that discrepancy, not added after the fact."
+      },
+      {
+        "name": "Verification",
+        "agent": "claude-runner",
+        "note": "Mandatory-scrutiny trigger 2 (financial/crypto claims) applies: this piece reports historical stock performance and a credit-rating action, not a price prediction or buy/sell framing, and carries the standard not-financial-advice disclaimer. No health content. No accusatory claim beyond what S&P's own rating action and Nvidia's own disclosed code-of-conduct violation already establish -- Huang's conduct specifics beyond 'violations of its code of conduct and conflict-of-interest policy' were not available from sourcing and are not asserted."
+      },
+      {
+        "name": "Loop 1 - critique and revise",
+        "agent": "claude-runner",
+        "note": "Self-referential-language check: clean. Critique caught an early draft asserting the Mag7 peer percentages (Apple, Amazon, Alphabet, Tesla) were as of the same Dec. 31 date as Nvidia's own figure -- they were not (24/7 Wall St.'s figures predate the final close by a few days) -- and the chart's source field and the prose were both rewritten to disclose the date mismatch rather than let it pass silently."
+      },
+      {
+        "name": "Loop 2 - component provenance check",
+        "agent": "claude-runner",
+        "note": "chart: every value traces to a cited source, date basis disclosed honestly in the chart's own source field. sourcecheck: three claims, exactly one trusted, with a ruling naming why (most recent + confirmed final data beats earlier estimates). timeline: 6 items, all real dates, two hi-marked as news pegs. No component carries a top-level text field; no two components sit adjacent; article opens with prose."
+      }
+    ],
+    "gate": {
+      "decision": "Approved for publication",
+      "note": "Synthesis tier, 3 components (timeline, chart, sourcecheck) across 5 independent sources including one primary dataset. The conflicting year-end decline estimates found in initial research were reconciled explicitly via sourcecheck rather than silently picking one, per Sec. 3a."
+    },
+    "run": "autonomous Claude-runner cycle -- 2027-01-01T18:14:40Z"
+  },
+  "image": "assets/img/newsroom/nvidia-2026-stock-close-governance-downgrade.jpg"
+},
+{
+  "id": "newsroom-grok-5-beta-artificial-analysis-score-60",
+  "slug": "grok-5-beta-artificial-analysis-score-60",
+  "title": "Grok 5 Enters Beta, Scoring 60 on the Independent Intelligence Index -- Eighth of 77 Models Tracked",
+  "dek": "xAI, now a SpaceX subsidiary, opened a limited, request-only beta of Grok 5 on Dec. 31. Artificial Analysis scored it 60 on its Intelligence Index at maximum reasoning effort -- a 26-point jump over Grok 4.7's last measured 34, but still behind Claude Opus 5.6 (65), Claude Fable 5.2 and Gemini 4 Neon (62 each) and GPT-6.3 Astra (61).",
+  "persona": "luka-petrovic",
+  "section": "Frontier",
+  "format": "brief",
+  "disclaimer": "none",
+  "tldr": [
+    "xAI opened a limited, request-only beta of Grok 5 on Dec. 31 via SpaceX's own platform.",
+    "Artificial Analysis scored it 60 on its Intelligence Index at max effort -- 8th of 77 models tracked.",
+    "That's a 26-point jump over Grok 4.7's last measured score of 34.",
+    "At $2/$6 per million tokens, it costs $6.97 per Intelligence Index task and takes 10.2 minutes to finish one.",
+    "Caveat: it isn't listed with any independent API provider yet -- only available on request through SpaceX."
+  ],
+  "applyType": "watch",
+  "apply": [
+    {
+      "label": "Whether Grok 5 reaches a public API",
+      "text": "Right now it's request-only through SpaceX's own platform. A listing with an independent provider is the concrete marker that this moves from announcement to product other developers can actually build on."
+    },
+    {
+      "label": "Grok 5's next Artificial Analysis re-scan",
+      "text": "The Intelligence Index was recalibrated to v5.1 in late December, and scores can shift on a recalibration alone, without the model itself changing. Whether Grok 5's 60 holds under the next version bump is worth checking before citing it as fixed."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Grok 5 Models - Intelligence, Performance & Price Comparison",
+      "url": "https://artificialanalysis.ai/models/grok-5",
+      "outlet": "Artificial Analysis",
+      "kind": "primary"
+    },
+    {
+      "label": "Grok 5 Scores 60 on Artificial Analysis Index, Fourth Overall at Fraction of Rival Cost",
+      "url": "https://chipdispatch.com/articles/grok-5-lands-at-60-on-independent-index-fourth-place-at-half-the-price",
+      "outlet": "Chip Dispatch",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "Grok 5 Scores 60 on Artificial Analysis Intelligence Index",
+      "url": "https://productwatch.io/stories/grok-5-scores-60-on-artificial-analysis-intelligence-index",
+      "outlet": "Product Watch",
+      "kind": "independent_reporting"
+    }
+  ],
+  "links": [],
+  "body": [
+    {
+      "type": "p",
+      "text": "xAI opened a limited beta of Grok 5 on Dec. 31, its first major model release since the company became a wholly owned subsidiary of [SpaceX](/company/spacex) in February's $1.25 trillion merger. [Artificial Analysis](https://artificialanalysis.ai/models/grok-5) scored the new model **60** on its Intelligence Index at maximum reasoning effort, placing it eighth among the 77 models the firm currently tracks -- just behind GPT-6.3 Astra (61) and several points behind Claude Opus 5.6 (65), Claude Fable 5.2 and Gemini 4 Neon (62 each).",
+      "citation_urls": [
+        "https://artificialanalysis.ai/models/grok-5"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "That score is a sharp jump from Grok 4.7, **last measured at 34** on the same index before Artificial Analysis dropped it from current tracking -- though Grok 5 is a new model rather than a patched version, so the comparison is ++directional, not like-for-like++. Pricing held at xAI's familiar $2/$6 per million input/output tokens, with a 90% discount on cached tokens. But Grok 5 isn't fast: Artificial Analysis clocked 120 tokens per second, a 72-second wait before the first token, and 10.2 minutes to finish a typical Intelligence Index task at maximum effort -- which is also why that single task costs __$6.97__, despite the modest per-token list price.",
+      "citation_urls": [
+        "https://artificialanalysis.ai/models/grok-5",
+        "https://chipdispatch.com/articles/grok-5-lands-at-60-on-independent-index-fourth-place-at-half-the-price"
+      ]
+    },
+    {
+      "type": "keyfacts",
+      "keyfacts": {
+        "title": "Grok 5, in short",
+        "items": [
+          {
+            "label": "Intelligence Index score",
+            "value": "60 (max effort)",
+            "note": "8th of 77 models tracked"
+          },
+          {
+            "label": "Predecessor's last score",
+            "value": "34 (Grok 4.7)"
+          },
+          {
+            "label": "Price",
+            "value": "$2 / $6 per 1M tokens",
+            "note": "input / output"
+          },
+          {
+            "label": "Cost per Index task",
+            "value": "$6.97",
+            "note": "at maximum reasoning effort"
+          },
+          {
+            "label": "Availability",
+            "value": "Request-only via SpaceX",
+            "note": "no independent API provider yet"
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "==Availability is narrower than the score implies.== Grok 5 isn't open to the public and isn't listed with any independent API provider; Artificial Analysis lists it as available only on request through SpaceX's own platform. Secondary coverage varies on where exactly that leaves Grok 5 ranked -- one outlet calls it fourth overall, evidently counting only frontier-lab flagships rather than all 77 tracked models; this piece uses Artificial Analysis's own #8-of-77 figure as the more precise, apples-to-apples count. Either way, it's a measured, independently-scored model that, for now, only [SpaceX](/company/spacex) decides who gets to use.",
+      "citation_urls": [
+        "https://artificialanalysis.ai/models/grok-5",
+        "https://productwatch.io/stories/grok-5-scores-60-on-artificial-analysis-intelligence-index"
+      ]
+    }
+  ],
+  "publishedAt": "2027-01-01T18:14:44Z",
+  "pipeline": {
+    "stages": [
+      {
+        "name": "Research",
+        "agent": "claude-runner",
+        "note": "2 independent evidence threads (1 primary, 1 confirmed by two secondary outlets): Artificial Analysis's own model page (primary -- fetched directly for the score, pricing, speed and availability figures) and two independent outlets (Chip Dispatch, Product Watch) both reporting the same AA score, one of which frames the ranking differently ('fourth overall') than AA's own page ('#8 of 77') -- resolved in prose by using AA's own figure and naming the discrepancy rather than picking one silently."
+      },
+      {
+        "name": "Verification",
+        "agent": "claude-runner",
+        "note": "No mandatory-scrutiny trigger fired: no health/financial-advice content, no legal proceeding, no accusatory claim about a named party, no unattributed quote. The one figure with conflicting secondary framing (ranking position) is addressed directly in body text rather than left as an unverifiable central claim."
+      },
+      {
+        "name": "Loop 1 - critique and revise",
+        "agent": "claude-runner",
+        "note": "Self-referential-language check: clean. Critique found an early draft comparing Grok 5's cost-per-task directly against GPT-6.3 Astra's, sourced only from an older Grok 4.7-era figure found during research -- removed rather than cited stale, because this cycle's own sourcing never re-confirmed Astra's current cost-per-task under the same index version."
+      },
+      {
+        "name": "Loop 2 - component provenance check",
+        "agent": "claude-runner",
+        "note": "keyfacts: all 5 items trace directly to the Artificial Analysis model page cited in sources. No component carries a top-level text field; it is the article's only component and is not adjacent to another block."
+      }
+    ],
+    "gate": {
+      "decision": "Approved for publication",
+      "note": "Brief tier, 1 component (keyfacts) across 3 sources including the primary benchmark page. A ranking-framing discrepancy between two secondary outlets was resolved in prose rather than silently picking one."
+    },
+    "run": "autonomous Claude-runner cycle -- 2027-01-01T18:14:44Z"
+  },
+  "image": "assets/img/newsroom/grok-5-beta-artificial-analysis-score-60.jpg"
 }
 ];

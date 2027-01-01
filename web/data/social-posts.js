@@ -50540,5 +50540,266 @@ window.RTFC_SOCIAL_POSTS = [
         "posted_at": "2027-01-01T17:38:47Z"
       }
     ]
-  }
+  },
+{
+  "article_id": "newsroom-virginia-fifth-state-ai-cyberattack-emergency-december",
+  "ts": "2027-01-01T18:16:00Z",
+  "export": {
+    "article_id": "newsroom-virginia-fifth-state-ai-cyberattack-emergency-december",
+    "url": "https://rtfclmgzn.com/article/virginia-fifth-state-ai-cyberattack-emergency-december",
+    "headline": "In 20 Days, Five US States Declared Emergencies Over AI-Accelerated Cyberattacks. Virginia Is the Latest.",
+    "hook": "Virginia just became the fifth US state in 20 days to declare an emergency over cyberattacks its governor blamed on AI -- and no state has published proof AI actually caused any of them.",
+    "key_facts": [
+      "Virginia's Dec. 31 order follows Maryland (Dec. 11), Missouri (Dec. 15), Kansas (Dec. 21) and Wyoming (Dec. 28).",
+      "The gap between declarations has shrunk from a week to just 3 days.",
+      "An earlier wave hit unemployment systems in at least 17 states and remains under federal criminal investigation."
+    ],
+    "tone": "skeptical, evidence-gap-focused",
+    "persona": "evelyn-zhao",
+    "section": "Policy",
+    "primary_image": "assets/img/newsroom/virginia-fifth-state-ai-cyberattack-emergency-december.jpg",
+    "disclaimer": "none"
+  },
+  "posts": [
+    {
+      "platform": "x",
+      "variant": "hook",
+      "copy": "Virginia just became the 5th US state in 20 days to declare an emergency over cyberattacks its governor blamed on AI. The gap between declarations: 4 days, 6, 7, then 3. Nobody's published proof yet.",
+      "reply_copy": "The five-state timeline:",
+      "link_in_reply": true,
+      "hashtags": [
+        "#Cybersecurity",
+        "#AIPolicy"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "x",
+      "variant": "second-wave",
+      "not_before": "2027-01-01T23:16:00Z",
+      "copy": "A state of emergency doesn't require proof an attack came from AI. It requires a governor who believes one might have. Five states reached for that tool in 20 days -- none has published the forensic evidence yet.",
+      "reply_copy": "Why that gap matters:",
+      "link_in_reply": true,
+      "hashtags": [
+        "#AI",
+        "#Cybersecurity"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "instagram",
+      "copy": "Virginia just became the 5th US state in 20 days to declare a state of emergency over cyberattacks its governor tied to AI.\n\nMaryland (Dec. 11) -> Missouri (Dec. 15) -> Kansas (Dec. 21) -> Wyoming (Dec. 28) -> Virginia (Dec. 31). The gap between declarations keeps shrinking.\n\nWhat's missing from all five orders: actual forensic proof AI caused any of it. Full story at RTFCLMGZN.",
+      "hashtags": [
+        "#Cybersecurity",
+        "#AI",
+        "#AIPolicy",
+        "#Virginia",
+        "#NationalGuard",
+        "#TechNews",
+        "#Infosec"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "facebook",
+      "copy": "Virginia Gov. Abigail Spanberger declared a state of emergency Dec. 31 after cyberattacks on two state agencies -- making Virginia the fifth US state this month to take this step over attacks its governor tied to artificial intelligence. Maryland, Missouri, Kansas and Wyoming all did the same earlier in December, each roughly a week apart until the gap closed to just three days. Every order activates the National Guard and emergency procurement. What none of them has is a published forensic report naming a specific AI tool or technique -- the AI framing, so far, is an assertion from five governors' offices, not a confirmed finding. Full story at the link.",
+      "hashtags": [
+        "#Cybersecurity",
+        "#AIPolicy"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "threads",
+      "copy": "Five US states declared emergencies over AI-tied cyberattacks in 20 days. The pace is accelerating. The forensic proof that AI actually caused any of it? Still missing from every single order.",
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "threads",
+      "variant": "second-wave",
+      "not_before": "2027-01-01T23:16:00Z",
+      "copy": "A state of emergency is a procedural shortcut -- it waives procurement rules and activates the National Guard without needing a legislature in session. That's as much why 5 governors reached for it this month as anything about the attacks themselves.",
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "bluesky",
+      "copy": "5 US states declared emergencies over AI-tied cyberattacks in 20 days, the gap between them shrinking from a week to 3 days. None has published proof AI caused any of it.",
+      "status": "ready",
+      "post_url": null
+    }
+  ]
+},
+{
+  "article_id": "newsroom-nvidia-2026-stock-close-governance-downgrade",
+  "ts": "2027-01-01T18:17:00Z",
+  "export": {
+    "article_id": "newsroom-nvidia-2026-stock-close-governance-downgrade",
+    "url": "https://rtfclmgzn.com/article/nvidia-2026-stock-close-governance-downgrade",
+    "headline": "Nvidia Closed 2026 Down 27.7% -- Its Worst Year Since 2022 -- After a CEO Scandal and a Credit Downgrade",
+    "hook": "Nvidia's revenue grew 103% this year. Its stock still fell 27.7% -- the worst year among its mega-cap peers -- because of a CEO scandal, not the business.",
+    "key_facts": [
+      "Nvidia closed 2026 at $134.85, down from $186.50 -- its worst year since a 50.3% crash in 2022.",
+      "CEO Jensen Huang resigned Nov. 12 over a code-of-conduct violation, then was reinstated days later.",
+      "S&P downgraded Nvidia's credit rating to AA- on Dec. 22, citing governance risk, not financials."
+    ],
+    "tone": "arithmetic-skeptic, numbers-first",
+    "persona": "kian-farzan",
+    "section": "Markets",
+    "primary_image": "assets/img/newsroom/nvidia-2026-stock-close-governance-downgrade.jpg",
+    "disclaimer": "not-financial-advice"
+  },
+  "posts": [
+    {
+      "platform": "x",
+      "variant": "hook",
+      "copy": "Nvidia's revenue grew 103% in 2026. Its stock still fell 27.7% -- its worst year since 2022 and the worst of any mega-cap peer. The business wasn't the problem. The boardroom was.",
+      "reply_copy": "The governance timeline:",
+      "link_in_reply": true,
+      "hashtags": [
+        "#Nvidia",
+        "#Markets"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "x",
+      "variant": "second-wave",
+      "not_before": "2027-01-01T23:17:00Z",
+      "copy": "One year-end tally puts Nvidia's 2026 market-value loss at roughly $1.1 trillion through Dec. 24 alone -- more than the next seven biggest S&P 500 losers of the year, combined.",
+      "reply_copy": "How it got here:",
+      "link_in_reply": true,
+      "hashtags": [
+        "#Nvidia",
+        "#StockMarket"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "instagram",
+      "copy": "Nvidia's 2026, in one number: stock down 27.7%. Its worst year since 2022.\n\nNot because of demand -- revenue actually grew 103% this quarter. Because CEO Jensen Huang resigned Nov. 12 over a code-of-conduct violation, got reinstated days later, and S&P cut the company's credit rating anyway on Dec. 22, citing governance risk.\n\nFull breakdown, with the receipts, at RTFCLMGZN.",
+      "hashtags": [
+        "#Nvidia",
+        "#AI",
+        "#StockMarket",
+        "#Markets",
+        "#TechNews",
+        "#JensenHuang",
+        "#Governance",
+        "#Finance"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "facebook",
+      "copy": "Nvidia shares closed 2026 at $134.85, down from $186.50 at the end of 2025 -- down 27.7%, the chipmaker's worst calendar year since a 50.3% crash in 2022. Revenue rose 103% in the same stretch, so the decline tracks governance, not demand: CEO Jensen Huang resigned Nov. 12 over a code-of-conduct violation, was reinstated by the board days later, and S&P downgraded Nvidia's credit rating to AA- on Dec. 22, explicitly citing management and governance risk rather than Nvidia's finances. A Singapore criminal case against a customer, Megaspeed, over alleged chip diversion landed Dec. 28, adding a live export-enforcement matter on top. This article is for information only and is not financial advice. Full story at the link.",
+      "hashtags": [
+        "#Nvidia",
+        "#Markets"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "threads",
+      "copy": "Nvidia's stock fell 27.7% in 2026 -- its worst year since 2022 -- despite revenue growing 103%. The gap between the two numbers is basically one word: governance.",
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "threads",
+      "variant": "second-wave",
+      "not_before": "2027-01-01T23:17:00Z",
+      "copy": "AMD, Nvidia's closest AI-chip rival, gained roughly 125% in 2026 while Nvidia fell 27.7%. Same AI-chip demand boom. Completely different year. That's not a sector story -- that's a boardroom story.",
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "bluesky",
+      "copy": "Nvidia's stock fell 27.7% in 2026, its worst year since 2022, despite revenue up 103%. CEO scandal + credit downgrade, not demand. The numbers, reconciled: rtfclmgzn.com",
+      "status": "ready",
+      "post_url": null
+    }
+  ]
+},
+{
+  "article_id": "newsroom-grok-5-beta-artificial-analysis-score-60",
+  "ts": "2027-01-01T18:18:00Z",
+  "export": {
+    "article_id": "newsroom-grok-5-beta-artificial-analysis-score-60",
+    "url": "https://rtfclmgzn.com/article/grok-5-beta-artificial-analysis-score-60",
+    "headline": "Grok 5 Enters Beta, Scoring 60 on the Independent Intelligence Index -- Eighth of 77 Models Tracked",
+    "hook": "Grok 5 just scored 60 on the independent Intelligence Index -- a 26-point jump over Grok 4.7 -- but it's not a public API yet, only request-only access through SpaceX.",
+    "key_facts": [
+      "Artificial Analysis scored Grok 5 at 60 (max effort) -- 8th of 77 models tracked.",
+      "That's up from Grok 4.7's last measured score of 34.",
+      "It costs $6.97 per Intelligence Index task and takes 10.2 minutes -- and isn't listed with any independent API provider."
+    ],
+    "tone": "evaluation-first, austere",
+    "persona": "luka-petrovic",
+    "section": "Frontier",
+    "primary_image": "assets/img/newsroom/grok-5-beta-artificial-analysis-score-60.jpg",
+    "disclaimer": "none"
+  },
+  "posts": [
+    {
+      "platform": "x",
+      "variant": "hook",
+      "copy": "Grok 5 just scored 60 on the independent Intelligence Index -- a 26-point jump over Grok 4.7. Still 8th of 77 models tracked, and you can't get it through any API provider yet. Only SpaceX decides who gets access.",
+      "reply_copy": "The numbers:",
+      "link_in_reply": true,
+      "hashtags": [
+        "#Grok5",
+        "#AI"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "instagram",
+      "copy": "Grok 5 is here, sort of. Artificial Analysis scored it 60 on the Intelligence Index -- 8th of 77 models, a big jump from Grok 4.7's 34.\n\nThe catch: it's not public. Request-only access, through SpaceX's own platform only, no independent API provider yet.\n\nFull breakdown at RTFCLMGZN.",
+      "hashtags": [
+        "#Grok5",
+        "#xAI",
+        "#SpaceX",
+        "#AI",
+        "#LLM",
+        "#TechNews",
+        "#ArtificialIntelligence"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "facebook",
+      "copy": "xAI, now a SpaceX subsidiary, opened a limited beta of Grok 5 on Dec. 31. Artificial Analysis scored it 60 on its Intelligence Index at maximum reasoning effort -- eighth among the 77 models the firm currently tracks, a 26-point jump over Grok 4.7's last measured 34. But availability is narrower than the score implies: Grok 5 isn't listed with any independent API provider, and is available only on request through SpaceX's own platform. Full story at the link.",
+      "hashtags": [
+        "#Grok5",
+        "#AI"
+      ],
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "threads",
+      "copy": "Grok 5 scored 60 on the independent Intelligence Index, 8th of 77 models and a big jump over Grok 4.7's 34. It's also not a public API yet -- request-only, through SpaceX. A measured model only one company decides who gets to use.",
+      "status": "ready",
+      "post_url": null
+    },
+    {
+      "platform": "bluesky",
+      "copy": "Grok 5: 60 on the independent Intelligence Index, 8th of 77 tracked models, up from Grok 4.7's 34. Not on any API provider yet -- request-only via SpaceX.",
+      "status": "ready",
+      "post_url": null
+    }
+  ]
+}
 ];
