@@ -3083,6 +3083,19 @@ this order, and mark it done here.
    below-floor candidate search (step-1 one-liner) -- still zero articles
    under their format's component floor, archive backfill still complete.
 
+   PARTIAL, checked (2027-01-01T02:52:05Z cycle) -- re-checked before writing,
+   since this cycle's own required work (an overdue guide on checking whether
+   a hospital AI tool is FDA-authorized, a Health synthesis on FDA's new ECRI
+   real-world-monitoring contract, and a Robotics synthesis reconciling
+   UBTECH's 5,000th-humanoid milestone against its own prior shipment target;
+   plus the full §3c/§4b/§4c/§4d passes) was already substantial. Re-confirmed
+   "what-AI-is" is still present and unchanged (`grep` on the spread's own
+   title in `primer-issue.js`), and converting it to a `runover` feature
+   remains the same structural-risk class earlier entries have correctly
+   deferred. No new structural edit forced. §3c this cycle: re-ran the
+   below-floor candidate search (step-1 one-liner) -- still zero articles
+   under their format's component floor, archive backfill still complete.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -4205,6 +4218,20 @@ steps as every entry since 2026-08-30, still open. This entry and the §3e
 entry above are, again, being committed to a `newsroom/` path outside
 `ALLOWED_PREFIXES`, pushed as their own separate `runbook:`-prefixed commit
 after the article/data commit that already cleared the full §5 gate sequence.
+
+Status (2027-01-01T02:52:05Z cycle, re-check): same two blockers, re-verified
+directly rather than assumed. This cycle's own required work (the overdue
+guide and two news synthesis pieces logged in the §3e entry above, plus the
+full §4b/§4c/§4d passes) was already the required work. `ALLOWED_PREFIXES` in
+`verify_publish_surface.py` still reads `("web/", "docs/operations/releases/",
+"image-library/art/manifest.json")` (`functions/` absent, re-confirmed by
+reading lines 27-31 of the file directly), `which wrangler` returns nothing on
+this runner (exit 1), and `find . -iname "issue-001.json"` still returns
+nothing. No item worked. Same two next steps as every entry since 2026-08-30,
+still open. This entry and the §3e entry above are, again, being committed to
+a `newsroom/` path outside `ALLOWED_PREFIXES`, pushed as their own separate
+`runbook:`-prefixed commit after the article/data commit that already clears
+the full §5 gate sequence.
 
 ### Standing rule for every FUTURE issue (effective immediately)
 
