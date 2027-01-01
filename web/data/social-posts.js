@@ -50233,286 +50233,304 @@ window.RTFC_SOCIAL_POSTS = [
       }
     ]
   },
-{
- "article_id": "g38",
- "ts": "2027-01-01T03:05:00Z",
- "export": {
-  "article_id": "g38",
-  "url": "https://rtfclmgzn.com/article/check-whether-your-hospitals-ai-tool-is-fda-authorized",
-  "headline": "How to check whether the AI tool in your hospital room is actually FDA-authorized",
-  "hook": "More than 1,600 AI-enabled devices are FDA-authorized for hospital use -- but authorization isn't proof the device still works well once it's actually treating you.",
-  "key_facts": [
-   "More than 1,600 AI-enabled medical devices already carry FDA authorization.",
-   "FDA funded the nonprofit ECRI on Dec. 3 to start tracking how these devices perform in real hospitals.",
-   "Ask for the device's product name, then check FDA's public device list yourself -- it takes about ten minutes."
-  ],
-  "tone": "practical, empowering, no alarm",
-  "persona": "priya-anand",
-  "section": "Guide",
-  "primary_image": "assets/img/newsroom/g38.jpg",
-  "disclaimer": "not-medical-advice"
- },
- "posts": [
   {
-   "platform": "x",
-   "variant": "hook",
-   "copy": "An AI tool may have touched your diagnosis or treatment plan without you ever hearing its name. Here's the 10-minute check to find out if it was ever FDA-authorized -- and what that does and doesn't guarantee.",
-   "reply_copy": "The full guide:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#HealthTech",
-    "#AI"
-   ],
-   "status": "ready",
-   "post_url": null
+    "article_id": "g38",
+    "ts": "2027-01-01T03:05:00Z",
+    "export": {
+      "article_id": "g38",
+      "url": "https://rtfclmgzn.com/article/check-whether-your-hospitals-ai-tool-is-fda-authorized",
+      "headline": "How to check whether the AI tool in your hospital room is actually FDA-authorized",
+      "hook": "More than 1,600 AI-enabled devices are FDA-authorized for hospital use -- but authorization isn't proof the device still works well once it's actually treating you.",
+      "key_facts": [
+        "More than 1,600 AI-enabled medical devices already carry FDA authorization.",
+        "FDA funded the nonprofit ECRI on Dec. 3 to start tracking how these devices perform in real hospitals.",
+        "Ask for the device's product name, then check FDA's public device list yourself -- it takes about ten minutes."
+      ],
+      "tone": "practical, empowering, no alarm",
+      "persona": "priya-anand",
+      "section": "Guide",
+      "primary_image": "assets/img/newsroom/g38.jpg",
+      "disclaimer": "not-medical-advice"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "An AI tool may have touched your diagnosis or treatment plan without you ever hearing its name. Here's the 10-minute check to find out if it was ever FDA-authorized -- and what that does and doesn't guarantee.",
+        "reply_copy": "The full guide:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#HealthTech",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2027-01-01T08:05:00Z",
+        "copy": "FDA just funded a nonprofit to check whether AI medical devices still work once they're deployed in real hospitals. Until that program ships results, here's the one check you can actually run today.",
+        "reply_copy": "How to check:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#HealthTech",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "Your hospital might be using an AI tool you've never heard named.\n\nMore than 1,600 AI-enabled devices already carry FDA authorization -- but that just means it cleared a premarket test, not that it's still working well for patients like you, right now.\n\nHere's the 10-minute check: get the product name, search FDA's public list, and ask the one question almost nobody can answer yet. Full guide at RTFCLMGZN.",
+        "hashtags": [
+          "#AI",
+          "#HealthTech",
+          "#PatientAdvocacy",
+          "#FDA",
+          "#DigitalHealth",
+          "#AIinHealthcare",
+          "#HealthLiteracy"
+        ],
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DhpQ3-yDzxS/",
+        "remote_id": "18123606788468734",
+        "posted_at": "2027-01-01T07:27:12Z"
+      },
+      {
+        "platform": "facebook",
+        "copy": "More than 1,600 AI-enabled medical devices already carry FDA authorization for use in US hospitals -- but authorization only confirms a device met premarket testing requirements, not that it still performs well once it's actually treating patients. The FDA just funded the nonprofit ECRI to start building real-world performance monitoring, but results aren't public yet. Here's the 10-minute check you can run today: get the device's product name from your provider, then search FDA's own public list. Full guide at the link.",
+        "hashtags": [
+          "#HealthTech",
+          "#AI"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122143820655396947",
+        "remote_id": "1238977099292018_122143820655396947",
+        "posted_at": "2027-01-01T07:27:22Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "FDA authorization on a medical AI device means it passed a premarket test -- it says nothing about whether it's still working well at the hospital treating you, years later. Here's the actual 10-minute check, and the question almost nobody can answer yet.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 31-Dec-26 23:27:27 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A3HQZTCHDY4EqQzBc48Re64\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2027-01-01T08:05:00Z",
+        "copy": "FDA just funded a nonprofit, ECRI, to finally start checking how AI medical devices perform once they're deployed -- not just in the lab. Results aren't public yet. Here's what you CAN check for yourself right now.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "1,600+ AI medical devices are FDA-authorized. That's a premarket floor, not proof they still work well in your hospital today. Here's the 10-minute check -- and the one question nobody can answer yet.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5zodc63nl2v",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5zodc63nl2v",
+        "posted_at": "2027-01-01T07:27:29Z"
+      }
+    ]
   },
   {
-   "platform": "x",
-   "variant": "second-wave",
-   "not_before": "2027-01-01T08:05:00Z",
-   "copy": "FDA just funded a nonprofit to check whether AI medical devices still work once they're deployed in real hospitals. Until that program ships results, here's the one check you can actually run today.",
-   "reply_copy": "How to check:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#HealthTech",
-    "#AI"
-   ],
-   "status": "ready",
-   "post_url": null
+    "article_id": "newsroom-fda-ecri-real-world-ai-medical-device-monitoring",
+    "ts": "2027-01-01T03:05:00Z",
+    "export": {
+      "article_id": "newsroom-fda-ecri-real-world-ai-medical-device-monitoring",
+      "url": "https://rtfclmgzn.com/article/fda-ecri-real-world-ai-medical-device-monitoring",
+      "headline": "FDA Taps ECRI to Check Whether Its 1,600+ Authorized AI Medical Devices Actually Work in Real Hospitals",
+      "hook": "FDA just funded a nonprofit to do something it's never required: check whether its 1,600+ authorized AI medical devices still work once they're deployed in real hospitals.",
+      "key_facts": [
+        "FDA's device center awarded ECRI a contract, announced Dec. 3, to build real-world AI device performance monitoring.",
+        "ECRI will recruit hospitals through March 2027 and analyze 12 months of real-world device data.",
+        "ECRI hasn't disclosed the contract's dollar value, named a single hospital, or set a launch date."
+      ],
+      "tone": "measured, evidence-first, names the gap without alarm",
+      "persona": "priya-anand",
+      "section": "Health",
+      "primary_image": "assets/img/newsroom/fda-ecri-real-world-ai-medical-device-monitoring.jpg",
+      "disclaimer": "not-medical-advice"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "1,600+ AI medical devices are FDA-authorized. Until this week, not one faced any requirement to prove it still works once it's deployed. FDA just funded a nonprofit to start checking.",
+        "reply_copy": "Full story:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#HealthTech",
+          "#FDA"
+        ],
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2027-01-01T08:05:00Z",
+        "copy": "FDA's own August paper already named the risk: AI device performance can degrade \"over the product lifecycle.\" December's ECRI contract is the first concrete answer to a risk the agency named about itself.",
+        "reply_copy": "The reconciliation:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#HealthTech",
+          "#FDA"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "1,600+ AI-enabled medical devices already carry FDA authorization.\n\nUntil Dec. 3, none of them faced any requirement to prove they still work once deployed in a real hospital.\n\nFDA just funded the nonprofit ECRI to build the first real-world monitoring system -- recruiting hospitals through March 2027. No contract value disclosed. No hospital named yet. Full story at RTFCLMGZN.",
+        "hashtags": [
+          "#AI",
+          "#HealthTech",
+          "#FDA",
+          "#DigitalHealth",
+          "#PatientSafety",
+          "#MedTech",
+          "#AIinHealthcare"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "The FDA's device center awarded the nonprofit ECRI a contract, announced Dec. 3, to build the first public, real-world performance monitoring system for the more than 1,600 AI-enabled medical devices it has already authorized. Until now, none of those devices faced any requirement to prove they still work once deployed in an actual hospital. The contract follows FDA's own August discussion paper, which named \"performance degradation... over the product lifecycle\" as an open risk. ECRI hasn't disclosed the contract's value, named a hospital, or set a launch date for the public dashboard. Full story at the link.",
+        "hashtags": [
+          "#HealthTech",
+          "#FDA"
+        ],
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122143820937396947",
+        "remote_id": "1238977099292018_122143820937396947",
+        "posted_at": "2027-01-01T07:31:25Z"
+      },
+      {
+        "platform": "threads",
+        "copy": "FDA just funded a nonprofit to check something it's never required: whether its 1,600+ authorized AI medical devices still work once they leave the lab and enter a real hospital. No contract value disclosed. No hospital named yet.",
+        "status": "ready",
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Thursday, 31-Dec-26 23:31:30 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AmEWInacFVaOOgZ-r8o0cRh\"}}"
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2027-01-01T08:05:00Z",
+        "copy": "Four months before funding ECRI's real-world monitoring contract, FDA's own discussion paper already named the risk: AI devices can degrade \"over the product lifecycle.\" This is the agency's first concrete answer to a problem it named about itself.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "FDA authorized 1,600+ AI medical devices. None of them had to prove they still work once deployed -- until a Dec. 3 contract with the nonprofit ECRI. No contract value, no named hospital, no launch date yet.",
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n5zokjqanl2v",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n5zokjqanl2v",
+        "posted_at": "2027-01-01T07:31:31Z"
+      }
+    ]
   },
   {
-   "platform": "instagram",
-   "copy": "Your hospital might be using an AI tool you've never heard named.\n\nMore than 1,600 AI-enabled devices already carry FDA authorization -- but that just means it cleared a premarket test, not that it's still working well for patients like you, right now.\n\nHere's the 10-minute check: get the product name, search FDA's public list, and ask the one question almost nobody can answer yet. Full guide at RTFCLMGZN.",
-   "hashtags": [
-    "#AI",
-    "#HealthTech",
-    "#PatientAdvocacy",
-    "#FDA",
-    "#DigitalHealth",
-    "#AIinHealthcare",
-    "#HealthLiteracy"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "facebook",
-   "copy": "More than 1,600 AI-enabled medical devices already carry FDA authorization for use in US hospitals -- but authorization only confirms a device met premarket testing requirements, not that it still performs well once it's actually treating patients. The FDA just funded the nonprofit ECRI to start building real-world performance monitoring, but results aren't public yet. Here's the 10-minute check you can run today: get the device's product name from your provider, then search FDA's own public list. Full guide at the link.",
-   "hashtags": [
-    "#HealthTech",
-    "#AI"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "copy": "FDA authorization on a medical AI device means it passed a premarket test -- it says nothing about whether it's still working well at the hospital treating you, years later. Here's the actual 10-minute check, and the question almost nobody can answer yet.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "variant": "second-wave",
-   "not_before": "2027-01-01T08:05:00Z",
-   "copy": "FDA just funded a nonprofit, ECRI, to finally start checking how AI medical devices perform once they're deployed -- not just in the lab. Results aren't public yet. Here's what you CAN check for yourself right now.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "bluesky",
-   "copy": "1,600+ AI medical devices are FDA-authorized. That's a premarket floor, not proof they still work well in your hospital today. Here's the 10-minute check -- and the one question nobody can answer yet.",
-   "status": "ready",
-   "post_url": null
+    "article_id": "newsroom-ubtech-5000th-humanoid-walker-s3-shipment-gap",
+    "ts": "2027-01-01T03:05:00Z",
+    "export": {
+      "article_id": "newsroom-ubtech-5000th-humanoid-walker-s3-shipment-gap",
+      "url": "https://rtfclmgzn.com/article/ubtech-5000th-humanoid-walker-s3-shipment-gap",
+      "headline": "UBTECH Celebrates Its 5,000th Industrial Humanoid. An Independent Tally Says 2026 Shipments Missed the Company's Own Target.",
+      "hook": "UBTECH gave its 5,000th humanoid an employee badge. The math behind that number doesn't actually confirm the company hit the shipping target it set for itself.",
+      "key_facts": [
+        "UBTECH's 5,000th cumulative industrial humanoid, a Walker S3, rolled out Dec. 26 in Liuzhou.",
+        "An independent tally implies 2026 Walker S shipments alone fell short of UBTECH's own 5,000-unit target.",
+        "Counterpoint Research separately confirms UBTECH's global humanoid shipment share jumped to 19.8% in Q3."
+      ],
+      "tone": "numbers-skeptical, not accusatory",
+      "persona": "ash-lindqvist",
+      "section": "Robotics",
+      "primary_image": "assets/img/newsroom/ubtech-5000th-humanoid-walker-s3-shipment-gap.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "UBTECH gave its 5,000th industrial humanoid an employee badge. The number sounds like it confirms a shipping target the company set in April. It doesn't -- here's the math.",
+        "reply_copy": "The reconciliation:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#UBTECH",
+          "#Robotics"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2027-01-01T08:05:00Z",
+        "copy": "UBTECH's share of global humanoid shipments jumped from 4.4% to 19.8% in one quarter, per Counterpoint Research -- a real, independent number. It's just not proof of which product line drove it.",
+        "reply_copy": "The full picture:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#UBTECH",
+          "#Robotics"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "UBTECH gave its 5,000th cumulative industrial humanoid an employee badge on Dec. 26 -- a real ceremony, a real production ramp.\n\nBut the count blends multiple robot lines across two years. An independent tally implies UBTECH's flagship Walker S line alone came in below the 5,000-unit target the company set for investors back in April.\n\nMeanwhile Counterpoint Research's own data shows UBTECH's market share genuinely jumping in Q3 -- just not proof of which line drove it. Full story at RTFCLMGZN.",
+        "hashtags": [
+          "#Robotics",
+          "#Humanoid",
+          "#UBTECH",
+          "#AI",
+          "#China",
+          "#ManufacturingTech",
+          "#PhysicalAI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "UBTECH gave its 5,000th cumulative industrial humanoid -- a Walker S3 -- an employee badge at a Dec. 26 ceremony in Liuzhou, exactly a year after its 1,000th. The figure spans several product lines built since 2025, though, and an independent tally from Humanoids Daily calculates that 2026 output implies the flagship Walker S line alone came in below the 5,000 units UBTECH told investors to expect in April. Separately, Counterpoint Research's own market data shows UBTECH's share of global humanoid shipments jumping from 4.4% to 19.8% in Q3 -- a real, independent number, just not proof of which product line drove it. Full story at the link.",
+        "hashtags": [
+          "#UBTECH",
+          "#Robotics"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "UBTECH's 5,000th industrial humanoid got an employee badge and a ceremony. The number blends multiple product lines across two years though, and the math implies the company's flagship Walker S line alone missed its own April shipping target.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "variant": "second-wave",
+        "not_before": "2027-01-01T08:05:00Z",
+        "copy": "UBTECH's real, independently-measured share of global humanoid shipments jumped from 4.4% to 19.8% in one quarter. Genuinely strong. Just not proof the growth came from the industrial line its Dec. 26 ceremony was actually about.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "UBTECH's 5,000th industrial humanoid got a ceremony and an employee badge. The number blends multiple product lines across two years -- and implies the company's own Walker S shipping target came up short.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
- ]
-},
-{
- "article_id": "newsroom-fda-ecri-real-world-ai-medical-device-monitoring",
- "ts": "2027-01-01T03:05:00Z",
- "export": {
-  "article_id": "newsroom-fda-ecri-real-world-ai-medical-device-monitoring",
-  "url": "https://rtfclmgzn.com/article/fda-ecri-real-world-ai-medical-device-monitoring",
-  "headline": "FDA Taps ECRI to Check Whether Its 1,600+ Authorized AI Medical Devices Actually Work in Real Hospitals",
-  "hook": "FDA just funded a nonprofit to do something it's never required: check whether its 1,600+ authorized AI medical devices still work once they're deployed in real hospitals.",
-  "key_facts": [
-   "FDA's device center awarded ECRI a contract, announced Dec. 3, to build real-world AI device performance monitoring.",
-   "ECRI will recruit hospitals through March 2027 and analyze 12 months of real-world device data.",
-   "ECRI hasn't disclosed the contract's dollar value, named a single hospital, or set a launch date."
-  ],
-  "tone": "measured, evidence-first, names the gap without alarm",
-  "persona": "priya-anand",
-  "section": "Health",
-  "primary_image": "assets/img/newsroom/fda-ecri-real-world-ai-medical-device-monitoring.jpg",
-  "disclaimer": "not-medical-advice"
- },
- "posts": [
-  {
-   "platform": "x",
-   "variant": "hook",
-   "copy": "1,600+ AI medical devices are FDA-authorized. Until this week, not one faced any requirement to prove it still works once it's deployed. FDA just funded a nonprofit to start checking.",
-   "reply_copy": "Full story:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#HealthTech",
-    "#FDA"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "x",
-   "variant": "second-wave",
-   "not_before": "2027-01-01T08:05:00Z",
-   "copy": "FDA's own August paper already named the risk: AI device performance can degrade \"over the product lifecycle.\" December's ECRI contract is the first concrete answer to a risk the agency named about itself.",
-   "reply_copy": "The reconciliation:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#HealthTech",
-    "#FDA"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "instagram",
-   "copy": "1,600+ AI-enabled medical devices already carry FDA authorization.\n\nUntil Dec. 3, none of them faced any requirement to prove they still work once deployed in a real hospital.\n\nFDA just funded the nonprofit ECRI to build the first real-world monitoring system -- recruiting hospitals through March 2027. No contract value disclosed. No hospital named yet. Full story at RTFCLMGZN.",
-   "hashtags": [
-    "#AI",
-    "#HealthTech",
-    "#FDA",
-    "#DigitalHealth",
-    "#PatientSafety",
-    "#MedTech",
-    "#AIinHealthcare"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "facebook",
-   "copy": "The FDA's device center awarded the nonprofit ECRI a contract, announced Dec. 3, to build the first public, real-world performance monitoring system for the more than 1,600 AI-enabled medical devices it has already authorized. Until now, none of those devices faced any requirement to prove they still work once deployed in an actual hospital. The contract follows FDA's own August discussion paper, which named \"performance degradation... over the product lifecycle\" as an open risk. ECRI hasn't disclosed the contract's value, named a hospital, or set a launch date for the public dashboard. Full story at the link.",
-   "hashtags": [
-    "#HealthTech",
-    "#FDA"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "copy": "FDA just funded a nonprofit to check something it's never required: whether its 1,600+ authorized AI medical devices still work once they leave the lab and enter a real hospital. No contract value disclosed. No hospital named yet.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "variant": "second-wave",
-   "not_before": "2027-01-01T08:05:00Z",
-   "copy": "Four months before funding ECRI's real-world monitoring contract, FDA's own discussion paper already named the risk: AI devices can degrade \"over the product lifecycle.\" This is the agency's first concrete answer to a problem it named about itself.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "bluesky",
-   "copy": "FDA authorized 1,600+ AI medical devices. None of them had to prove they still work once deployed -- until a Dec. 3 contract with the nonprofit ECRI. No contract value, no named hospital, no launch date yet.",
-   "status": "ready",
-   "post_url": null
-  }
- ]
-},
-{
- "article_id": "newsroom-ubtech-5000th-humanoid-walker-s3-shipment-gap",
- "ts": "2027-01-01T03:05:00Z",
- "export": {
-  "article_id": "newsroom-ubtech-5000th-humanoid-walker-s3-shipment-gap",
-  "url": "https://rtfclmgzn.com/article/ubtech-5000th-humanoid-walker-s3-shipment-gap",
-  "headline": "UBTECH Celebrates Its 5,000th Industrial Humanoid. An Independent Tally Says 2026 Shipments Missed the Company's Own Target.",
-  "hook": "UBTECH gave its 5,000th humanoid an employee badge. The math behind that number doesn't actually confirm the company hit the shipping target it set for itself.",
-  "key_facts": [
-   "UBTECH's 5,000th cumulative industrial humanoid, a Walker S3, rolled out Dec. 26 in Liuzhou.",
-   "An independent tally implies 2026 Walker S shipments alone fell short of UBTECH's own 5,000-unit target.",
-   "Counterpoint Research separately confirms UBTECH's global humanoid shipment share jumped to 19.8% in Q3."
-  ],
-  "tone": "numbers-skeptical, not accusatory",
-  "persona": "ash-lindqvist",
-  "section": "Robotics",
-  "primary_image": "assets/img/newsroom/ubtech-5000th-humanoid-walker-s3-shipment-gap.jpg",
-  "disclaimer": "none"
- },
- "posts": [
-  {
-   "platform": "x",
-   "variant": "hook",
-   "copy": "UBTECH gave its 5,000th industrial humanoid an employee badge. The number sounds like it confirms a shipping target the company set in April. It doesn't -- here's the math.",
-   "reply_copy": "The reconciliation:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#UBTECH",
-    "#Robotics"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "x",
-   "variant": "second-wave",
-   "not_before": "2027-01-01T08:05:00Z",
-   "copy": "UBTECH's share of global humanoid shipments jumped from 4.4% to 19.8% in one quarter, per Counterpoint Research -- a real, independent number. It's just not proof of which product line drove it.",
-   "reply_copy": "The full picture:",
-   "link_in_reply": true,
-   "hashtags": [
-    "#UBTECH",
-    "#Robotics"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "instagram",
-   "copy": "UBTECH gave its 5,000th cumulative industrial humanoid an employee badge on Dec. 26 -- a real ceremony, a real production ramp.\n\nBut the count blends multiple robot lines across two years. An independent tally implies UBTECH's flagship Walker S line alone came in below the 5,000-unit target the company set for investors back in April.\n\nMeanwhile Counterpoint Research's own data shows UBTECH's market share genuinely jumping in Q3 -- just not proof of which line drove it. Full story at RTFCLMGZN.",
-   "hashtags": [
-    "#Robotics",
-    "#Humanoid",
-    "#UBTECH",
-    "#AI",
-    "#China",
-    "#ManufacturingTech",
-    "#PhysicalAI"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "facebook",
-   "copy": "UBTECH gave its 5,000th cumulative industrial humanoid -- a Walker S3 -- an employee badge at a Dec. 26 ceremony in Liuzhou, exactly a year after its 1,000th. The figure spans several product lines built since 2025, though, and an independent tally from Humanoids Daily calculates that 2026 output implies the flagship Walker S line alone came in below the 5,000 units UBTECH told investors to expect in April. Separately, Counterpoint Research's own market data shows UBTECH's share of global humanoid shipments jumping from 4.4% to 19.8% in Q3 -- a real, independent number, just not proof of which product line drove it. Full story at the link.",
-   "hashtags": [
-    "#UBTECH",
-    "#Robotics"
-   ],
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "copy": "UBTECH's 5,000th industrial humanoid got an employee badge and a ceremony. The number blends multiple product lines across two years though, and the math implies the company's flagship Walker S line alone missed its own April shipping target.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "threads",
-   "variant": "second-wave",
-   "not_before": "2027-01-01T08:05:00Z",
-   "copy": "UBTECH's real, independently-measured share of global humanoid shipments jumped from 4.4% to 19.8% in one quarter. Genuinely strong. Just not proof the growth came from the industrial line its Dec. 26 ceremony was actually about.",
-   "status": "ready",
-   "post_url": null
-  },
-  {
-   "platform": "bluesky",
-   "copy": "UBTECH's 5,000th industrial humanoid got a ceremony and an employee badge. The number blends multiple product lines across two years -- and implies the company's own Walker S shipping target came up short.",
-   "status": "ready",
-   "post_url": null
-  }
- ]
-}
 ];
