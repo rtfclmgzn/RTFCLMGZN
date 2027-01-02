@@ -763,3 +763,18 @@
   and several other pre-flight checks as a side effect. Future cycles should run `ship_preflight.py`
   for the cache-buster step instead of hand-editing the `?b=` value; §5 step 1's own wording still
   describes the old counter scheme and is worth correcting at the source.
+
+- **2027-01-02T17:05:00Z** (reference-desk cycle, two notes): (1) `render_smoke.py`'s nav-order check
+  (`want = ["Home", "The Buzz", "Resources", "Archive", "Magazine"]`, around line 269) now fails on a
+  clean checkout with no site-guard-relevant edit in play: the live nav returns
+  `['Home', 'The Buzz', 'Resources', 'Archive', 'Magazine', 'Subscribe']`, six items, not five. This
+  wasn't caused by anything this cycle touched (no edits to `web/assets/app.js` or `web/index.html`) --
+  a `Subscribe` nav item has been added to the live site at some point since the five-item list was
+  hardcoded, and the check's own list was never updated to match. Confirmed not a flake: reran clean,
+  same six-item result. Per Law 6, left the check failing rather than editing it -- the owner should
+  either add `Subscribe` to `render_smoke.py`'s `want` list if it's an intentional nav addition, or
+  remove the nav item if it wasn't meant to ship. (2) One more guide shipped with no reference-desk-log
+  entry: `check-whether-your-hospitals-ai-tool-is-fda-authorized`, published 2027-01-01, landed after
+  the 2026-12-26 entry that already flagged 15 prior unlogged guides -- same reasoning applies
+  (reconstructing its original target query after the fact risks inventing rather than recording it),
+  so it's noted here rather than backfilled into the log.
