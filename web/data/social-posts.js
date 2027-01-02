@@ -51031,7 +51031,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AIPolicy"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -51058,8 +51060,10 @@ window.RTFC_SOCIAL_POSTS = [
           "#TechNews",
           "#ArtificialIntelligence"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.instagram.com/p/DhryExkmn1c/",
+        "remote_id": "18019630172775717",
+        "posted_at": "2027-01-02T06:55:47Z"
       },
       {
         "platform": "facebook",
@@ -51068,20 +51072,26 @@ window.RTFC_SOCIAL_POSTS = [
           "#AISafety",
           "#AIPolicy"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122144112339396947",
+        "remote_id": "1238977099292018_122144112339396947",
+        "posted_at": "2027-01-02T06:55:59Z"
       },
       {
         "platform": "threads",
         "copy": "The White House's AI safety accord just hit its first deadline: hire outside auditors by Dec. 31. The administration says 8 companies complied. We could only independently confirm 2 -- OpenAI and Anthropic -- and even OpenAI's own evaluator says its access was narrower than promised.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 01-Jan-27 22:56:04 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AR9Iyr10OrzWYfLYDGdGtkx\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "White House AI accord's Dec. 31 auditor deadline: admin says 8 companies complied. We could only verify 2 (OpenAI, Anthropic) -- and OpenAI's own evaluator says it got less access than promised.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n64524ymj52c",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n64524ymj52c",
+        "posted_at": "2027-01-02T06:56:07Z"
       }
     ]
   },
@@ -51116,7 +51126,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#AISafety"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "x",
@@ -51153,20 +51165,26 @@ window.RTFC_SOCIAL_POSTS = [
           "#OpenAI",
           "#AISafety"
         ],
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://www.facebook.com/1238977099292018_122144112891396947",
+        "remote_id": "1238977099292018_122144112891396947",
+        "posted_at": "2027-01-02T07:00:02Z"
       },
       {
         "platform": "threads",
         "copy": "OpenAI says its new Control Room system paused frontier AI training 41 times in 3 months -- most after its own monitoring broke first, not the model misbehaving. But the outside evaluator OpenAI named to check this kind of claim, Apollo Research, says its real access fell short of what it needs.",
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 01-Jan-27 23:00:08 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AJX3yZC7ZRodbREK8nzbHrF\"}}"
       },
       {
         "platform": "bluesky",
         "copy": "OpenAI's new safety gate paused frontier training 41 times in 3 months, it says -- mostly from its own monitoring failing. The outside evaluator named to check that claim says its access was narrower than promised.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n645beowqr2y",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n645beowqr2y",
+        "posted_at": "2027-01-02T07:00:10Z"
       }
     ]
   },
