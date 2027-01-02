@@ -50999,5 +50999,244 @@ window.RTFC_SOCIAL_POSTS = [
         "post_url": null
       }
     ]
+  },
+  {
+    "article_id": "newsroom-white-house-ai-accord-dec31-auditor-deadline",
+    "ts": "2027-01-02T02:53:32Z",
+    "export": {
+      "article_id": "newsroom-white-house-ai-accord-dec31-auditor-deadline",
+      "url": "https://rtfclmgzn.com/article/white-house-ai-accord-dec31-auditor-deadline",
+      "headline": "The White House's AI Safety Pact Hit Its First Deadline. Only Two of Eight Signatories' Compliance Can Be Checked.",
+      "hook": "A White House deadline for AI labs to hire outside safety auditors arrived Dec. 31. The administration says everyone complied. Independent reporting could only confirm it for two of the eight companies that signed.",
+      "key_facts": [
+        "OpenAI named four outside evaluators in November; Anthropic named three in October -- the only two of eight signatories with a public program.",
+        "Apollo Research, one of OpenAI's own named evaluators, says the access it actually got was narrower than promised.",
+        "Reuters reported both OpenAI and Anthropic privately sought more control over what their evaluators could publish."
+      ],
+      "tone": "composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/white-house-ai-accord-dec31-auditor-deadline.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A White House deadline for AI labs to hire outside safety auditors arrived Dec. 31. The admin says everyone complied. Independent reporting could only confirm it for 2 of the 8 companies that signed.",
+        "reply_copy": "Who actually named an auditor, and who didn't:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AISafety",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2027-01-02T07:55:00Z",
+        "copy": "One wrinkle in the White House AI accord's first deadline: the outside evaluator OpenAI itself named to test its safety claims says the access it got was narrower than promised. Real scrutiny, contested scope -- both at once.",
+        "reply_copy": "The dispute, in the evaluator's own words:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#AISafety",
+          "#OpenAI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "A one-page pledge just hit its first deadline.\n\nEight AI companies -- OpenAI, Anthropic, Meta, Google, Microsoft, Amazon, Nvidia, SpaceX -- promised the White House they'd hire outside safety auditors by Dec. 31. The administration says they all did.\n\nOnly two have anything public to show for it. And Reuters reports both of those two privately pushed for more control over what their evaluators could publish than their own statements suggested.\n\nFull accounting at RTFCLMGZN.",
+        "hashtags": [
+          "#AISafety",
+          "#AIPolicy",
+          "#OpenAI",
+          "#Anthropic",
+          "#TechNews",
+          "#ArtificialIntelligence"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "The White House's voluntary AI safety accord hit its first real deadline on Dec. 31, when eight companies -- OpenAI, Anthropic, Meta, Google, Microsoft, Amazon, Nvidia and SpaceX -- were supposed to have hired outside safety auditors. The administration says they complied. But independent reporting could only confirm a public program for two of the eight: OpenAI's and Anthropic's. Even those two are contested -- one of OpenAI's own named evaluators, Apollo Research, says the access it received fell short of what it needs to do the job. The accord sets no penalty for missing the date and requires no company to publish a single finding. Full story at the link.",
+        "hashtags": [
+          "#AISafety",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "The White House's AI safety accord just hit its first deadline: hire outside auditors by Dec. 31. The administration says 8 companies complied. We could only independently confirm 2 -- OpenAI and Anthropic -- and even OpenAI's own evaluator says its access was narrower than promised.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "White House AI accord's Dec. 31 auditor deadline: admin says 8 companies complied. We could only verify 2 (OpenAI, Anthropic) -- and OpenAI's own evaluator says it got less access than promised.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-openai-safety-case-control-room-41-pauses",
+    "ts": "2027-01-02T02:53:32Z",
+    "export": {
+      "article_id": "newsroom-openai-safety-case-control-room-41-pauses",
+      "url": "https://rtfclmgzn.com/article/openai-safety-case-control-room-41-pauses",
+      "headline": "OpenAI Says Its New Training-Run Gate Has Paused Frontier Work 41 Times Since September",
+      "hook": "OpenAI says a new gate called Control Room paused its own frontier AI training 41 times in three months. One of the outside evaluators it named to check that says its real access fell short of what was promised.",
+      "key_facts": [
+        "OpenAI logged at least 41 pauses in frontier training runs from September through November; 33 came from its own monitoring systems failing, not a model misbehaving.",
+        "A single Sept. 8 math result, built with roughly 10,000 agents, triggered a six-week pause on similar large-scale agent research.",
+        "Apollo Research's head of research says OpenAI interpreted the scope of its evaluation far more narrowly than expected."
+      ],
+      "tone": "austere, technically exacting, evaluation-first",
+      "persona": "luka-petrovic",
+      "section": "Frontier",
+      "primary_image": "assets/img/newsroom/openai-safety-case-control-room-41-pauses.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "OpenAI says a system called Control Room paused its own frontier AI training 41 times in 3 months -- most after the monitoring itself broke first. One of its own named evaluators says the access it got to check that claim fell short.",
+        "reply_copy": "What the gate actually requires:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#OpenAI",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "x",
+        "variant": "second-wave",
+        "not_before": "2027-01-02T08:05:00Z",
+        "copy": "A Sept. 8 math result built with ~10,000 AI agents working at once was enough for OpenAI to freeze all similar research for six weeks. The company now says, in hindsight, it may have been \"more conservative than strictly necessary.\"",
+        "reply_copy": "The full timeline:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#OpenAI",
+          "#AI"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "41 pauses in 3 months.\n\nThat's what OpenAI says its new \"Control Room\" system caught -- a gate that now blocks any research job using a live model until a reviewed safety case is approved. 33 of those 41 pauses came from monitoring systems failing, not models misbehaving.\n\nThe catch: it's OpenAI grading OpenAI's own work. The one outside group it named to test this kind of claim, Apollo Research, says the access it got was narrower than what real verification needs.\n\nFull breakdown at RTFCLMGZN.",
+        "hashtags": [
+          "#OpenAI",
+          "#AISafety",
+          "#AI",
+          "#MachineLearning",
+          "#TechNews",
+          "#ArtificialIntelligence"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "OpenAI's Dec. 22 post describes Control Room, a system that now blocks any research job using a live model until a reviewed \"safety case\" is approved. The company says it caught 41 pauses in frontier training runs from September through November -- 33 of them because the monitoring itself failed, not because a model did something alarming. The most visible example: a single Sept. 8 math result built with roughly 10,000 AI agents working at once, which triggered a six-week freeze on similar research. But the one outside group OpenAI named to independently test claims like this, Apollo Research, says the access it actually received was narrower than what it needs to do the job credibly. Full story at the link.",
+        "hashtags": [
+          "#OpenAI",
+          "#AISafety"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "OpenAI says its new Control Room system paused frontier AI training 41 times in 3 months -- most after its own monitoring broke first, not the model misbehaving. But the outside evaluator OpenAI named to check this kind of claim, Apollo Research, says its real access fell short of what it needs.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "OpenAI's new safety gate paused frontier training 41 times in 3 months, it says -- mostly from its own monitoring failing. The outside evaluator named to check that claim says its access was narrower than promised.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
+  },
+  {
+    "article_id": "newsroom-senator-fbi-seize-jensen-huang-devices",
+    "ts": "2027-01-02T02:53:32Z",
+    "export": {
+      "article_id": "newsroom-senator-fbi-seize-jensen-huang-devices",
+      "url": "https://rtfclmgzn.com/article/senator-fbi-seize-jensen-huang-devices",
+      "headline": "A Senator Wants the FBI to Seize Jensen Huang's Devices. Here's What's Actually Been Established.",
+      "hook": "A US senator asked the FBI to seize Nvidia CEO Jensen Huang's phone and laptop. Here's what's actually confirmed, and what's still just an allegation.",
+      "key_facts": [
+        "Sen. Lisa Blunt Rochester asked the FBI, in a Dec. 21 letter, to take custody of Huang's devices and report back by Jan. 15.",
+        "The request cites an unconfirmed US intelligence assessment about Alice Huang, a former Megaspeed executive Huang has acknowledged an affair with.",
+        "No charges have been filed over the espionage allegation; China's foreign ministry calls it groundless, and Huang says he never shared sensitive information."
+      ],
+      "tone": "composed, legally precise, strategic",
+      "persona": "evelyn-zhao",
+      "section": "Policy",
+      "primary_image": "assets/img/newsroom/senator-fbi-seize-jensen-huang-devices.jpg",
+      "disclaimer": "none"
+    },
+    "posts": [
+      {
+        "platform": "x",
+        "variant": "hook",
+        "copy": "A US senator asked the FBI to seize Nvidia CEO Jensen Huang's phone and laptop. Here's what's actually confirmed -- and what's still just an unconfirmed allegation.",
+        "reply_copy": "What the letter asks for, and what isn't established yet:",
+        "link_in_reply": true,
+        "hashtags": [
+          "#Nvidia",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "instagram",
+        "copy": "A senator wants the FBI to seize Nvidia CEO Jensen Huang's devices.\n\nSen. Lisa Blunt Rochester's Dec. 21 letter asks the bureau to examine them for compromise, citing an unconfirmed intelligence assessment tied to a former Megaspeed executive Huang has acknowledged an affair with.\n\nWhat's established: the letter, Nvidia's pledge to preserve the devices, and the affair itself. What isn't: any charge, court filing, or confirmation of the espionage claim.\n\nFull breakdown at RTFCLMGZN.",
+        "hashtags": [
+          "#Nvidia",
+          "#AIPolicy",
+          "#TechNews",
+          "#JensenHuang"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "facebook",
+        "copy": "Sen. Lisa Blunt Rochester asked FBI Director Kash Patel, in a Dec. 21 letter, to take custody of devices belonging to Nvidia CEO Jensen Huang and examine them for compromise -- citing an unconfirmed US intelligence assessment that a former Megaspeed executive he's acknowledged having an affair with may have been a Chinese intelligence asset. Huang says he never shared sensitive information with her; Nvidia says it has preserved the relevant devices; China's foreign ministry calls the espionage claim groundless. No charges have been filed. Full story at the link.",
+        "hashtags": [
+          "#Nvidia",
+          "#AIPolicy"
+        ],
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "threads",
+        "copy": "A senator wants the FBI to seize Nvidia CEO Jensen Huang's phone and laptop, citing an unconfirmed intelligence assessment tied to a former Megaspeed exec he's acknowledged an affair with. What's actually established: the letter, a preservation pledge, and the affair. Not established: any charge or court finding on the espionage claim.",
+        "status": "ready",
+        "post_url": null
+      },
+      {
+        "platform": "bluesky",
+        "copy": "A senator asked the FBI to seize Nvidia CEO Jensen Huang's devices over an unconfirmed spy allegation tied to a former Megaspeed exec. No charges filed yet -- here's what's actually confirmed vs. still just alleged.",
+        "status": "ready",
+        "post_url": null
+      }
+    ]
   }
 ];

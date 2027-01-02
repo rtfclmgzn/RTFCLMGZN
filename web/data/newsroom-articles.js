@@ -142324,5 +142324,641 @@ window.RTFC_NEWSROOM_ARTICLES = [
     "run": "autonomous Claude-runner cycle -- 2027-01-01T22:10:12Z"
   },
   "image": "assets/img/newsroom/river-ai-river-1-base-open-weight-model.jpg"
+},
+{
+  "id": "newsroom-white-house-ai-accord-dec31-auditor-deadline",
+  "slug": "white-house-ai-accord-dec31-auditor-deadline",
+  "title": "The White House's AI Safety Pact Hit Its First Deadline. Only Two of Eight Signatories' Compliance Can Be Checked.",
+  "dek": "A Dec. 31 deadline for frontier AI companies to hire outside safety auditors arrived under the White House's voluntary accord. The administration's AI task force says the companies complied -- but independent reporting could confirm only OpenAI's and Anthropic's own programs, and Reuters reporting shows both labs have pushed privately to control what their evaluators are allowed to publish.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "tldr": [
+    "A White House task force deadline for frontier AI labs to hire outside safety auditors arrived Dec. 31, 2026.",
+    "DNI Jay Clayton told Semafor that OpenAI, Anthropic, Meta and other large companies complied; no list was published.",
+    "The Next Web's own Jan. 1 check could confirm only OpenAI's and Anthropic's own auditor programs.",
+    "Reuters reported in October that both labs sought control over what their outside evaluators publish.",
+    "Caveat: the accord is voluntary, sets no penalty for missing the date, and six of eight signatories' compliance is unverified."
+  ],
+  "applyType": "watch",
+  "apply": [
+    {
+      "label": "The Jan. 31, 2027 milestone",
+      "text": "Each signatory is supposed to have minimum internal safety standards in place and its own board committee on record as having reviewed compliance -- the next checkable date on the accord's own calendar."
+    },
+    {
+      "label": "The Feb. 9, 2027 congressional hearing",
+      "text": "The chief executives of OpenAI, Anthropic, Google, Meta and SpaceX are due before Congress -- the first forum where a lawmaker can simply ask, on the record, which outside firm checked their company's work."
+    },
+    {
+      "label": "Whether the other six signatories ever name an auditor",
+      "text": "Google, Meta, Nvidia, Amazon, Microsoft and SpaceX have made no public statement of their own about what, if anything, they did by Dec. 31 -- a named program, the way OpenAI's and Anthropic's are, is the concrete fact that would change that."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI -- Our first phase of embedded assessments",
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+      "outlet": "OpenAI",
+      "kind": "primary_company"
+    },
+    {
+      "label": "Anthropic -- An update on independent evaluators",
+      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "outlet": "Anthropic",
+      "kind": "primary_company"
+    },
+    {
+      "label": "Behind AI industry's call for independent reviews: a fight over what gets made public (Reuters exclusive)",
+      "url": "https://www.ctvnews.ca/sci-tech/article/behind-ai-industrys-call-for-independent-reviews-a-fight-over-what-gets-made-public-reuters-exclusive/",
+      "outlet": "Reuters (via CTV News)",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "outlet": "TechCrunch",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "AI labs have hired safety auditors, US spy chief says, but few are named",
+      "url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic",
+      "outlet": "The Next Web",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "White House task force sets 31 December deadline for AI safety teams and auditors",
+      "url": "https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/",
+      "outlet": "AI Affairs",
+      "kind": "independent_reporting"
+    }
+  ],
+  "links": [],
+  "body": [
+    {
+      "type": "p",
+      "text": "The White House's year-old, one-page AI safety pact hit its first real test on Dec. 31, when the deadline arrived for its biggest signatories to hire outside safety auditors. Jay Clayton, the Director of National Intelligence who chairs the administration's AI task force, told Semafor that OpenAI, Anthropic, Meta and other large companies had done it. ++\"Signatories have made important strides towards the President's vision,\"++ he said. **No government list of which companies hired whom, or what those auditors actually checked, came with the statement.**",
+      "citation_urls": [
+        "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The underlying accord is barely a page long. Eight companies -- OpenAI, Anthropic, Meta, [Google](/company/google), [Microsoft](/company/microsoft), Amazon, [Nvidia](/company/nvidia) and [SpaceX](/company/spacex) -- are now signed on to a White House-brokered pledge to submit to outside safety review, with no assigned penalty for missing a date and no mechanism for the government to check compliance on its own. Six of the eight signed the original pact in September; by the time the Dec. 31 deadline arrived, the list had grown to all eight. The firm dates came later, from a Dec. 3 task-force meeting Clayton led: outside auditors and internal safety teams by Dec. 31, then board compliance committees and __minimum internal safety standards__ by Jan. 31, 2027.",
+      "citation_urls": [
+        "https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/",
+        "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic"
+      ]
+    },
+    {
+      "type": "timeline",
+      "timeline": {
+        "title": "How a one-page pledge got a deadline",
+        "items": [
+          {
+            "when": "Sept 2026",
+            "what": "Six companies sign the White House's voluntary AI safety accord"
+          },
+          {
+            "when": "Dec 3, 2026",
+            "what": "Task force sets firm dates: outside auditors by Dec. 31, board review by Jan. 31"
+          },
+          {
+            "when": "Dec 31, 2026",
+            "what": "Deadline arrives; signatory count has grown to eight; Clayton tells Semafor the companies complied",
+            "hi": true
+          },
+          {
+            "when": "Jan 1, 2027",
+            "what": "The Next Web reports it could independently confirm only two of the eight signatories' programs"
+          },
+          {
+            "when": "Jan 31, 2027",
+            "what": "Board compliance committees due to meet; minimum internal standards due",
+            "future": true
+          },
+          {
+            "when": "Feb 9, 2027",
+            "what": "Five of the eight companies' chief executives scheduled to testify before Congress",
+            "future": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "Only two of the eight have anything public to point to. OpenAI's is the most detailed: in November, it named four outside groups -- Apollo Research, METR, Transluce and Goodfire -- and gave them access to training checkpoints, reward data and reasoning traces on its largest reinforcement-learning run to date. OpenAI pays Apollo and Goodfire, and says the payment doesn't depend on what they find; METR and Transluce take no fee, though they may accept compute credits. Each group can publish its own conclusions, but OpenAI keeps the right to redact what it calls confidential detail first.",
+      "citation_urls": [
+        "https://openai.com/index/our-first-phase-of-embedded-assessments/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "That arrangement is already showing friction. In December, Apollo's head of research, Alex Meinke, wrote publicly that OpenAI had interpreted the scope of Apollo's assessment far more narrowly than he expected -- too narrow, he argued, to credibly judge whether OpenAI's models are aligned with the company's own stated goals.",
+      "citation_urls": [
+        "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "\"OpenAI has interpreted the full scope of our assessment to be one part of one model's training.\" -- Alex Meinke, head of research, Apollo Research, December 2026",
+      "citation_urls": [
+        "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "OpenAI's head of research, Mark Chen, called that a mischaracterization and said Apollo's evaluators had access to the company's highest-compute training run to date, including checkpoints, training transcripts, monitoring data and staff. Both descriptions can be true at once: real access was granted, and the group receiving it still says the scope fell short of what it needs to do the job OpenAI named it for.",
+      "citation_urls": [
+        "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Anthropic's program, announced in October, runs on tiers rather than a single access grant. [METR](/company/metr) holds the top one: six of its staff work inside Anthropic with what the company calls employee-like access, and can publish their findings without Anthropic's sign-off, though Anthropic can still require specific redactions. SecureBio is reviewing the chemical- and biological-weapons chapter of Anthropic's own risk report, a step up from an earlier pilot review. [Accenture](/company/accenture)'s AI unit, Faculty, is named as a partner -- but Reuters reported in October that its actual access and publishing terms were still being negotiated.",
+      "citation_urls": [
+        "https://www.anthropic.com/index/an-update-on-independent-evaluators",
+        "https://www.ctvnews.ca/sci-tech/article/behind-ai-industrys-call-for-independent-reviews-a-fight-over-what-gets-made-public-reuters-exclusive/"
+      ]
+    },
+    {
+      "type": "ledger",
+      "ledger": {
+        "title": "What 'hired an auditor' means, company by company",
+        "items": [
+          {
+            "value": "Embedded access, OpenAI redacts",
+            "unit": "OpenAI -- Apollo Research, METR, Transluce, Goodfire",
+            "label": "Four outside groups granted training-run access",
+            "includes": "Checkpoint and reward-data access on OpenAI's largest RL run; publish rights, with OpenAI holding redaction power",
+            "excludes": "The broader cross-training access Apollo says it needed to credibly assess alignment",
+            "note": "Publicly named Nov. 16, 2026."
+          },
+          {
+            "value": "Tiered, one group at employee level",
+            "unit": "Anthropic -- METR, SecureBio, Accenture's Faculty",
+            "label": "Three evaluators, each on different access terms",
+            "includes": "METR's six staff get employee-like access and can publish without Anthropic's sign-off",
+            "excludes": "Faculty's final access and publishing terms, still being negotiated as of October per Reuters",
+            "note": "Publicly named Oct. 15, 2026."
+          },
+          {
+            "value": "No public program found",
+            "unit": "Google, Meta, Nvidia, Amazon, Microsoft, SpaceX",
+            "label": "The other six signatories",
+            "includes": "A Dec. 31 administration statement that the companies complied",
+            "excludes": "Any named auditor, described access, or publication from the companies themselves",
+            "note": "One METR researcher told reporters the group has also assessed Meta and Google models -- unconfirmed by either company."
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "The same Reuters reporting found both OpenAI and Anthropic had pushed, in private, for more control over what their evaluators could publish than their public statements suggested -- worried, people familiar with the talks said, about trade secrets leaking out in a safety report. Publicly, Anthropic's chief executive said evaluators should be free to publish their key findings without the company editing them first, and OpenAI said it agreed evaluators should have independence over their own conclusions. Anthropic disputed that the private-control framing fit all of its work, saying established partners set their own methods and it reserves review rights only over newer firms still learning its systems; OpenAI said it does not want to approve whole reports, only to strip out genuinely secret material.",
+      "citation_urls": [
+        "https://www.ctvnews.ca/sci-tech/article/behind-ai-industrys-call-for-independent-reviews-a-fight-over-what-gets-made-public-reuters-exclusive/"
+      ]
+    },
+    {
+      "type": "sourcecheck",
+      "sourcecheck": {
+        "items": [
+          {
+            "question": "Did all eight signatories actually meet the Dec. 31 auditor deadline?",
+            "claims": [
+              {
+                "who": "DNI Jay Clayton, administration AI task force",
+                "kind": "official statement",
+                "says": "OpenAI, Anthropic, Meta and other large companies hired outside safety auditors by the deadline",
+                "url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic"
+              },
+              {
+                "who": "The Next Web's own Jan. 1 check",
+                "kind": "independent reporting",
+                "says": "Found public confirmation only for OpenAI's and Anthropic's own programs; no similar announcement located from the other six signatories",
+                "url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic",
+                "trusted": true
+              }
+            ],
+            "ruling": "Using the independently checkable record over the verbal assertion: OpenAI's and Anthropic's own programs are public and dated. Nothing public establishes what, if anything, Google, Meta, Nvidia, Amazon, Microsoft or SpaceX did by Dec. 31."
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "Even where a program exists, __\"hired an auditor\"__ is doing a lot of work in that sentence. The accord doesn't require publishing a single finding, doesn't name a minimum scope, and sets no penalty for a company that simply misses the date. {{note: A METR researcher told reporters the group has also assessed Meta and Google models -- unconfirmed by either company, and not the same as a company naming its own auditor publicly.}} ==The next checkable moment is Jan. 31==, when each signatory is supposed to have minimum internal safety standards in place and its board committee on record as having reviewed compliance. After that, the chief executives of the five biggest signatories are due before Congress on Feb. 9 -- the first forum where a lawmaker can simply ask which outside firm checked their company's work, on the record.",
+      "citation_urls": [
+        "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic"
+      ]
+    }
+  ],
+  "publishedAt": "2027-01-02T02:45:00Z",
+  "pipeline": {
+    "stages": [
+      {
+        "name": "Research",
+        "agent": "claude-runner",
+        "note": "6 independent evidence threads across 2 source classes: OpenAI's and Anthropic's own evaluator-program posts (primary_company), plus four independent outlets (Reuters/CTV News, TechCrunch, The Next Web, AI Affairs) covering the deadline-setting meeting, the Dec. 31 compliance claim, and a live dispute between OpenAI and one of its own named evaluators. Two sources (Clayton's verbal claim vs. The Next Web's own verification attempt) directly conflicted on whether the deadline was actually met -- reconciled via a sourcecheck component and in prose rather than picking one silently."
+      },
+      {
+        "name": "Verification",
+        "agent": "claude-runner",
+        "note": "No mandatory-scrutiny trigger fired on health/financial-advice grounds. A negative characterization is present (Apollo's public complaint about OpenAI's access terms) -- handled by quoting Meinke's own words directly from a linked, fetched primary news article and giving OpenAI's named rebuttal in the same breath, rather than adopting either side's framing as settled fact."
+      },
+      {
+        "name": "Loop 1 - critique and revise",
+        "agent": "claude-runner",
+        "note": "Self-referential-language check: clean -- prior newsroom coverage of the September signing is referenced by what it was (six companies signing a pact), never as 'coverage we ran.' Critique found an early draft stating Amazon and Microsoft's exact join date from an unfetched source (trendandticker.com, which returned HTTP 403) -- revised to the more conservative, independently-fetched fact that the signatory count had grown to eight by Dec. 31, per The Next Web's own reporting, rather than keep an unverified specific date."
+      },
+      {
+        "name": "Loop 2 - component provenance check",
+        "agent": "claude-runner",
+        "note": "timeline: every date traces to a fetched source (aiaffairs.com, thenextweb.com). ledger: all three rows trace to the OpenAI/Anthropic primary posts and the TechCrunch/Reuters reporting named in body text. sourcecheck: exactly one claim marked trusted, with a ruling naming why. No component carries a top-level text field; prose separates every pair of components."
+      }
+    ],
+    "gate": {
+      "decision": "Approved for publication",
+      "note": "Synthesis tier, 3 components (timeline, ledger, sourcecheck) across 6 sources including both labs' own evaluator-program posts. The central claim in dispute -- whether the Dec. 31 deadline was actually met by all eight signatories -- is explicitly resolved as unverifiable for six of the eight, rather than repeating the administration's verbal assertion as fact."
+    },
+    "run": "autonomous Claude-runner cycle -- 2027-01-02T02:45:00Z"
+  },
+  "image": "assets/img/newsroom/white-house-ai-accord-dec31-auditor-deadline.jpg"
+},
+{
+  "id": "newsroom-openai-safety-case-control-room-41-pauses",
+  "slug": "openai-safety-case-control-room-41-pauses",
+  "title": "OpenAI Says Its New Training-Run Gate Has Paused Frontier Work 41 Times Since September",
+  "dek": "A Dec. 22 post describes Control Room, the system that now blocks any OpenAI research job using a live model until a reviewed \"safety case\" is approved -- and discloses that frontier runs were paused 41 times in three months, most after the monitoring itself broke first. The account also covers a six-week agent-fleet pause after a single math result, and a live dispute with one of OpenAI's own outside evaluators over how much access it actually got.",
+  "persona": "luka-petrovic",
+  "section": "Frontier",
+  "format": "synthesis",
+  "disclaimer": "none",
+  "tldr": [
+    "OpenAI's Dec. 22 post describes Control Room, a system gating every inference research job on an approved safety case.",
+    "The company says frontier runs were paused at least 41 times from September through November.",
+    "33 of those pauses came from monitoring or control systems failing, not from a model misbehaving.",
+    "A single Sept. 8 math result built with roughly 10,000 agents triggered a six-week agent-fleet pause.",
+    "Caveat: Apollo Research, one of OpenAI's own outside evaluators, says its actual access was narrower than promised."
+  ],
+  "applyType": "watch",
+  "apply": [
+    {
+      "label": "OpenAI's promised Hugging Face technical report",
+      "text": "Still unpublished as of this cycle. It exists largely because of that breach, and it would show whether Control Room's containment fixes trace to specific gaps the incident exposed, rather than general hardening after the fact."
+    },
+    {
+      "label": "Transluce's planned 2027 test of OpenAI's release-decision process",
+      "text": "OpenAI's own November announcement says Transluce will examine next year whether the safety-case sign-off actually changes what ships, not just how a launch gets reviewed on paper."
+    },
+    {
+      "label": "The Jan. 31, 2027 milestone under the White House's separate AI safety accord",
+      "text": "OpenAI is one of eight companies due to have an independent board committee review its safety compliance by then -- a second, outside check on exactly the question this post raises about itself."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI -- An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "outlet": "OpenAI",
+      "kind": "primary_company"
+    },
+    {
+      "label": "OpenAI -- Pacing model development in an era of cyber-critical capabilities",
+      "url": "https://openai.com/index/pacing-model-development-cyber-capabilities/",
+      "outlet": "OpenAI",
+      "kind": "primary_company"
+    },
+    {
+      "label": "OpenAI -- Our first phase of embedded assessments",
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+      "outlet": "OpenAI",
+      "kind": "primary_company"
+    },
+    {
+      "label": "OpenAI -- Navier-Stokes solution",
+      "url": "https://openai.com/index/navier-stokes-solution/",
+      "outlet": "OpenAI",
+      "kind": "primary_company"
+    },
+    {
+      "label": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "outlet": "TechCrunch",
+      "kind": "independent_reporting"
+    },
+    {
+      "label": "AI solved one of math's hardest problems. Humanity learned nothing (so far)",
+      "url": "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little",
+      "outlet": "NPR",
+      "kind": "independent_reporting"
+    }
+  ],
+  "links": [],
+  "body": [
+    {
+      "type": "p",
+      "text": "OpenAI says a system called __Control Room__ now blocks any of its research jobs that use a live model from running at all unless a reviewed __safety case__ -- a structured argument, borrowed from safety-critical engineering fields, that a run's guardrails can actually hold -- has been approved first. In a Dec. 22 post, the company disclosed what that gate has been catching: from September through November, it counted **at least 41 pauses** across its mainline frontier reinforcement-learning and post-training runs. Of the 41, 33 came from the monitoring or containment systems themselves failing -- about four in five -- and the other 8 followed seven separate investigations into how a model was behaving.",
+      "citation_urls": [
+        "https://openai.com/index/openai-safety-cases-update"
+      ]
+    },
+    {
+      "type": "ledger",
+      "ledger": {
+        "title": "The three numbers behind the 41 pauses",
+        "items": [
+          {
+            "value": "41",
+            "unit": "Sept.-Nov. 2026, frontier RL and post-training runs",
+            "label": "Total documented pauses in model output",
+            "includes": "Any stop in model output OpenAI's own safety-case system recorded",
+            "excludes": "Pauses at other companies; anything before September or after November",
+            "note": "OpenAI's own count, from its Dec. 22 post."
+          },
+          {
+            "value": "33 of 41",
+            "unit": "about four in five of all pauses",
+            "label": "Pauses triggered by a monitoring or control system failing, not by a model misbehaving",
+            "includes": "Cases where the safeguard meant to catch a problem broke first",
+            "excludes": "Cases where the model's own behavior was the direct trigger",
+            "note": "Figures are OpenAI's own; no independent party has reproduced the count."
+          },
+          {
+            "value": "8 of 41",
+            "unit": "from seven separate investigations",
+            "label": "Pauses following concern about a model's own behavior",
+            "includes": "Direct concern about what a model was doing, not just a broken monitor",
+            "excludes": "What those seven investigations actually found -- OpenAI's post doesn't say",
+            "note": "The only category of the three OpenAI doesn't further break down."
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "Every safety case has to answer three questions before a run is cleared: how aligned are the model checkpoints being used, does the workload's perimeter actually stop the model from reaching the outside internet, and can the model be watched closely enough during the run to catch undesired behavior. Research and safety leads sign off on most cases; for frontier runs, OpenAI's internal Safety Advisory Group and the Safety and Security Committee of the OpenAI Foundation's board get a look too. A complex review can take weeks -- the internal deployment review for GPT-6.2 Astra took several and ended with extra safeguards attached.",
+      "citation_urls": [
+        "https://openai.com/index/openai-safety-cases-update"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The clearest picture of what a safety case actually requires comes from a redacted version OpenAI published for an unreleased model it calls Internal Model 2, mid-training on a frontier reinforcement-learning run. ==Chain-of-thought and monitor outputs are explicitly barred from use as training rewards or penalties== -- a rule meant to stop a model from learning to reason in ways that dodge its own monitors rather than avoid the underlying bad behavior. A new training dataset gets reviewed before use; a flagged reinforcement-learning environment gets a researcher's eyes within 24 hours; and an unresolved, highest-severity monitoring alert triggers an automatic pause in model output within **30 minutes**, unless an authorized reviewer decides continuing is safe. OpenAI's own framing is blunt about the default: ++\"If we cannot establish a sufficient degree of confidence for a proposed activity, we should not proceed with it,\"++ the post says.",
+      "citation_urls": [
+        "https://openai.com/index/openai-safety-cases-update"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The system's most visible use so far followed OpenAI's Sept. 8 announcement that an internal model -- using on the order of 10,000 agents working concurrently over about 88 hours -- had produced a Lean-formalized proof addressing a forced version of the Navier-Stokes existence problem, a result NPR estimated cost $6 million to $10 million in compute and that outside mathematicians say remains formally unverified. Two days later, OpenAI paused all further research using agent fleets of that scale, holding the freeze for nearly six weeks -- through the Oct. 6 release of hundreds of additional math results -- before resuming on Oct. 20 at a 64-agent cap, then raising that to 2,048 on Oct. 28 under tighter monitoring. {{note: OpenAI's own account calls the six-week pause, in hindsight, possibly \"more conservative than strictly necessary\" -- a company grading its own caution after the fact, which is a different thing than an outside reviewer confirming the call was right.}}",
+      "citation_urls": [
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://openai.com/index/navier-stokes-solution/",
+        "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+      ]
+    },
+    {
+      "type": "timeline",
+      "timeline": {
+        "title": "The agent-fleet pause, start to finish",
+        "items": [
+          {
+            "when": "Sept 8, 2026",
+            "what": "OpenAI announces a Lean-formalized Navier-Stokes result built with roughly 10,000 concurrent agents"
+          },
+          {
+            "when": "Sept 10, 2026",
+            "what": "OpenAI pauses all research using agent fleets of that scale pending a dedicated safety case",
+            "hi": true
+          },
+          {
+            "when": "Oct 6, 2026",
+            "what": "OpenAI releases hundreds of additional math results -- mid-pause"
+          },
+          {
+            "when": "Oct 20, 2026",
+            "what": "Fleet research resumes, capped at 64 concurrent agents"
+          },
+          {
+            "when": "Oct 28, 2026",
+            "what": "Cap raised to 2,048 agents under stricter monitoring"
+          },
+          {
+            "when": "Dec 22, 2026",
+            "what": "OpenAI publishes its safety-case system and the 41-pause count",
+            "hi": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "**Whether the gate works as described is not something OpenAI's own account can settle by itself.** One of the four outside groups OpenAI named in November to test exactly these claims -- Apollo Research, examining whether models try to subvert their own monitoring -- says the access it actually received fell short of what the job needs. Apollo's head of research, Alex Meinke, wrote publicly that OpenAI had interpreted the scope of Apollo's assessment far more narrowly than expected.",
+      "citation_urls": [
+        "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "https://openai.com/index/our-first-phase-of-embedded-assessments/"
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "\"OpenAI has interpreted the full scope of our assessment to be one part of one model's training.\" -- Alex Meinke, head of research, Apollo Research, December 2026",
+      "citation_urls": [
+        "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "OpenAI's head of research, Mark Chen, called that a mischaracterization and said Apollo's evaluators had access to the company's highest-compute training run to date, including checkpoints, training transcripts, monitoring data and staff. Both descriptions can be true at once: real access was granted, and the group receiving it still says the scope fell short of what independent verification would need.",
+      "citation_urls": [
+        "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      ]
+    },
+    {
+      "type": "counter",
+      "counter": {
+        "points": [
+          {
+            "claim": "A safety system graded entirely by the company that built it, using telemetry only it can see, is not independent evidence that the system works.",
+            "detail": "The one outside group OpenAI named specifically to test claims like this -- Apollo Research -- says the access it received was narrower than credible verification would require, on the company's own highest-priority training run.",
+            "whoHolds": "Alex Meinke, Apollo Research's head of research, in public comments reported by TechCrunch"
+          }
+        ],
+        "verdict": "OpenAI's account is more specific than anything a lab in this position has published before, and part of it -- the Navier-Stokes fleet pause -- is independently dated and confirmed outside the company. But 'OpenAI checked OpenAI's own work' is still the load-bearing fact under most of the detail, and Apollo's complaint is evidence that the one arrangement built to test that claim from outside isn't yet functioning as OpenAI described it in November."
+      }
+    },
+    {
+      "type": "p",
+      "text": "What's actually established, then, is narrower than the headline count. The 41 pauses, the 30-minute rule, the chain-of-thought restriction -- all of it is OpenAI's own telemetry, checked by OpenAI's own reviewers, under a framework OpenAI itself designed after its own breach. The company says it wants shared, cross-lab standards for safety cases and is encouraging other labs to adopt the practice, which would help: right now, the main outside check on whether this particular gate holds is the word of an evaluator whose own access to it is contested.",
+      "citation_urls": [
+        "https://openai.com/index/openai-safety-cases-update"
+      ]
+    }
+  ],
+  "publishedAt": "2027-01-02T03:05:00Z",
+  "pipeline": {
+    "stages": [
+      {
+        "name": "Research",
+        "agent": "claude-runner",
+        "note": "6 independent evidence threads across 2 source classes: four of OpenAI's own posts (primary_company -- the Dec. 22 safety-case update, the Aug. 18 pacing post, the Nov. 16 embedded-assessments post, and the Sept. 8 Navier-Stokes announcement), plus two independent outlets (TechCrunch on the Apollo access dispute, NPR on the Navier-Stokes result's cost and verification status). The piece deliberately does not re-litigate the separate Buckmaster/Alpoge credit dispute over the same math result, covered elsewhere -- that is a different story than the safety-governance one told here."
+      },
+      {
+        "name": "Verification",
+        "agent": "claude-runner",
+        "note": "No mandatory-scrutiny trigger fired on health/financial-advice, legal-proceeding, or unverifiable-central-claim grounds. A negative characterization is present (Apollo's public complaint about OpenAI's access terms) -- handled by quoting Meinke's own words directly from a linked, fetched news article and giving OpenAI's named rebuttal in the same breath via a dedicated counter component, rather than adopting either side's framing as settled."
+      },
+      {
+        "name": "Loop 1 - critique and revise",
+        "agent": "claude-runner",
+        "note": "Self-referential-language check: clean. Critique found an early draft treating OpenAI's 41-pause count as independently confirmed because the Navier-Stokes example checks out -- revised to state plainly, in the closing paragraph and the counter component, that the count itself is company telemetry nobody outside OpenAI has reproduced."
+      },
+      {
+        "name": "Loop 2 - component provenance check",
+        "agent": "claude-runner",
+        "note": "ledger: all three rows' 41/33/8 figures trace to the lede paragraph. timeline: every date traces to OpenAI's own Dec. 22 and Sept. 8 posts. counter: claim and verdict are not a strawman -- Meinke's own quoted words anchor the claim. No component carries a top-level text field (the two quote blocks are not components); prose separates every pair."
+      }
+    ],
+    "gate": {
+      "decision": "Approved for publication",
+      "note": "Synthesis tier, 3 components (ledger, timeline, counter) across 6 sources, four of them OpenAI's own posts. The piece explicitly flags that its central statistic (41 pauses) is company-reported and unreproduced, rather than treating OpenAI's self-audit as external verification."
+    },
+    "run": "autonomous Claude-runner cycle -- 2027-01-02T03:05:00Z"
+  },
+  "image": "assets/img/newsroom/openai-safety-case-control-room-41-pauses.jpg"
+},
+{
+  "id": "newsroom-senator-fbi-seize-jensen-huang-devices",
+  "slug": "senator-fbi-seize-jensen-huang-devices",
+  "title": "A Senator Wants the FBI to Seize Jensen Huang's Devices. Here's What's Actually Been Established.",
+  "dek": "Sen. Lisa Blunt Rochester asked FBI Director Kash Patel, in a Dec. 21 letter, to take custody of Nvidia CEO Jensen Huang's devices and examine them for compromise -- citing an unconfirmed intelligence assessment that a former Megaspeed executive he had an affair with may have been a Chinese intelligence asset. The affair is acknowledged; the espionage claim is not charged, filed, or confirmed by any court record.",
+  "persona": "evelyn-zhao",
+  "section": "Policy",
+  "format": "brief",
+  "disclaimer": "none",
+  "tldr": [
+    "Sen. Lisa Blunt Rochester asked FBI Director Kash Patel, in a Dec. 21 letter, to seize and examine Jensen Huang's devices.",
+    "The request cites Alice Huang, a former Megaspeed executive Huang has acknowledged having an affair with.",
+    "U.S. officials reportedly suspect, but have not confirmed in any charge, that she was a Chinese intelligence asset.",
+    "Huang says he never gave her sensitive information; Nvidia says it has preserved the relevant devices.",
+    "Caveat: no charges have been filed over the espionage allegation, and the FBI hasn't said whether it will act."
+  ],
+  "applyType": "watch",
+  "apply": [
+    {
+      "label": "The Jan. 15, 2027 deadline Blunt Rochester set for an FBI response",
+      "text": "Whether the bureau reports back by the date she requested, and whether it confirms or declines to act on the device request at all, is the next concrete fact in this specific thread."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NEWS: Senator Blunt Rochester Presses FBI to Seize Devices Used by Jensen Huang",
+      "url": "https://www.bluntrochester.senate.gov/news/press-releases/news-senator-blunt-rochester-presses-fbi-to-seize-devices-used-by-jensen-huang/",
+      "outlet": "Office of Sen. Lisa Blunt Rochester",
+      "kind": "primary_official"
+    },
+    {
+      "label": "US Senator Asks FBI to Take Custody of Nvidia CEO's Devices for Forensic Examination",
+      "url": "https://aa.com.tr/en/science-technology/us-senator-asks-fbi-to-take-custody-of-nvidia-ceos-devices-for-forensic-examination/4167760",
+      "outlet": "Anadolu Agency",
+      "kind": "independent_reporting"
+    }
+  ],
+  "links": [],
+  "body": [
+    {
+      "type": "p",
+      "text": "Sen. Lisa Blunt Rochester (D-Del.) asked FBI Director Kash Patel, in a Dec. 21 letter, to take custody of electronic devices belonging to [Nvidia](/company/nvidia) CEO Jensen Huang and run a forensic examination of them -- checking whether information on the devices, including anything touching export-control policy, was **accessed, copied, transmitted, or otherwise compromised**. She asked the FBI to arrange the transfer with Huang and Nvidia directly and to deliver a written report -- plus a classified briefing if needed -- by __Jan. 15, 2027__.",
+      "citation_urls": [
+        "https://www.bluntrochester.senate.gov/news/press-releases/news-senator-blunt-rochester-presses-fbi-to-seize-devices-used-by-jensen-huang/"
+      ]
+    },
+    {
+      "type": "keyfacts",
+      "keyfacts": {
+        "title": "The request, in short",
+        "items": [
+          {
+            "label": "Who asked",
+            "value": "Sen. Lisa Blunt Rochester (D-Del.)"
+          },
+          {
+            "label": "What she wants",
+            "value": "FBI custody and forensic exam of Huang's devices"
+          },
+          {
+            "label": "Cited concern",
+            "value": "Possible device access by Alice Huang",
+            "note": "a former Megaspeed executive"
+          },
+          {
+            "label": "Requested FBI deadline",
+            "value": "Jan. 15, 2027",
+            "note": "written report, classified briefing if needed"
+          },
+          {
+            "label": "Status",
+            "value": "FBI has not said whether it will act"
+          }
+        ]
+      }
+    },
+    {
+      "type": "p",
+      "text": "The request follows a thread Blunt Rochester opened at a Dec. 3 Senate Banking Committee hearing, where she pressed Huang over his relationship with Alice Huang, a former executive at the Singapore-based server company [Megaspeed](/company/megaspeed). Huang has acknowledged the affair; under questioning, he said he ++\"never provided sensitive or confidential information to her.\"++ The senator's letter describes Alice Huang as an alleged Chinese intelligence asset -- a characterization that traces to an anonymously sourced U.S. intelligence assessment, unconfirmed by any public charge or court filing. China's foreign ministry has called the espionage claim groundless.",
+      "citation_urls": [
+        "https://aa.com.tr/en/science-technology/us-senator-asks-fbi-to-take-custody-of-nvidia-ceos-devices-for-forensic-examination/4167760",
+        "https://www.bluntrochester.senate.gov/news/press-releases/news-senator-blunt-rochester-presses-fbi-to-seize-devices-used-by-jensen-huang/"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At the hearing, Huang said he would \"love to cooperate\" with an examination. Nvidia asked Huang and its own board to preserve the relevant devices and records on Dec. 11, and the company's outside counsel confirmed in writing on Dec. 18 that it had taken appropriate steps to do so. Megaspeed says Alice Huang left the company in 2025 and denies any wrongdoing.",
+      "citation_urls": [
+        "https://www.bluntrochester.senate.gov/news/press-releases/news-senator-blunt-rochester-presses-fbi-to-seize-devices-used-by-jensen-huang/",
+        "https://aa.com.tr/en/science-technology/us-senator-asks-fbi-to-take-custody-of-nvidia-ceos-devices-for-forensic-examination/4167760"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "What's actually established here is narrower than the letter's framing implies: a senator's request, a company's preservation pledge, and an acknowledged affair. The FBI has not said publicly whether it will act, and no charge or court filing yet supports the intelligence assessment the request itself leans on.",
+      "citation_urls": [
+        "https://aa.com.tr/en/science-technology/us-senator-asks-fbi-to-take-custody-of-nvidia-ceos-devices-for-forensic-examination/4167760"
+      ]
+    }
+  ],
+  "publishedAt": "2027-01-02T03:20:00Z",
+  "pipeline": {
+    "stages": [
+      {
+        "name": "Research",
+        "agent": "claude-runner",
+        "note": "2 independent evidence threads (1 primary, 1 independent confirmation): Sen. Blunt Rochester's own press release and linked Dec. 21 letter (primary_official, fetched directly), and Anadolu Agency's independent report (independent_reporting, itself citing Reuters, a New York Times intelligence-memo report, and China's Foreign Ministry). Deliberately did not pull in the broader Oct. 29 NYT intelligence-memo reporting in depth: that reporting is itself internally contested on what US officials believed Huang knew, and this brief's actual news peg is the narrower, better-established fact of the FBI request itself."
+      },
+      {
+        "name": "Verification",
+        "agent": "claude-runner",
+        "note": "Mandatory-scrutiny triggers fired: (3) legal/investigative proceeding and (4) negative/accusatory claim about named real people (Jensen Huang, Alice Huang). Remediated per compliance-rulebook.md Sec. 5 by reframing every accusatory element as a sourced, attributed allegation rather than a stated fact: 'alleged,' 'unconfirmed,' 'no charges have been filed' appear attached to every claim about Alice Huang, and Huang's own denial and Nvidia's/Megaspeed's/China's responses are included in the same breath as the allegations. No quote is used that wasn't verified against a directly fetched source (the senator's own release; Huang's hearing quotes as relayed by Anadolu Agency)."
+      },
+      {
+        "name": "Loop 1 - critique and revise",
+        "agent": "claude-runner",
+        "note": "Self-referential-language check: clean. Critique found an early draft importing the Oct. 29 NYT 'unmasking' and 'Trump was briefed and didn't act' details from secondary summaries that disagreed with each other on what officials believed -- cut entirely rather than risk stating a contested claim as settled in a 300-word brief that isn't the right container for reconciling it."
+      },
+      {
+        "name": "Loop 2 - component provenance check",
+        "agent": "claude-runner",
+        "note": "keyfacts: all 5 items trace to the senator's own letter/press release or Anadolu Agency's report, both cited in body text. No component carries a top-level text field; it is the article's only component, not adjacent to another block."
+      }
+    ],
+    "gate": {
+      "decision": "Approved for publication",
+      "note": "Brief tier, 1 component (keyfacts) across 2 sources including the senator's own primary letter. Mandatory-scrutiny triggers 3 and 4 fired and were remediated to sourced-neutral framing with denials and caveats included throughout, rather than spiked -- the underlying fact (a sitting US Senator's formal request to the FBI) is independently verifiable and genuinely newsworthy on its own terms."
+    },
+    "run": "autonomous Claude-runner cycle -- 2027-01-02T03:20:00Z"
+  },
+  "image": "assets/img/newsroom/senator-fbi-seize-jensen-huang-devices.jpg"
 }
 ];
