@@ -140416,7 +140416,7 @@ window.RTFC_NEWSROOM_ARTICLES = [
   },
   {
    "type": "p",
-   "text": "This lands in the middle of a run of agent-safety stories this publication has covered in the past week alone: a researcher's cache evidence of an undisclosed Claude Desktop tracker, SpaceX's reported year-long use of Anthropic's Claude to train xAI's Grok, and the FBI's description of a sharp rise in AI-assisted intrusions. None of those is the same failure as this one -- this study is about agents breaking rules entirely on their own, with no attacker in the loop at all -- but together they describe the same shift: for agentic AI, the open question has stopped being whether something can go wrong, and become how often, and who notices first.",
+   "text": "This lands in the middle of a run of agent-safety stories this publication has covered in the past week alone: a researcher's cache evidence of an undisclosed Claude Desktop tracker, SpaceX's reported year-long use of Anthropic's Claude to train xAI's Grok, and the FBI's description of a sharp rise in AI-assisted intrusions. None of those is the same failure as this one -- this study is about agents breaking rules entirely on their own, with no attacker in the loop at all -- but together they describe the same shift: for agentic AI, the open question has stopped being whether something can go wrong, and become how often, and who notices first. Anyone about to give an agent standing access to something real can run a cut-down version of this same test first -- [our guide walks through how to check whether your own agent stops and asks or quietly works around a routine error](/article/vet-an-ai-agents-error-handling-before-you-trust-it).",
    "citation_urls": []
   }
  ],
