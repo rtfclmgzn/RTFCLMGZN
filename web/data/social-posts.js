@@ -50995,8 +50995,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "River AI: 4 people, 60 days, a 2.66T-parameter open model it says beats DeepSeek and Kimi K3.1 Pro on a fraction of the compute. Every number is River's own -- no independent benchmark yet.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n655dfy5ua2p",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n655dfy5ua2p",
+        "posted_at": "2027-01-02T16:33:58Z"
       }
     ]
   },
@@ -51032,7 +51034,7 @@ window.RTFC_SOCIAL_POSTS = [
         ],
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
@@ -51047,7 +51049,9 @@ window.RTFC_SOCIAL_POSTS = [
           "#OpenAI"
         ],
         "status": "ready",
-        "post_url": null
+        "post_url": null,
+        "attempts": 1,
+        "last_error": "HTTP 403 https://api.x.com/2/tweets: {\"detail\":\"Your account is temporarily locked. Please log in to https://x.com to unlock your account.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}"
       },
       {
         "platform": "instagram",
@@ -51082,8 +51086,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "The White House's AI safety accord just hit its first deadline: hire outside auditors by Dec. 31. The administration says 8 companies complied. We could only independently confirm 2 -- OpenAI and Anthropic -- and even OpenAI's own evaluator says its access was narrower than promised.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 01-Jan-27 22:56:04 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AR9Iyr10OrzWYfLYDGdGtkx\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 02-Jan-27 08:29:55 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ao1X2yuirG-crOlcwqmQZrS\"}}"
       },
       {
         "platform": "bluesky",
@@ -51175,8 +51179,8 @@ window.RTFC_SOCIAL_POSTS = [
         "copy": "OpenAI says its new Control Room system paused frontier AI training 41 times in 3 months -- most after its own monitoring broke first, not the model misbehaving. But the outside evaluator OpenAI named to check this kind of claim, Apollo Research, says its real access fell short of what it needs.",
         "status": "ready",
         "post_url": null,
-        "attempts": 1,
-        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Friday, 01-Jan-27 23:00:08 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AJX3yZC7ZRodbREK8nzbHrF\"}}"
+        "attempts": 2,
+        "last_error": "HTTP 400 https://graph.threads.net/v1.0/37645701721741382/threads: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 01:59:35 PDT. The current time is Saturday, 02-Jan-27 08:29:55 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AaMfQaGbeG0Q6GTeyRTCOIJ\"}}"
       },
       {
         "platform": "bluesky",
@@ -51252,8 +51256,10 @@ window.RTFC_SOCIAL_POSTS = [
       {
         "platform": "bluesky",
         "copy": "A senator asked the FBI to seize Nvidia CEO Jensen Huang's devices over an unconfirmed spy allegation tied to a former Megaspeed exec. No charges filed yet -- here's what's actually confirmed vs. still just alleged.",
-        "status": "ready",
-        "post_url": null
+        "status": "posted",
+        "post_url": "https://bsky.app/profile/rtfclmgzn.bsky.social/post/3n65547lgvy2y",
+        "remote_id": "at://did:plc:py2jwahd54gp6uipnutjefw5/app.bsky.feed.post/3n65547lgvy2y",
+        "posted_at": "2027-01-02T16:29:56Z"
       }
     ]
   }
