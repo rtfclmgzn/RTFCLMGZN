@@ -3121,6 +3121,18 @@ this order, and mark it done here.
    no new structural edit forced. No fresh §3e candidate found or attempted
    this cycle.
 
+   PARTIAL, checked (2027-01-02T02:49:35Z cycle) -- re-checked before writing,
+   since this cycle's own required work (three new articles: the White House
+   AI accord's Dec. 31 safety-auditor deadline, OpenAI's Control Room
+   safety-case disclosure, and Sen. Blunt Rochester's FBI request over Jensen
+   Huang's devices; plus the full §4b/§4c/§4d passes) was already substantial.
+   Guide cadence read 1 day, so §3d needed no action. §3c backfill search
+   re-ran (step-1 one-liner) -- still zero articles under their format's
+   component floor, archive backfill still complete. No fresh
+   `primer-issue.js`-only candidate searched or found this cycle; did not
+   force one. Same structural next steps as every entry since 2026-08-30 and
+   2026-12-15, still open.
+
 ## 3f. Magazine sourcing — the Issue 001 work order (REQUIRED, one item per cycle)
 
 ### What was found (2026-07-31 audit)
@@ -4285,6 +4297,20 @@ since 2026-08-30, still open. This entry and the §3e entry above are, again,
 being committed to a `newsroom/` path outside `ALLOWED_PREFIXES`, pushed as
 their own separate `runbook:`-prefixed commit after the article/data commit
 that already cleared the full §5 gate sequence.
+
+Status (2027-01-02T02:49:35Z cycle, re-check): same two blockers, re-verified
+directly rather than assumed. This cycle's own required work (three new
+articles logged in the §3e entry above, plus the full §4b/§4c/§4d passes) was
+already the required work. `ALLOWED_PREFIXES` in `verify_publish_surface.py`
+still reads `("web/", "docs/operations/releases/",
+"image-library/art/manifest.json")` (`functions/` absent, re-confirmed by
+reading the file directly), and `which wrangler` / `env | grep -i cloudflare`
+both return nothing on this runner; `find . -iname "issue-001.json"` also
+still returns nothing. No item worked. Same two next steps as every entry
+since 2026-08-30, still open. This entry and the §3e entry above are, again,
+being committed to a `newsroom/` path outside `ALLOWED_PREFIXES`, pushed as
+their own separate `runbook:`-prefixed commit after the article/data commit
+that already clears the full §5 gate sequence.
 
 ### Standing rule for every FUTURE issue (effective immediately)
 
